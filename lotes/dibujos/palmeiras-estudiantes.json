@@ -1,0 +1,11 @@
+{
+  "modelo": "9b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic floodlights, rich saturated colors, night match. No text, no letters, no numbers, no logos, no crests, no trophies, no flags with symbols, no sponsors anywhere. No recognizable real people, no visible faces.",
+  "ancho": 1080, "alto": 1920,
+  "escenas": [
+    {"id": "palo", "seed": 281, "referencias": [0], "prompt": "Vertical illustration, dramatic close-up at goal level: a white soccer ball smashing against the white goal post at night, the post vibrating, sparks of chalk and water drops flying, a goalkeeper in a plain light blue kit diving in the background seen from behind, red and white blurred fans behind the goal."},
+    {"id": "banca", "seed": 282, "referencias": [0], "prompt": "Vertical illustration, seen from behind: a football coach in a dark tracksuit standing at the edge of the technical area, pointing forward with one arm, a substitute player in a plain green shirt and white shorts ready at the touchline, floodlights, huge old concrete stadium full of fans at night."},
+    {"id": "festejo", "seed": 283, "referencias": [0], "prompt": "Vertical illustration: thousands of fans dressed in plain green and white celebrating in the stands of a huge old concrete stadium at night, arms raised, green and white confetti and smoke filling the air, seen from behind, floodlights, euphoria."}
+  ]
+}
