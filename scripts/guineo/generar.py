@@ -48,6 +48,8 @@ PALETAS = {
     "fc barcelona": {"fondo": "#A50044", "texto": "#EDBB00"},
     "argentina": {"fondo": "#75AADB", "texto": "#FFFFFF"},
     "brasil": {"fondo": "#FFDF00", "texto": "#009C3B"},
+    "palmeiras": {"fondo": "#006437", "texto": "#FFFFFF"},     # verde y blanco
+    "estudiantes": {"fondo": "#C8102E", "texto": "#FFFFFF"},   # rojo y blanco
 }
 
 
@@ -734,8 +736,9 @@ def voz_clonada(texto, base, lote):
         return None
     wav = base + ".wav"
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af",
-                           "silenceremove=start_periods=1:start_threshold=-38dB,areverse,silenceremove=start_periods=1:start_threshold=-38dB,areverse,"
-                           "afade=t=in:d=0.02,areverse,afade=t=in:d=0.08,areverse,highpass=f=80,lowpass=f=9000,"
+                           # 28/11: -50 dB y fundido de 0,15 s para no comer la ultima silaba (voz cortada).
+                           "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
+                           "afade=t=in:d=0.02,areverse,afade=t=in:d=0.15,areverse,apad=pad_dur=0.12,highpass=f=80,lowpass=f=9000,"
                            "equalizer=f=3000:t=q:w=1.2:g=2,alimiter=limit=0.9",
                            "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le", wav])
     with wave.open(wav) as w:

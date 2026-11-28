@@ -14,6 +14,7 @@ El generador es `scripts/guineo/generar.py` (lo corre la Action "Generar reels G
   - **Entonación (regla de Mui, 17/11):** toda frase que cierra (afirmación o exclamación) debe terminar con el **tono hacia abajo**; solo las preguntas suben. `voz_clon.py` hace hasta 6 tomas y descarta las que no bajan al final. Escribe las frases para que cierren con punto (no con "!" ni puntos suspensivos).
   - **Final completo:** la última palabra no se puede cortar (ej. "la vuelta al mundo"). Si en la hoja de contacto o al escuchar se nota cortada, regenera esa frase.
   - Revisa siempre que el final de cada frase clonada se escuche entero y bajando antes de mandar el video a Mui.
+  - **Voz clonada más natural (Mui, 28/11: "por momentos se corta de forma antinatural"):** nueva referencia `voz/mui-ref.wav` = 16,6 s de su narración de Rattín (la grabación más limpia; la anterior quedó en `voz/mui-ref-ronaldinho.wav`). Chatterbox con `cfg_weight` 0,35 (ritmo más pausado), `exaggeration` 0,5 y `temperature` 0,7; el recorte del final ya no come las sílabas suaves (umbral −24 dB, 0,25 s de aire, fundido de 0,15 s) y se descarta la toma que termina con la voz todavía fuerte (palabra cortada). En generar.py el recorte de silencios pasó de −38 a −50 dB. Si vuelve a sonar cortada, probar otra referencia de sus audios antes de tocar el modelo.
   - **Velocidad y volumen de la voz real de Mui (correcciones de Mui, 15/11):** si en su grabación hay palabras que no se entienden por la rapidez, bájala a 0,9 con `atempo=0.9` (no cambia el tono; no bajar de 0,85; si una palabra sigue sin entenderse, pedirle que regrabe solo esa frase). Su voz va unos 3 dB por encima de Andrea, con un poco de presencia (EQ +3 dB en 3 kHz y compresor suave), para que no se oiga más baja.
 - **Primer fotograma**: cara o acción + el texto del gancho, sin fundido (el generador ya pone el texto desde el fotograma 0). La primera frase dice quién hizo qué.
 - **Duración**: 25–35 s (5–7 frases cortas). El generador avisa si pasa de 36 s.
@@ -42,6 +43,7 @@ El generador es `scripts/guineo/generar.py` (lo corre la Action "Generar reels G
 - En la descripción: "Ilustraciones generadas con IA".
 
 ## Escudos de los equipos
+- Paletas nuevas (28/11): `palmeiras` (verde #006437 y blanco) y `estudiantes` (rojo #C8102E y blanco).
 - Están en `lotes/img/escudos/<club>.png` (barcelona, catolica, idv, liga, tecnico, macara, orense, mushuc, aucas, cuenca, manta, delfin, fef). Se usan con `"escudo": "img/escudos/<club>.png"` en cada equipo de `partido`/`marcador`, o con el gráfico `{"tipo": "escudo", "escudo": ..., "sobre": ..., "texto": ...}`.
 - Si falta un club: TheSportsDB (`searchteams.php?t=<club>`, campo strBadge) o Wikimedia Commons, bajados desde una Action (este entorno no llega a esas webs).
 - Una agenda de fecha va con una tarjeta `partido` por cada partido (todos los partidos, todos con escudo), no en texto chico.

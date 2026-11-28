@@ -1,0 +1,223 @@
+[
+ {
+  "titulo": "Palmeiras vs Estudiantes: el fantasma del Centenario",
+  "etiqueta": "COPA LIBERTADORES · FINAL",
+  "club": "palmeiras",
+  "franja": [
+   "PALMEIRAS VS ESTUDIANTES",
+   "FINAL COPA LIBERTADORES 2026",
+   "ESTADIO CENTENARIO · MONTEVIDEO"
+  ],
+  "escenas": [
+   {
+    "texto": "Palmeiras volvió al Centenario, donde Estudiantes le arrancó una Copa.",
+    "dicho": "Palméiras volvió al Centenario, donde Estudiantes le arrancó una Copa.",
+    "voz": "mui",
+    "foto_commons": "Abel-Ferreira-Palmeiras-Santos-jan24.jpg",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "EL FANTASMA DEL CENTENARIO",
+     "sobre": "FINAL LIBERTADORES"
+    },
+    "destello": true,
+    "hinchada": true
+   },
+   {
+    "texto": "Cero a cero al descanso, y Marcos Rojo casi la mete en su propio arco.",
+    "voz": "mui",
+    "foto": "img/palmeiras-estudiantes-palo.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¡AL PALO!",
+     "sobre": "MINUTO 44 · 0-0"
+    },
+    "transicion": "glitch",
+    "suspenso": true
+   },
+   {
+    "texto": "Abel mueve el banco: entra Arthur.",
+    "dicho": "Abel mueve el banco: entra Ártur.",
+    "voz": "mui",
+    "foto": "img/palmeiras-estudiantes-banca.png",
+    "movimiento": "paneo_der",
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Centro pinchado, Arias la peina, y Ramón Sosa queda solo.",
+    "dicho": "Centro pinchado, Árias la peina, y Ramón Sosa queda solo.",
+    "voz": "mui",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "tv",
+     "titulo": "ASÍ FUE EL GOL",
+     "local": {
+      "nombre": "PALMEIRAS",
+      "color": "#006437",
+      "color2": "#FFFFFF"
+     },
+     "rival": {
+      "nombre": "ESTUDIANTES",
+      "color": "#C8102E",
+      "color2": "#FFFFFF"
+     },
+     "jugadores": [
+      {
+       "id": "AR",
+       "equipo": "local",
+       "x": 12,
+       "y": 32,
+       "nombre": "ARTHUR"
+      },
+      {
+       "id": "JA",
+       "equipo": "local",
+       "x": 44,
+       "y": 12,
+       "nombre": "ARIAS"
+      },
+      {
+       "id": "RS",
+       "equipo": "local",
+       "x": 62,
+       "y": 10,
+       "nombre": "SOSA",
+       "destacado": true
+      },
+      {
+       "id": "SN",
+       "equipo": "rival",
+       "x": 56,
+       "y": 12,
+       "nombre": "NÚÑEZ"
+      },
+      {
+       "id": "4",
+       "equipo": "rival",
+       "x": 42,
+       "y": 9
+      },
+      {
+       "id": "1",
+       "equipo": "rival",
+       "x": 50,
+       "y": 4,
+       "arquero": true,
+       "nombre": "MUSLERA"
+      }
+     ],
+     "balon": "AR",
+     "pasos": [
+      {
+       "balon": [
+        44,
+        12
+       ],
+       "flecha": "pase",
+       "curva": 0.35,
+       "texto": "CENTRO PINCHADO DE ARTHUR"
+      },
+      {
+       "mover": {
+        "SN": [
+         48,
+         14
+        ]
+       },
+       "balon": [
+        62,
+        10
+       ],
+       "flecha": "pase",
+       "texto": "ARIAS LA PEINA"
+      },
+      {
+       "mover": {
+        "1": [
+         56,
+         6
+        ]
+       },
+       "balon": [
+        44,
+        -2
+       ],
+       "flecha": "tiro",
+       "gol": true,
+       "texto": "ZURDA CRUZADA DE SOSA"
+      }
+     ],
+     "marcador": {
+      "local": "PAL",
+      "rival": "EST",
+      "antes": [
+       0,
+       0
+      ],
+      "despues": [
+       1,
+       0
+      ],
+      "minuto": "2T"
+     }
+    },
+    "transicion": "zoom"
+   },
+   {
+    "texto": "Zurda cruzada ante Muslera. Gol de Palmeiras.",
+    "dicho": "Zurda cruzada ante Muslera. Gol de Palméiras.",
+    "voz": "mui",
+    "foto_commons": "Ramon-sosa-palmeiras-sport-ago-25-4 (cropped).jpg",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "PALMEIRAS",
+       "color": "#006437",
+       "goles": 1
+      },
+      {
+       "nombre": "ESTUDIANTES",
+       "color": "#C8102E",
+       "goles": 0
+      }
+     ],
+     "pie": "GOL DE RAMÓN SOSA · FINAL LIBERTADORES"
+    },
+    "transicion": "flash",
+    "destello": true,
+    "hinchada": true,
+    "tono": "celebracion"
+   },
+   {
+    "texto": "Es su cuarta Libertadores, y Abel Ferreira iguala a Zubeldía con tres.",
+    "dicho": "Es su cuarta Libertadores, y Abel Ferreira iguala a Subeldía con tres.",
+    "voz": "mui",
+    "foto": "img/palmeiras-estudiantes-festejo.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "4",
+     "texto": "LIBERTADORES DE PALMEIRAS · 1999 · 2020 · 2021 · 2026"
+    },
+    "transicion": "rota"
+   },
+   {
+    "texto": "El mismo Zubeldía que en 1968 le ganó a Palmeiras, en el Centenario.",
+    "dicho": "El mismo Subeldía que en mil novecientos sesenta y ocho le ganó a Palméiras, en el Centenario.",
+    "voz": "mui",
+    "foto_commons": "Final de la Copa CONMEBOL Libertadores en el Estadio Centenario - 20211127dicimouyap0852.jpg",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "1968: ESTUDIANTES 2-0 PALMEIRAS",
+     "sobre": "DESEMPATE EN EL CENTENARIO"
+    },
+    "transicion": "flash",
+    "tono": "recuerdo"
+   }
+  ]
+ }
+]

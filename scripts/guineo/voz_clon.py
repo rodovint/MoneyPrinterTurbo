@@ -3,7 +3,8 @@
 Uso: python voz_clon.py lotes/actual.json
 Deja cada frase en lotes/audio/clon/<clave>.wav (la clave sale del texto y de la referencia),
 asi que una frase ya generada no se vuelve a generar. generar.py las lee de ahi.
-Referencia: scripts/guineo/voz/mui-ref.wav (13 s del audio de Ronaldinho con pausas naturales; elegida por Mui el 15/11).
+Referencia: scripts/guineo/voz/mui-ref.wav (28/11: 16,6 s de la narracion de Rattin, la grabacion mas limpia y natural;
+la anterior, 13 s del audio de Ronaldinho elegida el 15/11, queda en voz/mui-ref-ronaldinho.wav).
 """
 import hashlib, json, os, sys, time
 
@@ -31,13 +32,14 @@ def recortar_cola(wav, sr, texto):
     v = max(1, int(0.02 * sr))
     rms = np.array([np.sqrt(np.mean(a[i:i + v] ** 2)) + 1e-9 for i in range(0, len(a), v)])
     db = 20 * np.log10(rms)
-    voz = np.where(db > np.percentile(db, 90) - 10)[0]
+    # 28/11 (Mui: "se corta de forma antinatural"): el umbral de -10 dB comia las silabas finales
+    # suaves y las "s"; ahora se corta solo donde la voz baja 24 dB, con 0,25 s de aire y fundido largo.
+    voz = np.where(db > np.percentile(db, 90) - 24)[0]
     fin = (voz[-1] + 1) * v if len(voz) else len(a)
-    # 17/11: el tope anterior (0.075 s/letra) cortaba frases largas ("la vuelta al mu...").
-    fin = min(fin + int(0.15 * sr), int((0.095 * len(texto) + 0.8) * sr), len(a))
+    fin = min(fin + int(0.25 * sr), int((0.13 * len(texto) + 1.5) * sr), len(a))
     a = a[:fin].copy()
-    f = min(len(a), int(0.08 * sr))
-    a[-f:] *= np.linspace(1, 0, f)
+    f = min(len(a), int(0.15 * sr))
+    a[-f:] *= np.cos(np.linspace(0, np.pi / 2, f)) ** 2
     # Mui pidio su voz mas fuerte (16/11): nivel parejo a -16 dBFS RMS (Andrea queda mas baja).
     rms_voz = np.sqrt(np.mean(a[a != 0] ** 2)) if np.any(a) else 0
     if rms_voz > 0:
@@ -52,7 +54,7 @@ def puntaje(wav, sr, texto):
     import numpy as np
     a = wav.squeeze().cpu().numpy().astype(np.float32)
     dur = len(a) / sr
-    esperado = 0.062 * len(texto) + 0.3
+    esperado = 0.07 * len(texto) + 0.4  # 28/11: ritmo mas pausado (cfg_weight 0.35)
     p_dur = abs(dur - esperado) / esperado
     v = int(0.02 * sr)
     rms = np.array([np.sqrt(np.mean(a[i:i + v] ** 2)) for i in range(0, len(a) - v, v)]) + 1e-9
@@ -79,7 +81,14 @@ def puntaje(wav, sr, texto):
             # Mui (17/11): toda frase que cierra (no pregunta) debe terminar con el tono HACIA ABAJO.
             # Se castiga cualquier final que no baje (antes solo se castigaba si subia mas de 8 %).
             p_tono = max(0.0, sube - 0.96) * 12
-    return p_dur + p_pico + p_tono, f"dur {dur:.2f}/{esperado:.2f} s, pico {p_pico:.2f}, final x{sube:.2f}"
+    # 28/11: castiga la toma que termina con la voz todavia fuerte (palabra cortada).
+    p_corte = 0.0
+    if len(voz) and len(rms) > 20:
+        cola = rms[-int(0.35 / 0.02):-int(0.15 / 0.02)]
+        if len(cola) and np.mean(cola) > np.median(voz) * 0.7:
+            p_corte = 1.0
+    return (p_dur + p_pico + p_tono + p_corte,
+            f"dur {dur:.2f}/{esperado:.2f} s, pico {p_pico:.2f}, final x{sube:.2f}, corte {p_corte:.0f}")
 
 
 def main(lote):
@@ -112,7 +121,8 @@ def main(lote):
         for k in range(6):
             torch.manual_seed(1000 + k)
             w = recortar_cola(m.generate(habla, language_id="es", audio_prompt_path=REF,
-                                         exaggeration=0.4, cfg_weight=0.5, temperature=0.6), m.sr, habla)
+                                         # 28/11: mas natural (Mui): cfg 0.35 = ritmo pausado, exag 0.5 = algo mas de emocion
+                                         exaggeration=0.5, cfg_weight=0.35, temperature=0.7), m.sr, habla)
             p, info = puntaje(w, m.sr, habla)
             print(f"  toma {k + 1}: {info} -> {p:.2f}", flush=True)
             tomas.append((p, k, w))
