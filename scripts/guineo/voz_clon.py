@@ -3,8 +3,8 @@
 Uso: python voz_clon.py lotes/actual.json
 Deja cada frase en lotes/audio/clon/<clave>.wav (la clave sale del texto y de la referencia),
 asi que una frase ya generada no se vuelve a generar. generar.py las lee de ahi.
-Referencia: scripts/guineo/voz/mui-ref.wav (28/11: 16,6 s de la narracion de Rattin, la grabacion mas limpia y natural;
-la anterior, 13 s del audio de Ronaldinho elegida el 15/11, queda en voz/mui-ref-ronaldinho.wav).
+Referencia: scripts/guineo/voz/mui-ref.wav (28/11 (2): 15,8 s de su audio bsc-quito, el mas vivo: tono mas alto, mas variacion
+y 7 silabas/s, sin pausas largas). Anteriores: voz/mui-ref-rattin.wav (sonaba adormilada) y voz/mui-ref-ronaldinho.wav.
 """
 import hashlib, json, os, sys, time
 
@@ -48,13 +48,21 @@ def recortar_cola(wav, sr, texto):
     return torch.from_numpy(a).unsqueeze(0)
 
 
+def seseo(t):
+    """28/11 (Mui: "no tanto acento espanol"): Chatterbox lee c/z como en Espana (zeta). En Ecuador se sesea,
+    asi que se le pasa el texto con s: "cero" -> "sero", "Zubeldia" -> "Subeldia". Solo cambia lo que oye el modelo."""
+    import re
+    t = re.sub(r"[cC](?=[eiéíEIÉÍ])", lambda m: "s" if m.group(0) == "c" else "S", t)
+    return t.replace("z", "s").replace("Z", "S")
+
+
 def puntaje(wav, sr, texto):
     """Menor es mejor: duracion fuera de lo normal, picos (gritos/ruidos) y tono que sube al final
     en frases que no son pregunta."""
     import numpy as np
     a = wav.squeeze().cpu().numpy().astype(np.float32)
     dur = len(a) / sr
-    esperado = 0.07 * len(texto) + 0.4  # 28/11: ritmo mas pausado (cfg_weight 0.35)
+    esperado = 0.06 * len(texto) + 0.3  # 28/11 (2): Mui la quiere con viveza, ritmo de noticiero
     p_dur = abs(dur - esperado) / esperado
     v = int(0.02 * sr)
     rms = np.array([np.sqrt(np.mean(a[i:i + v] ** 2)) for i in range(0, len(a) - v, v)]) + 1e-9
@@ -81,14 +89,19 @@ def puntaje(wav, sr, texto):
             # Mui (17/11): toda frase que cierra (no pregunta) debe terminar con el tono HACIA ABAJO.
             # Se castiga cualquier final que no baje (antes solo se castigaba si subia mas de 8 %).
             p_tono = max(0.0, sube - 0.96) * 12
+    # 28/11 (2): castiga la toma plana/adormilada (poca variacion de tono).
+    p_plano = 0.0
+    if len(f0) >= 8:
+        st = 12 * np.log2(np.array(f0) / np.median(f0))
+        p_plano = max(0.0, 3.0 - float(np.std(st))) * 0.5
     # 28/11: castiga la toma que termina con la voz todavia fuerte (palabra cortada).
     p_corte = 0.0
     if len(voz) and len(rms) > 20:
         cola = rms[-int(0.35 / 0.02):-int(0.15 / 0.02)]
         if len(cola) and np.mean(cola) > np.median(voz) * 0.7:
             p_corte = 1.0
-    return (p_dur + p_pico + p_tono + p_corte,
-            f"dur {dur:.2f}/{esperado:.2f} s, pico {p_pico:.2f}, final x{sube:.2f}, corte {p_corte:.0f}")
+    return (p_dur + p_pico + p_tono + p_corte + p_plano,
+            f"dur {dur:.2f}/{esperado:.2f} s, pico {p_pico:.2f}, final x{sube:.2f}, corte {p_corte:.0f}, plano {p_plano:.2f}")
 
 
 def main(lote):
@@ -115,14 +128,16 @@ def main(lote):
         # Mui (16/11): sin tono arriba al cerrar las afirmaciones y sin ruidos raros.
         # Las exclamaciones se leen como afirmacion; se hacen 3 tomas y queda la mejor.
         habla = t.replace("¡", "").replace("!", ".").replace("..", ".").strip()
+        habla = seseo(habla)
         # 17/11: hasta 6 tomas; se para antes si una ya cierra con el tono hacia abajo y sin fallas.
         pregunta = habla.endswith("?")
         tomas = []
         for k in range(6):
             torch.manual_seed(1000 + k)
             w = recortar_cola(m.generate(habla, language_id="es", audio_prompt_path=REF,
-                                         # 28/11: mas natural (Mui): cfg 0.35 = ritmo pausado, exag 0.5 = algo mas de emocion
-                                         exaggeration=0.5, cfg_weight=0.35, temperature=0.7), m.sr, habla)
+                                         # 28/11 (2), Mui: "parece adormitado, mas viveza, mejor diccion, no tanto acento espanol":
+                                         # exag 0.7 = energia; cfg 0.6 = se pega mas a su voz y acento ecuatoriano y articula mejor
+                                         exaggeration=0.7, cfg_weight=0.6, temperature=0.75), m.sr, habla)
             p, info = puntaje(w, m.sr, habla)
             print(f"  toma {k + 1}: {info} -> {p:.2f}", flush=True)
             tomas.append((p, k, w))
