@@ -157,9 +157,34 @@ def slug(t):
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 
 
+# Escudos en Wikimedia Commons (28/11, Mui: "busca los emblemas en Commons"); TheSportsDB da 403 en la Action.
+ESCUDO_COMMONS = {"palmeiras": ["Palmeiras logo.svg", "SE Palmeiras.svg"],
+                  "estudiantes": ["Escudo del Club Estudiantes de La Plata.svg", "Estudiantes de la Plata crest (2025).svg"]}
+
+
+def escudo_de_commons(base, destino):
+    for titulo in ESCUDO_COMMONS.get(base, []):
+        try:
+            url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(
+                {"action": "query", "format": "json", "prop": "imageinfo", "titles": "File:" + titulo,
+                 "iiprop": "url", "iiurlwidth": 400})
+            with abrir(url, 30) as r:
+                info = next(iter(json.load(r)["query"]["pages"].values()))["imageinfo"][0]
+            os.makedirs(os.path.dirname(destino), exist_ok=True)
+            with abrir(info.get("thumburl") or info["url"], 60) as r, open(destino, "wb") as fh:
+                shutil.copyfileobj(r, fh)
+            print(f"::notice::Escudo bajado de Commons: {titulo} -> {destino}", flush=True)
+            return True
+        except Exception as e:
+            print(f"::warning::No se pudo bajar el escudo {titulo} de Commons: {e}", flush=True)
+    return False
+
+
 def bajar_escudo(destino):
-    """Si falta lotes/img/escudos/<slug>.png, lo baja de TheSportsDB (strBadge) por el nombre del archivo."""
+    """Si falta lotes/img/escudos/<slug>.png, lo baja de Commons (ESCUDO_COMMONS) o de TheSportsDB (strBadge)."""
     base = os.path.splitext(os.path.basename(destino))[0]
+    if escudo_de_commons(base, destino):
+        return True
     for q in dict.fromkeys([ESCUDO_EN.get(base, ""), base.replace("-", " ")]):
         if not q:
             continue

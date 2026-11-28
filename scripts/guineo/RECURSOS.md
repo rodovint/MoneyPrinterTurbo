@@ -43,6 +43,8 @@ El generador es `scripts/guineo/generar.py` (lo corre la Action "Generar reels G
 - En la descripción: "Ilustraciones generadas con IA".
 
 ## Escudos de los equipos
+- **Escudos desde Commons (Mui, 28/11):** si falta el escudo, el generador lo baja de Wikimedia Commons con `ESCUDO_COMMONS` en generar.py (ya están palmeiras y estudiantes); para un club nuevo, busca el nombre exacto del archivo en Commons (o en la web) y agrégalo ahí. Nunca dejar una tarjeta sin escudos por no buscarlos.
+- **Videos de YouTube:** se bajan con la habilidad descargar-videos (buzón de la laptop de Mui). Solo funciona cuando el chat está conectado a la laptop (app de escritorio con Descargas conectada); los chats abiertos por la tarea programada en la nube no lo están.
 - Paletas nuevas (28/11): `palmeiras` (verde #006437 y blanco) y `estudiantes` (rojo #C8102E y blanco).
 - Están en `lotes/img/escudos/<club>.png` (barcelona, catolica, idv, liga, tecnico, macara, orense, mushuc, aucas, cuenca, manta, delfin, fef). Se usan con `"escudo": "img/escudos/<club>.png"` en cada equipo de `partido`/`marcador`, o con el gráfico `{"tipo": "escudo", "escudo": ..., "sobre": ..., "texto": ...}`.
 - Si falta un club: TheSportsDB (`searchteams.php?t=<club>`, campo strBadge) o Wikimedia Commons, bajados desde una Action (este entorno no llega a esas webs).
