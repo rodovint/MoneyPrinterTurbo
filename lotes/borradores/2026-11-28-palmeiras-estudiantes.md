@@ -11,12 +11,13 @@ Release: reels-20261128-2220-154 (reel-01.mp4, 32,7 s) · Prueba voz: Mui clonad
   Fotos: Wikimedia Commons (NullReason CC BY 4.0 / CC BY-SA 4.0; Artigas Pessio CC BY-SA 4.0). Ilustraciones generadas con IA. Música: "Epic Celestial Choir 2" – Megis (CC BY). Hinchada: paulw2k vía Freesound (CC BY 4.0).
   #Palmeiras #Estudiantes #CopaLibertadores #FinalLibertadores #RamonSosa #AbelFerreira #Libertadores2026 #Centenario #Zubeldia #FutbolSudamericano #GuineoComunicaciones #Shorts
 
-## Instagram
-- Texto: 👻 PALMEIRAS VOLVIÓ AL ESTADIO DONDE ESTUDIANTES LE ROBÓ UNA COPA EN 1968
-  Un palo, un cambio de Abel y una zurda de Ramón Sosa. ¿Justo campeón?
-  Fotos: Wikimedia Commons · Ilustraciones IA · Música: Megis (CC BY)
-  #Palmeiras #Estudiantes #Libertadores #FinalLibertadores #RamonSosa #Reels
-- Primer comentario: ¿Palmeiras fue justo campeón? Sí o no 👇
+## Facebook (Reel)
+- Texto: 👻 Palmeiras volvió al Estadio Centenario… el mismo donde Estudiantes le ganó la final de 1968.
+  Un remate al palo, un cambio de Abel Ferreira y una zurda de Ramón Sosa decidieron la final de la Copa Libertadores 2026.
+  ¿Palmeiras fue justo campeón o Estudiantes mereció más? Te leemos 👇
+  Fotos: Wikimedia Commons · Ilustraciones generadas con IA · Música: Megis (CC BY)
+  #Palmeiras #Estudiantes #CopaLibertadores #GuineoComunicaciones
+- Primer comentario: ¿Justo campeón? Responde SÍ o NO 👇 Y sigue a Guineo Comunicaciones para más fútbol contado así.
 
 ## TikTok
 Palmeiras volvió al Centenario, donde Estudiantes le ganó la final de 1968… ¿justo campeón? #Palmeiras #Estudiantes #Libertadores #FinalLibertadores #fyp
