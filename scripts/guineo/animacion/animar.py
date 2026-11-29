@@ -185,25 +185,41 @@ AMARILLO = (246, 201, 14)
 
 
 def calendario_img(cal):
-    """Portada de Guineo Rebobina: hoja de calendario arrancada con el año estampado."""
+    """Portada de Guineo Rebobina (Mui 29/11): recorte de la portada de "El Guineo Vespertino" con la fecha.
+    cal = {"mes": "NOVIEMBRE", "dia": 7, "anio": 2001, "ciudad": "Quito", "titular": "¿Se rompe la maldición?"}"""
+    import datetime
+    dias = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+    mes = str(cal.get("mes", "")).upper(); dia = int(cal.get("dia", 1)); anio = int(cal.get("anio", 2000))
+    try:
+        sem = dias[datetime.date(anio, MESES.index(mes) + 1, dia).weekday()]
+    except (ValueError, IndexError):
+        sem = ""
     im = Image.new("RGBA", (W, H), (20, 18, 22, 255)); d = ImageDraw.Draw(im)
     for y in range(0, H, 60):
         d.line([(0, y), (W, y)], fill=(28, 26, 30), width=2)
-    cx, cy, cw, ch = W // 2, int(H * 0.49), 720, 820
-    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)
-    ds.rounded_rectangle([cx - cw // 2, cy - ch // 2, cx + cw // 2, cy + ch // 2], 24, fill=(244, 236, 214, 255))
-    ds.rectangle([cx - cw // 2, cy - ch // 2, cx + cw // 2, cy - ch // 2 + 170], fill=(200, 30, 35, 255))
-    mes = str(cal.get("mes", "")).upper()
-    ds.text((cx, cy - ch // 2 + 85), mes, font=ANTON(110 if len(mes) < 10 else 92), fill=(255, 255, 255), anchor="mm")
-    ds.text((cx, cy + 60), str(cal.get("dia", "")), font=ANTON(470 if len(str(cal.get("dia", ""))) < 2 else 400), fill=(30, 30, 30), anchor="mm")
-    for x in range(cx - cw // 2 + 40, cx + cw // 2 - 20, 70):
-        ds.ellipse([x, cy - ch // 2 - 18, x + 30, cy - ch // 2 + 12], fill=(60, 60, 60))
-    im.alpha_composite(sh.rotate(-4, resample=Image.BICUBIC, center=(cx, cy)))
-    st = Image.new("RGBA", (520, 170), (0, 0, 0, 0)); dd = ImageDraw.Draw(st)
-    dd.rounded_rectangle([5, 5, 515, 165], 16, outline=AMARILLO, width=10)
-    dd.text((260, 85), str(cal.get("anio", "")), font=ANTON(140), fill=AMARILLO, anchor="mm")
-    im.alpha_composite(st.rotate(12, expand=True, resample=Image.BICUBIC), (cx + 40, cy + 250))
-    ImageDraw.Draw(im).text((W / 2, 430), "UN DÍA COMO HOY…", font=ANTON(96), fill=AMARILLO, anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0))
+    pw, ph = 860, 900
+    pap = Image.new("RGBA", (pw, ph), (236, 228, 204, 255)); dp = ImageDraw.Draw(pap)
+    t_ = "EL GUINEO VESPERTINO"; fz = 92
+    while dp.textlength(t_, font=ANTON(fz)) > pw - 70:
+        fz -= 4
+    dp.text((pw / 2, 75), t_, font=ANTON(fz), fill=(20, 20, 20), anchor="mm")
+    dp.line([(40, 135), (pw - 40, 135)], fill=(20, 20, 20), width=5)
+    linea = ", ".join(x for x in [cal.get("ciudad", ""), f"{sem} {dia} de {mes.lower()} de {anio}".strip()] if x)
+    dp.text((pw / 2, 170), linea[:1].upper() + linea[1:], font=NEG(34), fill=(60, 60, 60), anchor="mm")
+    dp.line([(40, 205), (pw - 40, 205)], fill=(20, 20, 20), width=2)
+    dp.text((pw / 2, 320), f"{dia} {mes[:3]}", font=ANTON(210), fill=(180, 25, 30), anchor="mm")
+    dp.text((pw / 2, 500), str(anio), font=ANTON(180), fill=(20, 20, 20), anchor="mm")
+    y_ = 640
+    if cal.get("titular"):
+        tx = str(cal["titular"]).upper(); fz = 64
+        while dp.textlength(tx, font=ANTON(fz)) > pw - 90 and fz > 36:
+            fz -= 4
+        dp.text((pw / 2, y_), tx, font=ANTON(fz), fill=(20, 20, 20), anchor="mm"); y_ += 70
+    for yy in range(y_, ph - 40, 28):
+        dp.line([(60, yy), (pw - 60, yy)], fill=(150, 145, 130), width=9)
+    pap = pap.rotate(4, expand=True, resample=Image.BICUBIC)
+    im.alpha_composite(pap, (W // 2 - pap.width // 2, 560))
+    ImageDraw.Draw(im).text((W / 2, 480), "UN DÍA COMO HOY…", font=ANTON(96), fill=AMARILLO, anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0))
     return im.convert("RGB")
 
 
