@@ -429,7 +429,10 @@ def main(cfg_path, out):
                         fz -= 4
                     d.text((W / 2, int(H * 0.6)), txt, font=NEG(fz), fill=(255, 255, 255), anchor="mm", stroke_width=7, stroke_fill=(0, 0, 0))
             if titulo_fijo:  # promesa fija arriba todo el video
-                d.text((W / 2, 150 + y_rb * 1.07), titulo_fijo, font=ANTON(76), fill=acento, anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
+                fz_t = 76
+                while d.textlength(titulo_fijo, font=ANTON(fz_t)) > W - 80 and fz_t > 44:
+                    fz_t -= 4
+                d.text((W / 2, 150 + y_rb * 1.07), titulo_fijo, font=ANTON(fz_t), fill=acento, anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
             if boton and boton[0] <= tg < boton[1]:  # botón animado "Suscríbete" sobre la última frase
                 q_ = min(1, (tg - boton[0]) / 0.3); pul = 1 + 0.05 * math.sin((tg - boton[0]) * 9)
                 bw, bh = int(520 * q_ * pul), int(120 * q_ * pul)
