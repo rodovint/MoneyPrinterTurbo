@@ -3,34 +3,117 @@
   "titulo": "Macará vs Liga de Quito: lo que cortó la mala racha",
   "etiqueta": "LIGAPRO · HEXAGONAL · FECHA 8",
   "club": "liga",
-  "audio": "audio/59",
-  "franja": ["MACARÁ VS LIGA DE QUITO", "ESTADIO BELLAVISTA · AMBATO", "PELEA POR LA LIBERTADORES", "@GUINEOCOMUNICACIONES"],
+  "franja": [
+   "MACARÁ VS LIGA DE QUITO",
+   "ESTADIO BELLAVISTA · AMBATO",
+   "PELEA POR LA LIBERTADORES",
+   "@GUINEOCOMUNICACIONES"
+  ],
   "escenas": [
-   {"texto": "Liga de Quito llegó a Ambato con cinco partidos sin ganar.",
-    "grafico": {"tipo": "escudo", "escudo": "img/escudos/liga.png", "texto": "5 PARTIDOS SIN GANAR", "sobre": "LIGA DE QUITO"},
-    "destello": true},
-   {"texto": "Y Macará le había ganado las tres veces de este año.",
-    "grafico": {"tipo": "escudo", "escudo": "img/escudos/macara.png", "texto": "3 DE 3 EN 2026", "sobre": "MACARÁ"},
-    "transicion": "glitch"},
-   {"texto": "Pero a los quince minutos apareció Lucas Rodríguez.",
-    "grafico": {"tipo": "titular", "texto": "MINUTO 15", "sobre": "LUCAS RODRÍGUEZ"},
-    "hinchada": true, "transicion": "barrido"},
-   {"texto": "Y Richard Mina, de capitán, cerró todo atrás.",
-    "grafico": {"tipo": "protagonista", "color": "#0A1F44", "rol": "CAPITÁN DE LIGA DE QUITO", "nombre": "RICHARD MINA", "dato": "ARCO EN CERO"},
-    "transicion": "zoom"},
-   {"texto": "Hasta que, en el final, Etchebarne la mandó a su propio arco.",
+   {
+    "texto": "Liga de Quito llegó a Ambato con cinco partidos sin ganar.",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/liga.png",
+     "texto": "5 PARTIDOS SIN GANAR",
+     "sobre": "LIGA DE QUITO"
+    },
+    "destello": true,
+    "voz": "mui"
+   },
+   {
+    "texto": "Y encima, Macará le había ganado las tres veces este año.",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/macara.png",
+     "texto": "3 DE 3 EN 2026",
+     "sobre": "MACARÁ"
+    },
+    "transicion": "rota",
+    "voz": "mui"
+   },
+   {
+    "texto": "Pero a los quince minutos, apareció Lucas Rodríguez.",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "MINUTO 15",
+     "sobre": "LUCAS RODRÍGUEZ"
+    },
+    "transicion": "barrido",
+    "voz": "mui"
+   },
+   {
+    "texto": "Atrás, Richard Mina, con la cinta de capitán, cerró todo.",
+    "grafico": {
+     "tipo": "protagonista",
+     "color": "#0A1F44",
+     "rol": "CAPITÁN DE LIGA DE QUITO",
+     "nombre": "RICHARD MINA",
+     "dato": "ARCO EN CERO"
+    },
+    "transicion": "zoom",
+    "voz": "mui"
+   },
+   {
+    "texto": "Y en el final, Etchebarne la mandó a su propio arco.",
     "movimiento": "quieto",
-    "grafico": {"tipo": "marcador", "equipos": [{"nombre": "MACARÁ", "color": "#1F7FB0", "escudo": "img/escudos/macara.png", "goles": 0}, {"nombre": "LIGA DE QUITO", "color": "#C8102E", "escudo": "img/escudos/liga.png", "goles": 2}], "pie": "LUCAS RODRÍGUEZ 15' · AUTOGOL DE ETCHEBARNE"},
-    "suspenso": true, "destello": true, "transicion": "rota"},
-   {"texto": "Gustavo Álvarez volvió a ganar después del once de octubre.",
-    "grafico": {"tipo": "titular", "texto": "PRIMER TRIUNFO DESDE EL 11 DE OCTUBRE", "sobre": "GUSTAVO ÁLVAREZ"},
-    "tono": "celebracion", "transicion": "flash"},
-   {"texto": "Liga llegó a cincuenta y siete puntos, y pelea con Aucas el cupo a la Libertadores.",
-    "grafico": {"tipo": "cifra", "valor": "57", "texto": "PUNTOS · PELEA CON AUCAS POR EL TERCER LUGAR"},
-    "transicion": "zoom"},
-   {"texto": "Le quedan Independiente del Valle y Católica. ¿Le alcanza a Liga?",
-    "grafico": {"tipo": "titular", "texto": "IDV (6/12) Y CATÓLICA (13/12)", "sobre": "LO QUE LE QUEDA A LIGA"},
-    "transicion": "barrido"}
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "MACARÁ",
+       "color": "#1F7FB0",
+       "escudo": "img/escudos/macara.png",
+       "goles": 0
+      },
+      {
+       "nombre": "LIGA DE QUITO",
+       "color": "#C8102E",
+       "escudo": "img/escudos/liga.png",
+       "goles": 2
+      }
+     ],
+     "pie": "LUCAS RODRÍGUEZ 15' · AUTOGOL DE ETCHEBARNE"
+    },
+    "destello": true,
+    "transicion": "glitch",
+    "voz": "mui",
+    "dicho": "Y en el final, Echebarne la mandó a su propio arco.",
+    "hinchada": true,
+    "tono": "celebracion"
+   },
+   {
+    "texto": "Gustavo Álvarez volvió a ganar, por primera vez desde el once de octubre.",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "PRIMER TRIUNFO DESDE EL 11 DE OCTUBRE",
+     "sobre": "GUSTAVO ÁLVAREZ"
+    },
+    "tono": "recuerdo",
+    "transicion": "barrido",
+    "voz": "mui"
+   },
+   {
+    "texto": "Liga llega a cincuenta y siete puntos, y pelea con Aucas la Libertadores.",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "57",
+     "texto": "PUNTOS · PELEA CON AUCAS POR EL TERCER LUGAR"
+    },
+    "transicion": "zoom",
+    "voz": "mui"
+   },
+   {
+    "texto": "Le quedan Independiente del Valle y Católica. ¿Le alcanza a Liga?",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "IDV (6/12) Y CATÓLICA (13/12)",
+     "sobre": "LO QUE LE QUEDA A LIGA"
+    },
+    "transicion": "flash",
+    "voz": "mui",
+    "suspenso": true
+   }
   ]
  }
 ]
