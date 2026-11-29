@@ -50,6 +50,7 @@ PALETAS = {
     "brasil": {"fondo": "#FFDF00", "texto": "#009C3B"},
     "palmeiras": {"fondo": "#006437", "texto": "#FFFFFF"},     # verde y blanco
     "estudiantes": {"fondo": "#C8102E", "texto": "#FFFFFF"},   # rojo y blanco
+    "huracan": {"fondo": "#E30613", "texto": "#FFFFFF"},       # rojo y blanco (el Globo)
 }
 
 
@@ -159,7 +160,9 @@ def slug(t):
 
 # Escudos en Wikimedia Commons (28/11, Mui: "busca los emblemas en Commons"); TheSportsDB da 403 en la Action.
 ESCUDO_COMMONS = {"palmeiras": ["Palmeiras logo.svg", "SE Palmeiras.svg"],
-                  "estudiantes": ["Escudo del Club Estudiantes de La Plata.svg", "Estudiantes de la Plata crest (2025).svg"]}
+                  "estudiantes": ["Escudo del Club Estudiantes de La Plata.svg", "Estudiantes de la Plata crest (2025).svg"],
+                  "huracan": ["Escudo del Club Atlético Huracán.svg", "Emblema oficial del Club Atlético Huracán.svg"],
+                  "san-lorenzo": ["Escudo del Club Atlético San Lorenzo de Almagro.svg", "San lorenzo almagro logo.svg"]}
 
 
 def escudo_de_commons(base, destino):
