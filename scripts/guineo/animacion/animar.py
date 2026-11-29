@@ -24,6 +24,7 @@ FD = os.path.join(os.path.dirname(AQUI), "fonts")
 W, H, FPS, SR = 1080, 1920, 25, 44100
 ANTON = lambda n: ImageFont.truetype(os.path.join(FD, "Anton.ttf"), n)
 NEG = lambda n: ImageFont.truetype(os.path.join(FD, "InterDisplay-Black.otf"), n)
+MONO = lambda n: ImageFont.truetype(os.path.join(FD, "DejaVuSansMono-Bold.ttf"), n)
 rng = np.random.default_rng(54)
 VOZ_REDES = ("highpass=f=90,lowpass=f=11000,afftdn=nf=-28:tn=1,"
              "agate=threshold=0.025:ratio=2.5:attack=3:release=90,"
@@ -116,6 +117,35 @@ def frames_video(ruta, n):
     pr.stdout.close(); pr.wait()
 
 
+def frames_clip(ruta, n, desde=0.0, maximo=3.0):
+    """Clip real que manda Mui (opción 3 de Guineo Rebobina): velocidad normal, máximo 3 s; después se congela."""
+    m_ = min(n, int(maximo * FPS))
+    pr = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", str(desde), "-i", ruta, "-t", str(maximo), "-vf",
+                           f"fps={FPS},scale=1000:562:force_original_aspect_ratio=increase,crop=1000:562", "-frames:v", str(m_),
+                           "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    ultimo = None
+    for k in range(n):
+        if k < m_:
+            b = pr.stdout.read(1000 * 562 * 3)
+            if len(b) == 1000 * 562 * 3:
+                ultimo = Image.frombytes("RGB", (1000, 562), b)
+        yield ultimo if ultimo is not None else Image.new("RGB", (1000, 562))
+    pr.stdout.close(); pr.wait()
+
+
+def tv_vieja(clip_im, credito):
+    """Clip horizontal dentro de un televisor viejo, sobre fondo oscuro, con el crédito debajo."""
+    fr = Image.new("RGBA", (W, H), (16, 14, 18, 255)); d = ImageDraw.Draw(fr)
+    d.rounded_rectangle([20, 560, W - 20, 1260], 60, fill=(58, 44, 32, 255), outline=(25, 18, 12), width=10)
+    d.rounded_rectangle([40, 579, W - 40, 1161], 40, fill=(0, 0, 0, 255))
+    fr.paste(clip_im, (40, 589))
+    for x in (W - 220, W - 140):
+        d.ellipse([x, 1180, x + 56, 1236], fill=(30, 22, 16), outline=(120, 100, 70), width=4)
+    if credito:
+        d.text((W / 2, 1300), "Imágenes: " + credito, font=NEG(40), fill=(230, 230, 220), anchor="mm")
+    return fr
+
+
 def preparar_25d(base, ruta_depth):
     """Base (ya escalada a 1.18x) + mapa de profundidad del mismo encuadre (0 lejos, 1 cerca)."""
     d = Image.open(ruta_depth).convert("L").resize(base.size, Image.BILINEAR).filter(ImageFilter.GaussianBlur(6))
@@ -148,6 +178,54 @@ def cuadro_25d(arr, D, mov, q, t):
         X += math.sin(q * 90) * 14 * (1 - q); Y += math.cos(q * 70) * 10 * (1 - q)
     xi = np.clip(X.astype(np.int32), 0, bw - 1); yi = np.clip(Y.astype(np.int32), 0, bh - 1)
     return Image.fromarray(arr[yi, xi])
+
+
+MESES = ["ENERO", "FEBRERO", "MARZO", "ABRIL", "MAYO", "JUNIO", "JULIO", "AGOSTO", "SEPTIEMBRE", "OCTUBRE", "NOVIEMBRE", "DICIEMBRE"]
+AMARILLO = (246, 201, 14)
+
+
+def calendario_img(cal):
+    """Portada de Guineo Rebobina: hoja de calendario arrancada con el año estampado."""
+    im = Image.new("RGBA", (W, H), (20, 18, 22, 255)); d = ImageDraw.Draw(im)
+    for y in range(0, H, 60):
+        d.line([(0, y), (W, y)], fill=(28, 26, 30), width=2)
+    cx, cy, cw, ch = W // 2, int(H * 0.49), 720, 820
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)
+    ds.rounded_rectangle([cx - cw // 2, cy - ch // 2, cx + cw // 2, cy + ch // 2], 24, fill=(244, 236, 214, 255))
+    ds.rectangle([cx - cw // 2, cy - ch // 2, cx + cw // 2, cy - ch // 2 + 170], fill=(200, 30, 35, 255))
+    mes = str(cal.get("mes", "")).upper()
+    ds.text((cx, cy - ch // 2 + 85), mes, font=ANTON(110 if len(mes) < 10 else 92), fill=(255, 255, 255), anchor="mm")
+    ds.text((cx, cy + 60), str(cal.get("dia", "")), font=ANTON(470 if len(str(cal.get("dia", ""))) < 2 else 400), fill=(30, 30, 30), anchor="mm")
+    for x in range(cx - cw // 2 + 40, cx + cw // 2 - 20, 70):
+        ds.ellipse([x, cy - ch // 2 - 18, x + 30, cy - ch // 2 + 12], fill=(60, 60, 60))
+    im.alpha_composite(sh.rotate(-4, resample=Image.BICUBIC, center=(cx, cy)))
+    st = Image.new("RGBA", (520, 170), (0, 0, 0, 0)); dd = ImageDraw.Draw(st)
+    dd.rounded_rectangle([5, 5, 515, 165], 16, outline=AMARILLO, width=10)
+    dd.text((260, 85), str(cal.get("anio", "")), font=ANTON(140), fill=AMARILLO, anchor="mm")
+    im.alpha_composite(st.rotate(12, expand=True, resample=Image.BICUBIC), (cx + 40, cy + 250))
+    ImageDraw.Draw(im).text((W / 2, 430), "UN DÍA COMO HOY…", font=ANTON(96), fill=AMARILLO, anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0))
+    return im.convert("RGB")
+
+
+_RUIDO = [np.random.default_rng(i).normal(0, 9, (H, W)).astype(np.float32) for i in range(6)]
+
+
+def vhs(arr, k, calido=True):
+    """Look de cinta VHS: color cálido, canales corridos, grano, rayas y una línea que se arrastra."""
+    if calido:
+        g = arr.mean(2, keepdims=True); arr = arr * 0.65 + g * 0.35; arr *= np.array([1.07, 1.0, 0.88], np.float32)
+    arr = np.stack([np.roll(arr[..., 0], 6, 1), arr[..., 1], np.roll(arr[..., 2], -6, 1)], 2)
+    arr += _RUIDO[k % 6][..., None]
+    arr[::4] *= 0.84
+    y0 = int((k * 37) % (H - 40)); arr[y0:y0 + 14] = np.roll(arr[y0:y0 + 14], 25, 1)
+    return arr
+
+
+def jugada_capa(g, t, dur):
+    sys.path.insert(0, os.path.dirname(AQUI))
+    import jugadas
+    B = lambda n: ImageFont.truetype(os.path.join(ROOT, "resource/fonts/BeVietnamPro-Bold.ttf"), n)
+    return jugadas.capa({"tipo": "retro", **g}, t, dur, ANTON(56), B(30), ANTON(70))
 
 
 def main(cfg_path, out):
@@ -238,6 +316,9 @@ def main(cfg_path, out):
         for x in trozos:
             dt_ = (b - a) * len(x) / tot; karaoke.append((t_, t_ + dt_, x)); t_ += dt_
     titulo_fijo = (cfg.get("titulo_fijo") or "").upper()
+    rebobina = cfg.get("estilo") == "rebobina"  # Guineo Rebobina (efemérides): look VHS
+    fecha_vhs = cfg.get("fecha_vhs", "")
+    y_rb = 150 if rebobina else 0
     boton = None
     if cfg.get("boton_suscribir", True) and subs:
         boton = (max(subs[-1][0], subs[-1][1] - 3.0), (t_cierre if cierre else total))
@@ -250,6 +331,15 @@ def main(cfg_path, out):
     fin_escenas = t_cierre if cierre else total
     for i, e in enumerate(escenas):
         f0, f1 = int(cortes[i] * FPS), int((cortes[i + 1] if i + 1 < len(escenas) else fin_escenas) * FPS)
+        if e.get("calendario"):
+            e.setdefault("img", "_cal_%d" % i)
+            if e["img"] not in cache:
+                cache[e["img"]] = calendario_img(e["calendario"]).resize((int(W * 1.18) + 2, int(H * 1.18) + 2), Image.LANCZOS)
+        elif e.get("jugada"):
+            e.setdefault("img", "_jug_%d" % i)
+            if e["img"] not in cache:
+                fondo_ = Image.new("RGB", (int(W * 1.18) + 2, int(H * 1.18) + 2), (14, 18, 14))
+                cache[e["img"]] = fondo_
         if e["img"] not in cache:
             im = Image.open(e["img"] if os.path.isabs(e["img"]) else os.path.join(ROOT, e["img"])).convert("RGB")
             k = max(W * 1.18 / im.width, H * 1.18 / im.height)
@@ -258,6 +348,13 @@ def main(cfg_path, out):
         n = max(1, f1 - f0)
         t_ap = m(e["apagon_en"]) if e.get("efecto") == "apagon" else None
         vid_it = None
+        clip_it = None
+        if e.get("clip"):  # opción 3: clip real de Mui, nunca en el repo público (carpeta privado/)
+            cr = e["clip"]["ruta"]; cr = cr if os.path.isabs(cr) else os.path.join(ROOT, cr)
+            if os.path.exists(cr):
+                clip_it = frames_clip(cr, n, float(e["clip"].get("desde", 0)), min(3.0, float(e["clip"].get("dur", 3.0))))
+            else:
+                print(f"aviso: falta el clip privado {cr}; se usa la imagen de la escena", flush=True)
         if e.get("video"):
             vr = e["video"] if os.path.isabs(e["video"]) else os.path.join(ROOT, e["video"])
             if os.path.exists(vr):
@@ -266,7 +363,12 @@ def main(cfg_path, out):
             tg = (f0 + kk) / FPS; q = kk / n
             qq_ = q if e.get("efecto") != "camara_lenta" else q * 0.35
             dp = e.get("depth")
-            if vid_it is not None:
+            if clip_it is not None:
+                fr = tv_vieja(next(clip_it), e["clip"].get("credito", ""))
+            elif e.get("jugada"):
+                fr = Image.new("RGBA", (W, H), (14, 18, 14, 255))
+                fr.alpha_composite(jugada_capa(e["jugada"], tg - cortes[i], n / FPS), (0, 560))
+            elif vid_it is not None:
                 fr = next(vid_it).convert("RGBA")
             elif dp:
                 dp = dp if os.path.isabs(dp) else os.path.join(ROOT, dp)
@@ -276,7 +378,7 @@ def main(cfg_path, out):
                 fr = cuadro_25d(arr_, D_, e.get("mov", "zoom_in"), qq_, tg).convert("RGBA")
             else:
                 fr = cuadro(base, e.get("mov", "zoom_in"), qq_).convert("RGBA")
-            if cfg.get("cortes_auto", True):  # Mui 27/11: un cambio en pantalla cada 2,5 s como máximo
+            if cfg.get("cortes_auto", True) and not e.get("jugada") and clip_it is None:  # Mui 27/11: un cambio en pantalla cada 2,5 s como máximo
                 seg_ = int((tg - cortes[i]) / 2.5)
                 if seg_ > 0:
                     zz, ox, oy = ((1.0, 0, 0), (1.16, -0.25, -0.15), (1.09, 0.3, 0.1), (1.22, 0.1, -0.3))[seg_ % 4]
@@ -288,11 +390,11 @@ def main(cfg_path, out):
                 fr.alpha_composite(lluvia_capa(f0 + kk))
             d = ImageDraw.Draw(fr)
             if e.get("texto") and kk / FPS > (0 if i == 0 else 0.3):  # gancho desde el cuadro 0
-                d.rectangle([0, 230, W, 360], fill=(0, 0, 0, 150))
+                d.rectangle([0, 230 + y_rb, W, 360 + y_rb], fill=(0, 0, 0, 150))
                 fz = 96
                 while d.textlength(e["texto"], font=ANTON(fz)) > W - 80:
                     fz -= 6
-                d.text((W / 2, 295), e["texto"], font=ANTON(fz), fill=acento, anchor="mm")
+                d.text((W / 2, 295 + y_rb), e["texto"], font=ANTON(fz), fill=acento, anchor="mm")
             if e.get("marcador"):
                 a1, g1, a2, g2 = e["marcador"]
                 vis = min(1, kk / FPS / 0.6)
@@ -322,7 +424,7 @@ def main(cfg_path, out):
                         fz -= 4
                     d.text((W / 2, int(H * 0.6)), txt, font=NEG(fz), fill=(255, 255, 255), anchor="mm", stroke_width=7, stroke_fill=(0, 0, 0))
             if titulo_fijo:  # promesa fija arriba todo el video
-                d.text((W / 2, 150), titulo_fijo, font=ANTON(76), fill=acento, anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
+                d.text((W / 2, 150 + y_rb * 1.07), titulo_fijo, font=ANTON(76), fill=acento, anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
             if boton and boton[0] <= tg < boton[1]:  # botón animado "Suscríbete" sobre la última frase
                 q_ = min(1, (tg - boton[0]) / 0.3); pul = 1 + 0.05 * math.sin((tg - boton[0]) * 9)
                 bw, bh = int(520 * q_ * pul), int(120 * q_ * pul)
@@ -331,7 +433,16 @@ def main(cfg_path, out):
                     d.rounded_rectangle([W / 2 - bw / 2, cy - bh / 2, W / 2 + bw / 2, cy + bh / 2], bh // 2, fill=(230, 33, 23, 245))
                     if q_ >= 1:
                         d.text((W / 2, cy), "SUSCRÍBETE", font=ANTON(66), fill=(255, 255, 255), anchor="mm")
+            if rebobina:
+                d.text((60, 70), "▶ PLAY", font=MONO(54), fill=(255, 255, 255)); d.ellipse([350, 82, 382, 114], fill=(230, 30, 30))
+                d.rounded_rectangle([60, 170, 560, 250], 18, fill=(0, 0, 0, 200), outline=AMARILLO, width=4)
+                d.text((310, 210), "GUINEO REBOBINA", font=ANTON(54), fill=AMARILLO, anchor="mm")
+                if fecha_vhs:
+                    d.text((W - 60, H - 300), fecha_vhs, font=MONO(46), fill=(255, 255, 255), anchor="rs")
+                    d.text((60, H - 300), "SP  %d:%02d:%02d" % (0, int(tg) // 60, int(tg) % 60), font=MONO(40), fill=(220, 220, 220), anchor="ls")
             arr = np.asarray(fr.convert("RGB")).astype(np.float32)
+            if rebobina:
+                arr = vhs(arr, f0 + kk, calido=not (e.get("calendario") or e.get("jugada")))
             if e.get("efecto") == "flash" and kk < 5:
                 arr += (255 - arr) * (1 - kk / 5)
             if t_ap is not None:
@@ -364,6 +475,8 @@ def main(cfg_path, out):
             e_ = min(1, tt / 0.35); tam = int(520 * (0.7 + 0.3 * e_))
             lg = logo.resize((tam, tam), Image.LANCZOS)
             im.alpha_composite(lg, (W // 2 - tam // 2, int(H * 0.36) - tam // 2))
+            if rebobina:
+                d.text((W / 2, int(H * 0.14)), "◀◀ REBOBINA", font=MONO(84), fill=(255, 255, 255), anchor="mm")
             if tt > 0.4:
                 f = ANTON(92); y = int(H * 0.62)
                 for linea in cierre["texto"].upper().split("|"):

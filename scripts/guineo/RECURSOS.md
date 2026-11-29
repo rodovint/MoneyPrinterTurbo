@@ -269,3 +269,10 @@ Ninguno cuenta contexto al inicio, ninguno pregunta a mitad, ninguno deja silenc
 5. CERO SILENCIOS MUERTOS: pausas extra de máximo 0,4 s; si hay una más larga (momento de cine), animar.py la tapa con redoble (salvo apagón).
 - La duración NO es el problema en sí; el relleno sí: 60–90 s funcionan si cada frase trae una sorpresa. Mantener 40–45 s mientras aprendemos.
 - Pendiente: llevar karaoke, título fijo y botón al generador de reels de noticias (generar.py).
+
+## 📼 Guineo Rebobina: efemérides (Mui, 27–29/11)
+- Sección propia para "un día como hoy": look de cinta VHS (▶ PLAY, fecha de cámara, rayas, grano, colores cálidos), etiqueta fija "GUINEO REBOBINA", portada de calendario arrancado con el año estampado y cierre "◀◀ REBOBINA" + botón SUSCRÍBETE. Se arma con animar.py: "estilo": "rebobina" y "fecha_vhs": "07.11.2001  17:38".
+- Escenas especiales: {"calendario": {"mes": "NOVIEMBRE", "dia": 7, "anio": 2001}} (portada, sin imagen), {"jugada": {…formato de jugadas.py…}} (el gol en estilo retro de 16 bits con marcador de consola) y {"clip": {"ruta": "privado/x.mp4", "desde": 12.0, "dur": 3, "credito": "Ecuavisa"}} (el clip real dentro de un televisor viejo, con crédito).
+- OPCIÓN 3 de Mui para el gol: el clip REAL de la jugada, solo si Mui lo manda, máximo 3 s, sin su audio original, con crédito, en la carpeta privado/ (está en .gitignore: NUNCA al repo público). Riesgo honesto: con 3 s el Content ID igual puede reclamar (normalmente monetización, no strike). Como el clip no está en el repo, los cortos de Rebobina con clip los renderiza Claude (la Action de GitHub usa la imagen de la escena si falta el clip).
+- Estilo de ilustración DISTINTO de Guineo Animación (plastilina): "dibujo animado de TV de los 90" (cel-shading, contornos negros gruesos, colores planos y saturados), y encima el filtro VHS. Se complementa con la jugada retro del gol.
+- Reglas de retención de siempre: 25–35 s, título fijo con la promesa, la pregunta solo al final ("¿Dónde estabas tú ese día?"), cero silencios.

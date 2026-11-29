@@ -109,3 +109,15 @@ Revisa que el JSON sea válido: comillas dobles, sin comas al final, sin comenta
 - Sin groserías en los primeros 30 s.
 - Siglas: BSC Barcelona, EME Emelec, LDU Liga, IDV, EST Estudiantes, etc.
 - Nunca uses imágenes que no existan en el repo: solo las que yo te confirme.
+
+
+## VARIANTE: 📼 GUINEO REBOBINA (efemérides "un día como hoy")
+Si te pido una efeméride o "Rebobina", usa todo lo anterior con estos cambios:
+- Duración 25–35 s (6 frases). Gancho sin revelar en la frase 1 ("Ecuador estaba a un punto de la historia… y perdía").
+- Ilustraciones en otro estilo, NO plastilina: "dibujo animado de TV de los 90, cel-shading, contornos negros gruesos, colores planos y saturados, vertical 9:16, sin texto, sin logos ni escudos, sin caras de personas reales". Máximo 4 ilustraciones.
+- En corto.json agrega: "estilo": "rebobina", "fecha_vhs": "DD.MM.AAAA  HH:MM" (la fecha real del partido) y "titulo_fijo".
+- Escena 1 (portada): {"t": …, "calendario": {"mes": "NOVIEMBRE", "dia": 7, "anio": 2001}, "sfx": ["golpe"]} (no lleva "img").
+- El gol, en una de estas formas (o combinadas):
+  1. {"t": …, "jugada": {…}} con el formato de jugadas de scripts/guineo/RECURSOS.md (jugadores con x/y, "balon", "pasos" con "flecha" y "gol": true, "marcador" con "antes"/"despues"/"minuto"). Describe SOLO lo que cuentan las crónicas verificadas.
+  2. Clip real (solo si yo lo mando): {"t": …, "img": "<imagen de respaldo>", "clip": {"ruta": "privado/<nombre>.mp4", "desde": <segundo>, "dur": 3, "credito": "<canal>"}}. Máximo 3 s. Ese corto me lo renderiza Claude, no GitHub.
+- La pregunta va en la última frase ("¿Dónde estabas tú ese día?").

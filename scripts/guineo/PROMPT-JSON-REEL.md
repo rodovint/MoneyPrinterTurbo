@@ -19,6 +19,9 @@ REGLAS DE CONTENIDO (obligatorias):
 - SIN cierre "Comenta y síguenos". La ÚLTIMA frase conecta con la primera para que el video se repita en bucle.
 - Toda frase que cierra baja el tono (punto final); solo las preguntas suben. Escribe los números con letras en "texto" si se leen en voz alta ("dos a cero").
 - Nombres con pronunciación difícil: agrega "dicho" con cómo se pronuncia (ej. Xavi → "Chavi").
+- EFEMÉRIDES 📅 ("un día como hoy"): nuestro público es mayor (51 % de más de 45 años) y la nostalgia es lo que mejor rinde. El gol se recrea con una jugada animada "tv" o "retro" (formato de RECURSOS.md), NUNCA con imágenes de TV. Si quieres la estética VHS completa ("Guineo Rebobina"), pide el formato de Guineo Animación.
+- Metas de cada reel: que más del 55 % se quede, retención > 50 % y 3 suscriptores por cada 1.000 vistas. Termina la descripción con "Suscríbete a Guineo Comunicaciones".
+- Algo cambia en pantalla cada 2–2,5 s (escenas cortas, gráfico, escudo, cifra o jugada). Cero silencios largos entre frases.
 - Tono cercano, costeño, bromista pero respetuoso.
 - Si la noticia es de un club, colores del club ("club"); si no, colores de Guineo (no pongas "club").
 - Si hay partido o marcador, salen los escudos de LOS DOS equipos o de ninguno.
