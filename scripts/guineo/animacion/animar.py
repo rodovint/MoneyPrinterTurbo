@@ -388,7 +388,12 @@ def main(cfg_path, out):
                         fr = fr.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.BILINEAR)
             if e.get("lluvia", cfg.get("lluvia", True)):
                 fr.alpha_composite(lluvia_capa(f0 + kk))
+            rebob_fin = rebobina and i == len(escenas) - 1 and tg >= fin_escenas - 1.6
+            if rebob_fin:  # Mui 29/11: cierre "rebobina" con la imagen apenas oscurecida
+                fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 70)))
             d = ImageDraw.Draw(fr)
+            if rebob_fin:
+                d.text((W / 2, int(H * 0.42)), "◀◀ REBOBINA", font=MONO(96), fill=(255, 255, 255), anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
             if e.get("texto") and kk / FPS > (0 if i == 0 else 0.3):  # gancho desde el cuadro 0
                 d.rectangle([0, 230 + y_rb, W, 360 + y_rb], fill=(0, 0, 0, 150))
                 fz = 96
@@ -409,7 +414,7 @@ def main(cfg_path, out):
                     d.text((W / 2 - 180, 320), a1, font=ANTON(90), fill=(250, 240, 220), anchor="mm")
                     d.text((W / 2 + 180, 320), a2, font=ANTON(90), fill=(250, 240, 220), anchor="mm")
                     d.text((W / 2, 320), f"{int(round(g1 * vis))}-{int(round(g2 * vis))}", font=ANTON(120), fill=acento, anchor="mm")
-            if e.get("titulo") and tg >= m(e.get("titulo_en", e["t"])):
+            if e.get("titulo") and tg >= m(e.get("titulo_en", e["t"])) and not rebob_fin:
                 d.rectangle([0, H / 2 - 170, W, H / 2 + 170], fill=(0, 0, 0, 170))
                 l1, l2 = (e["titulo"].split("|") + [""])[:2] if isinstance(e["titulo"], str) else ("LA BATALLA", "DE BERNA")
                 for yy, tx, col in ((H / 2 - 60, l1, acento), (H / 2 + 80, l2, (250, 240, 220))):

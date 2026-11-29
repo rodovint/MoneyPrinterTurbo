@@ -120,4 +120,4 @@ Si te pido una efeméride o "Rebobina", usa todo lo anterior con estos cambios:
 - El gol, en una de estas formas (o combinadas):
   1. {"t": …, "jugada": {…}} con el formato de jugadas de scripts/guineo/RECURSOS.md (jugadores con x/y, "balon", "pasos" con "flecha" y "gol": true, "marcador" con "antes"/"despues"/"minuto"). Describe SOLO lo que cuentan las crónicas verificadas.
   2. Clip real (solo si yo lo mando): {"t": …, "img": "<imagen de respaldo>", "clip": {"ruta": "privado/<nombre>.mp4", "desde": <segundo>, "dur": 3, "credito": "<canal>"}}. Máximo 3 s. Ese corto me lo renderiza Claude, no GitHub.
-- La pregunta va en la última frase ("¿Dónde estabas tú ese día?").
+- La pregunta va en la última frase ("¿Dónde estabas tú ese día?"). En Rebobina NO pongas el campo "cierre": el video termina solo con "◀◀ REBOBINA" sobre la última imagen y el botón SUSCRÍBETE.
