@@ -247,8 +247,56 @@ def pegar_escudo(im, ruta, cx, cy, lado):
     return False
 
 
+_FG = os.path.join(ROOT, "scripts/guineo/fonts")
+BIGS = lambda n: ImageFont.truetype(os.path.join(_FG, "BigShoulders-Bold.ttf"), n)
+GMONO = lambda n: ImageFont.truetype(os.path.join(_FG, "GeistMono-Bold.ttf"), n)
+SERI = lambda n: ImageFont.truetype(os.path.join(_FG, "InstrumentSerif-Italic.ttf"), n)
+
+
+def portada_layer(c, color):
+    """Portada "Trópico Tipográfico" (estilo aprobado por Mui, 29/11; hecho con arte-y-gifs):
+    bloque de color arriba con el titular enorme, la foto/video respira al medio, franja inferior con el dato.
+    c = {"tipo": "portada", "texto": "CLÁSICO|DEL ASTILLERO", "sobre": "GUINEO · NOTICIAS", "fecha": "29.11.2026",
+         "equipos": [{"escudo": "img/escudos/x.png"}, {...}] (opcional: los dos o ninguno), "pie": "¿Quién manda?"}"""
+    A1 = tuple(color) if color else Y
+    A2 = (125, 186, 47) if A1 == Y else (244, 238, 222)  # Guineo: amarillo+verde; club: su color + crema
+    K = (14, 15, 13)
+    tinta = K if sum(A1) > 380 else (248, 246, 238)
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.polygon([(0, 0), (W, 0), (W, 600), (0, 760)], fill=A1 + (255,))
+    for y in range(560, 900, 26):  # semitono que se disuelve sobre la imagen
+        for x in range(0, W, 26):
+            borde = 600 + (760 - 600) * (1 - x / W)
+            if y > borde:
+                r = 10 * max(0, 1 - (y - borde) / 200)
+                if r > 0.8:
+                    d.ellipse([x - r, y - r, x + r, y + r], fill=A1 + (255,))
+    d.polygon([(0, 1560), (W, 1440), (W, H), (0, H)], fill=A2 + (255,))
+    d.text((70, 96), (c.get("sobre") or "GUINEO · NOTICIAS").upper(), font=GMONO(32), fill=tinta)
+    if c.get("fecha"):
+        d.text((W - 70, 96), c["fecha"], font=GMONO(32), fill=tinta, anchor="ra")
+    lineas = str(c.get("texto", "")).upper().split("|")
+    y = 150
+    for k, l in enumerate(lineas[:3]):
+        sz = 230 if k == 0 else 120
+        while d.textlength(l, font=BIGS(sz)) > W - 120 and sz > 60:
+            sz -= 6
+        d.text((60, y), l, font=BIGS(sz), fill=tinta); y += int(sz * 1.02)
+    eq = c.get("equipos") or []
+    escs = [escudo_img(e.get("escudo") or escudo_auto(e), 280) for e in eq[:2]] if len(eq) == 2 else []
+    if len(escs) == 2 and all(escs):  # los dos escudos o ninguno
+        for e_, cx in zip(escs, (270, W - 270)):
+            im.alpha_composite(e_, (cx - e_.width // 2, 1000 - e_.height // 2))
+        d.text((W / 2, 1000), "vs", font=SERI(150), fill=(248, 246, 238), anchor="mm", stroke_width=3, stroke_fill=K)
+    tinta2 = K if sum(A2) > 380 else (248, 246, 238)
+    if c.get("pie"):
+        d.text((70, H - 260), c["pie"], font=BIGS(84), fill=tinta2)
+    d.text((70, H - 120), "@GUINEOCOMUNICACIONES", font=GMONO(32), fill=tinta2)
+    return im
+
+
 def card(c):
-    if not c or c.get("tipo") in ANIMADOS or c.get("tipo") == "ninguno":
+    if not c or c.get("tipo") in ANIMADOS or c.get("tipo") in ("ninguno", "portada"):
         return None
     im = Image.new("RGBA", (W, 900), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
@@ -721,6 +769,7 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     luz_foto, luz_video = (0.92, 0.9) if limpio else (0.45, 0.5)
     fuentes = (A(56), B(30), A(70))
     caps = trozos(esc["texto"], marcas, wav_dur)
+    portada = portada_layer(g, color) if g and g.get("tipo") == "portada" else None
     capa = {}
     plano = np.full((H, W, 3), BG, np.uint8)
     for f in range(n):
@@ -737,7 +786,10 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
                 else:
                     arr = (teñir(cuadro, color) * 0.55).astype(np.uint8)
         im = Image.fromarray(arr).convert("RGBA")
-        im.alpha_composite(ch)
+        if portada is not None:
+            im.alpha_composite(portada)
+        else:
+            im.alpha_composite(ch)
         e = 1.0 if efectos.get("primera") else ease(t / 0.4)
         layer = pizarra.capa(g, t, dur, *fuentes) if animado else c
         if layer is not None:
