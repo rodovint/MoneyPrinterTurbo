@@ -1,222 +1,129 @@
 [
  {
-  "titulo": "Palmeiras vs Estudiantes: el fantasma del Centenario",
-  "etiqueta": "COPA LIBERTADORES · FINAL",
-  "club": "palmeiras",
+  "titulo": "Benedetto explotó en Barcelona SC",
+  "etiqueta": "BARCELONA SC · LIGAPRO",
+  "club": "barcelona",
+  "audio": "audio/57",
   "franja": [
-   "PALMEIRAS VS ESTUDIANTES",
-   "FINAL COPA LIBERTADORES 2026",
-   "ESTADIO CENTENARIO · MONTEVIDEO"
+   "BARCELONA SC 1-3 AUCAS",
+   "DARÍO BENEDETTO EN ZONA MIXTA",
+   "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "Palmeiras volvió al Centenario, donde Estudiantes le arrancó una Copa.",
-    "dicho": "Palméiras volvió al Centenario, donde Estudiantes le arrancó una Copa.",
-    "voz": "mui",
-    "foto_commons": "Abel-Ferreira-Palmeiras-Santos-jan24.jpg",
+    "texto": "Benedetto hizo el único gol de Barcelona,",
+    "foto_commons_categoria": "Darío Benedetto",
+    "foto_n": 0,
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "titular",
-     "texto": "EL FANTASMA DEL CENTENARIO",
-     "sobre": "FINAL LIBERTADORES"
+     "texto": "LA BOMBA DEL PIPA",
+     "sobre": "BARCELONA SC"
     },
     "destello": true,
-    "hinchada": true
+    "inicio": 0.0,
+    "fin": 3.43
    },
    {
-    "texto": "Cero a cero al descanso, y Marcos Rojo casi la mete en su propio arco.",
-    "voz": "mui",
-    "foto": "img/palmeiras-estudiantes-palo.png",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "¡AL PALO!",
-     "sobre": "MINUTO 44 · 0-0"
-    },
-    "transicion": "glitch",
-    "suspenso": true
+    "texto": "y en zona mixta soltó una bomba.",
+    "transicion": "flash",
+    "inicio": 3.94,
+    "fin": 5.86,
+    "video": "img/benedetto/video/microfonos.mp4"
    },
    {
-    "texto": "Abel mueve el banco: entra Arthur.",
-    "dicho": "Abel mueve el banco: entra Ártur.",
-    "voz": "mui",
-    "foto": "img/palmeiras-estudiantes-banca.png",
-    "movimiento": "paneo_der",
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Centro pinchado, Arias la peina, y Ramón Sosa queda solo.",
-    "dicho": "Centro pinchado, Árias la peina, y Ramón Sosa queda solo.",
-    "voz": "mui",
+    "texto": "Dijo que está grande para seguir bancándose ciertas cosas.",
     "movimiento": "quieto",
-    "grafico": {
-     "tipo": "tv",
-     "titulo": "ASÍ FUE EL GOL",
-     "local": {
-      "nombre": "PALMEIRAS",
-      "color": "#006437",
-      "color2": "#FFFFFF"
-     },
-     "rival": {
-      "nombre": "ESTUDIANTES",
-      "color": "#C8102E",
-      "color2": "#FFFFFF"
-     },
-     "jugadores": [
-      {
-       "id": "AR",
-       "equipo": "local",
-       "x": 12,
-       "y": 32,
-       "nombre": "ARTHUR"
-      },
-      {
-       "id": "JA",
-       "equipo": "local",
-       "x": 44,
-       "y": 12,
-       "nombre": "ARIAS"
-      },
-      {
-       "id": "RS",
-       "equipo": "local",
-       "x": 62,
-       "y": 10,
-       "nombre": "SOSA",
-       "destacado": true
-      },
-      {
-       "id": "SN",
-       "equipo": "rival",
-       "x": 56,
-       "y": 12,
-       "nombre": "NÚÑEZ"
-      },
-      {
-       "id": "4",
-       "equipo": "rival",
-       "x": 42,
-       "y": 9
-      },
-      {
-       "id": "1",
-       "equipo": "rival",
-       "x": 50,
-       "y": 4,
-       "arquero": true,
-       "nombre": "MUSLERA"
-      }
-     ],
-     "balon": "AR",
-     "pasos": [
-      {
-       "balon": [
-        44,
-        12
-       ],
-       "flecha": "pase",
-       "curva": 0.35,
-       "texto": "CENTRO PINCHADO DE ARTHUR"
-      },
-      {
-       "mover": {
-        "SN": [
-         48,
-         14
-        ]
-       },
-       "balon": [
-        62,
-        10
-       ],
-       "flecha": "pase",
-       "texto": "ARIAS LA PEINA"
-      },
-      {
-       "mover": {
-        "1": [
-         56,
-         6
-        ]
-       },
-       "balon": [
-        44,
-        -2
-       ],
-       "flecha": "tiro",
-       "gol": true,
-       "texto": "ZURDA CRUZADA DE SOSA"
-      }
-     ],
-     "marcador": {
-      "local": "PAL",
-      "rival": "EST",
-      "antes": [
-       0,
-       0
-      ],
-      "despues": [
-       1,
-       0
-      ],
-      "minuto": "2T"
-     }
-    },
-    "transicion": "zoom"
-   },
-   {
-    "texto": "Zurda cruzada ante Muslera. Gol de Palmeiras.",
-    "dicho": "Zurda cruzada ante Muslera. Gol de Palméiras.",
-    "voz": "mui",
-    "foto_commons": "Ramon-sosa-palmeiras-sport-ago-25-4 (cropped).jpg",
-    "movimiento": "zoom_in",
     "grafico": {
      "tipo": "marcador",
      "equipos": [
       {
-       "nombre": "PALMEIRAS",
-       "color": "#006437",
-       "goles": 1
+       "nombre": "BARCELONA SC",
+       "color": "#FFD100",
+       "goles": 1,
+       "escudo": "img/escudos/barcelona.png"
       },
       {
-       "nombre": "ESTUDIANTES",
+       "nombre": "AUCAS",
        "color": "#C8102E",
-       "goles": 0
+       "goles": 3,
+       "escudo": "img/escudos/aucas.png"
       }
      ],
-     "pie": "GOL DE RAMÓN SOSA · FINAL LIBERTADORES"
+     "pie": "SE QUEDÓ SIN LIBERTADORES 2027"
     },
-    "transicion": "flash",
-    "destello": true,
-    "hinchada": true,
-    "tono": "celebracion"
+    "transicion": "barrido",
+    "inicio": 6.55,
+    "fin": 9.97
    },
    {
-    "texto": "Es su cuarta Libertadores, y Abel Ferreira iguala a Zubeldía con tres.",
-    "dicho": "Es su cuarta Libertadores, y Abel Ferreira iguala a Subeldía con tres.",
-    "voz": "mui",
-    "foto": "img/palmeiras-estudiantes-festejo.png",
-    "movimiento": "subir",
+    "texto": "Habló de un grupo unido, de los que siempre ponen la cara.",
+    "foto_commons_categoria": "Darío Benedetto",
+    "foto_n": 1,
+    "movimiento": "paneo_der",
+    "transicion": "zoom",
+    "inicio": 10.64,
+    "fin": 13.76
+   },
+   {
+    "texto": "Pero hoy, dijo, no hay una competencia sana.",
+    "movimiento": "quieto",
     "grafico": {
-     "tipo": "cifra",
-     "valor": "4",
-     "texto": "LIBERTADORES DE PALMEIRAS · 1999 · 2020 · 2021 · 2026"
+     "tipo": "cita",
+     "texto": "“HOY NO HAY UNA COMPETENCIA SANA”",
+     "autor": "DARÍO BENEDETTO"
     },
-    "transicion": "rota"
+    "transicion": "glitch",
+    "inicio": 14.61,
+    "fin": 17.14
    },
    {
-    "texto": "El mismo Zubeldía que en 1968 le ganó a Palmeiras, en el Centenario.",
-    "dicho": "El mismo Subeldía que en mil novecientos sesenta y ocho le ganó a Palméiras, en el Centenario.",
-    "voz": "mui",
-    "foto_commons": "Final de la Copa CONMEBOL Libertadores en el Estadio Centenario - 20211127dicimouyap0852.jpg",
+    "texto": "Y soltó la frase que incendió Barcelona:",
+    "suspenso": true,
+    "transicion": "rota",
+    "inicio": 18.17,
+    "fin": 20.57,
+    "video": "img/benedetto/video/pizarra.mp4"
+   },
+   {
+    "texto": "Dejamos que se meta gente de afuera en el armado del equipo.",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "cita",
+     "texto": "“DEJAMOS QUE SE META GENTE DE AFUERA EN EL ARMADO DEL EQUIPO”",
+     "autor": "DARÍO BENEDETTO, TRAS EL 1-3 CON AUCAS"
+    },
+    "destello": true,
+    "tono": "urgente",
+    "transicion": "flash",
+    "inicio": 21.62,
+    "fin": 24.64
+   },
+   {
+    "texto": "Su técnico, Pablo Trobbiani, le respondió: el equipo lo armo yo.",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "cita",
+     "texto": "“EL EQUIPO LO ARMO YO”",
+     "autor": "PABLO TROBBIANI, DT DE BARCELONA SC"
+    },
+    "transicion": "glitch",
+    "inicio": 25.43,
+    "fin": 29.56
+   },
+   {
+    "texto": "Y todo empezó con el gol de penal del Pipa.",
+    "foto_commons_categoria": "Darío Benedetto",
+    "foto_n": 0,
     "movimiento": "zoom_out",
     "grafico": {
-     "tipo": "titular",
-     "texto": "1968: ESTUDIANTES 2-0 PALMEIRAS",
-     "sobre": "DESEMPATE EN EL CENTENARIO"
+     "tipo": "cifra",
+     "valor": "1",
+     "texto": "GOL DE PENAL · EL ÚNICO DE BARCELONA SC"
     },
-    "transicion": "flash",
-    "tono": "recuerdo"
+    "transicion": "barrido",
+    "inicio": 30.23,
+    "fin": 33.88
    }
   ]
  }
