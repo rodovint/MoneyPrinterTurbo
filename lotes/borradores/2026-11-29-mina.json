@@ -1,0 +1,34 @@
+[
+ {
+  "titulo": "Richard Mina: habló antes y respondió en la cancha",
+  "etiqueta": "LIGA DE QUITO · LIGAPRO",
+  "club": "liga",
+  "audio": "audio/59",
+  "franja": ["RICHARD MINA · CAPITÁN DE LDU", "MACARÁ VS LIGA DE QUITO", "@GUINEOCOMUNICACIONES"],
+  "escenas": [
+   {"texto": "Richard Mina habló antes del partido, y no se guardó nada.",
+    "movimiento": "zoom_in",
+    "grafico": {"tipo": "protagonista", "color": "#C8102E", "rol": "CAPITÁN DE LIGA DE QUITO", "nombre": "RICHARD MINA", "dato": "HABLÓ ANTES DEL PARTIDO"},
+    "destello": true},
+   {"texto": "Muchos no saben cómo está el camerino.",
+    "grafico": {"tipo": "cita", "texto": "Muchos no saben cómo está el camerino", "autor": "Richard Mina, en Zapping"},
+    "transicion": "rota"},
+   {"texto": "Y prometió pelear con el cuchillo entre los dientes.",
+    "grafico": {"tipo": "cita", "texto": "Con el cuchillo entre los dientes hasta el final", "autor": "Richard Mina · capitán de LDU"},
+    "transicion": "barrido"},
+   {"texto": "Después, en Ambato, le tocó demostrarlo.",
+    "grafico": {"tipo": "partido", "equipos": [{"nombre": "MACARÁ", "color": "#1F7FB0", "escudo": "img/escudos/macara.png"}, {"nombre": "LIGA DE QUITO", "color": "#C8102E", "escudo": "img/escudos/liga.png"}], "hora": "SÁBADO 28/11", "pie": "ESTADIO BELLAVISTA · AMBATO"},
+    "hinchada": true, "transicion": "flash"},
+   {"texto": "Cerró todo atrás, Liga ganó dos a cero, y lo eligieron figura del partido.",
+    "grafico": {"tipo": "duo", "a": "0", "a_texto": "GOLES RECIBIDOS", "b": "2", "b_texto": "GOLES DE LIGA", "pie": "FIGURA DEL PARTIDO · LIGA ECUABET"},
+    "tono": "celebracion", "transicion": "zoom"},
+   {"texto": "Y en las redes, ya le pusieron un apodo: El Emperador.",
+    "grafico": {"tipo": "titular", "texto": "EL EMPERADOR", "sobre": "SU NUEVO APODO EN X"},
+    "suspenso": true, "destello": true, "transicion": "glitch"},
+   {"texto": "¿Tú qué dices: habló de más, o se ganó el apodo?",
+    "movimiento": "zoom_out",
+    "grafico": {"tipo": "protagonista", "color": "#C8102E", "rol": "CAPITÁN DE LIGA DE QUITO", "nombre": "RICHARD MINA", "dato": "¿HABLÓ DE MÁS O SE LO GANÓ?"},
+    "transicion": "barrido"}
+  ]
+ }
+]
