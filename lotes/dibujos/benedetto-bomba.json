@@ -1,0 +1,10 @@
+{
+  "modelo": "9b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic lighting, rich saturated colors. No text, no letters, no numbers, no logos, no crests, no sponsors anywhere. No recognizable real people, no visible faces.",
+  "ancho": 1080, "alto": 1920,
+  "escenas": [
+    {"id": "microfonos", "seed": 571, "referencias": [0], "prompt": "Vertical illustration, seen from behind: a football player with long dark hair tied up and tattooed arms, wearing a plain yellow shirt, standing in a stadium mixed zone at night, a dozen microphones and phones pushed toward him by reporters' hands, camera flashes, tense atmosphere, his face not visible."},
+    {"id": "pizarra", "seed": 572, "referencias": [0], "prompt": "Vertical illustration, close-up: a tactics whiteboard in a dark dressing room showing a football pitch with round yellow magnets, several hands in dark suit sleeves reaching in from outside the frame and moving the magnets, a single hanging lamp, dramatic shadows, mysterious mood, no faces."}
+  ]
+}
