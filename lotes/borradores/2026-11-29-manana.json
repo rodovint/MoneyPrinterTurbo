@@ -1,0 +1,294 @@
+[
+ {
+  "titulo": "Macará vs Liga de Quito 0-2: la casa del verdugo",
+  "etiqueta": "LIGAPRO · HEXAGONAL FINAL",
+  "club": "liga",
+  "franja": [
+   "MACARÁ VS LIGA DE QUITO",
+   "ESTADIO BELLAVISTA · AMBATO",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Liga de Quito no ganaba hace siete partidos, y le tocaba ir a la casa de su verdugo.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "LA CASA DEL VERDUGO",
+     "sobre": "MACARÁ LE GANÓ LOS 3 DEL AÑO"
+    },
+    "destello": true,
+    "hinchada": true
+   },
+   {
+    "texto": "Weigandt filtra, Quiñónez se va en velocidad, y Lucas Rodríguez define de primera.",
+    "voz": "mui",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "tv",
+     "titulo": "ASÍ FUE EL 0-1",
+     "local": {
+      "nombre": "LIGA",
+      "color": "#FFFFFF",
+      "color2": "#C8102E"
+     },
+     "rival": {
+      "nombre": "MACARÁ",
+      "color": "#87CEEB",
+      "color2": "#FFFFFF"
+     },
+     "jugadores": [
+      {
+       "id": "W",
+       "equipo": "local",
+       "x": 82,
+       "y": 52,
+       "nombre": "WEIGANDT"
+      },
+      {
+       "id": "Q",
+       "equipo": "local",
+       "x": 70,
+       "y": 38,
+       "nombre": "QUIÑÓNEZ",
+       "destacado": true
+      },
+      {
+       "id": "LR",
+       "equipo": "local",
+       "x": 45,
+       "y": 24,
+       "nombre": "L. RODRÍGUEZ",
+       "destacado": true
+      },
+      {
+       "id": "3",
+       "equipo": "rival",
+       "x": 64,
+       "y": 30
+      },
+      {
+       "id": "4",
+       "equipo": "rival",
+       "x": 48,
+       "y": 18
+      },
+      {
+       "id": "1",
+       "equipo": "rival",
+       "x": 50,
+       "y": 4,
+       "arquero": true
+      }
+     ],
+     "balon": "W",
+     "pasos": [
+      {
+       "mover": {
+        "Q": [
+         74,
+         22
+        ]
+       },
+       "balon": [
+        74,
+        22
+       ],
+       "flecha": "pase",
+       "texto": "FILTRA WEIGANDT"
+      },
+      {
+       "mover": {
+        "Q": [
+         70,
+         12
+        ],
+        "LR": [
+         52,
+         12
+        ]
+       },
+       "balon": [
+        52,
+        12
+       ],
+       "flecha": "pase",
+       "texto": "QUIÑÓNEZ EN VELOCIDAD"
+      },
+      {
+       "balon": [
+        46,
+        -2
+       ],
+       "flecha": "tiro",
+       "gol": true,
+       "texto": "DE PRIMERA"
+      }
+     ],
+     "marcador": {
+      "local": "MAC",
+      "rival": "LDU",
+      "antes": [
+       0,
+       0
+      ],
+      "despues": [
+       0,
+       1
+      ],
+      "minuto": "15'"
+     }
+    },
+    "transicion": "flash"
+   },
+   {
+    "texto": "En el segundo tiempo, Rodríguez se escapa por la derecha y vuelve a aparecer.",
+    "voz": "mui",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "OTRA VEZ LUCAS RODRÍGUEZ",
+     "sobre": "SEGUNDO TIEMPO"
+    },
+    "suspenso": true,
+    "transicion": "glitch",
+    "hinchada": true
+   },
+   {
+    "texto": "Dos a cero, y Liga iguala a Aucas con 57 puntos.",
+    "dicho": "Dos a cero, y Liga iguala a Aucas con cincuenta y siete puntos.",
+    "voz": "mui",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "MACARÁ",
+       "color": "#87CEEB",
+       "goles": 0,
+       "escudo": "img/escudos/macara.png"
+      },
+      {
+       "nombre": "LIGA DE QUITO",
+       "color": "#C8102E",
+       "goles": 2,
+       "escudo": "img/escudos/liga.png"
+      }
+     ],
+     "pie": "57 PUNTOS · IGUAL QUE AUCAS EN EL 3.º PUESTO (LIBERTADORES)"
+    },
+    "destello": true,
+    "tono": "celebracion",
+    "transicion": "flash"
+   },
+   {
+    "texto": "Su capitán, Richard Mina, avisó: muchos no saben cómo está el camerino.",
+    "voz": "mui",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "cita",
+     "texto": "“MUCHOS NO SABEN CÓMO ESTÁ EL CAMERINO”",
+     "autor": "RICHARD MINA, CAPITÁN DE LIGA"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Y que Liga peleará con el cuchillo entre los dientes.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cita",
+     "texto": "“CON EL CUCHILLO ENTRE LOS DIENTES”",
+     "autor": "RICHARD MINA"
+    },
+    "transicion": "zoom",
+    "hinchada": true
+   },
+   {
+    "texto": "Su técnico, Gustavo Álvarez, respondió lo justo y se fue.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "3:28",
+     "texto": "MINUTOS DE RUEDA DE PRENSA DE GUSTAVO ÁLVAREZ"
+    },
+    "transicion": "rota",
+    "hinchada": true
+   },
+   {
+    "texto": "Siete partidos sin ganar, hasta que fue a la casa de su verdugo.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "transicion": "flash",
+    "hinchada": true
+   }
+  ]
+ },
+ {
+  "titulo": "Arsenal vs Manchester City: el examen de Hincapié",
+  "etiqueta": "PREMIER LEAGUE · HOY 11:30",
+  "paleta": {
+   "fondo": "#EF0107",
+   "texto": "#FFFFFF"
+  },
+  "franja": [
+   "ARSENAL VS MANCHESTER CITY",
+   "HOY 11:30 (ECUADOR) · DISNEY+",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Piero Hincapié tiene hoy el partido más grande de la Premier.",
+    "voz": "mui",
+    "foto_commons": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "HINCAPIÉ CONTRA EL CITY",
+     "sobre": "HOY 11:30"
+    },
+    "destello": true
+   },
+   {
+    "texto": "Arsenal es líder, y el City llega al Emirates a cazarlo.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "LÍDER CONTRA PERSEGUIDOR",
+     "sobre": "PREMIER LEAGUE · FECHA 12"
+    },
+    "hinchada": true,
+    "transicion": "flash"
+   },
+   {
+    "texto": "Un tropiezo en casa, y la pelea por el título se aprieta.",
+    "voz": "mui",
+    "foto_commons": "Piero Hincapié, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg",
+    "movimiento": "paneo_der",
+    "suspenso": true,
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Se juega a las once y media, hora de Ecuador.",
+    "voz": "mui",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "11:30",
+     "texto": "HORA DE ECUADOR · EMIRATES STADIUM · DISNEY+"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Por eso hoy, Hincapié juega el partido más grande.",
+    "voz": "mui",
+    "foto_commons": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
+    "movimiento": "zoom_out",
+    "transicion": "zoom"
+   }
+  ]
+ }
+]
