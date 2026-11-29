@@ -1,0 +1,11 @@
+{
+  "modelo": "9b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic floodlights, rich saturated colors. No text, no letters, no numbers, no logos, no crests, no sponsors anywhere. No recognizable real people, no visible faces.",
+  "ancho": 1080, "alto": 1920,
+  "escenas": [
+    {"id": "capitan", "seed": 591, "referencias": [0], "prompt": "Vertical illustration, seen from behind: a football defender in a plain white shirt with thin red trim and a captain armband on his left arm, fist clenched and raised, shouting to his teammates in plain white kits, night match in a small stadium with green Andean mountains behind the stands, floodlights, intense determination, no faces visible."},
+    {"id": "conferencia", "seed": 592, "referencias": [0], "prompt": "Vertical illustration: a press conference room after a football match, a table with several microphones and a pushed-back empty chair, a coach in a dark tracksuit walking away toward a door seen from behind, journalists' raised hands and phones in the foreground, cold light, tense mood, no faces visible."},
+    {"id": "londres", "seed": 593, "referencias": [0], "prompt": "Vertical illustration: a huge modern football stadium at night in London packed with fans dressed in plain red and white, the opposing small section in plain sky blue, floodlights, players in plain red shirts with white sleeves and players in plain sky blue shirts lining up on the pitch before kick-off, seen from high in the stands, electric atmosphere."}
+  ]
+}
