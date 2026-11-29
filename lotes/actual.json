@@ -1,130 +1,47 @@
 [
  {
-  "titulo": "Benedetto explotó en Barcelona SC",
-  "etiqueta": "BARCELONA SC · LIGAPRO",
-  "club": "barcelona",
-  "audio": "audio/57",
-  "franja": [
-   "BARCELONA SC 1-3 AUCAS",
-   "DARÍO BENEDETTO EN ZONA MIXTA",
-   "@GUINEOCOMUNICACIONES"
-  ],
+  "titulo": "Jordy Caicedo: Huracán pagó por el machaleño",
+  "etiqueta": "ECUATORIANOS EN EL MUNDO · HURACÁN",
+  "club": "huracan",
+  "franja": ["JORDY CAICEDO · HURACÁN", "15 GOLES EN 2026", "@GUINEOCOMUNICACIONES"],
   "escenas": [
-   {
-    "texto": "Benedetto hizo el único gol de Barcelona,",
-    "foto_commons_categoria": "Darío Benedetto",
-    "foto_n": 1,
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "LA BOMBA DEL PIPA",
-     "sobre": "BARCELONA SC"
-    },
-    "destello": true,
-    "inicio": 0.0,
-    "fin": 3.43
-   },
-   {
-    "texto": "y en zona mixta soltó una bomba.",
-    "transicion": "flash",
-    "inicio": 3.94,
-    "fin": 5.86,
-    "video": "img/benedetto/video/microfonos.mp4"
-   },
-   {
-    "texto": "Dijo que está grande para seguir bancándose ciertas cosas.",
-    "movimiento": "quieto",
-    "grafico": {
-     "tipo": "marcador",
-     "equipos": [
-      {
-       "nombre": "BARCELONA SC",
-       "color": "#FFD100",
-       "goles": 1,
-       "escudo": "img/escudos/barcelona.png"
-      },
-      {
-       "nombre": "AUCAS",
-       "color": "#C8102E",
-       "goles": 3,
-       "escudo": "img/escudos/aucas.png"
-      }
-     ],
-     "pie": "SE QUEDÓ SIN LIBERTADORES 2027"
-    },
-    "transicion": "barrido",
-    "inicio": 6.55,
-    "fin": 9.97
-   },
-   {
-    "texto": "Habló de un grupo unido, de los que siempre ponen la cara.",
-    "foto_commons_categoria": "Darío Benedetto",
-    "foto_n": 0,
-    "movimiento": "paneo_der",
-    "transicion": "zoom",
-    "inicio": 10.64,
-    "fin": 13.76
-   },
-   {
-    "texto": "Pero hoy, dijo, no hay una competencia sana.",
-    "movimiento": "quieto",
-    "grafico": {
-     "tipo": "cita",
-     "texto": "“HOY NO HAY UNA COMPETENCIA SANA”",
-     "autor": "DARÍO BENEDETTO"
-    },
-    "transicion": "glitch",
-    "inicio": 14.61,
-    "fin": 17.14
-   },
-   {
-    "texto": "Y soltó la frase que incendió Barcelona:",
-    "suspenso": true,
-    "transicion": "rota",
-    "inicio": 18.17,
-    "fin": 20.57,
-    "video": "img/benedetto/video/pizarra.mp4"
-   },
-   {
-    "texto": "Dejamos que se meta gente de afuera en el armado del equipo.",
-    "movimiento": "quieto",
-    "grafico": {
-     "tipo": "cita",
-     "texto": "“DEJAMOS QUE SE META GENTE DE AFUERA EN EL ARMADO DEL EQUIPO”",
-     "autor": "DARÍO BENEDETTO, TRAS EL 1-3 CON AUCAS"
-    },
-    "destello": true,
-    "tono": "urgente",
-    "transicion": "flash",
-    "inicio": 21.62,
-    "fin": 24.64
-   },
-   {
-    "texto": "Su técnico, Pablo Trobbiani, le respondió: el equipo lo armo yo.",
-    "movimiento": "quieto",
-    "grafico": {
-     "tipo": "cita",
-     "texto": "“EL EQUIPO LO ARMO YO”",
-     "autor": "PABLO TROBBIANI, DT DE BARCELONA SC"
-    },
-    "transicion": "glitch",
-    "inicio": 25.43,
-    "fin": 29.56
-   },
-   {
-    "texto": "Y todo empezó con el gol de penal del Pipa.",
-    "foto_commons_categoria": "Darío Benedetto",
-    "foto_n": 1,
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "1",
-     "texto": "GOL DE PENAL · EL ÚNICO DE BARCELONA SC"
-    },
-    "transicion": "barrido",
-    "inicio": 30.23,
-    "fin": 33.88
-   }
+   {"texto": "Jordy Caicedo hizo algo que Huracán no lograba hace 25 años.",
+    "dicho": "Jordy Caicedo hizo algo que Huracán no lograba hace veinticinco años.",
+    "voz": "mui", "foto_commons_categoria": "Jordy Caicedo", "foto_n": 0, "movimiento": "zoom_in",
+    "grafico": {"tipo": "titular", "texto": "EL MACHALEÑO QUE HIZO HISTORIA", "sobre": "JORDY CAICEDO"},
+    "destello": true},
+   {"texto": "Ganar en la cancha de San Lorenzo, con dos goles suyos.",
+    "voz": "mui", "video": "img/jordy-huracan/video/cabezazo.mp4",
+    "transicion": "flash", "hinchada": true},
+   {"texto": "Dos a cero, en su propia casa.",
+    "voz": "mui", "movimiento": "quieto",
+    "grafico": {"tipo": "marcador", "equipos": [{"nombre": "SAN LORENZO", "color": "#0A2A6B", "goles": 0}, {"nombre": "HURACÁN", "color": "#E30613", "goles": 2}], "pie": "DOBLETE DE JORDY CAICEDO · CLAUSURA 2026"},
+    "transicion": "barrido"},
+   {"texto": "Quince goles en treinta partidos.",
+    "voz": "mui", "movimiento": "quieto",
+    "grafico": {"tipo": "cifra", "valor": "15", "texto": "GOLES EN 30 PARTIDOS · GOLEADOR DE HURACÁN EN 2026"},
+    "transicion": "zoom"},
+   {"texto": "Ningún ecuatoriano había marcado tanto en una temporada en Argentina.",
+    "voz": "mui", "foto_commons_categoria": "Jordy Caicedo", "foto_n": 1, "movimiento": "paneo_der",
+    "grafico": {"tipo": "titular", "texto": "SUPERÓ LOS 9 DE JAIME AYOVÍ (2014)", "sobre": "RÉCORD ECUATORIANO EN ARGENTINA"},
+    "transicion": "glitch"},
+   {"texto": "Por eso Huracán tomó una decisión.",
+    "voz": "mui", "video": "img/jordy-huracan/video/firma.mp4",
+    "suspenso": true, "transicion": "rota"},
+   {"texto": "Le pagó a Atlas 1,1 millones de dólares por el 80 % de su pase.",
+    "dicho": "Le pagó a Atlas un millón cien mil dólares por el ochenta por ciento de su pase.",
+    "voz": "mui", "movimiento": "quieto",
+    "grafico": {"tipo": "cifra", "valor": "1,1", "texto": "MILLONES DE DÓLARES · POR EL 80 % DEL PASE (ATLAS SE QUEDA EL 20 %)"},
+    "destello": true, "tono": "celebracion", "transicion": "flash"},
+   {"texto": "Y lo quiere en el Globo hasta 2029.",
+    "dicho": "Y lo quiere en el Globo hasta dos mil veintinueve.",
+    "voz": "mui", "movimiento": "quieto",
+    "grafico": {"tipo": "titular", "texto": "CONTRATO HASTA DICIEMBRE DE 2029", "sobre": "HURACÁN · ARGENTINA"},
+    "transicion": "barrido"},
+   {"texto": "Todo por un machaleño que hizo lo que nadie en 25 años.",
+    "dicho": "Todo por un machaleño que hizo lo que nadie en veinticinco años.",
+    "voz": "mui", "foto_commons_categoria": "Jordy Caicedo", "foto_n": 0, "movimiento": "zoom_out",
+    "transicion": "zoom"}
   ]
  }
 ]
