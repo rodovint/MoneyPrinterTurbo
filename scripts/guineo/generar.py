@@ -258,10 +258,15 @@ def portada_layer(c, color):
     bloque de color arriba con el titular enorme, la foto/video respira al medio, franja inferior con el dato.
     c = {"tipo": "portada", "texto": "CLÁSICO|DEL ASTILLERO", "sobre": "GUINEO · NOTICIAS", "fecha": "29.11.2026",
          "equipos": [{"escudo": "img/escudos/x.png"}, {...}] (opcional: los dos o ninguno), "pie": "¿Quién manda?"}"""
-    A1 = tuple(color) if color else Y
-    A2 = (125, 186, 47) if A1 == Y else (244, 238, 222)  # Guineo: amarillo+verde; club: su color + crema
+    # Mui 29/11: colores del club del que se habla; tema neutral = amarillo o verde Guineo con letras negras
     K = (14, 15, 13)
-    tinta = K if sum(A1) > 380 else (248, 246, 238)
+    GA, GV = (246, 201, 14), (125, 186, 47)
+    A1, tinta = tuple(Y), tuple(YT)
+    if A1 in (GA, GV):
+        A2, tinta2 = (GV if A1 == GA else GA), K
+        tinta = K
+    else:  # club: franja de abajo con su segundo color y letras en su color principal
+        A2, tinta2 = tuple(YT), tuple(Y)
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.polygon([(0, 0), (W, 0), (W, 600), (0, 760)], fill=A1 + (255,))
     for y in range(560, 900, 26):  # semitono que se disuelve sobre la imagen
@@ -288,7 +293,6 @@ def portada_layer(c, color):
         for e_, cx in zip(escs, (270, W - 270)):
             im.alpha_composite(e_, (cx - e_.width // 2, 1000 - e_.height // 2))
         d.text((W / 2, 1000), "vs", font=SERI(150), fill=(248, 246, 238), anchor="mm", stroke_width=3, stroke_fill=K)
-    tinta2 = K if sum(A2) > 380 else (248, 246, 238)
     if c.get("pie"):
         d.text((70, H - 260), c["pie"], font=BIGS(84), fill=tinta2)
     d.text((70, H - 120), "@GUINEOCOMUNICACIONES", font=GMONO(32), fill=tinta2)
