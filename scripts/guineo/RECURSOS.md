@@ -85,6 +85,7 @@ El agente entrega cada mp4 + un archivo textos-*.txt con los textos por red y la
 | Recurso | Campo | Notas |
 |---|---|---|
 | Foto libre de Wikimedia Commons | `"foto_commons": "Nombre del archivo.jpg"` | Solo licencias CC-BY / CC0 / PD; pone el crédito solo. |
+| Foto de una categoría de Commons (28/11) | `"foto_commons_categoria": "Darío Benedetto"`, `"foto_n": 0` | Cuando no se ve el nombre exacto del archivo desde el chat: la Action elige la foto n de la categoría y revisa la licencia. Revisar en la hoja de contacto que sea la persona correcta. |
 | Foto o dibujo propio | `"foto": "img/archivo.png"` | Ruta relativa a `lotes/`. Fotos que pase Mui o dibujos de Cloudflare. |
 | Movimiento de la foto | `"movimiento": "zoom_in"` | `zoom_in` (defecto), `zoom_out`, `paneo_izq`, `paneo_der`, `subir`, `bajar`, `quieto`. |
 | Video propio (grabado por Mui o su equipo) | `"video": "videos/clip.mp4"`, `"video_inicio": 3.5` | Se recorta a vertical y se silencia (manda la voz). |

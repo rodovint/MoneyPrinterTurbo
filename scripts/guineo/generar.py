@@ -550,6 +550,26 @@ def fondos(clave, carpeta, cuantos=6):
     return out
 
 
+def foto_de_categoria(categoria, n=0):
+    """28/11: cuando no se puede ver Commons desde el chat, "foto_commons_categoria": "Darío Benedetto" elige en la Action
+    la foto n (0 = la primera) de esa categoria; foto_commons revisa despues la licencia."""
+    url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(
+        {"action": "query", "format": "json", "list": "categorymembers", "cmtitle": "Category:" + categoria,
+         "cmtype": "file", "cmlimit": 50})
+    try:
+        with abrir(url, 30) as r:
+            fotos = [m["title"][5:] for m in json.load(r)["query"]["categorymembers"]
+                     if m["title"].lower().endswith((".jpg", ".jpeg", ".png"))]
+        if fotos:
+            t = fotos[min(int(n), len(fotos) - 1)]
+            print(f"::notice::Foto de la categoria {categoria}: {t}", flush=True)
+            return t
+        print(f"::warning::La categoria {categoria} no tiene fotos", flush=True)
+    except Exception as e:
+        print(f"::warning::No se pudo leer la categoria {categoria}: {e}", flush=True)
+    return None
+
+
 def foto_commons(titulo, carpeta):
     """Baja una foto de Wikimedia Commons solo si su licencia es libre. Devuelve (ruta, credito)."""
     url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(
@@ -656,6 +676,10 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     foto = None
+    if esc.get("foto_commons_categoria") and not esc.get("foto_commons"):
+        t = foto_de_categoria(esc["foto_commons_categoria"], esc.get("foto_n", 0))
+        if t:
+            esc = {**esc, "foto_commons": t}
     if esc.get("foto_commons"):
         ruta, cred = foto_commons(esc["foto_commons"], os.path.dirname(dest))
         if ruta:
