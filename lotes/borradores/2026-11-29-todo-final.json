@@ -1,0 +1,88 @@
+[
+ {
+  "titulo": "Arsenal vs Manchester City: la prueba de Piero Hincapié",
+  "etiqueta": "PREMIER LEAGUE · FECHA 12",
+  "paleta": {"fondo": "#EF0107", "texto": "#FFFFFF"},
+  "franja": ["ARSENAL VS MANCHESTER CITY", "HOY 11:30 · EMIRATES STADIUM", "PIERO HINCAPIÉ", "@GUINEOCOMUNICACIONES"],
+  "audio": "audio/62",
+  "escenas": [
+   {"texto": "Piero Hincapié volvió al once. Y hoy le toca la prueba más grande.", "foto_commons": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg", "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "SU PRUEBA MÁS GRANDE", "sobre": "PIERO HINCAPIÉ · ARSENAL"}, "destello": true},
+   {"texto": "Ojo, que una semana antes estaba en el banco.", "movimiento": "quieto", "grafico": {"tipo": "titular", "texto": "DEL BANCO…", "sobre": "HACE UNA SEMANA"}, "transicion": "glitch"},
+   {"texto": "Contra el Dortmund, fue el mejor defensa del Arsenal.", "movimiento": "quieto", "grafico": {"tipo": "cifra", "valor": "7,4", "texto": "SU NOTA VS DORTMUND · LA MÁS ALTA DE LA DEFENSA (CHAMPIONS, 1-1)"}, "transicion": "zoom", "hinchada": true},
+   {"texto": "Y jugando de lateral izquierdo, fuera de su puesto.", "foto": "img/hincapie-arsenal.png", "movimiento": "paneo_der", "transicion": "barrido"},
+   {"texto": "Hoy, el líder de la Premier recibe al Manchester City.", "movimiento": "quieto", "grafico": {"tipo": "partido", "equipos": [{"nombre": "ARSENAL", "color": "#EF0107", "escudo": "img/escudos/arsenal.png"}, {"nombre": "MANCHESTER CITY", "color": "#1C2C5B", "escudo": "img/escudos/manchester-city.png"}], "hora": "HOY · 11:30", "pie": "EMIRATES STADIUM · PREMIER LEAGUE · FECHA 12"}, "transicion": "flash"},
+   {"texto": "La última vez que se vieron, ganó el City, dos a uno.", "movimiento": "quieto", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "MAN. CITY", "color": "#1C2C5B", "goles": 2, "escudo": "img/escudos/manchester-city.png"}, {"nombre": "ARSENAL", "color": "#EF0107", "goles": 1, "escudo": "img/escudos/arsenal.png"}], "pie": "19 DE ABRIL DE 2026 · PREMIER LEAGUE"}, "suspenso": true, "transicion": "rota"},
+   {"texto": "Si el Arsenal gana hoy, le saca nueve puntos al City.", "movimiento": "quieto", "grafico": {"tipo": "cifra", "valor": "9", "texto": "PUNTOS SOBRE EL CITY SI GANA · HOY: ARSENAL 28, CITY 22"}, "destello": true, "tono": "urgente", "transicion": "flash"},
+   {"texto": "¿Y tú crees que Arteta pone a Piero contra el City?", "foto_commons": "Piero Hincapié, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg", "movimiento": "zoom_out", "transicion": "zoom"}
+  ]
+ },
+ {
+  "titulo": "Jordy Caicedo: Huracán pagó por el machaleño",
+  "etiqueta": "ECUATORIANOS EN EL MUNDO · HURACÁN",
+  "club": "huracan",
+  "franja": ["JORDY CAICEDO · HURACÁN", "15 GOLES EN 2026", "@GUINEOCOMUNICACIONES"],
+  "audio": "audio/58",
+  "escenas": [
+   {"texto": "Jordy Caicedo hizo algo que Huracán no lograba hace veinticinco años.", "foto_commons_categoria": "Jordy Caicedo", "foto_n": 0, "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "EL MACHALEÑO QUE HIZO HISTORIA", "sobre": "JORDY CAICEDO"}, "destello": true},
+   {"texto": "Ganar en la cancha de San Lorenzo, con dos goles suyos.", "video": "img/jordy-huracan/video/cabezazo.mp4", "transicion": "flash", "hinchada": true},
+   {"texto": "Dos a cero, en su propia casa.", "movimiento": "quieto", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "SAN LORENZO", "color": "#0A2A6B", "goles": 0}, {"nombre": "HURACÁN", "color": "#E30613", "goles": 2}], "pie": "DOBLETE DE JORDY CAICEDO · CLAUSURA 2026"}, "transicion": "barrido"},
+   {"texto": "Quince goles en treinta partidos.", "movimiento": "quieto", "grafico": {"tipo": "cifra", "valor": "15", "texto": "GOLES EN 30 PARTIDOS · GOLEADOR DE HURACÁN EN 2026"}, "transicion": "zoom"},
+   {"texto": "Ningún ecuatoriano había marcado tanto en una temporada en Argentina.", "foto_commons_categoria": "Jordy Caicedo", "foto_n": 1, "movimiento": "paneo_der", "grafico": {"tipo": "titular", "texto": "SUPERÓ LOS 9 DE JAIME AYOVÍ (2014)", "sobre": "RÉCORD ECUATORIANO EN ARGENTINA"}, "transicion": "glitch"},
+   {"texto": "Por eso Huracán tomó una decisión.", "video": "img/jordy-huracan/video/firma.mp4", "suspenso": true, "transicion": "rota"},
+   {"texto": "Le pagó a Atlas un millón cien mil dólares por el ochenta por ciento de su pase.", "movimiento": "quieto", "grafico": {"tipo": "cifra", "valor": "1,1", "texto": "MILLONES DE DÓLARES · POR EL 80 % DEL PASE (ATLAS SE QUEDA EL 20 %)"}, "destello": true, "tono": "celebracion", "transicion": "flash"},
+   {"texto": "Y lo quiere en el Globo hasta dos mil veintinueve.", "movimiento": "quieto", "grafico": {"tipo": "titular", "texto": "CONTRATO HASTA DICIEMBRE DE 2029", "sobre": "HURACÁN · ARGENTINA"}, "transicion": "barrido"},
+   {"texto": "Todo por un machaleño que hizo lo que nadie en veinticinco años.", "foto_commons_categoria": "Jordy Caicedo", "foto_n": 0, "movimiento": "zoom_out", "transicion": "zoom"}
+  ]
+ },
+ {
+  "titulo": "Macará vs Liga de Quito: lo que cortó la mala racha",
+  "etiqueta": "LIGAPRO · HEXAGONAL · FECHA 8",
+  "club": "liga",
+  "franja": ["MACARÁ VS LIGA DE QUITO", "ESTADIO BELLAVISTA · AMBATO", "PELEA POR LA LIBERTADORES", "@GUINEOCOMUNICACIONES"],
+  "audio": "audio/61",
+  "escenas": [
+   {"texto": "Liga de Quito llegó a Ambato con cinco partidos sin ganar.", "grafico": {"tipo": "escudo", "escudo": "img/escudos/liga.png", "texto": "5 PARTIDOS SIN GANAR", "sobre": "LIGA DE QUITO"}, "destello": true},
+   {"texto": "Y encima, Macará le había ganado las tres veces este año.", "grafico": {"tipo": "escudo", "escudo": "img/escudos/macara.png", "texto": "3 DE 3 EN 2026", "sobre": "MACARÁ"}, "transicion": "rota"},
+   {"texto": "Pero a los quince minutos, apareció Lucas Rodríguez.", "grafico": {"tipo": "titular", "texto": "MINUTO 15", "sobre": "LUCAS RODRÍGUEZ"}, "transicion": "barrido"},
+   {"texto": "Atrás, Richard Mina, con la cinta de capitán, cerró todo.", "grafico": {"tipo": "protagonista", "color": "#0A1F44", "rol": "CAPITÁN DE LIGA DE QUITO", "nombre": "RICHARD MINA", "dato": "ARCO EN CERO"}, "transicion": "zoom"},
+   {"texto": "Y en el final, Etchebarne la mandó a su propio arco.", "movimiento": "quieto", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "MACARÁ", "color": "#1F7FB0", "escudo": "img/escudos/macara.png", "goles": 0}, {"nombre": "LIGA DE QUITO", "color": "#C8102E", "escudo": "img/escudos/liga.png", "goles": 2}], "pie": "LUCAS RODRÍGUEZ 15' · AUTOGOL DE ETCHEBARNE"}, "destello": true, "transicion": "glitch", "hinchada": true, "tono": "celebracion"},
+   {"texto": "Gustavo Álvarez no ganaba desde el once de octubre.", "grafico": {"tipo": "titular", "texto": "PRIMER TRIUNFO DESDE EL 11 DE OCTUBRE", "sobre": "GUSTAVO ÁLVAREZ"}, "tono": "recuerdo", "transicion": "barrido"},
+   {"texto": "Liga llega a cincuenta y siete puntos, y pelea con Aucas la Libertadores.", "grafico": {"tipo": "cifra", "valor": "57", "texto": "PUNTOS · PELEA CON AUCAS POR EL TERCER LUGAR"}, "transicion": "zoom"},
+   {"texto": "Le quedan Independiente del Valle y Católica. ¿Le alcanza a Liga?", "grafico": {"tipo": "titular", "texto": "IDV (6/12) Y CATÓLICA (13/12)", "sobre": "LO QUE LE QUEDA A LIGA"}, "transicion": "flash", "suspenso": true}
+  ]
+ },
+ {
+  "titulo": "Richard Mina: habló antes y respondió en la cancha",
+  "etiqueta": "LIGA DE QUITO · LIGAPRO",
+  "club": "liga",
+  "audio": "audio/59",
+  "franja": ["RICHARD MINA · CAPITÁN DE LDU", "MACARÁ VS LIGA DE QUITO", "@GUINEOCOMUNICACIONES"],
+  "escenas": [
+   {"texto": "Richard Mina habló antes del partido, y no se guardó nada.", "movimiento": "zoom_in", "grafico": {"tipo": "protagonista", "color": "#C8102E", "rol": "CAPITÁN DE LIGA DE QUITO", "nombre": "RICHARD MINA", "dato": "HABLÓ ANTES DEL PARTIDO"}, "destello": true},
+   {"texto": "Muchos no saben cómo está el camerino.", "grafico": {"tipo": "cita", "texto": "Muchos no saben cómo está el camerino", "autor": "Richard Mina, en Zapping"}, "transicion": "rota"},
+   {"texto": "Y prometió pelear con el cuchillo entre los dientes.", "grafico": {"tipo": "cita", "texto": "Con el cuchillo entre los dientes hasta el final", "autor": "Richard Mina · capitán de LDU"}, "transicion": "barrido"},
+   {"texto": "Después, en Ambato, le tocó demostrarlo.", "grafico": {"tipo": "partido", "equipos": [{"nombre": "MACARÁ", "color": "#1F7FB0", "escudo": "img/escudos/macara.png"}, {"nombre": "LIGA DE QUITO", "color": "#C8102E", "escudo": "img/escudos/liga.png"}], "hora": "SÁBADO 28/11", "pie": "ESTADIO BELLAVISTA · AMBATO"}, "hinchada": true, "transicion": "flash"},
+   {"texto": "Cerró todo atrás, Liga ganó dos a cero, y lo eligieron figura del partido.", "grafico": {"tipo": "duo", "a": "0", "a_texto": "GOLES RECIBIDOS", "b": "2", "b_texto": "GOLES DE LIGA", "pie": "FIGURA DEL PARTIDO · LIGA ECUABET"}, "tono": "celebracion", "transicion": "zoom"},
+   {"texto": "Y en las redes, ya le pusieron un apodo: El Emperador.", "grafico": {"tipo": "titular", "texto": "EL EMPERADOR", "sobre": "SU NUEVO APODO EN X"}, "suspenso": true, "destello": true, "transicion": "glitch"},
+   {"texto": "¿Tú qué dices: habló de más, o se ganó el apodo?", "movimiento": "zoom_out", "grafico": {"tipo": "protagonista", "color": "#C8102E", "rol": "CAPITÁN DE LIGA DE QUITO", "nombre": "RICHARD MINA", "dato": "¿HABLÓ DE MÁS O SE LO GANÓ?"}, "transicion": "barrido"}
+  ]
+ },
+ {
+  "titulo": "Ecuador vs Barbados: el punto que hizo historia en el básquet",
+  "etiqueta": "BÁSQUET · PRECLASIFICATORIO AMERICUP 2029",
+  "club": "ecuador",
+  "audio": "audio/60",
+  "franja": ["SELECCIÓN DE ECUADOR · BÁSQUET", "PRECLASIFICATORIO FIBA AMERICUP 2029", "ISLA MARGARITA · VENEZUELA", "@GUINEOCOMUNICACIONES"],
+  "escenas": [
+   {"texto": "Ecuador estaba a un punto de hacer historia en el básquet.", "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "A UN PUNTO DE LA HISTORIA", "sobre": "SELECCIÓN DE ECUADOR · BÁSQUET"}, "destello": true},
+   {"texto": "Y enfrente tenía a Barbados, que ya le había ganado hace tres años.", "movimiento": "paneo_izq", "grafico": {"tipo": "titular", "texto": "BARBADOS", "sobre": "EL MISMO RIVAL DE 2023"}, "transicion": "glitch"},
+   {"texto": "Esa vez, en Chile, Ecuador perdió los tres partidos y quedó último.", "movimiento": "quieto", "grafico": {"tipo": "cifra", "valor": "0", "texto": "TRIUNFOS EN EL PRECLASIFICATORIO 2023 · ÚLTIMO DEL GRUPO (CHILE)"}, "tono": "recuerdo", "transicion": "rota"},
+   {"texto": "Esta vez arrancó con una paliza ante Venezuela.", "movimiento": "quieto", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "VENEZUELA", "color": "#7B1E3A", "goles": 69}, {"nombre": "ECUADOR", "color": "#034EA2", "goles": 46}], "pie": "26/11 · ISLA MARGARITA"}, "transicion": "barrido"},
+   {"texto": "Se levantó contra Cuba, y todo se definía ante Barbados.", "movimiento": "quieto", "grafico": {"tipo": "duo", "a": "70", "a_texto": "ECUADOR", "b": "55", "b_texto": "CUBA", "pie": "27/11 · SE LEVANTÓ"}, "hinchada": true, "transicion": "zoom"},
+   {"texto": "Ganaba por nueve, pero Barbados le metió diecinueve a once en el último cuarto.", "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "19-11 EN EL ÚLTIMO CUARTO", "sobre": "ECUADOR GANABA 59-50"}, "suspenso": true, "tono": "urgente", "transicion": "flash"},
+   {"texto": "Hasta que sonó la chicharra. Setenta a sesenta y nueve. Por un punto.", "movimiento": "quieto", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "BARBADOS", "color": "#00267F", "goles": 69}, {"nombre": "ECUADOR", "color": "#034EA2", "goles": 70}], "pie": "28/11/2026 · GANÓ POR UN PUNTO"}, "destello": true, "hinchada": true, "transicion": "glitch"},
+   {"texto": "Y Ecuador jugará, por primera vez, las Eliminatorias de la AmeriCup.", "movimiento": "zoom_out", "grafico": {"tipo": "titular", "texto": "POR PRIMERA VEZ EN LAS ELIMINATORIAS DE LA AMERICUP", "sobre": "CLASIFICADO"}, "tono": "celebracion", "transicion": "barrido"},
+   {"texto": "Desde mil novecientos cincuenta no va a un Mundial. ¿Será este el camino de vuelta?", "movimiento": "quieto", "grafico": {"tipo": "cifra", "valor": "1950", "texto": "SU ÚNICO MUNDIAL DE BÁSQUET"}, "transicion": "zoom", "animar": false}
+  ]
+ }
+]
