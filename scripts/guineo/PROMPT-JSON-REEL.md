@@ -22,6 +22,7 @@ REGLAS DE CONTENIDO (obligatorias):
 - EFEMÉRIDES 📅 ("un día como hoy"): nuestro público es mayor (51 % de más de 45 años) y la nostalgia es lo que mejor rinde. El gol se recrea con una jugada animada "tv" o "retro" (formato de RECURSOS.md), NUNCA con imágenes de TV. Si quieres la estética VHS completa ("Guineo Rebobina"), pide el formato de Guineo Animación.
 - Metas de cada reel: que más del 55 % se quede, retención > 50 % y 3 suscriptores por cada 1.000 vistas. Termina la descripción con "Suscríbete a Guineo Comunicaciones".
 - Algo cambia en pantalla cada 2–2,5 s (escenas cortas, gráfico, escudo, cifra o jugada). Cero silencios largos entre frases.
+- VARIEDAD: entre dos zooms siempre otro recurso (gráfico, escudo, cifra, marcador, jugada, transición flash/barrido/glitch/rota, tono). Ningún recurso domina el reel, y cada reel del mismo día usa una combinación distinta (otro momento de cine, otra transición principal, otro gráfico de apertura). Si te paso los reels de hoy, elige recursos distintos.
 - Tono cercano, costeño, bromista pero respetuoso.
 - Si la noticia es de un club, colores del club ("club"); si no, colores de Guineo (no pongas "club").
 - Si hay partido o marcador, salen los escudos de LOS DOS equipos o de ninguno.

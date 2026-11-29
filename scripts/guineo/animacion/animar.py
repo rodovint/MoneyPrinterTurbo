@@ -244,6 +244,71 @@ def jugada_capa(g, t, dur):
     return jugadas.capa({"tipo": "retro", **g}, t, dur, ANTON(56), B(30), ANTON(70))
 
 
+ZOOMS = ((1.16, -0.25, -0.15), (1.09, 0.3, 0.1), (1.22, 0.1, -0.3), (1.12, -0.3, 0.25))
+OTROS = ["glitch", "sacudon", "flash", "barrido", "luz", "vineta"]
+
+
+def plan_auto(semilla, n=24):
+    """Secuencia de cambios cada 2,5 s: zoom, otro recurso, zoom, otro... sin repetir el recurso anterior.
+    La semilla sale del audio, así dos cortos distintos (o del mismo día) no repiten la misma combinación."""
+    r = np.random.default_rng(semilla); plan, ult = [], None
+    for k in range(n):
+        if k % 2 == 0:
+            plan.append(("zoom", int(r.integers(len(ZOOMS)))))
+        else:
+            op = [o for o in OTROS if o != ult]; ult = op[int(r.integers(len(op)))]; plan.append((ult, 0))
+    return plan
+
+
+def _reencuadre(fr, zz, ox, oy):
+    cw, ch = W / zz, H / zz
+    x0 = (W - cw) / 2 * (1 + ox); y0 = (H - ch) / 2 * (1 + oy)
+    return fr.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.BILINEAR)
+
+
+def cambio_auto(fr, paso, dt, seg):
+    """Aplica el recurso del tramo: dt = segundos desde que empezó el tramo de 2,5 s."""
+    tipo, k = paso
+    if tipo == "zoom":
+        return _reencuadre(fr, *ZOOMS[k])
+    if tipo == "glitch" and dt < 0.3:
+        a = np.asarray(fr).copy()
+        rr = np.random.default_rng(int(dt * 100) + seg)
+        for _ in range(7):
+            y = int(rr.integers(0, H - 80)); h = int(rr.integers(20, 90))
+            a[y:y + h] = np.roll(a[y:y + h], int(rr.integers(-90, 90)), 1)
+        a[..., 0] = np.roll(a[..., 0], 12, 1); a[..., 2] = np.roll(a[..., 2], -12, 1)
+        return Image.fromarray(a)
+    if tipo == "sacudon":
+        fr = _reencuadre(fr, 1.06, 0, 0)
+        if dt < 0.45:
+            amp = 28 * (1 - dt / 0.45); fase = dt * 60
+            fr = fr.transform((W, H), Image.AFFINE, (1, 0, amp * math.sin(fase), 0, 1, amp * math.cos(fase * 1.3)), Image.BILINEAR)
+        return fr
+    if tipo == "flash" and dt < 0.2:
+        b = Image.new("RGBA", (W, H), (255, 255, 255, int(220 * (1 - dt / 0.2))))
+        fr = fr.copy(); fr.alpha_composite(b); return fr
+    if tipo == "barrido":
+        fr = _reencuadre(fr, 1.1, 0.25 * (1 if seg % 2 else -1), 0)
+        if dt < 0.25:
+            off = int((1 - dt / 0.25) * 260) * (1 if seg % 2 else -1)
+            fr = fr.transform((W, H), Image.AFFINE, (1, 0, off, 0, 1, 0), Image.BILINEAR).filter(ImageFilter.BoxBlur(8 * (1 - dt / 0.25)))
+        return fr
+    if tipo == "luz":  # destello cálido de luz que cruza
+        x = int((dt / 2.5) * (W + 600)) - 300
+        capa = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dl = ImageDraw.Draw(capa)
+        dl.polygon([(x - 140, 0), (x + 60, 0), (x + 260, H), (x + 60, H)], fill=(255, 210, 140, 70))
+        fr = fr.copy(); fr.alpha_composite(capa.filter(ImageFilter.GaussianBlur(40))); return fr
+    if tipo == "vineta":  # viñeta que se cierra y el centro se acerca un poco
+        fr = _reencuadre(fr, 1.0 + 0.06 * min(1, dt / 2.5), 0, 0)
+        if not hasattr(cambio_auto, "_vin"):
+            yy, xx = np.mgrid[0:H, 0:W]; dd = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
+            cambio_auto._vin = (np.clip((dd - 0.55) / 0.6, 0, 1) * 200).astype(np.uint8)
+        capa = Image.new("RGBA", (W, H), (0, 0, 0, 0)); capa.putalpha(Image.fromarray(cambio_auto._vin))
+        fr = fr.copy(); fr.alpha_composite(capa); return fr
+    return fr
+
+
 def main(cfg_path, out):
     cfg = json.load(open(cfg_path, encoding="utf-8"))
     acento = rgb(cfg.get("color", "#F6C90E"))
@@ -332,6 +397,8 @@ def main(cfg_path, out):
         for x in trozos:
             dt_ = (b - a) * len(x) / tot; karaoke.append((t_, t_ + dt_, x)); t_ += dt_
     titulo_fijo = (cfg.get("titulo_fijo") or "").upper()
+    import zlib
+    plan_cortes = plan_auto(int(cfg.get("semilla_cortes", zlib.crc32((cfg.get("voz", "") + cfg_path).encode()))))
     rebobina = cfg.get("estilo") == "rebobina"  # Guineo Rebobina (efemérides): look VHS
     fecha_vhs = cfg.get("fecha_vhs", "")
     y_rb = 150 if rebobina else 0
@@ -394,14 +461,11 @@ def main(cfg_path, out):
                 fr = cuadro_25d(arr_, D_, e.get("mov", "zoom_in"), qq_, tg).convert("RGBA")
             else:
                 fr = cuadro(base, e.get("mov", "zoom_in"), qq_).convert("RGBA")
-            if cfg.get("cortes_auto", True) and not e.get("jugada") and clip_it is None:  # Mui 27/11: un cambio en pantalla cada 2,5 s como máximo
-                seg_ = int((tg - cortes[i]) / 2.5)
+            if cfg.get("cortes_auto", True) and not e.get("jugada") and clip_it is None:
+                # Mui 29/11: cada 2,5 s algo cambia, pero NUNCA dos zooms seguidos: se alternan con otros recursos
+                ts_ = tg - cortes[i]; seg_ = int(ts_ / 2.5)
                 if seg_ > 0:
-                    zz, ox, oy = ((1.0, 0, 0), (1.16, -0.25, -0.15), (1.09, 0.3, 0.1), (1.22, 0.1, -0.3))[seg_ % 4]
-                    if zz > 1.0:
-                        cw, ch = W / zz, H / zz
-                        x0 = (W - cw) / 2 * (1 + ox); y0 = (H - ch) / 2 * (1 + oy)
-                        fr = fr.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.BILINEAR)
+                    fr = cambio_auto(fr, plan_cortes[(i * 7 + seg_) % len(plan_cortes)], ts_ - seg_ * 2.5, seg_)
             if e.get("lluvia", cfg.get("lluvia", True)):
                 fr.alpha_composite(lluvia_capa(f0 + kk))
             rebob_fin = rebobina and i == len(escenas) - 1 and tg >= fin_escenas - 1.6
