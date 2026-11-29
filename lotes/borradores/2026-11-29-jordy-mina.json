@@ -1,0 +1,36 @@
+[
+ {
+  "titulo": "Jordy Caicedo: Huracán pagó por el machaleño",
+  "etiqueta": "ECUATORIANOS EN EL MUNDO · HURACÁN",
+  "club": "huracan",
+  "franja": ["JORDY CAICEDO · HURACÁN", "15 GOLES EN 2026", "@GUINEOCOMUNICACIONES"],
+  "audio": "audio/58",
+  "escenas": [
+   {"texto": "Jordy Caicedo hizo algo que Huracán no lograba hace veinticinco años.", "foto_commons_categoria": "Jordy Caicedo", "foto_n": 0, "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "EL MACHALEÑO QUE HIZO HISTORIA", "sobre": "JORDY CAICEDO"}, "destello": true},
+   {"texto": "Ganar en la cancha de San Lorenzo, con dos goles suyos.", "video": "img/jordy-huracan/video/cabezazo.mp4", "transicion": "flash", "hinchada": true},
+   {"texto": "Dos a cero, en su propia casa.", "movimiento": "quieto", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "SAN LORENZO", "color": "#0A2A6B", "goles": 0}, {"nombre": "HURACÁN", "color": "#E30613", "goles": 2}], "pie": "DOBLETE DE JORDY CAICEDO · CLAUSURA 2026"}, "transicion": "barrido"},
+   {"texto": "Quince goles en treinta partidos.", "movimiento": "quieto", "grafico": {"tipo": "cifra", "valor": "15", "texto": "GOLES EN 30 PARTIDOS · GOLEADOR DE HURACÁN EN 2026"}, "transicion": "zoom"},
+   {"texto": "Ningún ecuatoriano había marcado tanto en una temporada en Argentina.", "foto_commons_categoria": "Jordy Caicedo", "foto_n": 1, "movimiento": "paneo_der", "grafico": {"tipo": "titular", "texto": "SUPERÓ LOS 9 DE JAIME AYOVÍ (2014)", "sobre": "RÉCORD ECUATORIANO EN ARGENTINA"}, "transicion": "glitch"},
+   {"texto": "Por eso Huracán tomó una decisión.", "video": "img/jordy-huracan/video/firma.mp4", "suspenso": true, "transicion": "rota"},
+   {"texto": "Le pagó a Atlas un millón cien mil dólares por el ochenta por ciento de su pase.", "movimiento": "quieto", "grafico": {"tipo": "cifra", "valor": "1,1", "texto": "MILLONES DE DÓLARES · POR EL 80 % DEL PASE (ATLAS SE QUEDA EL 20 %)"}, "destello": true, "tono": "celebracion", "transicion": "flash"},
+   {"texto": "Y lo quiere en el Globo hasta dos mil veintinueve.", "movimiento": "quieto", "grafico": {"tipo": "titular", "texto": "CONTRATO HASTA DICIEMBRE DE 2029", "sobre": "HURACÁN · ARGENTINA"}, "transicion": "barrido"},
+   {"texto": "Todo por un machaleño que hizo lo que nadie en veinticinco años.", "foto_commons_categoria": "Jordy Caicedo", "foto_n": 0, "movimiento": "zoom_out", "transicion": "zoom"}
+  ]
+ },
+ {
+  "titulo": "Richard Mina: habló antes y respondió en la cancha",
+  "etiqueta": "LIGA DE QUITO · LIGAPRO",
+  "club": "liga",
+  "audio": "audio/59",
+  "franja": ["RICHARD MINA · CAPITÁN DE LDU", "MACARÁ VS LIGA DE QUITO", "@GUINEOCOMUNICACIONES"],
+  "escenas": [
+   {"texto": "Richard Mina habló antes del partido, y no se guardó nada.", "movimiento": "zoom_in", "grafico": {"tipo": "protagonista", "color": "#C8102E", "rol": "CAPITÁN DE LIGA DE QUITO", "nombre": "RICHARD MINA", "dato": "HABLÓ ANTES DEL PARTIDO"}, "destello": true},
+   {"texto": "Muchos no saben cómo está el camerino.", "grafico": {"tipo": "cita", "texto": "Muchos no saben cómo está el camerino", "autor": "Richard Mina, en Zapping"}, "transicion": "rota"},
+   {"texto": "Y prometió pelear con el cuchillo entre los dientes.", "grafico": {"tipo": "cita", "texto": "Con el cuchillo entre los dientes hasta el final", "autor": "Richard Mina · capitán de LDU"}, "transicion": "barrido"},
+   {"texto": "Después, en Ambato, le tocó demostrarlo.", "grafico": {"tipo": "partido", "equipos": [{"nombre": "MACARÁ", "color": "#1F7FB0", "escudo": "img/escudos/macara.png"}, {"nombre": "LIGA DE QUITO", "color": "#C8102E", "escudo": "img/escudos/liga.png"}], "hora": "SÁBADO 28/11", "pie": "ESTADIO BELLAVISTA · AMBATO"}, "hinchada": true, "transicion": "flash"},
+   {"texto": "Cerró todo atrás, Liga ganó dos a cero, y lo eligieron figura del partido.", "grafico": {"tipo": "duo", "a": "0", "a_texto": "GOLES RECIBIDOS", "b": "2", "b_texto": "GOLES DE LIGA", "pie": "FIGURA DEL PARTIDO · LIGA ECUABET"}, "tono": "celebracion", "transicion": "zoom"},
+   {"texto": "Y en las redes, ya le pusieron un apodo: El Emperador.", "grafico": {"tipo": "titular", "texto": "EL EMPERADOR", "sobre": "SU NUEVO APODO EN X"}, "suspenso": true, "destello": true, "transicion": "glitch"},
+   {"texto": "¿Tú qué dices: habló de más, o se ganó el apodo?", "movimiento": "zoom_out", "grafico": {"tipo": "protagonista", "color": "#C8102E", "rol": "CAPITÁN DE LIGA DE QUITO", "nombre": "RICHARD MINA", "dato": "¿HABLÓ DE MÁS O SE LO GANÓ?"}, "transicion": "barrido"}
+  ]
+ }
+]
