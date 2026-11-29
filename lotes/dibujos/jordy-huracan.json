@@ -1,0 +1,10 @@
+{
+  "modelo": "9b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic floodlights, rich saturated colors. No text, no letters, no numbers, no logos, no crests, no sponsors anywhere. No recognizable real people, no visible faces.",
+  "ancho": 1080, "alto": 1920,
+  "escenas": [
+    {"id": "cabezazo", "seed": 581, "referencias": [0], "prompt": "Vertical illustration, low angle from behind: a tall dark-skinned striker in a plain white shirt with a red collar and white shorts jumping high above two defenders in plain blue and red striped shirts to head a white soccer ball toward the goal, night match in a packed stadium, rain of light from the floodlights, his face not visible."},
+    {"id": "firma", "seed": 582, "referencias": [0], "prompt": "Vertical illustration, close-up from above: a hand holding a fountain pen signing a thick contract on a dark wooden desk, a folded white football shirt with a red collar beside it, a red and white scarf, warm desk lamp light, dramatic shadows, nothing written legible."}
+  ]
+}
