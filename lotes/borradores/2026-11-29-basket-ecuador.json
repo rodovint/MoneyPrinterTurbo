@@ -1,0 +1,20 @@
+[
+ {
+  "titulo": "Ecuador vs Barbados: el punto que hizo historia en el básquet",
+  "etiqueta": "BÁSQUET · PRECLASIFICATORIO AMERICUP 2029",
+  "club": "ecuador",
+  "audio": "audio/60",
+  "franja": ["SELECCIÓN DE ECUADOR · BÁSQUET", "PRECLASIFICATORIO FIBA AMERICUP 2029", "ISLA MARGARITA · VENEZUELA", "@GUINEOCOMUNICACIONES"],
+  "escenas": [
+   {"texto": "Ecuador estaba a un punto de hacer historia en el básquet.", "foto": "img/basket/1.jpg", "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "A UN PUNTO DE LA HISTORIA", "sobre": "SELECCIÓN DE ECUADOR · BÁSQUET"}, "destello": true},
+   {"texto": "Y enfrente tenía a Barbados, el mismo rival que ya lo había dejado afuera.", "foto": "img/basket/2.jpg", "movimiento": "paneo_izq", "grafico": {"tipo": "titular", "texto": "BARBADOS", "sobre": "EL MISMO RIVAL DE 2023"}, "transicion": "glitch"},
+   {"texto": "Hace tres años, en Chile, perdió los tres partidos y quedó último.", "movimiento": "quieto", "grafico": {"tipo": "cifra", "valor": "0", "texto": "TRIUNFOS EN EL PRECLASIFICATORIO 2023 · ÚLTIMO DEL GRUPO (CHILE)"}, "tono": "recuerdo", "transicion": "rota", "foto": "img/basket/4.jpg"},
+   {"texto": "Esta vez arrancó con una paliza ante Venezuela.", "movimiento": "quieto", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "VENEZUELA", "color": "#7B1E3A", "goles": 69}, {"nombre": "ECUADOR", "color": "#034EA2", "goles": 46}], "pie": "26/11 · ISLA MARGARITA"}, "transicion": "barrido", "foto": "img/basket/2.jpg"},
+   {"texto": "Se levantó contra Cuba, y todo se definía ante Barbados.", "movimiento": "quieto", "grafico": {"tipo": "duo", "a": "70", "a_texto": "ECUADOR", "b": "55", "b_texto": "CUBA", "pie": "27/11 · SE LEVANTÓ"}, "hinchada": true, "transicion": "zoom", "foto": "img/basket/4.jpg"},
+   {"texto": "Ganaba por nueve, pero Barbados le metió diecinueve a once en el último cuarto.", "foto": "img/basket/3.jpg", "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "19-11 EN EL ÚLTIMO CUARTO", "sobre": "ECUADOR GANABA 59-50"}, "suspenso": true, "tono": "urgente", "transicion": "flash"},
+   {"texto": "Hasta que sonó la chicharra. Setenta a sesenta y nueve. Por un punto.", "movimiento": "quieto", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "BARBADOS", "color": "#00267F", "goles": 69}, {"nombre": "ECUADOR", "color": "#034EA2", "goles": 70}], "pie": "28/11/2026 · GANÓ POR UN PUNTO"}, "destello": true, "hinchada": true, "transicion": "glitch", "foto": "img/basket/3.jpg"},
+   {"texto": "Y Ecuador jugará, por primera vez, las Eliminatorias de la AmeriCup.", "foto": "img/basket/1.jpg", "movimiento": "zoom_out", "grafico": {"tipo": "titular", "texto": "POR PRIMERA VEZ EN LAS ELIMINATORIAS DE LA AMERICUP", "sobre": "CLASIFICADO"}, "tono": "celebracion", "transicion": "barrido"},
+   {"texto": "Desde mil novecientos cincuenta no va a un Mundial. ¿Será este el camino de vuelta?", "movimiento": "quieto", "grafico": {"tipo": "cifra", "valor": "1950", "texto": "SU ÚNICO MUNDIAL DE BÁSQUET"}, "transicion": "zoom", "foto": "img/basket/2.jpg", "animar": false}
+  ]
+ }
+]
