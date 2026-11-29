@@ -284,7 +284,7 @@ Ninguno cuenta contexto al inicio, ninguno pregunta a mitad, ninguno deja silenc
 - En un mismo clip: ningún recurso/efecto/transición más de 2 veces seguidas ni dominando el video; mezcla tipos de gráfico, movimientos (zoom_in, zoom_out, paneo_izq/der, subir, bajar), transiciones (flash, barrido, zoom, glitch, rota), tonos y momentos de cine.
 - Entre los clips del MISMO DÍA: cada reel con una combinación distinta (otro momento de cine, otra transición principal, otro tipo de gráfico de apertura, otro movimiento). Antes de escribir, revisa los borradores de HOY en lotes/borradores/ y al final de cada borrador anota una línea "Recursos usados: …" para que el siguiente agente elija otros.
 
-## Voz clonada en los reels de noticias (Mui, 29/11)
-- Mui: "es con voz clonada, que está mejor, pero necesita más naturalidad y mejor ritmo". Los reels de noticias y alertas van con `"voz": "mui"` en TODAS las escenas y sin `"audio"` (ya no se le pide grabar), salvo que ella diga lo contrario.
-- Para que el clon suene natural: frases cortas (8–12 palabras) escritas como se hablan ("Ojo, que…", "Y encima…"), comas donde se respira, una idea por frase, nada de siglas ni cifras con decimales en la voz (van en el gráfico), y `"dicho"` para nombres difíciles (Etchebarne → "Echebarne").
+## Voz clonada: solo cuando Mui la pida (Mui, 29/11)
+- Los reels del 29/11 (Arsenal y Liga) salieron con voz clonada porque Mui lo pidió para ESE lote; NO es regla permanente. Por defecto sigue igual: frases sin "voz" y "audio": "audio/NN" (las graba Mui).
+- Mui (29/11): la voz clonada del reel de Jordy Caicedo "sale muy argentina, y soy ecuatoriana". Cuando se use el clon, escribir frases cortas y habladas, con comas donde se respira, y avisarle que puede sonar con acento extranjero; si se nota, se regraba con su voz.
 - Escudos que subió Mui (29/11): Arsenal y Manchester City (originales en lotes/img/IMG_5487.png y IMG_5488.png). Se guardaron sin fondo en lotes/img/escudos/arsenal.png y manchester-city.png.
