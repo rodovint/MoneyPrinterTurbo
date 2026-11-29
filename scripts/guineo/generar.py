@@ -281,7 +281,11 @@ def card(c):
         ctext(d, 710, l, f, YC)
     elif kind == "cita":
         d.rectangle([60, 130, 76, 720], fill=Y)
-        f, l = fit(d, c["texto"], 860, 3, [180, 160, 140, 120])
+        # 28/11: las citas largas se montaban sobre el autor; ahora se achica hasta que entre en 450 px.
+        for sz in [180, 160, 140, 120, 105, 92, 80]:
+            f, l = fit(d, c["texto"], 860, 4, [sz])
+            if len(l) * sz * 1.16 <= 450:
+                break
         titular(d, l, f, 130 + (450 - len(l) * f.size * 1.16) / 2, W // 2 + 15)
         f2, l2 = fit(d, c["autor"], 860, 2, [48, 42], B)
         ctext(d, 610, l2, f2, YC, cx=W // 2 + 15)

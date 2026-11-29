@@ -94,6 +94,7 @@ El agente entrega cada mp4 + un archivo textos-*.txt con los textos por red y la
 Si la escena **no lleva `grafico`** (o `"tipo": "ninguno"`), la foto/dibujo/video se ve con brillo completo; ideal para dibujos.
 
 ## Gráficos estáticos
+- (28/11) Las citas largas se achican solas para no montarse sobre el autor (antes la frase de Benedetto tapaba la firma).
 `titular`, `cifra`, `marcador`, `cita`, `duo`, `partido`, `protagonista`, `cierre` (ver ejemplos en `lotes/actual.json`).
 
 ## Gráficos animados (jugadas) — `scripts/guineo/pizarra.py`
