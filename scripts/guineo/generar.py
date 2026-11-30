@@ -366,9 +366,9 @@ def card(c):
             else:
                 f, l = fit(d, e["nombre"], 880, 1, [130, 112, 96, 84, 72])
                 d.text((W / 2, y + 140), l[0], font=f, fill=INK, anchor="mm")
-        w = d.textlength(c["hora"], font=A(84)) + 70
+        w = d.textlength(c.get("hora", "VS"), font=A(84)) + 70
         d.rectangle([(W - w) / 2, 325, (W + w) / 2, 435], fill=Y)
-        d.text((W / 2, 380), c["hora"], font=A(84), fill=YT, anchor="mm")
+        d.text((W / 2, 380), c.get("hora", "VS"), font=A(84), fill=YT, anchor="mm")
         f, l = fit(d, c["pie"], 900, 2, [52, 46, 40], B)
         ctext(d, 710, l, f, YC)
     elif kind == "protagonista":
@@ -983,8 +983,38 @@ def portada_auto(reel):
         print(f"portada automática: {e0['grafico']['texto']}", flush=True)
 
 
+def variar_recursos(reel):
+    """Mui 29/11: los recursos NO se repiten. Aunque el agente se olvide, aquí se corrige solo:
+    ninguna transición ni movimiento igual al de la escena anterior, ninguno más de 2 veces por reel
+    ("quieto" hasta 3, porque va con gráficos). La elección depende del título, así cada reel del día combina distinto."""
+    import zlib
+    r = random.Random(zlib.crc32(reel.get("titulo", "").encode()))
+    trans = ["flash", "barrido", "zoom", "glitch", "rota"]
+    movs = ["zoom_in", "zoom_out", "paneo_izq", "paneo_der", "subir", "bajar"]
+    usados_t, usados_m, prev_t, prev_m = {}, {}, None, None
+    for i, e in enumerate(reel.get("escenas", [])):
+        if i > 0:
+            t = e.get("transicion")
+            if t not in trans or t == prev_t or usados_t.get(t, 0) >= 2:
+                op = [x for x in trans if x != prev_t and usados_t.get(x, 0) < 2] or [x for x in trans if x != prev_t]
+                op.sort(key=lambda x: (usados_t.get(x, 0), r.random()))
+                if t:
+                    print(f"variedad: escena {i + 1} transición {t} → {op[0]}", flush=True)
+                t = e["transicion"] = op[0]
+            usados_t[t] = usados_t.get(t, 0) + 1; prev_t = t
+        m = e.get("movimiento", "zoom_in")
+        tope = 3 if m == "quieto" else 2
+        if m == prev_m or usados_m.get(m, 0) >= tope:
+            op = [x for x in movs if x != prev_m and usados_m.get(x, 0) < 2] or [x for x in movs if x != prev_m]
+            op.sort(key=lambda x: (usados_m.get(x, 0), r.random()))
+            print(f"variedad: escena {i + 1} movimiento {m} → {op[0]}", flush=True)
+            m = e["movimiento"] = op[0]
+        usados_m[m] = usados_m.get(m, 0) + 1; prev_m = m
+
+
 def generar_reel(reel, idx, salida, clips, work, lote):
     portada_auto(reel)
+    variar_recursos(reel)
     aplicar_paleta(reel, idx)
     pref = os.path.join(work, f"r{idx}")
     vozes = voces_reel(reel, pref, lote)
