@@ -340,4 +340,5 @@ Material de transmisiones/canales de terceros: máx. 2–3 s por gol, sin audio 
 - `enner-boca-defensa-titulo-reacciones-periodistas-2026-11-07.mp4` (primeros 120 s) — reacciones de periodistas (Cadena Xeneize, El Canal De Boca) al gol agónico ante Defensa y Justicia que le dio a Boca la tabla anual. NO trae la imagen del gol, solo los relatos/reacciones. Fuente: YouTube 7me29W3ukQU.
 - `enner-ecuador-qatar-2022-doblete-mundial.mp4` (3 min) — resumen Qatar 0-2 Ecuador, inauguración de Qatar 2022 (doblete de Enner). Fuente: YouTube 7DvwXs0Hewo.
 - `enner-doblete-bolivia-goleador-historico-tri.mp4` (18 s) — goles 32 y 33 del contador de la recopilación: el doblete ante Bolivia que lo hizo goleador histórico de la Tri. Fuente: canal Ecuador Star (f63j2UIDGo4).
+- `enner-boca-racing-hat-trick-2026-09-27.mp4` (Short vertical) — los tres goles de cabeza de Enner a Racing (Boca 3-2, cuartos de la Copa Argentina, 27/09/2026). Fuente: YouTube Short Gwt92ItlO2w (lo pasó Mui).
 - `enner-todos-los-goles-seleccion-maximo-goleador.mp4` (4 min) — recopilación de sus goles con la Tri con contador en pantalla (Ecuador Star, f63j2UIDGo4). Útil para tops y para el SRF.
