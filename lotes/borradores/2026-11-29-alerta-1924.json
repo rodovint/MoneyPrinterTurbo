@@ -1,0 +1,19 @@
+[
+ {
+  "titulo": "Boca vs Gimnasia: la Bombonera no respiraba",
+  "etiqueta": "ECUATORIANOS EN EL MUNDO · BOCA JUNIORS",
+  "club": "boca",
+  "franja": ["BOCA VS GIMNASIA", "CUARTOS DE FINAL · TORNEO CLAUSURA 2026", "@GUINEOCOMUNICACIONES"],
+  "audio": "audio/63",
+  "escenas": [
+   {"texto": "Boca no podía romper el cero, y la Bombonera ya no respiraba.", "foto": "img/2026-11-22/enner-boca-cara.jpg", "movimiento": "zoom_in", "grafico": {"tipo": "portada", "texto": "LA BOMBONERA|NO|RESPIRABA", "sobre": "ECUATORIANOS EN EL MUNDO", "fecha": "29.11.2026", "equipos": [{"escudo": "img/escudos/boca.png"}, {"escudo": "img/escudos/gimnasia.png"}], "pie": "CUARTOS DE FINAL · CLAUSURA"}, "hinchada": true},
+   {"texto": "Noventa minutos sin gol, y llegó el alargue.", "movimiento": "quieto", "grafico": {"tipo": "partido", "equipos": [{"nombre": "BOCA", "color": "#003DA5", "escudo": "img/escudos/boca.png"}, {"nombre": "GIMNASIA", "color": "#0B2A5B", "escudo": "img/escudos/gimnasia.png"}], "pie": "0-0 EN LOS 90' · LA BOMBONERA"}, "transicion": "glitch"},
+   {"texto": "Gimnasia aguantaba, y los penales ya asomaban.", "foto": "img/2026-11-22/enner-boca-cabra.jpg", "movimiento": "paneo_izq", "grafico": {"tipo": "titular", "texto": "¿PENALES?", "sobre": "ALARGUE · 0-0"}, "transicion": "barrido", "suspenso": true, "tono": "urgente"},
+   {"texto": "Entonces apareció el de siempre.", "foto": "img/2026-11-22/enner-sonrisa.jpg", "movimiento": "zoom_in", "suspenso": true, "transicion": "zoom"},
+   {"texto": "Enner Valencia, de cabeza. Uno a cero.", "movimiento": "quieto", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "BOCA", "color": "#003DA5", "escudo": "img/escudos/boca.png", "goles": 1}, {"nombre": "GIMNASIA", "color": "#0B2A5B", "escudo": "img/escudos/gimnasia.png", "goles": 0}], "pie": "GOL DE ENNER VALENCIA · ALARGUE"}, "transicion": "rota", "destello": true, "hinchada": true, "tono": "celebracion"},
+   {"texto": "Como hace tres semanas contra Defensa y Justicia, en el último suspiro.", "foto": "img/enner-boca-trofeo.png", "movimiento": "subir", "grafico": {"tipo": "cifra", "valor": "95", "texto": "MINUTO DEL GOL DE ENNER A DEFENSA Y JUSTICIA (7/11) · TÍTULO DE LA TABLA ANUAL"}, "transicion": "flash", "tono": "recuerdo"},
+   {"texto": "Ahora Boca va por Rosario Central en la semifinal.", "movimiento": "quieto", "grafico": {"tipo": "titular", "texto": "SEMIFINAL: BOCA VS ROSARIO CENTRAL", "sobre": "TORNEO CLAUSURA 2026"}, "transicion": "barrido"},
+   {"texto": "¿Hay alguien más milagroso que Enner cuando Boca no respira?", "foto": "img/2026-11-22/enner-boca-cara.jpg", "movimiento": "zoom_out", "transicion": "glitch"}
+  ]
+ }
+]
