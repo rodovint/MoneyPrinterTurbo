@@ -310,3 +310,4 @@ Ninguno cuenta contexto al inicio, ninguno pregunta a mitad, ninguno deja silenc
 - Escudo de Gimnasia y Esgrima La Plata (lo mandó Mui): lotes/img/escudos/gimnasia.png (original en lotes/img/IMG_5519.png).
 - (29/11) La tarjeta `partido` EXIGE `"hora"` (texto del recuadro amarillo: hora, "VS", etc.); sin ese campo generar.py se cae con KeyError 'hora'.
 - (29/11) Audio de Mui con silencio largo al inicio o pausas internas: poner `"inicio"`/`"fin"` por escena (segundos) en vez de confiar en el corte automático. Así salió bien el reel de Enner (audio/63).
+- PORTADA AUTOMÁTICA (Mui 29/11, "siempre se olvida el estilo"): generar.py convierte SOLO el titular de la escena 1 en la portada Trópico Tipográfico con los colores del club (o amarillo/verde Guineo con letras negras), aunque el agente no la pida. Para no usarla en un reel: "portada": false. Así ningún reel vuelve a salir con el estilo viejo.

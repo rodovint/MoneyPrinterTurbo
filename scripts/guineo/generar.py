@@ -950,7 +950,41 @@ def hoja_contacto(video, dest, n=12):
     hoja.save(dest, quality=85)
 
 
+def _lineas_portada(texto, n=3, ancho=15):
+    """Parte un titular en hasta 3 líneas cortas para la portada (la primera, la más corta y enorme)."""
+    pal, lineas, cur = texto.upper().split(), [], ""
+    for w_ in pal:
+        lim = 11 if not lineas else ancho
+        if cur and len(cur) + 1 + len(w_) > lim and len(lineas) < n - 1:
+            lineas.append(cur); cur = w_
+        else:
+            cur = (cur + " " + w_).strip()
+    lineas.append(cur)
+    return "|".join(lineas)
+
+
+def portada_auto(reel):
+    """Mui 29/11: TODO reel abre con la portada "Trópico Tipográfico" aunque el agente no la pida.
+    Convierte el titular de la escena 1 en portada (salvo "portada": false en el reel)."""
+    if reel.get("portada") is False or not reel.get("escenas"):
+        return
+    e0 = reel["escenas"][0]
+    g = e0.get("grafico") or {}
+    if g.get("tipo") == "portada":
+        return
+    if g.get("tipo") in (None, "titular"):
+        texto = g.get("texto") or (reel.get("titulo", "").split(":")[-1].strip())
+        if not texto:
+            return
+        import datetime
+        hoy = (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).strftime("%d.%m.%Y")
+        e0["grafico"] = {"tipo": "portada", "texto": _lineas_portada(texto),
+                         "sobre": g.get("sobre") or reel.get("etiqueta", "GUINEO · NOTICIAS").split("·")[0].strip(), "fecha": hoy}
+        print(f"portada automática: {e0['grafico']['texto']}", flush=True)
+
+
 def generar_reel(reel, idx, salida, clips, work, lote):
+    portada_auto(reel)
     aplicar_paleta(reel, idx)
     pref = os.path.join(work, f"r{idx}")
     vozes = voces_reel(reel, pref, lote)
@@ -976,7 +1010,7 @@ def generar_reel(reel, idx, salida, clips, work, lote):
             "entrada": None if i == 0 else esc.get("transicion", "flash" if esc.get("destello") else trans[(i + idx) % len(trans)]),
             "salida": None if i == n_esc - 1 else "fade",
             "primera": i == 0,
-            "franja": None if (esc.get("grafico") or {}).get("tipo") == "cierre" else franja,
+            "franja": None if (esc.get("grafico") or {}).get("tipo") in ("cierre", "portada") else franja,
             "tono": esc.get("tono"),
         }
         real = render_escena(esc, dur, marcas, clip, reel["etiqueta"], dest, inicio, total, extra, rgb(reel.get("color", "#2E7D4F")), lote, gap, efectos)
