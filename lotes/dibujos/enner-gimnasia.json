@@ -1,0 +1,12 @@
+{
+  "modelo": "9b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic floodlights, rich saturated colors, night match. No text, no letters, no numbers, no logos, no crests, no sponsors anywhere. No recognizable real people, no visible faces.",
+  "ancho": 1080, "alto": 1920,
+  "escenas": [
+    {"id": "banco", "seed": 971, "referencias": [0], "prompt": "Vertical illustration, seen from behind: a tall dark-skinned football striker in a plain royal blue shirt with one wide horizontal golden-yellow band across the chest, stepping from the touchline onto a floodlit pitch as a substitute, the bench blurred beside him, a packed stadium of blue and yellow fans at night, tension, no face visible."},
+    {"id": "cabezazo", "seed": 972, "referencias": [0], "prompt": "Vertical illustration, dramatic low angle from behind: a football striker in a plain royal blue shirt with a horizontal golden-yellow band leaping higher than a defender in a plain white shirt with a navy blue band, heading a white soccer ball toward the goal, floodlights flaring, motion lines, no faces visible."},
+    {"id": "red", "seed": 973, "referencias": [0], "prompt": "Vertical illustration from behind the goal net at night: a white soccer ball bulging the net, a goalkeeper in a plain green kit diving too late, a steep stand of blue and yellow fans exploding in celebration with golden confetti behind, floodlights."},
+    {"id": "festejo", "seed": 974, "referencias": [0], "prompt": "Vertical illustration, seen from behind: a football striker in a plain royal blue shirt with a horizontal golden-yellow band running toward a roaring stand of blue and yellow fans, arms wide open, teammates chasing him, golden confetti and smoke, floodlights, no faces visible."}
+  ]
+}
