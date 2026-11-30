@@ -3,18 +3,146 @@
   "titulo": "Enner Valencia: el milagro salió del banco",
   "etiqueta": "ECUATORIANOS EN EL MUNDO · BOCA JUNIORS",
   "club": "boca",
-  "franja": ["BOCA VS GIMNASIA", "CUARTOS DE FINAL · TORNEO CLAUSURA 2026", "@GUINEOCOMUNICACIONES"],
+  "franja": [
+   "BOCA VS GIMNASIA",
+   "CUARTOS DE FINAL · TORNEO CLAUSURA 2026",
+   "@GUINEOCOMUNICACIONES"
+  ],
   "audio": "audio/63",
   "escenas": [
-   {"texto": "Boca necesitaba un milagro, y el milagro salió del banco.", "foto": "img/enner-gimnasia/banco.png", "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "EL MILAGRO SALIÓ DEL BANCO", "sobre": "BOCA VS GIMNASIA"}, "hinchada": true},
-   {"texto": "Entró por Merentiel, y Gimnasia seguía cerrado atrás.", "movimiento": "quieto", "grafico": {"tipo": "partido", "equipos": [{"nombre": "BOCA", "color": "#003DA5", "escudo": "img/escudos/boca.png"}, {"nombre": "GIMNASIA", "color": "#0B2A5B", "escudo": "img/escudos/gimnasia.png"}], "pie": "CUARTOS DE FINAL · TORNEO CLAUSURA 2026 · LA BOMBONERA"}, "transicion": "flash"},
-   {"texto": "Paredes estrelló un tiro libre en el travesaño.", "movimiento": "paneo_izq", "grafico": {"tipo": "titular", "texto": "¡TRAVESAÑO!", "sobre": "TIRO LIBRE DE PAREDES"}, "transicion": "glitch", "tono": "urgente"},
-   {"texto": "Cero a cero en los noventa. Tocaba el alargue.", "movimiento": "quieto", "grafico": {"tipo": "cifra", "valor": "30", "texto": "MINUTOS DE ALARGUE · 0-0 EN LOS 90'"}, "transicion": "barrido"},
-   {"texto": "Y en el noventa y siete, saltó el del banco.", "foto": "img/enner-gimnasia/cabezazo.png", "movimiento": "zoom_in", "suspenso": true, "transicion": "zoom"},
-   {"texto": "Enner Valencia, de cabeza. Uno a cero, y Boca a semifinales.", "foto": "img/enner-gimnasia/red.png", "movimiento": "subir", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "BOCA", "color": "#003DA5", "escudo": "img/escudos/boca.png", "goles": 1}, {"nombre": "GIMNASIA", "color": "#0B2A5B", "escudo": "img/escudos/gimnasia.png", "goles": 0}], "pie": "GOL DE ENNER VALENCIA · 97' (ALARGUE)"}, "transicion": "rota", "destello": true, "hinchada": true, "tono": "celebracion"},
-   {"texto": "Como hace tres semanas, cuando ganó la Tabla Anual al noventa y cinco.", "foto": "img/enner-gimnasia/festejo.png", "movimiento": "paneo_der", "grafico": {"tipo": "titular", "texto": "1-0 A DEFENSA Y JUSTICIA AL 95'", "sobre": "7/11 · TÍTULO DE LA TABLA ANUAL"}, "transicion": "flash", "tono": "recuerdo"},
-   {"texto": "Ahora, Rosario Central, y una final que da Libertadores.", "movimiento": "bajar", "grafico": {"tipo": "titular", "texto": "SEMIFINAL: BOCA VS ROSARIO CENTRAL", "sobre": "EL CAMPEÓN VA A LA LIBERTADORES 2027"}, "transicion": "barrido"},
-   {"texto": "¿Cuántos milagros más guarda Enner en ese banco?", "foto": "img/enner-gimnasia/banco.png", "movimiento": "zoom_out", "transicion": "glitch"}
+   {
+    "texto": "Boca necesitaba un milagro, y el milagro salió del banco.",
+    "foto": "img/enner-gimnasia/banco.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "EL MILAGRO SALIÓ DEL BANCO",
+     "sobre": "BOCA VS GIMNASIA"
+    },
+    "hinchada": true,
+    "inicio": 1.8,
+    "fin": 5.6
+   },
+   {
+    "texto": "Entró por Merentiel, y Gimnasia seguía cerrado atrás.",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "BOCA",
+       "color": "#003DA5",
+       "escudo": "img/escudos/boca.png"
+      },
+      {
+       "nombre": "GIMNASIA",
+       "color": "#0B2A5B",
+       "escudo": "img/escudos/gimnasia.png"
+      }
+     ],
+     "pie": "CUARTOS DE FINAL · TORNEO CLAUSURA 2026 · LA BOMBONERA"
+    },
+    "transicion": "flash",
+    "inicio": 6.15,
+    "fin": 9.35
+   },
+   {
+    "texto": "Paredes estrelló un tiro libre en el travesaño.",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¡TRAVESAÑO!",
+     "sobre": "TIRO LIBRE DE PAREDES"
+    },
+    "transicion": "glitch",
+    "tono": "urgente",
+    "inicio": 9.4,
+    "fin": 12.05
+   },
+   {
+    "texto": "Cero a cero en los noventa. Tocaba el alargue.",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "30",
+     "texto": "MINUTOS DE ALARGUE · 0-0 EN LOS 90'"
+    },
+    "transicion": "barrido",
+    "inicio": 12.05,
+    "fin": 14.8
+   },
+   {
+    "texto": "Y en el noventa y siete, saltó el del banco.",
+    "foto": "img/enner-gimnasia/cabezazo.png",
+    "movimiento": "zoom_in",
+    "suspenso": true,
+    "transicion": "zoom",
+    "inicio": 14.8,
+    "fin": 18.4
+   },
+   {
+    "texto": "Enner Valencia, de cabeza. Uno a cero, y Boca a semifinales.",
+    "foto": "img/enner-gimnasia/red.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "BOCA",
+       "color": "#003DA5",
+       "escudo": "img/escudos/boca.png",
+       "goles": 1
+      },
+      {
+       "nombre": "GIMNASIA",
+       "color": "#0B2A5B",
+       "escudo": "img/escudos/gimnasia.png",
+       "goles": 0
+      }
+     ],
+     "pie": "GOL DE ENNER VALENCIA · 97' (ALARGUE)"
+    },
+    "transicion": "rota",
+    "destello": true,
+    "hinchada": true,
+    "tono": "celebracion",
+    "inicio": 18.4,
+    "fin": 22.95
+   },
+   {
+    "texto": "Como hace tres semanas, cuando ganó la Tabla Anual al noventa y cinco.",
+    "foto": "img/enner-gimnasia/festejo.png",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "1-0 A DEFENSA Y JUSTICIA AL 95'",
+     "sobre": "7/11 · TÍTULO DE LA TABLA ANUAL"
+    },
+    "transicion": "flash",
+    "tono": "recuerdo",
+    "inicio": 22.95,
+    "fin": 26.95
+   },
+   {
+    "texto": "Ahora, Rosario Central, y una final que da Libertadores.",
+    "movimiento": "bajar",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SEMIFINAL: BOCA VS ROSARIO CENTRAL",
+     "sobre": "EL CAMPEÓN VA A LA LIBERTADORES 2027"
+    },
+    "transicion": "barrido",
+    "inicio": 26.95,
+    "fin": 30.4
+   },
+   {
+    "texto": "¿Cuántos milagros más guarda Enner en ese banco?",
+    "foto": "img/enner-gimnasia/banco.png",
+    "movimiento": "zoom_out",
+    "transicion": "glitch",
+    "inicio": 30.4,
+    "fin": 33.4
+   }
   ]
  }
 ]
