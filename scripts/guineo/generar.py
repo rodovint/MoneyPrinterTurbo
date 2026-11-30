@@ -162,7 +162,11 @@ def slug(t):
 ESCUDO_COMMONS = {"palmeiras": ["Palmeiras logo.svg", "SE Palmeiras.svg"],
                   "estudiantes": ["Escudo del Club Estudiantes de La Plata.svg", "Estudiantes de la Plata crest (2025).svg"],
                   "huracan": ["Escudo del Club Atlético Huracán.svg", "Emblema oficial del Club Atlético Huracán.svg"],
-                  "san-lorenzo": ["Escudo del Club Atlético San Lorenzo de Almagro.svg", "San lorenzo almagro logo.svg"]}
+                  "san-lorenzo": ["Escudo del Club Atlético San Lorenzo de Almagro.svg", "San lorenzo almagro logo.svg"],
+                  # 30/11 (Mui): emblemas de México, Argentina y Platense (nombres tal cual están en Commons, "Altético" incluido)
+                  "mexico": ["Federación Mexicana de Fútbol logo (2025).svg"],
+                  "argentina": ["Argentine Football Association logo.svg", "Afa gold logo24.svg"],
+                  "platense": ["Club Altético Platense crest (2025).svg", "Escudo del Club Altético Platense.svg"]}
 
 
 def escudo_de_commons(base, destino):

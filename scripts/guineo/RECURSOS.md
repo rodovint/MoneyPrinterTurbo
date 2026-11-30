@@ -316,3 +316,11 @@ Ninguno cuenta contexto al inicio, ninguno pregunta a mitad, ninguno deja silenc
 ## Publicación en Facebook → Instagram (Mui 29/11)
 - Mui ahora publica los reels en FACEBOOK y desde Facebook se comparten a Instagram. Los textos SEO llevan un bloque "FACEBOOK (se comparte a Instagram)" que sirve para las dos redes: 1ª línea gancho en MAYÚSCULAS sin revelar (es lo que se ve antes de "Ver más"), 2–3 líneas cortas con el dato y emojis medidos, la pregunta para comentar, "Suscríbete/Síguenos a Guineo Comunicaciones" y 3–5 hashtags (Facebook penaliza el exceso; nada de #Shorts ni #fyp). Más el "Primer comentario" con un dato extra. Se siguen entregando YouTube y TikTok.
 - Capturas de TV y clips de terceros que mande Mui: van al repo PRIVADO guineo-privado (cuando exista), nunca a rodovint/MoneyPrinterTurbo (es público).
+
+## Correcciones de Mui a los reels del 30/11 (Enner-Palermo, México-Argentina Sub-17, Top 5 Enner)
+- **Revisar la anatomía de cada dibujo antes de usarlo:** el festejo de Enner (img/enner-gimnasia/festejo.png) tiene un brazo de más y al jugador de México (img/mexico-jamaica.png) le falta una pierna. Esos dos no se vuelven a usar. En los prompts de dibujos va siempre "exactly two arms and two legs, anatomically correct", y en la revisión (Read) se cuentan brazos, piernas y manos.
+- **Si Mui pide imágenes nuevas, se generan aunque estemos en modo manual** (dibujos de Cloudflare con lotes/dibujos/<id>.json); no se reciclan las poses que ella marcó.
+- **Enner como "el milagro":** cuando el reel habla de Enner decisivo, la imagen tiene que transmitir energía de héroe (luz que baja, brazos al cielo, carrera de festejo), no una pose cualquiera.
+- **Tops de goles:** los goles reales se buscan y se bajan con la habilidad descargar-videos (máx. 2–3 s por gol, sin audio original, con crédito; avisar el riesgo de Content ID). Si la sesión no está conectada a la laptop, se le pasan a Mui los enlaces y los nombres de archivo exactos para que los suba ella.
+- **Fotos y emblemas:** buscar en Commons la foto de cada persona que se nombra (ej. Martín Palermo) y el emblema de cada selección o club. Agregados a ESCUDO_COMMONS en generar.py: mexico, argentina y platense.
+- **Voz en los reels de Enner (lote del 30/11):** se mezcló la voz de Mui con la de Andrea, que dice los datos.
