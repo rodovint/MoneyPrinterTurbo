@@ -694,12 +694,15 @@ def foto_commons(titulo, carpeta):
         return None, None
 
 
-def lector_fondo(clip, n, desde=0.0):
+def lector_fondo(clip, n, desde=0.0, dur=None, cx=0.5):
+    """dur (Mui 30/11): segundos de clip real (goles de terceros: 3 s); despues queda congelado el ultimo cuadro."""
     if not clip:
         return None
+    lazo = [] if dur else ["-stream_loop", "-1"]
     return subprocess.Popen(
-        ["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-ss", str(desde), "-i", clip, "-an",
-         "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
+        ["ffmpeg", "-loglevel", "error", *lazo, "-ss", str(desde), *(["-t", str(dur)] if dur else []), "-i", clip, "-an",
+         "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,"
+                f"crop={W}:{H}:x='min(max(iw*{float(cx)}-{W // 2},0),iw-{W})':y=(ih-{H})/2,fps={FPS}",
          "-frames:v", str(n), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
         stdout=subprocess.PIPE)
 
@@ -843,7 +846,10 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     mov = esc.get("movimiento", "zoom_in")
     if mov not in MOVIMIENTOS:
         mov = "zoom_in"
-    fondo = None if foto else lector_fondo(propio or clip, n, float(esc.get("video_inicio", 0)) if propio else 0.0)
+    fondo = None if foto else lector_fondo(propio or clip, n, float(esc.get("video_inicio", 0)) if propio else 0.0,
+                                           float(esc["video_dur"]) if propio and esc.get("video_dur") else None,
+                                           float(esc.get("video_x", 0.5)) if propio else 0.5)
+    congelado = None
     credito = None
     if esc.get("credito"):
         credito = Image.new("RGBA", (W, 60), (0, 0, 0, 0))
@@ -884,6 +890,9 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
                     arr = (cuadro * luz_video).astype(np.uint8)
                 else:
                     arr = (teñir(cuadro, color) * 0.55).astype(np.uint8)
+                congelado = arr
+            elif congelado is not None:  # se acabaron los segundos del clip: fotograma congelado medio gris, tipo cine
+                arr = (congelado * 0.45 + congelado.mean(axis=2, keepdims=True) * 0.55).astype(np.uint8)
         im = Image.fromarray(arr).convert("RGBA")
         if portada is not None:
             im.alpha_composite(portada)
