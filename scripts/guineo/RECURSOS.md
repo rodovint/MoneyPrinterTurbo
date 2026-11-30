@@ -308,3 +308,5 @@ Ninguno cuenta contexto al inicio, ninguno pregunta a mitad, ninguno deja silenc
 - **No repetir ganchos ni frases de reels anteriores** (ej. "la Bombonera no respiraba"), ni los mismos efectos: cada escena con otra transición y otro movimiento, ninguno más de 2 veces ni dos seguidos.
 - **Enfoque en la persona:** en historias de un ecuatoriano decisivo, el hilo del guion es él (ej. "lo milagroso de Enner"), no el partido.
 - Escudo de Gimnasia y Esgrima La Plata (lo mandó Mui): lotes/img/escudos/gimnasia.png (original en lotes/img/IMG_5519.png).
+- (29/11) La tarjeta `partido` EXIGE `"hora"` (texto del recuadro amarillo: hora, "VS", etc.); sin ese campo generar.py se cae con KeyError 'hora'.
+- (29/11) Audio de Mui con silencio largo al inicio o pausas internas: poner `"inicio"`/`"fin"` por escena (segundos) en vez de confiar en el corte automático. Así salió bien el reel de Enner (audio/63).
