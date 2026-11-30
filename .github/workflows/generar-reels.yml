@@ -30,7 +30,10 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
       - name: Instalar dependencias
-        run: uv sync --frozen
+        run: |
+          uv sync --frozen
+          # Mui 30/11: detector de caras para que los titulares nunca tapen al protagonista
+          uv pip install -q "opencv-python-headless<5"
 
       - name: Cache del modelo de voz clonada
         uses: actions/cache@v4

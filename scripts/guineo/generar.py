@@ -257,7 +257,7 @@ GMONO = lambda n: ImageFont.truetype(os.path.join(_FG, "GeistMono-Bold.ttf"), n)
 SERI = lambda n: ImageFont.truetype(os.path.join(_FG, "InstrumentSerif-Italic.ttf"), n)
 
 
-def portada_layer(c, color):
+def portada_layer(c, color, cara=False):
     """Portada "Trópico Tipográfico" (estilo aprobado por Mui, 29/11; hecho con arte-y-gifs):
     bloque de color arriba con el titular enorme, la foto/video respira al medio, franja inferior con el dato.
     c = {"tipo": "portada", "texto": "CLÁSICO|DEL ASTILLERO", "sobre": "GUINEO · NOTICIAS", "fecha": "29.11.2026",
@@ -292,11 +292,13 @@ def portada_layer(c, color):
             sz -= 6
         d.text((60, y), l, font=BIGS(sz), fill=tinta); y += int(sz * 1.02)
     eq = c.get("equipos") or []
-    escs = [escudo_img(e.get("escudo") or escudo_auto(e), 280) for e in eq[:2]] if len(eq) == 2 else []
+    tam, ye = (170, 1330) if cara else (280, 1000)  # 30/11: con cara, los escudos bajan a las esquinas y no la tapan
+    escs = [escudo_img(e.get("escudo") or escudo_auto(e), tam) for e in eq[:2]] if len(eq) == 2 else []
     if len(escs) == 2 and all(escs):  # los dos escudos o ninguno
-        for e_, cx in zip(escs, (270, W - 270)):
-            im.alpha_composite(e_, (cx - e_.width // 2, 1000 - e_.height // 2))
-        d.text((W / 2, 1000), "vs", font=SERI(150), fill=(248, 246, 238), anchor="mm", stroke_width=3, stroke_fill=K)
+        for e_, cx in zip(escs, ((150, W - 150) if cara else (270, W - 270))):
+            im.alpha_composite(e_, (cx - e_.width // 2, ye - e_.height // 2))
+        if not cara:
+            d.text((W / 2, 1000), "vs", font=SERI(150), fill=(248, 246, 238), anchor="mm", stroke_width=3, stroke_fill=K)
     if c.get("pie"):
         d.text((70, H - 260), c["pie"], font=BIGS(84), fill=tinta2)
     d.text((70, H - 120), "@GUINEOCOMUNICACIONES", font=GMONO(32), fill=tinta2)
@@ -396,6 +398,38 @@ def card(c):
             d.text((W / 2, 508), c["sobre"], font=kf, fill=YT, anchor="mm")
         f, l = fit(d, c["texto"], 900, 2, [130, 112, 96, 84])
         titular(d, l, f, 570, W // 2)
+    elif kind == "alineacion":
+        # Mui 30/11: todo reel de un partido lleva al menos una imagen con alineaciones (posibles en la previa,
+        # las del partido en el post). No se narran: solo se ven. lineas = de atras (arquero) hacia adelante.
+        col = rgb(c.get("color", "#2E7D4F"))
+        kf = B(36)
+        sobre = c.get("sobre", "POSIBLE ALINEACIÓN")
+        kw = d.textlength(sobre, font=kf) + 50
+        d.rectangle([(W - kw) / 2, 0, (W + kw) / 2, 64], fill=Y)
+        d.text((W / 2, 32), sobre, font=kf, fill=YT, anchor="mm")
+        x0 = 110
+        if c.get("escudo") and pegar_escudo(im, c["escudo"], 130, 135, 110):
+            x0 = 205
+        f, l = fit(d, c.get("equipo", ""), W - x0 - 80, 1, [84, 74, 64, 56])
+        d.text((x0, 135), l[0] if l else "", font=f, fill=INK, anchor="lm", stroke_width=4, stroke_fill=BG)
+        if c.get("esquema"):
+            d.text((W - 70, 135), c["esquema"], font=A(56), fill=YC, anchor="rm", stroke_width=4, stroke_fill=BG)
+        top, bot = 205, 830
+        d.rounded_rectangle([60, top, W - 60, bot], 18, fill=(24, 92, 52, 235), outline=(235, 240, 230, 255), width=4)
+        d.line([60, (top + bot) / 2, W - 60, (top + bot) / 2], fill=(235, 240, 230, 160), width=3)
+        d.rectangle([W / 2 - 170, bot - 110, W / 2 + 170, bot], outline=(235, 240, 230, 200), width=3)
+        d.rectangle([W / 2 - 170, top, W / 2 + 170, top + 110], outline=(235, 240, 230, 200), width=3)
+        lineas = [x for x in c.get("lineas", []) if x]
+        nf = B(30)
+        for i, fila in enumerate(lineas):
+            y = bot - 55 - i * (bot - top - 110) / max(1, len(lineas) - 1)
+            for j, nom in enumerate(fila):
+                x = 60 + (W - 120) * (j + 1) / (len(fila) + 1)
+                d.ellipse([x - 26, y - 44, x + 26, y + 8], fill=col + (255,), outline=(255, 255, 255, 255), width=4)
+                fz, ln = fit(d, str(nom).upper(), (W - 120) / len(fila) - 10, 1, [30, 27, 24, 21], B)
+                d.text((x, y + 30), ln[0] if ln else "", font=fz, fill=INK, anchor="mm", stroke_width=4, stroke_fill=BG)
+        if c.get("dt"):
+            ctext(d, bot + 20, ["DT: " + str(c["dt"]).upper()], B(34), YC)
     elif kind == "cierre":
         marca_txt = c.get("marca", MARCA)
         logo = os.path.join(ROOT, "scripts/guineo/logo-guineo.png")
@@ -705,12 +739,52 @@ def foto_cuadro(foto, t, dur, mov="zoom_in"):
     return foto.resize((W, H), Image.BILINEAR, box=(x, y, x + cw, y + ch))
 
 
-def cargar_foto(ruta, lote):
+def buscar_cara(im):
+    """Centro (fx, fy) de la cara mas grande, en fracciones de la imagen, o None.
+    Mui 30/11: las caras nunca pueden quedar tapadas por titulares ni portadas."""
+    try:
+        import cv2
+    except Exception:
+        return None
+    g = cv2.cvtColor(np.asarray(im.convert("RGB")), cv2.COLOR_RGB2GRAY)
+    k = 900 / max(g.shape)
+    if k < 1:
+        g = cv2.resize(g, None, fx=k, fy=k)
+    try:
+        det = cv2.CascadeClassifier(os.path.join(cv2.data.haarcascades, "haarcascade_frontalface_default.xml"))
+        caras = det.detectMultiScale(g, 1.1, 6, minSize=(max(30, g.shape[1] // 14),) * 2)
+    except Exception as e:
+        print(f"::warning::No pude buscar la cara ({e}); la foto va centrada", flush=True)
+        return None
+    if len(caras) == 0:
+        return None
+    x, y, w, h = max(caras, key=lambda r: r[2] * r[3])
+    return ((x + w / 2) / g.shape[1], (y + h / 2) / g.shape[0])
+
+
+def cargar_foto(ruta, lote, ty=None, foco=None):
+    """Recorta la foto a vertical. Si hay cara (foco [fx, fy] del JSON o detectada en fotos reales) y una altura
+    destino ty (fraccion de la pantalla), la encuadra para que la cara quede ahi, libre de graficos (Mui 30/11).
+    Si la foto no alcanza, rellena con la misma foto desenfocada en vez de hacer zoom. Devuelve (foto, hay_cara)."""
+    from PIL import ImageFilter
     im = Image.open(os.path.join(os.path.dirname(os.path.abspath(lote)), ruta)).convert("RGB")
-    esc = max(W * 1.1 / im.width, H * 1.1 / im.height)
+    cw, chh = round(W * 1.1), round(H * 1.1)
+    if foco is None and ty is not None and not ruta.lower().endswith(".png"):
+        foco = buscar_cara(im)  # los dibujos (png) no se adivinan: llevan "foco" en el JSON
+    esc = max(cw / im.width, chh / im.height)
+    if not (foco and ty is not None):
+        im = im.resize((round(im.width * esc), round(im.height * esc)), Image.LANCZOS)
+        x, y = (im.width - cw) // 2, (im.height - chh) // 2
+        return im.crop((x, y, x + cw, y + chh)), False
+    fx_, fy_ = min(max(float(foco[0]), 0.0), 1.0), min(max(float(foco[1]), 0.0), 1.0)
+    esc *= 1.12  # un poco de aire para poder mover la foto
     im = im.resize((round(im.width * esc), round(im.height * esc)), Image.LANCZOS)
-    x, y = (im.width - round(W * 1.1)) // 2, (im.height - round(H * 1.1)) // 2
-    return im.crop((x, y, x + round(W * 1.1), y + round(H * 1.1)))
+    x = min(max(round(fx_ * im.width - cw / 2), 0), im.width - cw)
+    y = round(fy_ * im.height - ty * chh)
+    lienzo = im.resize((cw, chh), Image.BILINEAR).filter(ImageFilter.GaussianBlur(40))
+    lienzo = Image.blend(lienzo, Image.new("RGB", (cw, chh), BG), 0.35)
+    lienzo.paste(im.crop((x, max(y, 0), x + cw, min(y + chh, im.height))), (0, max(0, -y)))
+    return lienzo, True
 
 
 _FX = None
@@ -738,7 +812,17 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     tmp = dest[:-4] + ".tmp.mp4"
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
-    foto = None
+    foto, cara = None, False
+    g0 = esc.get("grafico") or {}
+    # Mui 30/11: la cara del protagonista nunca bajo los graficos. Portada: ventana del medio;
+    # escena con tarjeta: arriba (la tarjeta y el subtitulo bajan); escena limpia: tercio superior (sobre el subtitulo).
+    if g0.get("tipo") == "portada":
+        ty = 0.56
+    elif g0 and g0.get("tipo") not in ANIMADOS and g0.get("tipo") != "ninguno":
+        ty = 0.2
+    else:
+        ty = 0.33
+    foco = esc.get("foco")
     if esc.get("foto_commons_categoria") and not esc.get("foto_commons"):
         t = foto_de_categoria(esc["foto_commons_categoria"], esc.get("foto_n", 0))
         if t:
@@ -746,10 +830,10 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     if esc.get("foto_commons"):
         ruta, cred = foto_commons(esc["foto_commons"], os.path.dirname(dest))
         if ruta:
-            foto = cargar_foto(ruta, lote)
+            foto, cara = cargar_foto(ruta, lote, ty, foco)
             esc = {**esc, "credito": cred}
     if esc.get("foto"):
-        foto = cargar_foto(esc["foto"], lote)
+        foto, cara = cargar_foto(esc["foto"], lote, ty, foco)
     propio = esc.get("video")
     if propio:
         propio = os.path.join(os.path.dirname(os.path.abspath(lote)), propio)
@@ -775,16 +859,23 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     n_tr = 7
     limpio = c is None and not animado  # sin grafico: la imagen se ve con brillo completo
     luz_foto, luz_video = (0.92, 0.9) if limpio else (0.45, 0.5)
+    # Con cara y tarjeta: la tarjeta baja 320 px, el subtitulo baja a 1440 y la franja de arriba se ve con luz.
+    baja = 320 if (cara and c is not None and not animado) else 0
+    cap_y = 1440 if baja else 1170
+    luz_mapa = None
+    if baja:
+        yy = np.linspace(0, 1, H)[:, None, None]
+        luz_mapa = np.where(yy < 0.36, 0.95, np.clip(0.95 - (yy - 0.36) * 6, luz_foto, 0.95)).astype(np.float32)
     fuentes = (A(56), B(30), A(70))
     caps = trozos(esc["texto"], marcas, wav_dur)
-    portada = portada_layer(g, color) if g and g.get("tipo") == "portada" else None
+    portada = portada_layer(g, color, cara) if g and g.get("tipo") == "portada" else None
     capa = {}
     plano = np.full((H, W, 3), BG, np.uint8)
     for f in range(n):
         t = f / FPS
         arr = plano
         if foto:
-            arr = (np.asarray(foto_cuadro(foto, t, dur, mov)) * luz_foto).astype(np.uint8)
+            arr = (np.asarray(foto_cuadro(foto, t, dur, mov)) * (luz_mapa if luz_mapa is not None else luz_foto)).astype(np.uint8)
         elif fondo:
             raw = fondo.stdout.read(W * H * 3)
             if len(raw) == W * H * 3:
@@ -805,16 +896,16 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
                 base = layer
                 layer = base.copy()
                 layer.putalpha(base.getchannel("A").point(lambda v: int(v * e)))
-            im.alpha_composite(layer, (0, 240 + int((1 - e) * 70)))
+            im.alpha_composite(layer, (0, 240 + baja + int((1 - e) * 70)))
         if numero:
             nl = F.numero_layer(str(numero), t, size=300 if len(str(numero)) <= 5 else 220)
-            im.alpha_composite(nl, (0, 240 + 60 + 210 - nl.height // 2 + int((1 - e) * 70)))
+            im.alpha_composite(nl, (0, 240 + baja + 60 + 210 - nl.height // 2 + int((1 - e) * 70)))
         cur = caps[0][1]
         for ini, txt in caps:
             if t >= ini:
                 cur = txt
         capa.setdefault(cur, caption_layer(cur))
-        im.alpha_composite(capa[cur], (0, 1170))
+        im.alpha_composite(capa[cur], (0, cap_y))
         if credito:
             im.alpha_composite(credito, (0, H - 90))
         if efectos.get("franja"):

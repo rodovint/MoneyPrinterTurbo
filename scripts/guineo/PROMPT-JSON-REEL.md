@@ -77,6 +77,8 @@ CAMPOS:
                {"balon": [46, -2], "flecha": "tiro", "gol": true, "texto": "REMATE"}],
      "marcador": {"local": "ORE", "rival": "EME", "antes": [0, 0], "despues": [1, 0], "minuto": "35'"}}
     (x e y van de 0 a 100; y = 0 es el arco rival). Solo grafica jugadas que describan las crónicas.
+- (Mui 30/11) CARAS VISIBLES: ninguna cara debajo de la portada, un titular o el subtítulo. Las fotos reales se encuadran solas; en los dibujos con cara de frente pon "foco": [x, y] (posición de la cara de 0 a 1).
+- (Mui 30/11) TODO REEL DE UN PARTIDO lleva al menos una escena con {"tipo": "alineacion", "equipo": "…", "color": "#…", "escudo": "img/escudos/….png", "sobre": "POSIBLE ALINEACIÓN" (previa) o "ALINEACIÓN" (post), "lineas": [["Arquero"], ["Def", …], ["Med", …], ["Del", …]], "dt": "…"}. Las alineaciones no se narran. En el post, las figuras + el gol recreado con tv/retro o un clip real de 3 s.
 - NO pongas "voz" en las escenas (las grabo yo con el audio NN). NO pongas "inicio" ni "fin" (el generador corta mi audio por las pausas).
 
 Antes de entregar, revisa: ¿el gancho revela el final? ¿la pregunta está al final y no a mitad? ¿la frase 2 evita el contexto narrado? ¿la última frase enlaza con la primera? ¿los escudos están completos o no hay ninguno? ¿el JSON es válido?
