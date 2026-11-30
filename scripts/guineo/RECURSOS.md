@@ -300,3 +300,11 @@ Ninguno cuenta contexto al inicio, ninguno pregunta a mitad, ninguno deja silenc
 
 ## Listas de reproducción en YouTube (Mui 29/11)
 - Cada serie va en SU PROPIA lista de YouTube: "Guineo Animación · Historias de plastilina" y "Guineo Rebobina · Un día como hoy" (todas las efemérides). En los textos SEO de cada video agrega al final: "📼 Más efemérides en la lista Guineo Rebobina" o "🎬 Más historias en la lista Guineo Animación", y en el comentario fijado recuerda la lista. Así el que llega por un video se queda viendo la serie (más vistas y más suscripciones).
+
+## Correcciones de Mui al reel de Enner vs Gimnasia (29/11, agente de alertas)
+- **Imágenes nuevas, no fotos viejas:** cuando Mui pide un reel urgente, NO reciclar fotos ya usadas del protagonista (las de img/2026-11-22/enner-*): generar dibujos nuevos con Cloudflare (lotes/dibujos/<reel>.json) y revisarlos antes de usarlos. Esto vale aunque estemos en modo manual. Si un dibujo sale con una cara en blanco o rara, se rehace solo ese.
+- **Verificar exacto el torneo y lo que está en juego:** qué torneo, qué fase, si ganó o sigue en competencia y qué da el título (ej. Clausura 2026: el campeón va a la Libertadores 2027 y al Trofeo de Campeones).
+- **Tiempo extra:** si hubo alargue, el guion lo cuenta como alargue y da el minuto real verificado. Que Mui diga "último minuto" no alcanza: se confirma en una fuente; el gol de Enner fue al 97', en el primer tiempo del alargue.
+- **No repetir ganchos ni frases de reels anteriores** (ej. "la Bombonera no respiraba"), ni los mismos efectos: cada escena con otra transición y otro movimiento, ninguno más de 2 veces ni dos seguidos.
+- **Enfoque en la persona:** en historias de un ecuatoriano decisivo, el hilo del guion es él (ej. "lo milagroso de Enner"), no el partido.
+- Escudo de Gimnasia y Esgrima La Plata (lo mandó Mui): lotes/img/escudos/gimnasia.png (original en lotes/img/IMG_5519.png).
