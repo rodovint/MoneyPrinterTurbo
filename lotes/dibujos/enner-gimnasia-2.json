@@ -1,0 +1,19 @@
+{
+  "modelo": "9b",
+  "referencias": [
+    "scripts/guineo/ref/estilo1.jpg"
+  ],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic floodlights, rich saturated colors, night match. No text, no letters, no numbers, no logos, no crests, no sponsors anywhere. No recognizable real people, no visible faces.",
+  "ancho": 1080,
+  "alto": 1920,
+  "escenas": [
+    {
+      "id": "red",
+      "seed": 985,
+      "referencias": [
+        0
+      ],
+      "prompt": "Vertical illustration, camera inside the goal looking out through the white net at night: a white soccer ball smashing into the net in the foreground, a goalkeeper in a plain green kit stretched out mid-dive seen from behind, beyond him a steep stand of blue and yellow fans erupting with golden confetti, floodlight glare. Only the goalkeeper's back is visible, no players facing the camera, no faces."
+    }
+  ]
+}
