@@ -30,3 +30,10 @@ Imágenes (de Mui, video de campaña "Barcelona en Acción"): lotes/img/verduga/
 0:37 trio.jpg (zoom out) · CITA "Barcelona no se vende. Barcelona se transforma." · glitch · tono urgente
 0:40 img/bsc-urna.png (bajar) · TITULAR "2/3 DE LOS SOCIOS" sobre "SI GANA EL 26/12" · zoom
 0:45 hinchas.jpg (zoom in) · TITULAR "¿ACCIONISTA DEL ÍDOLO?" · flash · hinchada
+
+## Entrega final (audio 69 de Mui, 23 escenas de ≤2,5 s, ~41 s)
+Cortes por "inicio"/"fin" medidos en el audio (sin silencios entre frases); frases largas partidas en 2–3 planos.
+SEO
+YT A: Rafael Verduga y Barcelona SC: la idea que nadie se atrevió a plantear #Shorts
+YT B: Elecciones Barcelona SC: lo que propone Rafael Verduga para el Ídolo #Shorts
+Recursos usados: portada con trío, cita ×2, cifras 4 y 100, escudo ×3, urna, momento de cine = suspenso + destello en la revelación, tono urgente en la cita final.
