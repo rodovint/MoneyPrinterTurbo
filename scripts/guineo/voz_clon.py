@@ -10,12 +10,14 @@ import hashlib, json, os, sys, time
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 REF = os.path.join(AQUI, "voz", "mui-ref.wav")
+VERSION = "ec-v2"  # 01/12: menos "tonada argentina"
 
 
 def clave(texto, ref=REF):
     h = hashlib.sha1()
     h.update(texto.strip().encode("utf-8"))
     h.update(open(ref, "rb").read() if os.path.exists(ref) else b"")
+    h.update(VERSION.encode())  # cambia la clave cuando cambia la forma de generar (no reusa audios viejos)
     return h.hexdigest()[:16]
 
 
@@ -137,7 +139,10 @@ def main(lote):
             w = recortar_cola(m.generate(habla, language_id="es", audio_prompt_path=REF,
                                          # 28/11 (2), Mui: "parece adormitado, mas viveza, mejor diccion, no tanto acento espanol":
                                          # exag 0.7 = energia; cfg 0.6 = se pega mas a su voz y acento ecuatoriano y articula mejor
-                                         exaggeration=0.7, cfg_weight=0.6, temperature=0.75), m.sr, habla)
+                                         # 01/12 (Mui: "por momentos parece tonada argentina"): la exageracion 0.7 le daba un vaiven
+                                         # cantado; 0.5 la deja mas plana y ecuatoriana, cfg 0.75 se pega mas a SU acento
+                                         # y temperatura 0.6 evita los quiebres de entonacion raros.
+                                         exaggeration=0.5, cfg_weight=0.75, temperature=0.6), m.sr, habla)
             p, info = puntaje(w, m.sr, habla)
             print(f"  toma {k + 1}: {info} -> {p:.2f}", flush=True)
             tomas.append((p, k, w))
