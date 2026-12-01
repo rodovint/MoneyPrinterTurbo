@@ -426,8 +426,10 @@ def card(c):
             for j, nom in enumerate(fila):
                 x = 60 + (W - 120) * (j + 1) / (len(fila) + 1)
                 d.ellipse([x - 26, y - 44, x + 26, y + 8], fill=col + (255,), outline=(255, 255, 255, 255), width=4)
-                fz, ln = fit(d, str(nom).upper(), (W - 120) / len(fila) - 10, 1, [30, 27, 24, 21], B)
-                d.text((x, y + 30), ln[0] if ln else "", font=fz, fill=INK, anchor="mm", stroke_width=4, stroke_fill=BG)
+                alterna = len(fila) >= 5  # 5 o mas en la linea: nombres arriba y abajo alternados para que no se monten
+                fz, ln = fit(d, str(nom).upper(), (W - 120) / len(fila) * (1.8 if alterna else 1) - 10, 1, [30, 27, 24, 21], B)
+                ly = y - 66 if (alterna and j % 2) else y + 30
+                d.text((x, ly), ln[0] if ln else "", font=fz, fill=INK, anchor="mm", stroke_width=4, stroke_fill=BG)
         if c.get("dt"):
             ctext(d, bot + 20, ["DT: " + str(c["dt"]).upper()], B(34), YC)
     elif kind == "cierre":
