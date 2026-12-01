@@ -1,34 +1,67 @@
 {
- "fecha": "2026-11-30T20:30-05:00",
+ "fecha": "2026-12-01T02:55-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
    {
-    "tema": "rockets - lakers",
+    "tema": "resultados elecciones ecuador",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-11-30T16:50:00-08:00",
+    "desde": "2026-11-30T20:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Mapa político local va tomando forma con la mayoría de las actas ya contabilizadas (El Universo)",
+     "ADN remueve el tablero electoral, pero el correísmo mantiene ciudades clave (Primicias)"
+    ]
+   },
+   {
+    "tema": "bucks - spurs",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-11-30T19:20:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Rockets host Lakers in West clash; Victor Wembanyama returns (懂球帝)",
-     "Novig promo code NYPOST: Deposit $10, get $50 in trade credits for Lakers vs. Rockets (New York Post)"
+     "San Antonio’s fourth-quarter run isn’t enough in loss to the Bucks (Pounding The Rock)",
+     "Bucks Vs Spurs: Victor Wembanyama and Dylan Harper out vs. Bucks (شبكة تواصل الإخبارية)"
+    ]
+   },
+   {
+    "tema": "rockets - lakers",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-11-30T16:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Lakers Lose to Rockets, Box Score Stats, Highlights for Luka, Durant, Reaves, Top Players (Bleacher Report)",
+     "“I had to show up” – Alperen Sengun reveals his mindset behind second-half resurgence against Lakers (Yahoo Sports)"
     ]
    },
    {
     "tema": "conmebol libertadores",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2026-11-30T16:40:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Ecuador será sede de la Copa Libertadores Sub-20 de 2028 (El Universo)",
-     "La Libertadores Sub-20 de 2028 se jugará en Ecuador: Ya hay fechas confirmadas (Studiofutbol)"
+     "¡Palmeiras campeón de la Libertadores! Con gol de Ramón Sosa, venció en la gran final a Estudiantes (ESPN Ecuador)",
+     "¿Cuánto dinero dejó la final de Libertadores a Palmeiras y Estudiantes? (El Comercio)"
+    ]
+   },
+   {
+    "tema": "delfín sporting club",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-11-30T15:50:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Deportivo Cuenca vs Delfín: cuándo y dónde ver (El Mercurio)",
+     "Deportivo Cuenca vs Delfín SC: análisis y desglose previo al partido, historial, forma y estadísticas (懂球帝)"
     ]
    },
    {
     "tema": "cooperativa",
-    "volumen": "500+",
-    "volumen_min": 500,
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-11-30T15:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
@@ -55,7 +88,7 @@
     "deporte_probable": true,
     "titulares": [
      "Espanyol vs Getafe: Spanish La Liga stats & head-to-head (BBC)",
-     "Europe's worst away side (BeSoccer Livescore)"
+     "Licensable picture: ESP: RCD Espanyol - Getafe CF. La Liga EA Sports. Matchday 14 (Reuters Connect)"
     ]
    },
    {
@@ -66,7 +99,7 @@
     "deporte_probable": true,
     "titulares": [
      "Cagliari 0-1 Milan (Nov 30, 2026) Game Analysis (ESPN)",
-     "Cagliari vs AC Milan: Italian Serie A stats & head-to-head (BBC)"
+     "'It's wide open!' - Match-winner Adrien Rabiot sends Serie A title warning as AC Milan climb to fourth with gritty Cagliari victory (Yahoo Sports)"
     ]
    },
    {
@@ -77,488 +110,455 @@
     "deporte_probable": false,
     "titulares": [
      "¿Cómo queda conformado el Concejo de Quito? ADN y el correísmo dominarán el Municipio desde 2027 (Primicias)",
-     "Calderón concentra más de 145.000 votantes y se convierte en uno de los principales escenarios electorales de Quito (El Universo)"
-    ]
-   },
-   {
-    "tema": "security data",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-11-30T13:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Anthropic says it has cracked form of advanced data protection encryption (The Guardian)",
-     "AI finds a theoretical weakness in U.S. government recommended encryption (The Washington Post)"
-    ]
-   },
-   {
-    "tema": "benfica - famalicão",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-11-30T12:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Benfica goleia Famalicão e reforça segundo lugar (Correio da Manhã Canadá)",
-     "Domínio total, Trubin, Prestianni, Aursnes e viver com pressão — tudo o que disse Marco Silva (A Bola)"
-    ]
-   },
-   {
-    "tema": "mushuc runa - técnico universitario",
-    "volumen": "10000+",
-    "volumen_min": 10000,
-    "desde": "2026-11-30T11:50:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Técnico Universitario gana y cambia las cuentas del descenso en Ecuador (El Comercio)",
-     "Técnico Universitario vence a Mushuc Runa y respira en la lucha por la permanencia (Primicias)"
+     "Así quedaría conformado el Concejo Metropolitano de Quito tras las elecciones seccionales 2026 (El Comercio)"
     ]
    }
   ],
   "US": [
    {
-    "tema": "penta",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-11-30T17:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "WWE Hall Of Famer Rey Mysterio Praises Survivor Series Partner Penta (Yahoo Sports)",
-     "Team USA vs. Team Mexico | Traditional Survivor Series Match: Survivor Series: WarGames highlights (WWE)"
-    ]
-   },
-   {
-    "tema": "police officer",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-11-30T17:10:00-08:00",
+    "tema": "las vegas weather",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-11-30T23:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Woman says she was ripped out of home, arrested after flashing headlights to warn drivers about police (WCNC)",
-     "North Carolina police investigated after video shows woman dragged from home (The Guardian)"
+     "Soaking storm to hit Las Vegas: Up to 2.3 inches of rain, flash flood risk and mountain snow (Las Vegas Sun)",
+     "Flood Watch issued for Las Vegas as rain, wind and t-storm chances ramp up Tuesday (FOX5 Vegas)"
     ]
    },
    {
-    "tema": "kate middleton",
+    "tema": "a24",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-11-30T23:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Sara Boustany, Babou Ceesay & Laith Nakli Latest To Join Ramy Youssef’s A24 Comedy ‘Martha & Muhammad’ (Deadline)",
+     "'The Body's Sara Boustany is among three new additions to 'Martha & Muhammad,' the new A24 comedy from Ramy Youssef. Read more below. (Facebook)"
+    ]
+   },
+   {
+    "tema": "detroit lions pr announcement goff gibbs",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-11-30T23:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Lions make Jared Goff and Jahmyr Gibbs announcement after crushing loss to Bears (Yahoo Sports)",
+     "Grading Jared Goff's performance as Lions collapse late against Bears (SideLion Report)"
+    ]
+   },
+   {
+    "tema": "sa vs ban",
     "volumen": "1000+",
     "volumen_min": 1000,
-    "desde": "2026-11-30T17:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Kate Middleton Whispered 3 Words to Prince George as They Reunited After Her Mountain Climbing Challenge (People.com)",
-     "Moment Prince George, 13, tries to block Prince William and Kate Middleton’s PDA — and Princess Charlotte intervenes (Page Six)"
-    ]
-   },
-   {
-    "tema": "john collins",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-11-30T17:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Breaking Down John Collins’ Unexpected Detroit Pistons Role And What It Means Going Forward (THV11)",
-     "Pistons' baffling roster decision continues to cost them games (Detroit Jock City)"
-    ]
-   },
-   {
-    "tema": "pittsburgh penguins",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-11-30T16:50:00-08:00",
+    "desde": "2026-11-30T23:20:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Penguins put Andrei Kuzmenko on waivers (ESPN)",
-     "Bryan Rust is set to return for the Penguins vs. Columbus; Andrei Kuzmenko is placed on waivers (Pittsburgh Post-Gazette)"
+     "SA vs BAN 2026/27, SA vs BAN 1st ODI Match Preview - Bangladesh look for repeat of 2022 to end winless streak (Cricinfo)",
+     "ODI series ripe for Bangladesh to end losing streak (Cricbuzz)"
     ]
    },
    {
-    "tema": "wheeloffortune",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-11-30T16:50:00-08:00",
+    "tema": "nintendo switch cyber monday",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-11-30T23:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "‘Wheel of Fortune’: Ryan Seacrest Chuckles as Contestant Loses $59,000 (IMDb)",
-     "‘Wheel of Fortune’ Contestant Sighs in Frustration After Agonizing $73,000 Loss (TV Insider)"
+     "The limited-edition Nintendo Switch Black Friday bundle is still on sale — shop before it’s sold out (NBC News)",
+     "Looks like Nintendo’s Switch 2 MicroSD Express card prices are finally going up (Vooks)"
     ]
    },
    {
-    "tema": "character.ai",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-11-30T16:50:00-08:00",
+    "tema": "ozempic",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-11-30T22:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Character.AI will auction chats from 2.1 million minors' accounts Tuesday, and 42 attorneys general are trying to stop it (Fortune)",
-     "42 state attorneys want to stop Character.ai from auctioning private chat histories to the highest bidder (Business Insider)"
+     "GLP-1 patients who lost eyesight say weight loss was not worth the price (NBC News)",
+     "How rare is the ‘very rare’ risk of vision loss from GLP-1 drugs? (Global News)"
     ]
    },
    {
-    "tema": "huevo",
+    "tema": "home alone mcdonalds meal",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-11-30T16:40:00-08:00",
+    "desde": "2026-11-30T22:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Mercadona baja el precio de los huevos: el cambio en el ticket que notarás mañana mismo al pasar por caja (El Món)",
-     "De Mercadona a Carrefour: el precio de los huevos desde hoy en los supermercados (El Confidencial)"
+     "'Home Alone' Meal comes to McDonald's with collectible socks (USA Today)",
+     "Everything We Ate From McDonald's Ridiculous Home Alone Menu, Reviewed (IMDb)"
     ]
    },
    {
-    "tema": "charlie sheen",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-11-30T16:40:00-08:00",
+    "tema": "grok build",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-11-30T22:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Charlie Sheen’s Daughter Gets Candid About Thanksgiving Chaos (Yahoo)",
-     "Sami Sheen dreading ‘screaming fights’ on Thanksgiving amid tumultuous family relationships (Page Six)"
+     "SpaceX Rebrands Cursor As Grok Build in Its Push to Own AI Coding (Business Insider)",
+     "SpaceX’s AI Coding Tool Cursor Rebrands to Grok Build (The Information)"
     ]
    },
    {
-    "tema": "ted hurst",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-11-30T16:40:00-08:00",
-    "deporte_probable": true,
+    "tema": "cricket",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-11-30T22:40:00-08:00",
+    "deporte_probable": false,
     "titulares": [
-     "What Do The Bucs Really Have In Ted Hurst III? (Pewter Report)",
-     "Ted Hurst III Start or Sit Verdict for Buccaneers vs. Panthers on Monday Night Football (Yahoo Sports)"
+     "'Adulations, criticism, brickbats': Gautam Gambhir's post after intense backlash over India selections (The Times of India)",
+     "'Don't value their opinions in the dressing room': Gautam Gambhir fires back at critics and commentators after Test series draw in New Zealand (Yahoo Sports)"
+    ]
+   },
+   {
+    "tema": "canoga park accident",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-11-30T22:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Details emerge in deadly high-speed crash that killed at least 3 in Canoga Park (KTLA)",
+     "3 people killed, 1 hospitalized after multi-vehicle crash in Canoga Park, officials say (ABC7 Los Angeles)"
     ]
    }
   ],
   "ES": [
    {
-    "tema": "nets - thunder",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-11-30T17:10:00-08:00",
-    "deporte_probable": true,
+    "tema": "narcotráfico",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-11-30T23:30:00-08:00",
+    "deporte_probable": false,
     "titulares": [
-     "Licensable picture: NBA: Oklahoma City Thunder at Brooklyn Nets (Reuters Connect)",
-     "Injury Report: OKC Thunder Still Down Aday Mara vs. Nets (Sports Illustrated)"
+     "Un millar de policías actúa en un operativo contra el tráfico de cocaína con epicentro en Barcelona (EL PAÍS)",
+     "Mil agentes de Mossos, Guardia Civil y Aduanas desarrollan una macrooperación contra el narcotráfico en Barcelona (El Mundo)"
     ]
    },
    {
-    "tema": "ingreso mínimo vital",
+    "tema": "1 de diciembre",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-11-30T23:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Horóscopo de hoy, martes 1 de diciembre. El horóscopo diario de todos los signos del zodíaco gratis. (Lecturas)",
+     "El horóscopo de hoy, martes 1 de diciembre de 2026, predicciones diarias con la Luna en Virgo favorable para Virgo y Tauro (Mujerhoy)"
+    ]
+   },
+   {
+    "tema": "ben o connor",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-11-30T23:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "“You're a real coward”: Ben O’Connor hit by a car in Andorra as driver flees the scene (Brujulabike.com)",
+     "Ben O’Connor says driver hit him and drove off during Andorra training ride (Velora Cycling)"
+    ]
+   },
+   {
+    "tema": "juan lobato",
     "volumen": "1000+",
     "volumen_min": 1000,
-    "desde": "2026-11-30T16:50:00-08:00",
+    "desde": "2026-11-30T23:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Programa del PP para el 29N: las 4 principales propuestas de Alberto Núñez Feijóo (El Periódico)",
-     "Qué va a pasar con el ingreso mínimo vital tras los resultados de las elecciones: las propuestas de PP y Vox (ABC)"
+     "Abascal advierte a Feijóo contra la tentación de ser investido con la abstención del PSOE (EL PAÍS)",
+     "Juan Lobato, contundente sobre si el PSOE debe facilitar la investidura de Feijóo: «Es una decisión que debe tomar su dirección. No es democrático que haya una gran coalición en España» (ABC)"
     ]
    },
    {
-    "tema": "cesc fàbregas",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-11-30T16:50:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Cesc Fàbregas emite un comunicado para aclarar sus palabras sobre las elecciones generales de España (MARCA)",
-     "Ya ha saltado de Italia a España: el vídeo de Fábregas celebrando el resultado electoral en directo en TV (Diario AS)"
-    ]
-   },
-   {
-    "tema": "josé ignacio latorre la revuelta",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-11-30T16:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "La Revuelta con Broncano: en directo hoy 30 de noviembre (RTVE.es)",
-     "Este es el invitado de 'La revuelta' hoy, lunes 30 de noviembre: quién va al programa de David Broncano en RTVE (El Mundo)"
-    ]
-   },
-   {
-    "tema": "rockets - lakers",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-11-30T16:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Rockets host Lakers in West clash; Victor Wembanyama returns (懂球帝)",
-     "Novig promo code NYPOST: Deposit $10, get $50 in trade credits for Lakers vs. Rockets (New York Post)"
-    ]
-   },
-   {
-    "tema": "henry cavill",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-11-30T15:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "When does the Voltron movie come out? Spring 2027 on Prime Video, with the trailer due Tuesday (Nacionale)",
-     "Henry Cavill’s Voltron Movie Gets First Official Promotion At CCXP 2026 (Cosmic Book News)"
-    ]
-   },
-   {
-    "tema": "jose ignacio garcia",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-11-30T15:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "De la crisis con Podemos e IU al 29-N: el camino de Adelante Andalucía al Congreso (EL PAÍS)",
-     "Adelante Andalucía irrumpe en el Congreso con cuatro escaños en el estreno nacional de la izquierda regionalista (RTVE.es)"
-    ]
-   },
-   {
-    "tema": "cayuco",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-11-30T15:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Un muerto entre los más de 250 inmigrantes rescatados en varios cayucos rumbo a la isla canaria de El Hierro (RTVE.es)",
-     "Rescatados dos nuevos cayucos con más de 200 personas migrantes a bordo cerca de El Hierro (La Vanguardia)"
-    ]
-   },
-   {
-    "tema": "hostelero",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-11-30T15:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Ratifican la condena a un hostelero de Cáceres por lesiones a dos empleadas (El Periódico Extremadura)",
-     "Un hostelero condenado a 3 años de cárcel por traficar con drogas en su local (Diario de León)"
-    ]
-   },
-   {
-    "tema": "el escondite",
+    "tema": "funciona",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-11-30T15:10:00-08:00",
+    "desde": "2026-11-30T23:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Grison debuta como presentador en ‘El escondite’: “Para hacer reír, me iría a ‘El hormiguero’... Y hasta a ‘Horizonte’ si hace falta” (EL PAÍS)",
-     "De Inés Hernand a los hermanos Furiase: así son los seis concursantes que estrenan 'El Escondite' (RTVE.es)"
+     "¿Qué competencias tiene el Gobierno en funciones?: qué tiene permitido y con qué límites (RTVE.es)",
+     "Estos son los plazos para el nuevo Gobierno: no habrá presidente hasta el año que viene (EL PAÍS)"
+    ]
+   },
+   {
+    "tema": "calendario laboral",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-11-30T23:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Puente de diciembre en España: en qué comunidades es festivo el lunes 7 (EL PAÍS)",
+     "¿En qué comunidades autónomas es festivo este lunes 7 de diciembre? (Expansión)"
+    ]
+   },
+   {
+    "tema": "ignacio solsona abogado laboralista",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-11-30T22:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Ignacio Solsona, abogado laboralista, sobre el servicio militar obligatorio: «Es una injusticia que no teng... (OkDiario)",
+     "Ignacio Solsona, abogado laboralista: \"En mi opinión, es una injusticia que el tiempo de servicio militar obligatorio no tenga ningún retorno en vuestra pensión de jubilación\" (La Razón)"
+    ]
+   },
+   {
+    "tema": "ccoo",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-11-30T22:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Los sindicatos expresan inquietud por la victoria de la derecha: “Es para que los trabajadores de este país estén preocupados” (EL PAÍS)",
+     "Ante las elecciones generales del 29 de noviembre (Confederación Sindical de Comisiones Obreras)"
+    ]
+   },
+   {
+    "tema": "luis enrique",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-11-30T22:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Destapan el plan de Luis Enrique y el PSG para fichar en enero basándose en fracasos ajenos (MARCA)",
+     "Luis Enrique siembra dudas sobre el mercado del PSG (Diario AS)"
+    ]
+   },
+   {
+    "tema": "luna",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-11-30T22:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Santiago Luna calls ‘bullsh*t’ on Ilia Topuria claiming his brother was injured in their fight: ‘You’re just lying’ (MMA Fighting)",
+     "Santiago Luna accuses Ilia Topuria of making excuses for brother's loss (Sherdog)"
     ]
    }
   ],
   "AR": [
    {
-    "tema": "exequiel palacios",
+    "tema": "pronostico rosario",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-11-30T17:10:00-08:00",
+    "desde": "2026-11-30T23:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "River aceleró por un campeón de América para el 2027 (El Intransigente)",
-     "River preguntó por Exequiel Palacios y recibió una respuesta sobre su regreso (Soy del Millo)"
+     "Clima hoy en Santa Fe: el pronóstico del tiempo para este martes 1 diciembre de 2026 (Clarín)",
+     "Rigen alertas por tormenta para Santa Fe y gran parte de las provincias Argentinas (El Litoral)"
     ]
    },
    {
-    "tema": "mavericks - celtics",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-11-30T17:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Boston Celtics (12-8) at Dallas Mavericks (12-7) Game #21 11/30/26 (CelticsBlog)",
-     "“Getting it out and playing with a little more pace … (Yahoo)"
-    ]
-   },
-   {
-    "tema": "nets - thunder",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-11-30T17:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Licensable picture: NBA: Oklahoma City Thunder at Brooklyn Nets (Reuters Connect)",
-     "Injury Report: OKC Thunder Still Down Aday Mara vs. Nets (Sports Illustrated)"
-    ]
-   },
-   {
-    "tema": "bucks - spurs",
+    "tema": "clima rosario",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-11-30T16:50:00-08:00",
+    "desde": "2026-11-30T22:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Bucks face uphill battle against Victor Wembanyama, Spurs (KNBR)",
-     "Victor Wembanyama (back) ruled out Monday (FantasyPros)"
+     "El clima en Rosario: calor agobiante para cerrar noviembre antes de las tormentas (Rosario3)",
+     "Sigue el calorón en Rosario: ¿cuándo llueve y bajan las temperaturas? (Diario Digital Conclusión)"
     ]
    },
    {
-    "tema": "página/12",
+    "tema": "china suárez",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-11-30T16:40:00-08:00",
+    "desde": "2026-11-30T20:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Regresión autoritaria y antisocial en la España que se viene (Página|12)",
-     "Nostalgias del franquismo (Tiempo Argentino)"
+     "Mauro Icardi le hizo un regalo muy especial a La China Suárez por sus dos años juntos: \"Feliz aniversario\" (Clarin.com)",
+     "El Doctor Capuya dio su particular diagnóstico sobre las 731 rosas que Mauro Icardi le regaló a la China Suárez. (Ciudad Magazine)"
     ]
    },
    {
-    "tema": "aeronave",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-11-30T16:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Embraer anuncia nova tecnologia para decolagem em aeroportos de pista curta como Santos Dumont, no Rio (G1)",
-     "A indústria avança, mas a estrutura regulatória precisa acompanhar (Sinagências)"
-    ]
-   },
-   {
-    "tema": "blangino",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-11-30T16:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Empresario cordobés sorprendió con un \"regalo\" a sus empleados para fin de año: \"Ya lo tienen depositado\" (La Voz del Interior)",
-     "Blangino acreditó un millón de pesos a cada uno de sus trabajadores en Monte Cristo (Reporte Regional)"
-    ]
-   },
-   {
-    "tema": "peter lamelas",
+    "tema": "kings - pelicans",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-11-30T16:30:00-08:00",
+    "desde": "2026-11-30T19:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Otro gesto de Lamelas para apuntalar la reelección de Milei (Página|12)",
-     "El embajador de EE.UU. dijo que la Casa Blanca no objetará el uso del swap con China para el pago de la deuda (Clarin.com)"
+     "Sacramento Kings' home woes continues, now 1-12 at G1C (Sactown Sports 1140 AM)",
+     "Zion Williamson scores season-high 34 points (NBC Sports)"
     ]
    },
    {
-    "tema": "domingo cavallo",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-11-30T16:30:00-08:00",
+    "tema": "mi anses",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-11-30T19:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Las 7 medidas que propone Domingo Cavallo para evitar que el temor a una devaluación desaliente la reactivación (Infobae)",
-     "Domingo Cavallo pidió liberar el mercado cambiario para reactivar la economía (Ambito)"
+     "Historia Laboral ANSES: cómo chequear online todos tus aportes registrados (Ambito)",
+     "Cómo consultar si tu empleador pagó los aportes jubilatorios en noviembre (Diario Mendoza)"
     ]
    },
    {
-    "tema": "hornets - wizards",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-11-30T16:30:00-08:00",
+    "tema": "matías biscay",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-11-30T19:30:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "NBA: Washington Wizards at Charlotte Hornets (Reuters Connect)",
-     "Kalshi Promo Code: Claim a $15 Bonus on Washington Wizards at Charlotte Hornets (Oddschecker)"
+     "Tras dejar el cuerpo técnico de Gallardo, Matías Biscay es el principal candidato para asumir como entrenador de un club de Primera (Infobae)",
+     "Matías Biscay, el histórico exayudante de Gallardo, es candidato a dirigir un importante club de Primera (Fenix951)"
+    ]
+   },
+   {
+    "tema": "transporte",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-11-30T19:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Paro en los aeropuertos: ATE-ANAC inicia un plan de lucha en diciembre y advierte por demoras en los vuelos (Perfil)",
+     "Paro nacional parcial afectará el transporte público de pasajeros: a qué hora y dónde (MinutoUno)"
+    ]
+   },
+   {
+    "tema": "la campora",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-11-30T19:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Advierten que La Cámpora se armó una caja de 100 mil millones con la ley contra las apuestas online (La Política Online)",
+     "Olivetto pidió que el Senado bonaerense trate y convierta en ley al proyecto para regular las apuestas online (Política Argentina)"
+    ]
+   },
+   {
+    "tema": "federico sturzenegger",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-11-30T19:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "El “Big Bang bursátil”, la “cláusula Dubái” y otras claves de la estrategia desreguladora del Gobierno, según Federico Sturzenegger (Infobae)",
+     "Sturzenegger anuncia dos reformas sin detalle y deja inquietos a los empresarios (Perfil)"
+    ]
+   },
+   {
+    "tema": "vin diesel",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-11-30T18:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Vin Diesel Shares Regret Over Final Conversation With Paul Walker Before His Death (E! News)",
+     "#TSRAngelz: #VinDiesel and #Tyrese share posts in memory of #PaulWalker as today marks 13 years since his passing. 🙏🏾 (SWIPE)—(📸: @gettyimages) ✍🏾: #TSRStaffJW (Instagram)"
     ]
    }
   ],
   "MX": [
    {
-    "tema": "shai gilgeous-alexander",
+    "tema": "samsung galaxy s27 ultra",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-11-30T17:20:00-08:00",
+    "desde": "2026-11-30T22:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "SGA just urged Sam Presti to make a change (even if he doesn't realize it) (Thunderous Intentions)",
-     "Shai Gilgeous-Alexander: We Aren't As Good As In Recent Years (RealGM)"
+     "Galaxy S27 Ultra se filtra en todo esplendor. El cambio más revolucionario de Samsung en los últimos años (Xataka México)",
+     "Samsung Galaxy S27 incorporará nueva función para grabar video (La Verdad Noticias)"
     ]
    },
    {
-    "tema": "gta online",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-11-30T17:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "‘GTA 6’ Will Have ‘Sideways’ Expansion, Not Just ‘GTA 6 Online’ (Forbes)",
-     "Rockstar Games Is Aiming to Use GTA 6's Foundation to Build New Projects Faster (IGN)"
-    ]
-   },
-   {
-    "tema": "boletos avenged sevenfold",
+    "tema": "clima hermosillo",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-11-30T17:10:00-08:00",
+    "desde": "2026-11-30T22:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Avenged Sevenfold dará concierto en Guadalajara en 2027; fecha, sede y preventa de boletos (MILENIO)",
-     "Avenged Sevenfold revela concierto en Guadalajara. ESPECIAL / Ocesa (El Informador)"
+     "Pronóstico del clima en Hermosillo hoy 30 de noviembre de 2026 (Debate)",
+     "Pronóstico del tiempo | Viernes 27 de noviembre de 2026 (Meganoticias.mx)"
     ]
    },
    {
-    "tema": "whatsapp stickers",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-11-30T17:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Stickers de WhatsApp con audio: cómo activarlos, crearlos y qué hacer si no aparecen (Bloomberg Línea)",
-     "Stickers con sonido de Navidad para WhatsApp: ¿cómo hacerlos y dónde conseguirlos para diciembre? (Minuto60)"
-    ]
-   },
-   {
-    "tema": "wizards",
+    "tema": "afc champions league",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-11-30T17:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Wizards prez cites lack of effort, accountability as reason for coaching change (ESPN)",
-     "WIZARDS RELIEVE BRIAN KEEFE OF COACHING DUTIES (NBA.com)"
-    ]
-   },
-   {
-    "tema": "selección femenina de fútbol de méxico",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-11-30T17:00:00-08:00",
+    "desde": "2026-11-30T21:30:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "¿Cuántas jugadoras aportó la Liga Femenil a la Concacaf W Championship? (ESPN México)",
-     "Selección Mexicana Femenil retoma entrenamientos tras pase a Mundial (Yahoo)"
+     "Gamba Osaka Coach Explains Why Japanese Teams Dominate AFC Champions League (조선일보)",
+     "Jeong Jeong-yong Tells Lee Seung-u Mutual Respect Is Necessary (조선일보)"
     ]
    },
    {
-    "tema": "clay holmes",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-11-30T17:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Dodgers adding Holmes on 2-year, $34M deal (source) (MLB.com)",
-     "Dodgers ‘Working Towards’ Agreement With Two-Time All-Star Pitcher (Yahoo Sports)"
-    ]
-   },
-   {
-    "tema": "banxico",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-11-30T16:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Sigue elevada la inflación en el precio de renta y venta de casas-habitación (La Jornada)",
-     "Vivienda cara duplica costo de hipotecas en México (El Horizonte)"
-    ]
-   },
-   {
-    "tema": "comisión nacional de los salarios mínimos",
+    "tema": "pedro pascal",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-11-30T16:50:00-08:00",
+    "desde": "2026-11-30T21:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Consenso tripartita impulsa el incremento al salario mínimo en México: Conasami (Yahoo)",
-     "¿Cuánto aumentará el salario mínimo en 2027? Esto adelanta Sheinbaum (El Economista)"
+     "Pedro Pascal’s deeply moving interview is going viral. It’s a rare reminder of a forgotten craft (The Guardian)",
+     "Pedro Pascal speaks of grief about his mother's death (BBC)"
     ]
    },
    {
-    "tema": "mavericks - celtics",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-11-30T16:40:00-08:00",
+    "tema": "crunchyroll",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-11-30T21:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Celtics at Mavericks preview: Boston finishes off Texas back-to-back amid terrible run (The Boston Globe)",
-     "“Getting it out and playing with a little more pace … (Yahoo)"
+     "Medaka Kuroiwa is Impervious to My Charms Season 2 Reveals New Trailer and Theme Songs (AnimeTV チェーン)",
+     "Major Crunchyroll Anime Confirms Season 2 Release Date – Watch New Trailer (ComicBook.com)"
+    ]
+   },
+   {
+    "tema": "industria cinematográfica",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-11-30T20:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Aranza Chávez: una mirada al cine hecho por mujeres (Zona Docs)",
+     "Cómo busca el cine vietnamita abrirse paso en otros mercados desde Hanói (https://fomoera.com/)"
+    ]
+   },
+   {
+    "tema": "posiciones de tampa bay buccaneers",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-11-30T20:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Where the Buccaneers stand right now in the NFC South and overall playoff picture (Yahoo Sports)",
+     "NFL Power Rankings, Week 12: Updated NFC rankings following Thanksgiving (NFL Spin Zone)"
+    ]
+   },
+   {
+    "tema": "trevor etienne",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-11-30T20:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Trevor Etienne's muffed punt gives Bucs a fresh possession at Carolina's 30-yard line (NFL.com)",
+     "Panthers-Buccaneers betting: Give edge to Tampa Bay defense in NFC South tilt? (ESPN)"
+    ]
+   },
+   {
+    "tema": "globo aerostático",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-11-30T20:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "SCJN atrae caso de globo aerostático que se incendió y desplomó en Teotihuacán (La Jornada)",
+     "SCJN atrae caso que servirá como precedente sobre responsabilidad de empresas en servicios turísticos de avent (Milenio)"
+    ]
+   },
+   {
+    "tema": "tetairoa mcmillan",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-11-30T20:00:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Who Should I Start? Tetairoa McMillan or Malachi Fields (Fantasy Football Calculator)",
+     "Nov 22, 2026; Charlotte, North Carolina, USA; Carolina Panthers wide receiver Tetairoa McMillan (4) warms up prior to a game against the Baltimore Ravens at Bank of America Stadium. Mandatory Credit: Jim Dedmon-Imagn Images (Winston-Salem Journal)"
     ]
    }
   ]
