@@ -24,20 +24,26 @@
   "escenas": [
     {
       "t": 0.0,
-      "img": "lotes/img/IMG_5568.jpeg",
+      "img": "lotes/img/IMG_5567.jpeg",
       "mov": "zoom_in",
-      "texto": "INGLATERRA · 1966",
+      "texto": "GÉNOVA · 1966",
       "sfx": ["whoosh"]
     },
     {
       "t": 6.2,
+      "img": "lotes/img/IMG_5568.jpeg",
+      "mov": "zoom_in",
+      "sfx": ["click"]
+    },
+    {
+      "t": 12.5,
       "img": "lotes/img/IMG_5574.jpeg",
       "mov": "pan_der",
       "marcador": ["ITA", 0, "PRK", 0],
       "sfx": ["silbato"]
     },
     {
-      "t": 12.5,
+      "t": 18.0,
       "img": "lotes/img/IMG_5563.jpeg",
       "mov": "zoom_in",
       "efecto": "camara_lenta",
@@ -45,16 +51,10 @@
       "sfx": ["patada", "golpe"]
     },
     {
-      "t": 18.0,
-      "img": "lotes/img/IMG_5567.jpeg",
-      "mov": "pan_izq",
-      "titulo": "BIENVENIDA|EN GÉNOVA",
-      "sfx": ["whoosh"]
-    },
-    {
       "t": 24.0,
       "img": "lotes/img/IMG_5569.jpeg",
       "mov": "zoom_in",
+      "titulo": "BIENVENIDA|A TOMATAZOS",
       "sfx": ["redoble"]
     },
     {
@@ -65,12 +65,6 @@
       "sfx": ["golpe", "whoosh"]
     },
     {
-      "t": 36.0,
-      "img": "lotes/img/IMG_5562.jpeg",
-      "mov": "zoom_out",
-      "sfx": ["golpe"]
-    },
-    {
       "t": 42.8,
       "img": "lotes/img/IMG_5571.jpeg",
       "mov": "pan_der",
@@ -78,6 +72,12 @@
     },
     {
       "t": 49.0,
+      "img": "lotes/img/IMG_5562.jpeg",
+      "mov": "zoom_out",
+      "sfx": ["golpe"]
+    },
+    {
+      "t": 55.0,
       "img": "lotes/img/IMG_5570.jpeg",
       "mov": "zoom_in",
       "sfx": ["golpe"]
