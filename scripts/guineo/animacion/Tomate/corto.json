@@ -6,21 +6,9 @@
   "lluvia": false,
   "boton_suscribir": true,
   "tramos": [
-    [0.0, 5.2],
-    [6.2, 11.5],
-    [12.5, 17.0],
-    [18.0, 23.0],
-    [24.0, 29.2],
-    [30.2, 35.0],
-    [36.0, 41.8],
-    [42.8, 48.0],
-    [49.0, 54.0],
-    [55.0, 60.5]
+    [0.0, 60.0]
   ],
-  "silencios": {
-    "5.2": 0.8,
-    "35.0": 0.8
-  },
+  "silencios": {},
   "escenas": [
     {
       "t": 0.0,
@@ -30,20 +18,20 @@
       "sfx": ["whoosh"]
     },
     {
-      "t": 6.2,
+      "t": 6.5,
       "img": "lotes/img/IMG_5568.jpeg",
       "mov": "zoom_in",
       "sfx": ["click"]
     },
     {
-      "t": 12.5,
+      "t": 13.0,
       "img": "lotes/img/IMG_5574.jpeg",
       "mov": "pan_der",
       "marcador": ["ITA", 0, "PRK", 0],
       "sfx": ["silbato"]
     },
     {
-      "t": 18.0,
+      "t": 19.5,
       "img": "lotes/img/IMG_5563.jpeg",
       "mov": "zoom_in",
       "efecto": "camara_lenta",
@@ -51,49 +39,49 @@
       "sfx": ["patada", "golpe"]
     },
     {
-      "t": 24.0,
+      "t": 26.0,
       "img": "lotes/img/IMG_5569.jpeg",
       "mov": "zoom_in",
       "titulo": "BIENVENIDA|A TOMATAZOS",
       "sfx": ["redoble"]
     },
     {
-      "t": 30.2,
+      "t": 32.5,
       "img": "lotes/img/IMG_5573.jpeg",
       "mov": "sacudon",
       "efecto": "flash",
       "sfx": ["golpe", "whoosh"]
     },
     {
-      "t": 42.8,
+      "t": 41.0,
       "img": "lotes/img/IMG_5571.jpeg",
       "mov": "pan_der",
       "sfx": ["sirena", "patadas"]
     },
     {
-      "t": 49.0,
+      "t": 48.0,
       "img": "lotes/img/IMG_5562.jpeg",
       "mov": "zoom_out",
       "sfx": ["golpe"]
     },
     {
-      "t": 55.0,
+      "t": 54.0,
       "img": "lotes/img/IMG_5570.jpeg",
       "mov": "zoom_in",
       "sfx": ["golpe"]
     }
   ],
   "subtitulos": [
-    [0.0, 5.2, "Llegaron de madrugada a Génova pensando que lo peor ya había pasado en la cancha."],
-    [6.2, 11.5, "Una selección debutante de Asia los había sacado del Mundial de fútbol de 1966."],
-    [12.5, 17.0, "Nadie apostaba un centavo por Corea del Norte frente a la poderosa Italia."],
-    [18.0, 23.0, "Sin embargo, un disparo certero tumbó a los favoritos y dejó a todo un país sin aire."],
-    [24.0, 29.2, "Cuando el avión aterrizó, las puertas del aeropuerto escondían una bienvenida que nadie ensayó."],
-    [30.2, 35.0, "¿Tú qué harías si esperas aplausos y te reciben a tomatazos? Te leo."],
-    [36.0, 41.8, "Cientos de hinchas furiosos llevaron cajones enteros de tomates maduros para lanzarlos."],
-    [42.8, 48.0, "Entre gritos, autos pateados y escolta policial, la selección italiana escapó de Génova."],
-    [49.0, 54.0, "Dicen que eligieron ese aeropuerto para evitar males mayores, pero ni así se salvaron."],
-    [55.0, 60.5, "Así terminó el sueño mundialista de Italia: con el orgullo por el suelo y cubierto de rojo."]
+    [0.0, 6.0, "Llegaron de madrugada a Génova pensando que lo peor ya había pasado en la cancha."],
+    [6.5, 12.5, "Una selección debutante de Asia los había sacado del Mundial de fútbol de 1966."],
+    [13.0, 19.0, "Nadie apostaba un centavo por Corea del Norte frente a la poderosa Italia."],
+    [19.5, 25.5, "Sin embargo, un disparo certero tumbó a los favoritos y dejó a todo un país sin aire."],
+    [26.0, 32.0, "Cuando el avión aterrizó, las puertas del aeropuerto escondían una bienvenida que nadie ensayó."],
+    [32.5, 38.0, "¿Tú qué harías si esperas aplausos y te reciben a tomatazos? Te leo."],
+    [38.5, 44.5, "Cientos de hinchas furiosos llevaron cajones enteros de tomates maduros para lanzarlos."],
+    [45.0, 50.5, "Entre gritos, autos pateados y escolta policial, la selección italiana escapó de Génova."],
+    [51.0, 55.5, "Dicen que eligieron ese aeropuerto para evitar males mayores, pero ni así se salvaron."],
+    [56.0, 60.0, "Así terminó el sueño mundialista de Italia: con el orgullo por el suelo y cubierto de rojo."]
   ],
   "cierre": {
     "dur": 2.0,
