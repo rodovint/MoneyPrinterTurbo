@@ -1,54 +1,35 @@
 [
   {
-    "titulo": "Enner Valencia en Boca Juniors: los 3 momentos que lo hicieron ídolo #Shorts",
-    "etiqueta": "FÚTBOL ARGENTINO · ÍDOLO",
+    "titulo": "Enner Valencia gana su tercer título con Boca Juniors sin jugar #Shorts",
+    "etiqueta": "FÚTBOL ARGENTINO · FINAL",
     "club": "boca",
-    "audio": "audio/R02",
+    "paleta": {
+      "fondo": "#FDB913",
+      "texto": "#003DA5"
+    },
+    "audio": "audio/Enner1",
     "franja": [
-      "ENNER VALENCIA EN BOCA JUNIORS",
-      "TRIPLETE RÉCORD DE CABEZA",
-      "FUENTE: EL GRÁFICO"
+      "BOCA JUNIORS 3-0 PLATENSE",
+      "TERCER TÍTULO DE ENNER EN BOCA",
+      "NO INGRESÓ DESDE EL BANCA"
     ],
     "escenas": [
       {
-        "texto": "En apenas un mes, Enner Valencia conquistó a toda la hinchada de Boca Juniors.",
+        "texto": "Enner Valencia ganó otro título en Argentina, y ni siquiera entró a jugar.",
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "titular",
-          "texto": "ÍDOLO EN UN MES",
+          "texto": "TERCER TÍTULO EN BOCA",
           "sobre": "ECUATORIANOS EN EL MUNDO"
         }
       },
       {
-        "texto": "Primero se ganó el puesto con goles decisivos en los partidos más calientes.",
+        "texto": "Boca Juniors goleó tres a cero a Platense para coronarse campeón.",
         "voz": "andrea",
         "movimiento": "paneo_izq",
         "transicion": "flash",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "3",
-          "texto": "MOMENTOS QUE MARCARON SU LLEGADA"
-        }
-      },
-      {
-        "texto": "Luego llegó la noche que entró desde la banca, y marcó un triplete histórico de cabeza.",
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
         "destello": true,
         "hinchada": true,
-        "grafico": {
-          "tipo": "protagonista",
-          "rol": "RÉCORD HISTÓRICO EN ARGENTINA",
-          "nombre": "ENNER VALENCIA",
-          "dato": "TRIPLETE DE CABEZA ENTRANDO DEL BANCO",
-          "color": "#003DA5"
-        }
-      },
-      {
-        "texto": "Y cerró su primer mes levantando su tercer trofeo tras la goleada ante Platense.",
-        "voz": "andrea",
-        "movimiento": "paneo_der",
-        "transicion": "zoom",
         "grafico": {
           "tipo": "marcador",
           "equipos": [
@@ -65,549 +46,60 @@
               "goles": 0
             }
           ],
-          "pie": "TERCER TÍTULO XENEIZE · FUENTE: EL GRÁFICO"
+          "pie": "FINAL · VICTORIA TRANQUILA"
         }
       },
       {
-        "texto": "Con tres títulos en tiempo récord, Superman ya se ganó un lugar en el corazón azul y oro.",
-        "movimiento": "subir",
-        "transicion": "glitch",
+        "texto": "Con esta vuelta olímpica, el ecuatoriano suma tres títulos con el Xeneize.",
+        "dicho": "Con esta vuelta olímpica, el ecuatoriano suma tres títulos con el Sheneise.",
+        "voz": "andrea",
+        "movimiento": "quieto",
+        "transicion": "barrido",
+        "grafico": {
+          "tipo": "alineacion",
+          "equipo": "BOCA JUNIORS",
+          "color": "#003DA5",
+          "escudo": "img/escudos/boca.png",
+          "sobre": "ALINEACIÓN · ENNER EN LA BANCA",
+          "esquema": "4-3-3",
+          "lineas": [
+            ["Brey"],
+            ["Advíncula", "Figal", "Rojo", "Blanco"],
+            ["Medina", "Fernández", "Zenón"],
+            ["Zeballos", "Cavani", "Merentiel"]
+          ]
+        }
+      },
+      {
+        "texto": "El delantero ecuatoriano se quedó en la banca, porque Boca dominó todo el partido.",
+        "movimiento": "zoom_out",
+        "transicion": "zoom",
         "tono": "celebracion",
         "grafico": {
           "tipo": "cifra",
           "valor": "3",
-          "texto": "TÍTULOS EN UN MES CON BOCA"
+          "texto": "TÍTULOS DESDE SU LLEGADA A BOCA"
         }
       },
       {
-        "texto": "¿Cuál de estos tres momentos de Enner en Boca gritaste más fuerte?",
-        "movimiento": "bajar",
-        "transicion": "rota",
-        "grafico": {
-          "tipo": "cierre",
-          "texto": "¿CUÁL GRITASTE MÁS?"
-        }
-      }
-    ]
-  },
-  {
-    "titulo": "Jonatan Álvez vs Esteban Dreer: polémica por la final Liga vs Emelec 2015 #Shorts",
-    "etiqueta": "LIGA PRO · POLÉMICA",
-    "audio": "audio/R03",
-    "franja": [
-      "FINAL LIGA VS EMELEC 2015",
-      "CRUCE DE DECLARACIONES",
-      "FUENTE: EL FUTBOLERO"
-    ],
-    "escenas": [
-      {
-        "texto": "Una polémica del dos mil quince volvió a encender el fútbol ecuatoriano.",
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "POLÉMICA FINAL 2015",
-          "sobre": "FÚTBOL ECUATORIANO"
-        }
-      },
-      {
-        "texto": "Jonatan Álvez acusó a excompañeros de Liga de Quito de haberse vendido en aquella final ante Emelec.",
-        "dicho": "Jonatan Álves acusó a excompañeros de Liga de Quito de haberse vendido en aquella final ante Emelec.",
-        "voz": "andrea",
-        "movimiento": "paneo_izq",
-        "transicion": "flash",
-        "grafico": {
-          "tipo": "cita",
-          "texto": "SE VENDIERON EN ESA FINAL DEL 2015",
-          "autor": "JONATAN ÁLVEZ · VÍA EL FUTBOLERO"
-        }
-      },
-      {
-        "texto": "Esteban Dreer salió al cruce de inmediato, y defendió la limpieza de aquella final en Casa Blanca.",
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
-        "suspenso": true,
-        "grafico": {
-          "tipo": "cita",
-          "texto": "GANAMOS EN LA CANCHA CON TOTAL MÉRITO",
-          "autor": "ESTEBAN DREER · EXARQUERO DE EMELEC"
-        }
-      },
-      {
-        "texto": "En diciembre de dos mil quince, el empate sin goles en Quito le dio el tricampeonato al cuadro eléctrico.",
-        "voz": "andrea",
-        "movimiento": "quieto",
-        "transicion": "zoom",
-        "tono": "recuerdo",
-        "grafico": {
-          "tipo": "marcador",
-          "equipos": [
-            {
-              "nombre": "LIGA DE QUITO",
-              "color": "#C8102E",
-              "escudo": "img/escudos/liga.png",
-              "goles": 0
-            },
-            {
-              "nombre": "EMELEC",
-              "color": "#0047AB",
-              "escudo": "img/escudos/emelec.png",
-              "goles": 0
-            }
-          ],
-          "pie": "FINAL VUELTA · DICIEMBRE 2015 (GLOBAL 1-3)"
-        }
-      },
-      {
-        "texto": "¿Qué opinas de estas declaraciones más de diez años después de aquella final?",
-        "movimiento": "subir",
-        "transicion": "rota",
-        "grafico": {
-          "tipo": "cierre",
-          "texto": "¿QUÉ OPINAS DE ESTE CRUCE?"
-        }
-      }
-    ]
-  },
-  {
-    "titulo": "Barcelona 2-1 Atlético de Madrid: Lamine Yamal y Raphinha alejan al Barça #Shorts",
-    "etiqueta": "LALIGA · ESPAÑA",
-    "club": "fc barcelona",
-    "audio": "audio/R04",
-    "franja": [
-      "BARCELONA 2-1 ATLÉTICO",
-      "GOLES DE LAMINE Y RAPHINHA",
-      "FUENTES: INFOBAE (EFE) / ESPN"
-    ],
-    "escenas": [
-      {
-        "texto": "El Barcelona sacó adelante un partido bravo en casa, y dio un golpe en la liga española.",
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "GOLPE EN LALIGA",
-          "sobre": "FÚTBOL EUROPEO"
-        }
-      },
-      {
-        "texto": "Con anotaciones de Lamine Yamal y Raphinha, el conjunto azulgrana venció dos a uno al Atlético de Madrid.",
-        "dicho": "Con anotaciones de Lamine Yamal y Rafiña, el conjunto azulgrana venció dos a uno al Atlético de Madrid.",
-        "voz": "andrea",
-        "movimiento": "paneo_izq",
-        "transicion": "flash",
-        "destello": true,
-        "hinchada": true,
-        "grafico": {
-          "tipo": "marcador",
-          "equipos": [
-            {
-              "nombre": "FC BARCELONA",
-              "color": "#A50044",
-              "escudo": "img/escudos/fc-barcelona.png",
-              "goles": 2
-            },
-            {
-              "nombre": "ATLÉTICO DE MADRID",
-              "color": "#CB3524",
-              "escudo": "img/escudos/atletico-de-madrid.png",
-              "goles": 1
-            }
-          ],
-          "pie": "LALIGA · FUENTES: EFE / ESPN"
-        }
-      },
-      {
-        "texto": "Con este triunfo, el equipo culé le saca seis puntos de ventaja al Real Madrid.",
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
-        "tono": "celebracion",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "6",
-          "texto": "PUNTOS DE VENTAJA SOBRE REAL MADRID"
-        }
-      },
-      {
-        "texto": "Lamine y Raphinha volvieron a ser determinantes en ofensiva para sostener el liderato.",
-        "dicho": "Lamine y Rafiña volvieron a ser determinantes en ofensiva para sostener el liderato.",
-        "voz": "andrea",
+        "texto": "Al goleador de la Tri lo guardan para emergencias, cuando el equipo realmente sufre.",
         "movimiento": "paneo_der",
         "transicion": "glitch",
-        "grafico": {
-          "tipo": "protagonista",
-          "rol": "FIGURAS DEL TRIUNFO CULÉ",
-          "nombre": "LAMINE Y RAPHINHA",
-          "dato": "GOLEADORES ANTE EL ATLÉTICO",
-          "color": "#A50044"
-        }
-      },
-      {
-        "texto": "¿Le alcanza esta ventaja al Barcelona para asegurar el título de liga?",
-        "movimiento": "subir",
-        "transicion": "rota",
-        "grafico": {
-          "tipo": "cierre",
-          "texto": "¿SE DEFINE LALIGA?"
-        }
-      }
-    ]
-  },
-  {
-    "titulo": "Gonzalo Plata cerca del Al Hilal: Flamengo abriría la puerta a su salida #Shorts",
-    "etiqueta": "MERCADO · ECUATORIANOS",
-    "club": "ecuador",
-    "audio": "audio/R05",
-    "franja": [
-      "GONZALO PLATA EN LA MIRA DE AL HILAL",
-      "FLAMENGO ANALIZA SU SALIDA",
-      "FUENTE: EL FUTBOLERO"
-    ],
-    "escenas": [
-      {
-        "texto": "El futuro de Gonzalo Plata podría dar un giro millonario en las próximas semanas.",
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "GIRO PARA GONZALO PLATA",
-          "sobre": "ECUATORIANOS EN EL MUNDO"
-        }
-      },
-      {
-        "texto": "Según reportes desde Brasil, el Al Hilal de Arabia Saudita negocia con Flamengo para fichar al extremo tricolor.",
-        "dicho": "Según reportes desde Brasil, el Al Jilal de Arabia Saudita negocia con Flamengo para fichar al extremo tricolor.",
-        "voz": "andrea",
-        "movimiento": "paneo_izq",
-        "transicion": "flash",
-        "grafico": {
-          "tipo": "protagonista",
-          "rol": "INTERÉS DESDE ARABIA SAUDITA",
-          "nombre": "GONZALO PLATA",
-          "dato": "AL HILAL NEGOCIA CON FLAMENGO",
-          "color": "#034EA2"
-        }
-      },
-      {
-        "texto": "De concretarse la operación, el extremo ecuatoriano compartiría vestuario con varias estrellas mundiales.",
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
         "suspenso": true,
         "grafico": {
           "tipo": "escudo",
-          "escudo": "img/escudos/fef.png",
-          "sobre": "EXTREMO DE LA SELECCIÓN",
-          "texto": "FUENTE: EL FUTBOLERO"
+          "escudo": "img/escudos/boca.png",
+          "sobre": "SOLO EN CASO DE EMERGENCIA",
+          "texto": "EL AS BAJO LA MANGA"
         }
       },
       {
-        "texto": "La directiva del club carioca no pondría trabas si la propuesta económica cumple sus expectativas.",
-        "voz": "andrea",
-        "movimiento": "paneo_der",
-        "transicion": "zoom",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "OPERACIÓN EN MARCHA",
-          "sobre": "MERCADO DE FICHAJES"
-        }
-      },
-      {
-        "texto": "¿Te gustaría ver a Gonzalo Plata en Arabia, o prefieres que siga en Brasil?",
+        "texto": "¿Enner debe ser titular en Boca, o entrar solo cuando el partido se complica?",
         "movimiento": "subir",
         "transicion": "rota",
         "grafico": {
           "tipo": "cierre",
-          "texto": "¿ARABIA O BRASIL?"
-        }
-      }
-    ]
-  },
-  {
-    "titulo": "Jorginho arriesga 2 años de suspensión tras dar positivo en control antidopaje #Shorts",
-    "etiqueta": "FÚTBOL MUNDIAL · ALERTA",
-    "audio": "audio/R06",
-    "franja": [
-      "ALERTA CON JORGINHO",
-      "POSIBLE SANCIÓN DE 2 AÑOS",
-      "FUENTES: FOURFOURTWO / WIN SPORTS"
-    ],
-    "escenas": [
-      {
-        "texto": "Un campeón de Europa enfrenta uno de los momentos más difíciles de su carrera.",
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "CAMPEÓN EN PROBLEMAS",
-          "sobre": "FÚTBOL INTERNACIONAL"
-        }
-      },
-      {
-        "texto": "El mediocampista ítalo-brasileño Jorginho dio positivo en un control antidopaje según reportes internacionales.",
-        "dicho": "El mediocampista ítalo brasileño Yoryiño dio positivo en un control antidopaje según reportes internacionales.",
-        "voz": "andrea",
-        "movimiento": "paneo_izq",
-        "transicion": "flash",
-        "tono": "urgente",
-        "grafico": {
-          "tipo": "protagonista",
-          "rol": "CAMPEÓN DE EUROPA",
-          "nombre": "JORGINHO",
-          "dato": "CASO DE DOPAJE EN INVESTIGACIÓN",
-          "color": "#0047AB"
-        }
-      },
-      {
-        "texto": "El mediocampista arriesga hasta dos años fuera de las canchas si se confirma la sanción.",
-        "movimiento": "zoom_out",
-        "transicion": "glitch",
-        "destello": true,
-        "suspenso": true,
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "2",
-          "texto": "AÑOS DE SUSPENSIÓN EN RIESGO"
-        }
-      },
-      {
-        "texto": "Su defensa prepara los descargos legales antes de que el tribunal deportivo emita el fallo definitivo.",
-        "voz": "andrea",
-        "movimiento": "paneo_der",
-        "transicion": "barrido",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "A LA ESPERA DEL FALLO",
-          "sobre": "FUENTES: FOURFOURTWO / WIN SPORTS"
-        }
-      },
-      {
-        "texto": "¿Crees que este golpe marca el final de su carrera en la élite?",
-        "movimiento": "subir",
-        "transicion": "rota",
-        "grafico": {
-          "tipo": "cierre",
-          "texto": "¿EL FINAL EN LA ÉLITE?"
-        }
-      }
-    ]
-  },
-  {
-    "titulo": "Ecuador femenino queda fuera del Mundial 2027 tras caer ante Ghana y Sudáfrica #Shorts",
-    "etiqueta": "LA TRI FEMENINA · MUNDIAL",
-    "club": "ecuador",
-    "audio": "audio/R07",
-    "franja": [
-      "LA TRI FEMENINA SIN MUNDIAL 2027",
-      "CIERRA EL 5/12 ANTE CHINA TAIPÉI",
-      "FUENTE: VISTAZO"
-    ],
-    "escenas": [
-      {
-        "texto": "Durísimo golpe para el fútbol femenino ecuatoriano en su camino al próximo Mundial.",
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "SIN MUNDIAL 2027",
-          "sobre": "LA TRI FEMENINA"
-        }
-      },
-      {
-        "texto": "La selección femenina perdió sus encuentros ante Ghana y Sudáfrica y se quedó sin opciones de clasificar.",
-        "voz": "andrea",
-        "movimiento": "paneo_izq",
-        "transicion": "flash",
-        "tono": "recuerdo",
-        "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/fef.png",
-          "sobre": "DERROTAS ANTE GHANA Y SUDÁFRICA",
-          "texto": "FUENTE: VISTAZO"
-        }
-      },
-      {
-        "texto": "La Tri quedó matemáticamente eliminada, y solo jugará por el honor en la última fecha.",
-        "dicho": "La Trí quedó matemáticamente eliminada, y solo jugará por el honor en la última fecha.",
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
-        "suspenso": true,
-        "grafico": {
-          "tipo": "titular",
-          "texto": "ÚLTIMO PARTIDO POR EL HONOR",
-          "sobre": "SELECCIÓN DE ECUADOR"
-        }
-      },
-      {
-        "texto": "El cierre de participación será este cinco de diciembre frente a China Taipéi.",
-        "dicho": "El cierre de participación será este cinco de diciembre frente a China Taipéi.",
-        "voz": "andrea",
-        "movimiento": "quieto",
-        "transicion": "zoom",
-        "grafico": {
-          "tipo": "partido",
-          "equipos": [
-            {
-              "nombre": "ECUADOR",
-              "color": "#FFDD00",
-              "escudo": "img/escudos/fef.png"
-            },
-            {
-              "nombre": "CHINA TAIPÉI",
-              "color": "#003DA5",
-              "escudo": "img/escudos/china-taipei.png"
-            }
-          ],
-          "hora": "05 DIC",
-          "pie": "CIERRE DE PARTICIPACIÓN · FUENTE: VISTAZO"
-        }
-      },
-      {
-        "texto": "¿Qué necesita cambiar el fútbol femenino en Ecuador para volver a un Mundial?",
-        "movimiento": "subir",
-        "transicion": "rota",
-        "grafico": {
-          "tipo": "cierre",
-          "texto": "¿QUÉ DEBE CAMBIAR?"
-        }
-      }
-    ]
-  },
-  {
-    "titulo": "2026: el año en que todas las selecciones de Ecuador quedaron eliminadas temprano #Shorts",
-    "etiqueta": "ESPECIAL · BALANCE 2026",
-    "club": "ecuador",
-    "audio": "audio/R08",
-    "franja": [
-      "BALANCE 2026 DE LA TRI",
-      "ELIMINACIONES EN TODAS LAS CATEGORÍAS",
-      "FUENTE: VISTAZO"
-    ],
-    "escenas": [
-      {
-        "texto": "El dos mil veintiséis deja una deuda enorme para las selecciones de Ecuador.",
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "UN 2026 PARA OLVIDAR",
-          "sobre": "SELECCIÓN DE ECUADOR"
-        }
-      },
-      {
-        "texto": "En todas las categorías disputadas este año, los combinados tricolores se despidieron antes de lo esperado.",
-        "voz": "andrea",
-        "movimiento": "paneo_izq",
-        "transicion": "flash",
-        "tono": "recuerdo",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "2026",
-          "texto": "AÑO DE ELIMINACIONES TEMPRANAS"
-        }
-      },
-      {
-        "texto": "Ni la mayor ni las juveniles lograron sostener el protagonismo que esperaba todo el país.",
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
-        "suspenso": true,
-        "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/fef.png",
-          "sobre": "MAYOR · JUVENILES · FEMENINA",
-          "texto": "FUENTE: VISTAZO"
-        }
-      },
-      {
-        "texto": "La falta de resultados en torneos clave encendió las críticas sobre los procesos formativos.",
-        "voz": "andrea",
-        "movimiento": "paneo_der",
-        "transicion": "glitch",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "PROCESOS EN DEBATE",
-          "sobre": "FÚTBOL ECUATORIANO"
-        }
-      },
-      {
-        "texto": "Un año para analizar a fondo qué falló en la planificación de nuestras selecciones.",
-        "movimiento": "subir",
-        "transicion": "zoom",
-        "grafico": {
-          "tipo": "protagonista",
-          "rol": "AUTOCRÍTICA NECESARIA",
-          "nombre": "LA TRI 2026",
-          "dato": "TODAS LAS CATEGORÍAS FUERA TEMPRANO",
-          "color": "#034EA2"
-        }
-      },
-      {
-        "texto": "¿Cuál fue la eliminación de Ecuador que más te dolió en este año?",
-        "movimiento": "bajar",
-        "transicion": "rota",
-        "grafico": {
-          "tipo": "cierre",
-          "texto": "¿CUÁL TE DOLIÓ MÁS?"
-        }
-      }
-    ]
-  },
-  {
-    "titulo": "Emelec hará su pretemporada fuera de Guayaquil por el fenómeno de El Niño #Shorts",
-    "etiqueta": "LIGA PRO · EMELEC",
-    "club": "emelec",
-    "audio": "audio/R09",
-    "franja": [
-      "PRETEMPORADA DE EMELEC",
-      "SALEN DE GUAYAQUIL POR EL NIÑO",
-      "FUENTE: EL FUTBOLERO"
-    ],
-    "escenas": [
-      {
-        "texto": "Emelec ya planifica su pretemporada, y tomó una decisión clave lejos de Guayaquil.",
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "PRETEMPORADA FUERA",
-          "sobre": "CLUB SPORT EMELEC"
-        }
-      },
-      {
-        "texto": "La dirigencia azul resolvió trasladar los trabajos de preparación fuera del puerto principal.",
-        "voz": "andrea",
-        "movimiento": "paneo_izq",
-        "transicion": "flash",
-        "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/emelec.png",
-          "sobre": "PLANIFICACIÓN AZUL",
-          "texto": "FUENTE: EL FUTBOLERO"
-        }
-      },
-      {
-        "texto": "El cuerpo técnico quiere evitar las fuertes lluvias del fenómeno de El Niño en la costa.",
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
-        "suspenso": true,
-        "grafico": {
-          "tipo": "titular",
-          "texto": "EVITAR EL FENÓMENO DE EL NIÑO",
-          "sobre": "CUIDADO DE CANCHAS Y FÍSICO"
-        }
-      },
-      {
-        "texto": "De esta forma buscan asegurar canchas en buen estado y exigir al máximo al plantel.",
-        "voz": "andrea",
-        "movimiento": "paneo_der",
-        "transicion": "zoom",
-        "grafico": {
-          "tipo": "protagonista",
-          "rol": "PREPARACIÓN DE LIGA PRO",
-          "nombre": "CS EMELEC",
-          "dato": "TRABAJO FÍSICO FUERA DE LA COSTA",
-          "color": "#0047AB"
-        }
-      },
-      {
-        "texto": "¿Hizo bien Emelec en llevar su pretemporada lejos de la costa?",
-        "movimiento": "subir",
-        "transicion": "rota",
-        "grafico": {
-          "tipo": "cierre",
-          "texto": "¿DECISIÓN ACERTADA?"
+          "texto": "¿TITULAR O EMERGENCIA?"
         }
       }
     ]
