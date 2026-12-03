@@ -1,185 +1,106 @@
 [
   {
-    "titulo": "Jonatan Álvez vs Esteban Dreer: polémica por la final Liga vs Emelec 2015 #Shorts",
-    "etiqueta": "LIGA PRO · POLÉMICA",
-    "audio": "audio/R03",
+    "titulo": "Macará supera a Independiente del Valle como el club más eficiente de Ecuador #Shorts",
+    "etiqueta": "LIGAECUABET · DATOS CIES",
+    "club": "macara",
+    "audio": "audio/R11",
     "franja": [
-      "FINAL LIGA VS EMELEC 2015",
-      "CRUCE DE DECLARACIONES",
-      "FUENTE: EL FUTBOLERO"
+      "MACARÁ: 1,42 (6.º EN SUDAMÉRICA)",
+      "IDV: 1,38 (8.º) · PALMEIRAS: 1,41 (7.º)",
+      "DATOS: CIES · IMPECT · VÍA @XAVIERSEGOVIA"
     ],
     "escenas": [
       {
-        "texto": "Una polémica del dos mil quince volvió a encender el fútbol ecuatoriano.",
-        "foto_commons": "Jonathan Álvez 2015.jpg",
-        "foco": [0.5, 0.25],
+        "texto": "Ni Independiente del Valle ni Palmeiras superaron a este club ecuatoriano en eficiencia.",
+        "foto_commons_categoria": "Estadio Bellavista",
+        "foto_n": 0,
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "titular",
-          "texto": "POLÉMICA FINAL 2015",
-          "sobre": "FÚTBOL ECUATORIANO"
+          "texto": "SORPRESA EN SUDAMÉRICA",
+          "sobre": "ESTUDIO DE EFICIENCIA"
         }
       },
       {
-        "texto": "Jonatan Álvez acusó a excompañeros de Liga de Quito de haberse vendido en aquella final.",
-        "dicho": "Jonatan Álves acusó a excompañeros de Liga de Quito de haberse vendido en aquella final.",
+        "texto": "Según el Observatorio de Fútbol CIES, el cuadro ambateño ocupa el sexto lugar de toda Sudamérica.",
+        "dicho": "Según el Observatorio de Fútbol Síes, el cuadro ambateño ocupa el sexto lugar de toda Sudamérica.",
         "voz": "andrea",
-        "foto_commons": "Jonathan Álvez 2017.jpg",
-        "foco": [0.5, 0.22],
+        "foto_commons_categoria": "Club Social y Deportivo Macará",
+        "foto_n": 0,
         "movimiento": "paneo_izq",
         "transicion": "flash",
-        "grafico": {
-          "tipo": "cita",
-          "texto": "SE VENDIERON EN ESA FINAL DEL 2015",
-          "autor": "JONATAN ÁLVEZ · VÍA EL FUTBOLERO"
-        }
-      },
-      {
-        "texto": "En diciembre de dos mil quince, el empate sin goles en Quito le dio el título a Emelec.",
-        "voz": "andrea",
-        "foto_commons": "Estadio Rodrigo Paz Delgado - Quito.jpg",
-        "movimiento": "zoom_out",
-        "transicion": "zoom",
-        "tono": "recuerdo",
-        "grafico": {
-          "tipo": "marcador",
-          "equipos": [
-            {
-              "nombre": "LIGA DE QUITO",
-              "color": "#C8102E",
-              "escudo": "img/escudos/liga.png",
-              "goles": 0
-            },
-            {
-              "nombre": "EMELEC",
-              "color": "#0047AB",
-              "escudo": "img/escudos/emelec.png",
-              "goles": 0
-            }
-          ],
-          "pie": "FINAL VUELTA · DICIEMBRE 2015 (GLOBAL 1-3)"
-        }
-      },
-      {
-        "texto": "Esteban Dreer salió al cruce de inmediato, y defendió la limpieza de aquella final en Casa Blanca.",
-        "foto_commons": "Emelec Campeon (15889286559).jpg",
-        "foco": [0.5, 0.2],
-        "movimiento": "paneo_der",
-        "transicion": "barrido",
-        "suspenso": true,
-        "grafico": {
-          "tipo": "ninguno"
-        }
-      },
-      {
-        "texto": "El exarquero eléctrico recalcó que ganaron el tricampeonato con total mérito deportivo.",
-        "voz": "andrea",
-        "foto_commons": "Emelec Campeon (15889304829).jpg",
-        "foco": [0.5, 0.22],
-        "movimiento": "zoom_in",
-        "transicion": "glitch",
-        "grafico": {
-          "tipo": "cita",
-          "texto": "GANAMOS EN LA CANCHA CON TOTAL MÉRITO",
-          "autor": "ESTEBAN DREER · EXARQUERO DE EMELEC"
-        }
-      },
-      {
-        "texto": "¿Qué opinas de estas declaraciones más de diez años después de aquella final?",
-        "foto_commons": "Emelec Campeon (15889024498).jpg",
-        "foco": [0.5, 0.24],
-        "movimiento": "subir",
-        "transicion": "rota",
-        "grafico": {
-          "tipo": "cierre",
-          "texto": "¿QUÉ OPINAS DE ESTE CRUCE?"
-        }
-      }
-    ]
-  },
-  {
-    "titulo": "Emelec hará su pretemporada fuera de Guayaquil por el fenómeno de El Niño #Shorts",
-    "etiqueta": "LIGA PRO · EMELEC",
-    "club": "emelec",
-    "portada": false,
-    "audio": "audio/R09",
-    "franja": [
-      "PRETEMPORADA DE EMELEC",
-      "SALEN DE GUAYAQUIL POR EL NIÑO",
-      "FUENTE: EL FUTBOLERO"
-    ],
-    "escenas": [
-      {
-        "texto": "Emelec ya planifica su pretemporada, y tomó una decisión clave lejos de Guayaquil.",
-        "foto_commons": "Estadio George Capwell - Guayaquil.jpg",
-        "movimiento": "zoom_in",
+        "destello": true,
         "grafico": {
           "tipo": "escudo",
-          "escudo": "img/escudos/emelec.png",
-          "sobre": "PRETEMPORADA FUERA DE GUAYAQUIL",
-          "texto": "CLUB SPORT EMELEC"
+          "escudo": "img/escudos/macara.png",
+          "sobre": "PRIMERO DE ECUADOR",
+          "texto": "CLUB SOCIAL Y DEPORTIVO MACARÁ"
         }
       },
       {
-        "texto": "La dirigencia azul resolvió trasladar los trabajos de preparación fuera del puerto principal.",
-        "voz": "andrea",
-        "foto_commons": "Estadio Banco del Pacífico Capwell.jpg",
-        "movimiento": "paneo_izq",
-        "transicion": "flash",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "DECISIÓN DE LA DIRIGENCIA",
-          "sobre": "FUENTE: EL FUTBOLERO"
-        }
-      },
-      {
-        "texto": "El objetivo es proteger la exigencia física de todo el plantel durante la pretemporada.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Association football in the rain",
-        "foto_n": 0,
-        "movimiento": "zoom_out",
-        "transicion": "zoom",
-        "grafico": {
-          "tipo": "ninguno"
-        }
-      },
-      {
-        "texto": "El cuerpo técnico quiere evitar las fuertes lluvias del fenómeno de El Niño en la costa.",
-        "foto_commons_categoria": "Association football in the rain",
+        "texto": "Macará dio la sorpresa en Sudamérica, y quedó como el equipo más eficiente del país.",
+        "foto_commons_categoria": "Estadio Bellavista",
         "foto_n": 1,
         "movimiento": "paneo_der",
         "transicion": "barrido",
-        "tono": "urgente",
-        "suspenso": true,
+        "hinchada": true,
         "grafico": {
-          "tipo": "titular",
-          "texto": "EVITAR CANCHAS INUNDADAS",
-          "sobre": "FENÓMENO DE EL NIÑO"
+          "tipo": "ninguno"
         }
       },
       {
-        "texto": "Buscan asegurar campos en buen estado para llegar al cien por ciento al inicio del torneo.",
+        "texto": "El subcampeón de la LigaEcuabet alcanzó un índice de uno coma cuarenta y dos en puntos obtenidos frente a esperados.",
+        "dicho": "El subcampeón de la Liga Ecuabet alcanzó un índice de uno coma cuarenta y dos en puntos obtenidos frente a esperados.",
         "voz": "andrea",
-        "foto_commons_categoria": "Association football in the rain",
+        "foto_commons_categoria": "Estadio Bellavista",
         "foto_n": 2,
-        "movimiento": "zoom_in",
+        "movimiento": "zoom_out",
+        "transicion": "zoom",
+        "tono": "celebracion",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "1,42",
+          "texto": "ÍNDICE DE EFICIENCIA DE MACARÁ"
+        }
+      },
+      {
+        "texto": "Con esa cifra superó a Palmeiras con uno coma cuarenta y uno y a Independiente del Valle con uno coma treinta y ocho.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Estadio Banco Guayaquil",
+        "foto_n": 0,
+        "movimiento": "subir",
         "transicion": "glitch",
         "grafico": {
-          "tipo": "protagonista",
-          "rol": "PLANIFICACIÓN LIGA PRO",
-          "nombre": "CS EMELEC",
-          "dato": "TRABAJO FÍSICO FUERA DE LA COSTA",
-          "color": "#0047AB"
+          "tipo": "duo",
+          "a": "1,42",
+          "a_texto": "MACARÁ (6.º)",
+          "b": "1,38",
+          "b_texto": "IDV (8.º)",
+          "pie": "SUPERÓ TAMBIÉN A PALMEIRAS (1,41)"
         }
       },
       {
-        "texto": "¿Hizo bien Emelec en llevar su pretemporada lejos de la costa?",
-        "foto_commons": "Estadio George Capwell - Guayaquil.jpg",
-        "movimiento": "subir",
+        "texto": "El ranking sudamericano lo encabezan Trinidense de Paraguay y Metropolitanos de Venezuela.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Club Social y Deportivo Macará",
+        "foto_n": 1,
+        "movimiento": "bajar",
+        "transicion": "barrido",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "TRINIDENSE 1,59 · METROPOLITANOS 1,58",
+          "sobre": "DATOS: CIES · IMPECT · VÍA @XAVIERSEGOVIA"
+        }
+      },
+      {
+        "texto": "¿Esperabas ver a Macará por encima de Independiente en este ranking mundial?",
+        "foto_commons_categoria": "Estadio Bellavista",
+        "foto_n": 0,
+        "movimiento": "zoom_in",
         "transicion": "rota",
         "grafico": {
           "tipo": "cierre",
-          "texto": "¿DECISIÓN ACERTADA?"
+          "texto": "¿ESPERABAS ESTE DATO?"
         }
       }
     ]
