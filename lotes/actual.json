@@ -1,13 +1,13 @@
 [
   {
-    "titulo": "Darío Benedetto fuera de Barcelona SC: esperará 15 días para su salida #Shorts",
+    "titulo": "Darío Benedetto fuera de Barcelona SC tras acusar imposición de jugadores #Shorts",
     "etiqueta": "LIGA PRO · BARCELONA SC",
     "club": "barcelona",
     "audio": "audio/R10",
     "franja": [
-      "DARÍO BENEDETTO NO CONTINÚA EN BSC",
-      "ESPERARÁ 15 DÍAS POR SUELDOS",
-      "FUENTE: @GPACHECOR17"
+      "POLÉMICA EN BARCELONA SC",
+      "DECLARACIONES DE DARÍO BENEDETTO",
+      "DECISIÓN DE LA DIRIGENCIA"
     ],
     "escenas": [
       {
@@ -38,7 +38,21 @@
         }
       },
       {
-        "texto": "La frase encendió el vestuario, y la dirigencia decidió que Benedetto no siga más.",
+        "texto": "Sus palabras cayeron como un baldazo de agua fría en la interna del conjunto torero.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Estadio Monumental Isidro Romero Carbo",
+        "foto_n": 0,
+        "movimiento": "zoom_out",
+        "transicion": "barrido",
+        "grafico": {
+          "tipo": "escudo",
+          "escudo": "img/escudos/barcelona.png",
+          "sobre": "CRISIS EN EL ASTILLERO",
+          "texto": "BARCELONA SPORTING CLUB"
+        }
+      },
+      {
+        "texto": "La frase encendió el vestuario, y la dirigencia tomó una decisión fulminante contra Benedetto.",
         "foto_commons_categoria": "Darío Benedetto",
         "foto_n": 2,
         "foco": [0.5, 0.22],
@@ -51,29 +65,18 @@
         }
       },
       {
-        "texto": "El delantero esperará quince días para que el club se ponga al día en sueldos y valores pendientes.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Estadio Monumental Isidro Romero Carbo",
-        "foto_n": 0,
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "15",
-          "texto": "DÍAS DE PLAZO PARA SALIDA AMISTOSA"
-        }
-      },
-      {
-        "texto": "Mientras acuerda una salida amistosa sin demandas, su representante ya le busca nuevo equipo.",
+        "texto": "La directiva resolvió que el delantero argentino no continuará más en el plantel amarillo.",
         "voz": "andrea",
         "foto_commons_categoria": "Estadio Monumental Isidro Romero Carbo",
         "foto_n": 1,
         "movimiento": "subir",
         "transicion": "zoom",
         "grafico": {
-          "tipo": "cita",
-          "texto": "ESPERARÁ 15 DÍAS PARA TENER SALIDA AMISTOSA",
-          "autor": "LEÓN GABRYEL PACHECO · @GPACHECOR17"
+          "tipo": "protagonista",
+          "rol": "DETERMINACIÓN DE LA DIRECTIVA",
+          "nombre": "DARÍO BENEDETTO",
+          "dato": "SE VA DE BARCELONA SC",
+          "color": "#111111"
         }
       },
       {
