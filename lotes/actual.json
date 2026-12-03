@@ -1,94 +1,185 @@
 [
   {
-    "titulo": "Darío Benedetto fuera de Barcelona SC tras acusar imposición de jugadores #Shorts",
-    "etiqueta": "LIGA PRO · BARCELONA SC",
-    "club": "barcelona",
-    "audio": "audio/R10",
+    "titulo": "Jonatan Álvez vs Esteban Dreer: polémica por la final Liga vs Emelec 2015 #Shorts",
+    "etiqueta": "LIGA PRO · POLÉMICA",
+    "audio": "audio/R03",
     "franja": [
-      "POLÉMICA EN BARCELONA SC",
-      "DECLARACIONES DE DARÍO BENEDETTO",
-      "DECISIÓN DE LA DIRIGENCIA"
+      "FINAL LIGA VS EMELEC 2015",
+      "CRUCE DE DECLARACIONES",
+      "FUENTE: EL FUTBOLERO"
     ],
     "escenas": [
       {
-        "texto": "Una explosiva declaración tras el partido desató una tormenta interna en Barcelona.",
-        "foto_commons_categoria": "Darío Benedetto",
-        "foto_n": 0,
-        "foco": [0.5, 0.24],
+        "texto": "Una polémica del dos mil quince volvió a encender el fútbol ecuatoriano.",
+        "foto_commons": "Jonathan Álvez 2015.jpg",
+        "foco": [0.5, 0.25],
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "titular",
-          "texto": "TORMENTA EN BARCELONA",
-          "sobre": "LIGA PRO · ÚLTIMA HORA"
+          "texto": "POLÉMICA FINAL 2015",
+          "sobre": "FÚTBOL ECUATORIANO"
         }
       },
       {
-        "texto": "Darío Benedetto aseguró ante los micrófonos que al director técnico le imponen jugadores.",
+        "texto": "Jonatan Álvez acusó a excompañeros de Liga de Quito de haberse vendido en aquella final.",
+        "dicho": "Jonatan Álves acusó a excompañeros de Liga de Quito de haberse vendido en aquella final.",
         "voz": "andrea",
-        "foto_commons_categoria": "Darío Benedetto",
-        "foto_n": 1,
+        "foto_commons": "Jonathan Álvez 2017.jpg",
         "foco": [0.5, 0.22],
         "movimiento": "paneo_izq",
         "transicion": "flash",
-        "suspenso": true,
         "grafico": {
           "tipo": "cita",
-          "texto": "LE IMPONEN JUGADORES AL ENTRENADOR",
-          "autor": "DARÍO BENEDETTO · POST PARTIDO"
+          "texto": "SE VENDIERON EN ESA FINAL DEL 2015",
+          "autor": "JONATAN ÁLVEZ · VÍA EL FUTBOLERO"
         }
       },
       {
-        "texto": "Sus palabras cayeron como un baldazo de agua fría en la interna del conjunto torero.",
+        "texto": "En diciembre de dos mil quince, el empate sin goles en Quito le dio el título a Emelec.",
         "voz": "andrea",
-        "foto_commons_categoria": "Estadio Monumental Isidro Romero Carbo",
-        "foto_n": 0,
+        "foto_commons": "Estadio Rodrigo Paz Delgado - Quito.jpg",
         "movimiento": "zoom_out",
-        "transicion": "barrido",
+        "transicion": "zoom",
+        "tono": "recuerdo",
         "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/barcelona.png",
-          "sobre": "CRISIS EN EL ASTILLERO",
-          "texto": "BARCELONA SPORTING CLUB"
+          "tipo": "marcador",
+          "equipos": [
+            {
+              "nombre": "LIGA DE QUITO",
+              "color": "#C8102E",
+              "escudo": "img/escudos/liga.png",
+              "goles": 0
+            },
+            {
+              "nombre": "EMELEC",
+              "color": "#0047AB",
+              "escudo": "img/escudos/emelec.png",
+              "goles": 0
+            }
+          ],
+          "pie": "FINAL VUELTA · DICIEMBRE 2015 (GLOBAL 1-3)"
         }
       },
       {
-        "texto": "La frase encendió el vestuario, y la dirigencia tomó una decisión fulminante contra Benedetto.",
-        "foto_commons_categoria": "Darío Benedetto",
-        "foto_n": 2,
-        "foco": [0.5, 0.22],
+        "texto": "Esteban Dreer salió al cruce de inmediato, y defendió la limpieza de aquella final en Casa Blanca.",
+        "foto_commons": "Emelec Campeon (15889286559).jpg",
+        "foco": [0.5, 0.2],
         "movimiento": "paneo_der",
-        "transicion": "glitch",
-        "destello": true,
-        "tono": "urgente",
+        "transicion": "barrido",
+        "suspenso": true,
         "grafico": {
           "tipo": "ninguno"
         }
       },
       {
-        "texto": "La directiva resolvió que el delantero argentino no continuará más en el plantel amarillo.",
+        "texto": "El exarquero eléctrico recalcó que ganaron el tricampeonato con total mérito deportivo.",
         "voz": "andrea",
-        "foto_commons_categoria": "Estadio Monumental Isidro Romero Carbo",
-        "foto_n": 1,
-        "movimiento": "subir",
-        "transicion": "zoom",
+        "foto_commons": "Emelec Campeon (15889304829).jpg",
+        "foco": [0.5, 0.22],
+        "movimiento": "zoom_in",
+        "transicion": "glitch",
         "grafico": {
-          "tipo": "protagonista",
-          "rol": "DETERMINACIÓN DE LA DIRECTIVA",
-          "nombre": "DARÍO BENEDETTO",
-          "dato": "SE VA DE BARCELONA SC",
-          "color": "#111111"
+          "tipo": "cita",
+          "texto": "GANAMOS EN LA CANCHA CON TOTAL MÉRITO",
+          "autor": "ESTEBAN DREER · EXARQUERO DE EMELEC"
         }
       },
       {
-        "texto": "¿Hizo bien la directiva en sacarlo, o tenía razón Benedetto?",
-        "foto_commons_categoria": "Darío Benedetto",
-        "foto_n": 3,
+        "texto": "¿Qué opinas de estas declaraciones más de diez años después de aquella final?",
+        "foto_commons": "Emelec Campeon (15889024498).jpg",
         "foco": [0.5, 0.24],
-        "movimiento": "bajar",
+        "movimiento": "subir",
         "transicion": "rota",
         "grafico": {
           "tipo": "cierre",
-          "texto": "¿TENÍA RAZÓN BENEDETTO?"
+          "texto": "¿QUÉ OPINAS DE ESTE CRUCE?"
+        }
+      }
+    ]
+  },
+  {
+    "titulo": "Emelec hará su pretemporada fuera de Guayaquil por el fenómeno de El Niño #Shorts",
+    "etiqueta": "LIGA PRO · EMELEC",
+    "club": "emelec",
+    "portada": false,
+    "audio": "audio/R09",
+    "franja": [
+      "PRETEMPORADA DE EMELEC",
+      "SALEN DE GUAYAQUIL POR EL NIÑO",
+      "FUENTE: EL FUTBOLERO"
+    ],
+    "escenas": [
+      {
+        "texto": "Emelec ya planifica su pretemporada, y tomó una decisión clave lejos de Guayaquil.",
+        "foto_commons": "Estadio George Capwell - Guayaquil.jpg",
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "escudo",
+          "escudo": "img/escudos/emelec.png",
+          "sobre": "PRETEMPORADA FUERA DE GUAYAQUIL",
+          "texto": "CLUB SPORT EMELEC"
+        }
+      },
+      {
+        "texto": "La dirigencia azul resolvió trasladar los trabajos de preparación fuera del puerto principal.",
+        "voz": "andrea",
+        "foto_commons": "Estadio Banco del Pacífico Capwell.jpg",
+        "movimiento": "paneo_izq",
+        "transicion": "flash",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "DECISIÓN DE LA DIRIGENCIA",
+          "sobre": "FUENTE: EL FUTBOLERO"
+        }
+      },
+      {
+        "texto": "El objetivo es proteger la exigencia física de todo el plantel durante la pretemporada.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Association football in the rain",
+        "foto_n": 0,
+        "movimiento": "zoom_out",
+        "transicion": "zoom",
+        "grafico": {
+          "tipo": "ninguno"
+        }
+      },
+      {
+        "texto": "El cuerpo técnico quiere evitar las fuertes lluvias del fenómeno de El Niño en la costa.",
+        "foto_commons_categoria": "Association football in the rain",
+        "foto_n": 1,
+        "movimiento": "paneo_der",
+        "transicion": "barrido",
+        "tono": "urgente",
+        "suspenso": true,
+        "grafico": {
+          "tipo": "titular",
+          "texto": "EVITAR CANCHAS INUNDADAS",
+          "sobre": "FENÓMENO DE EL NIÑO"
+        }
+      },
+      {
+        "texto": "Buscan asegurar campos en buen estado para llegar al cien por ciento al inicio del torneo.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Association football in the rain",
+        "foto_n": 2,
+        "movimiento": "zoom_in",
+        "transicion": "glitch",
+        "grafico": {
+          "tipo": "protagonista",
+          "rol": "PLANIFICACIÓN LIGA PRO",
+          "nombre": "CS EMELEC",
+          "dato": "TRABAJO FÍSICO FUERA DE LA COSTA",
+          "color": "#0047AB"
+        }
+      },
+      {
+        "texto": "¿Hizo bien Emelec en llevar su pretemporada lejos de la costa?",
+        "foto_commons": "Estadio George Capwell - Guayaquil.jpg",
+        "movimiento": "subir",
+        "transicion": "rota",
+        "grafico": {
+          "tipo": "cierre",
+          "texto": "¿DECISIÓN ACERTADA?"
         }
       }
     ]
