@@ -12,7 +12,7 @@
       {
         "texto": "Una polémica del dos mil quince volvió a encender el fútbol ecuatoriano.",
         "foto_commons": "Jonathan Álvez 2015.jpg",
-        "foco": [0.5, 0.24],
+        "foco": [0.5, 0.25],
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "titular",
@@ -35,7 +35,7 @@
         }
       },
       {
-        "texto": "Esa definición enfrentó a los albos contra el Club Sport Emelec en Casa Blanca.",
+        "texto": "En diciembre de dos mil quince, el empate sin goles en Quito le dio el título a Emelec.",
         "voz": "andrea",
         "foto_commons": "Estadio Rodrigo Paz Delgado - Quito.jpg",
         "movimiento": "zoom_out",
@@ -61,7 +61,7 @@
         }
       },
       {
-        "texto": "Esteban Dreer salió al cruce de inmediato con una respuesta contundente.",
+        "texto": "Esteban Dreer salió al cruce de inmediato, y defendió la limpieza de aquella final en Casa Blanca.",
         "foto_commons": "Emelec Campeon (15889286559).jpg",
         "foco": [0.5, 0.2],
         "movimiento": "paneo_der",
@@ -72,7 +72,8 @@
         }
       },
       {
-        "texto": "El exarquero azul defendió la limpieza y el mérito de aquella final en Quito.",
+        "texto": "El exarquero eléctrico recalcó que ganaron el tricampeonato con total mérito deportivo.",
+        "voz": "andrea",
         "foto_commons": "Emelec Campeon (15889304829).jpg",
         "foco": [0.5, 0.22],
         "movimiento": "zoom_in",
@@ -100,6 +101,7 @@
     "titulo": "Emelec hará su pretemporada fuera de Guayaquil por el fenómeno de El Niño #Shorts",
     "etiqueta": "LIGA PRO · EMELEC",
     "club": "emelec",
+    "portada": false,
     "audio": "audio/R09",
     "franja": [
       "PRETEMPORADA DE EMELEC",
@@ -109,57 +111,46 @@
     "escenas": [
       {
         "texto": "Emelec ya planifica su pretemporada, y tomó una decisión clave lejos de Guayaquil.",
-        "foto_commons": "Estadio George Capwell 2017.jpg",
+        "foto_commons": "Estadio George Capwell - Guayaquil.jpg",
         "movimiento": "zoom_in",
         "grafico": {
-          "tipo": "titular",
-          "texto": "PRETEMPORADA FUERA",
-          "sobre": "CLUB SPORT EMELEC"
+          "tipo": "escudo",
+          "escudo": "img/escudos/emelec.png",
+          "sobre": "PRETEMPORADA FUERA DE GUAYAQUIL",
+          "texto": "CLUB SPORT EMELEC"
         }
       },
       {
-        "texto": "La dirigencia azul resolvió trasladar los trabajos fuera del puerto principal.",
+        "texto": "La dirigencia azul resolvió trasladar los trabajos de preparación fuera del puerto principal.",
         "voz": "andrea",
         "foto_commons": "Estadio Banco del Pacífico Capwell.jpg",
         "movimiento": "paneo_izq",
         "transicion": "flash",
         "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/emelec.png",
-          "sobre": "PLANIFICACIÓN AZUL",
-          "texto": "FUENTE: EL FUTBOLERO"
+          "tipo": "titular",
+          "texto": "DECISIÓN DE LA DIRIGENCIA",
+          "sobre": "FUENTE: EL FUTBOLERO"
         }
       },
       {
-        "texto": "El objetivo es proteger la preparación física de todo el plantel eléctrico.",
+        "texto": "El objetivo es proteger la exigencia física de todo el plantel durante la pretemporada.",
         "voz": "andrea",
-        "foto_commons": "Estadio George Capwell - Guayaquil.jpg",
+        "foto_commons_categoria": "Association football in the rain",
+        "foto_n": 0,
         "movimiento": "zoom_out",
         "transicion": "zoom",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "SALEN DE GUAYAQUIL",
-          "sobre": "PRETEMPORADA LIGA PRO"
-        }
-      },
-      {
-        "texto": "El cuerpo técnico quiere evitar las fuertes lluvias del fenómeno de El Niño.",
-        "foto_commons_categoria": "Flooded football pitches",
-        "foto_n": 0,
-        "movimiento": "paneo_der",
-        "transicion": "barrido",
-        "tono": "urgente",
-        "suspenso": true,
         "grafico": {
           "tipo": "ninguno"
         }
       },
       {
-        "texto": "Las tormentas en la costa suelen inundar las canchas y frenar los entrenamientos.",
-        "foto_commons_categoria": "Flooded association football pitches",
-        "foto_n": 0,
-        "movimiento": "zoom_in",
-        "transicion": "glitch",
+        "texto": "El cuerpo técnico quiere evitar las fuertes lluvias del fenómeno de El Niño en la costa.",
+        "foto_commons_categoria": "Association football in the rain",
+        "foto_n": 1,
+        "movimiento": "paneo_der",
+        "transicion": "barrido",
+        "tono": "urgente",
+        "suspenso": true,
         "grafico": {
           "tipo": "titular",
           "texto": "EVITAR CANCHAS INUNDADAS",
@@ -167,14 +158,15 @@
         }
       },
       {
-        "texto": "De esta forma buscan exigir al máximo al equipo en terrenos en buen estado.",
+        "texto": "Buscan asegurar campos en buen estado para llegar al cien por ciento al inicio del torneo.",
         "voz": "andrea",
-        "foto_commons": "Estadio George Capwell 2017.jpg",
-        "movimiento": "paneo_izq",
-        "transicion": "zoom",
+        "foto_commons_categoria": "Association football in the rain",
+        "foto_n": 2,
+        "movimiento": "zoom_in",
+        "transicion": "glitch",
         "grafico": {
           "tipo": "protagonista",
-          "rol": "PREPARACIÓN DE LIGA PRO",
+          "rol": "PLANIFICACIÓN LIGA PRO",
           "nombre": "CS EMELEC",
           "dato": "TRABAJO FÍSICO FUERA DE LA COSTA",
           "color": "#0047AB"
@@ -182,7 +174,7 @@
       },
       {
         "texto": "¿Hizo bien Emelec en llevar su pretemporada lejos de la costa?",
-        "foto_commons": "Estadio Banco del Pacífico Capwell.jpg",
+        "foto_commons": "Estadio George Capwell - Guayaquil.jpg",
         "movimiento": "subir",
         "transicion": "rota",
         "grafico": {
