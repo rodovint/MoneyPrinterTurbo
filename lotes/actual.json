@@ -1,276 +1,13 @@
 [
   {
-    "titulo": "Histórico descenso de Internacional y Botafogo a la Serie B de Brasil #Shorts",
-    "etiqueta": "BRASILEIRÃO · DESCENSO",
-    "club": "internacional",
-    "audio": "audio/R12",
-    "franja": [
-      "INTERNACIONAL Y BOTAFOGO A SERIE B",
-      "BOMBAZO EN EL BRASILEIRÃO",
-      "FUENTE: GE GLOBO"
-    ],
-    "escenas": [
-      {
-        "texto": "Histórico y doloroso descenso para uno de los clubes más grandes de Brasil.",
-        "foto_commons_categoria": "Sport Club Internacional",
-        "foto_n": 0,
-        "foco": [0.5, 0.25],
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "HISTÓRICO DESCENSO EN BRASIL",
-          "sobre": "FÚTBOL SUDAMERICANO"
-        }
-      },
-      {
-        "texto": "El Botafogo consumó su caída tras ser goleado cuatro a cero por el Santos.",
-        "dicho": "El Botafogo consumó su caída tras ser goleado cuatro a cero por el Santos.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Botafogo de Futebol e Regatas",
-        "foto_n": 1,
-        "movimiento": "paneo_izq",
-        "transicion": "flash",
-        "grafico": {
-          "tipo": "marcador",
-          "equipos": [
-            {
-              "nombre": "SANTOS",
-              "color": "#FFFFFF",
-              "escudo": "img/escudos/santos.png",
-              "goles": 4
-            },
-            {
-              "nombre": "BOTAFOGO",
-              "color": "#000000",
-              "escudo": "img/escudos/botafogo.png",
-              "goles": 0
-            }
-          ],
-          "pie": "CUARTA VEZ QUE PIERDE LA CATEGORÍA"
-        }
-      },
-      {
-        "texto": "El Internacional de Félix Torres perdió la categoría en una jornada fatídica para el Colorado.",
-        "foto_commons_categoria": "Félix Torres",
-        "foto_n": 0,
-        "foco": [0.5, 0.22],
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
-        "destello": true,
-        "suspenso": true,
-        "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/internacional.png",
-          "sobre": "CLUB DEL ECUATORIANO FÉLIX TORRES",
-          "texto": "DRAMA EN EL COLORADO"
-        }
-      },
-      {
-        "texto": "El triunfo del Gremio, su clásico rival que se salvó en la última fecha, condenó al Colorado.",
-        "dicho": "El triunfo del Gremio, su clásico rival que se salvó en la última fecha, condenó al Colorado.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Grêmio Foot-Ball Porto Alegrense",
-        "foto_n": 1,
-        "movimiento": "paneo_der",
-        "transicion": "glitch",
-        "grafico": {
-          "tipo": "marcador",
-          "equipos": [
-            {
-              "nombre": "GRÊMIO",
-              "color": "#1C5B35",
-              "escudo": "img/escudos/gremio.png",
-              "goles": 1
-            },
-            {
-              "nombre": "INTERNACIONAL",
-              "color": "#C8102E",
-              "escudo": "img/escudos/internacional.png",
-              "goles": 0
-            }
-          ],
-          "pie": "LA SALVACIÓN DE UNO FUE EL DESCENSO DEL OTRO"
-        }
-      },
-      {
-        "texto": "¿Crees que Félix Torres debe buscar equipo en Primera o quedarse a ascender con Inter?",
-        "foto_commons_categoria": "Félix Torres",
-        "foto_n": 1,
-        "foco": [0.5, 0.25],
-        "movimiento": "subir",
-        "transicion": "rota",
-        "grafico": {
-          "tipo": "cierre",
-          "texto": "¿QUÉ DEBE HACER FÉLIX TORRES?"
-        }
-      }
-    ]
-  },
-  {
-    "titulo": "Hazard, Drogba y leyendas exigen voz y voto en el Consejo de la FIFA #Shorts",
-    "etiqueta": "FIFA · LEYENDAS",
-    "audio": "audio/R13",
-    "franja": [
-      "LEYENDAS EXIGEN VOTO EN FIFA",
-      "CAMPAÑA GLOBAL #SIGNTHEBALL",
-      "FUENTE: CAMPAÑA GLOBAL"
-    ],
-    "escenas": [
-      {
-        "texto": "Las leyendas más grandes del fútbol mundial se unieron contra la FIFA.",
-        "foto_commons_categoria": "FIFA Council",
-        "foto_n": 0,
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "REBELIÓN DE LEYENDAS",
-          "sobre": "FÚTBOL MUNDIAL"
-        }
-      },
-      {
-        "texto": "Eden Hazard, Drogba y compañía exigen asientos con voto real en la mesa chica.",
-        "dicho": "Eden Asar, Drogba y compañía exigen asientos con voto real en la mesa chica.",
-        "foto_commons_categoria": "Eden Hazard",
-        "foto_n": 0,
-        "foco": [0.5, 0.2],
-        "movimiento": "paneo_izq",
-        "transicion": "flash",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "EXIGEN ASENTARSE EN LA MESA CHICA",
-          "sobre": "CAMPAÑA #SIGNTHEBALL"
-        }
-      },
-      {
-        "texto": "Figuras como Didier Drogba, Rio Ferdinand, Juan Mata y Gary Lineker respaldan el reclamo.",
-        "dicho": "Figuras como Didier Drogba, Rio Ferdinand, Juan Mata y Gary Lineker respaldan el reclamo.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Didier Drogba",
-        "foto_n": 0,
-        "foco": [0.5, 0.22],
-        "movimiento": "paneo_der",
-        "transicion": "zoom",
-        "destello": true,
-        "suspenso": true,
-        "grafico": {
-          "tipo": "ninguno"
-        }
-      },
-      {
-        "texto": "Buscan dos puestos permanentes en el Consejo de la FIFA para defender a jugadores e hinchas.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Juan Mata",
-        "foto_n": 0,
-        "foco": [0.5, 0.25],
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
-        "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/fifa.png",
-          "sobre": "DOS PUESTOS CON VOTO REAL",
-          "texto": "CAMPAÑA #SIGNTHEBALL"
-        }
-      },
-      {
-        "texto": "¿Apoyas esta rebelión de los exjugadores para tener poder de decisión en FIFA?",
-        "foto_commons_categoria": "Rio Ferdinand",
-        "foto_n": 0,
-        "foco": [0.5, 0.25],
-        "movimiento": "bajar",
-        "transicion": "rota",
-        "grafico": {
-          "tipo": "cierre",
-          "texto": "¿ESTÁS CON LAS LEYENDAS?"
-        }
-      }
-    ]
-  },
-  {
-    "titulo": "Manchester United en crisis: proyecciones de Opta alertan riesgo de descenso #Shorts",
-    "etiqueta": "PREMIER LEAGUE · CRISIS",
-    "club": "manchester united",
-    "audio": "audio/R14",
-    "franja": [
-      "MANCHESTER UNITED AL BORDE DEL ABISMO",
-      "PROYECCIÓN OPTA: 39,42 % DE DESCENSO",
-      "FUENTES: OPTA / SKY SPORTS"
-    ],
-    "escenas": [
-      {
-        "texto": "Crisis total en la Premier League: el Manchester United toca fondo.",
-        "foto_commons_categoria": "Manchester United F.C.",
-        "foto_n": 0,
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "TORMENTA EN OLD TRAFFORD",
-          "sobre": "FÚTBOL INGLÉS"
-        }
-      },
-      {
-        "texto": "Tras caer ante Newcastle, Gary Neville lanzó duras críticas en televisión contra el equipo.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Old Trafford",
-        "foto_n": 0,
-        "movimiento": "paneo_izq",
-        "transicion": "flash",
-        "destello": true,
-        "grafico": {
-          "tipo": "cita",
-          "texto": "CUESTIONAMIENTO TOTAL TRAS CAER ANTE NEWCASTLE",
-          "autor": "GARY NEVILLE · VÍA SKY SPORTS"
-        }
-      },
-      {
-        "texto": "Las estadísticas de Opta proyectan un riesgo real de descenso para los Diablos Rojos.",
-        "dicho": "Las estadísticas de Opta proyectan un riesgo real de descenso para los Diablos Rojos.",
-        "foto_commons_categoria": "Manchester United F.C.",
-        "foto_n": 1,
-        "movimiento": "paneo_der",
-        "transicion": "glitch",
-        "suspenso": true,
-        "grafico": {
-          "tipo": "ninguno"
-        }
-      },
-      {
-        "texto": "El modelo estadístico de Opta calcula un treinta y nueve coma cuarenta y dos por ciento de probabilidad de descenso.",
-        "dicho": "El modelo estadístico de Opta calcula un treinta y nueve coma cuarenta y dos por ciento de probabilidad de descenso.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Old Trafford",
-        "foto_n": 1,
-        "movimiento": "zoom_out",
-        "transicion": "zoom",
-        "tono": "urgente",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "39,42 %",
-          "texto": "PROBABILIDAD DE DESCENSO (OPTA)"
-        }
-      },
-      {
-        "texto": "¿Te imaginas al Manchester United jugando en la segunda división de Inglaterra?",
-        "foto_commons_categoria": "Manchester United F.C.",
-        "foto_n": 2,
-        "foco": [0.5, 0.25],
-        "movimiento": "subir",
-        "transicion": "rota",
-        "grafico": {
-          "tipo": "cierre",
-          "texto": "¿ES EL FIN DE UNA ERA?"
-        }
-      }
-    ]
-  },
-  {
-    "titulo": "Vinotinto del Ecuador se queda sin ascenso a LigaPro Serie A: sube 9 de Octubre #Shorts",
-    "etiqueta": "LIGAPRO · BATACAZO",
+    "titulo": "Vinotinto sin ascenso por multipropiedad con Aucas: 9 de Octubre subiría #Shorts",
+    "etiqueta": "LIGAPRO · MULTIPROPIEDAD",
     "club": "ecuador",
     "audio": "audio/R15",
     "franja": [
-      "BOMBAZO: VINOTINTO NO ASCIENDE",
-      "RESOLUCIÓN POR MULTIPROPIEDAD",
-      "SUSTITUTO: 9 DE OCTUBRE"
+      "GRUPO ZAIMELLA: VINOTINTO Y AUCAS",
+      "REGLA DE MULTIPROPIEDAD EN LIGAPRO",
+      "9 DE OCTUBRE TOMARÍA EL CUPO"
     ],
     "escenas": [
       {
@@ -281,12 +18,13 @@
         "grafico": {
           "tipo": "titular",
           "texto": "GIRO INESPERADO",
-          "sobre": "LIGA PRO · ASCENSO 2026"
+          "sobre": "LIGA PRO · ASCENSO"
         }
       },
       {
-        "texto": "Vinotinto se quedaría sin ascenso a la Serie A debido a la multipropiedad.",
-        "foto_commons_categoria": "Sociedad Deportiva Aucas",
+        "texto": "El conflicto nace porque el grupo empresarial Zaimella administra tanto a Vinotinto como a Sociedad Deportiva Aucas.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Estadio Gonzalo Pozo Ripalda",
         "foto_n": 0,
         "movimiento": "paneo_izq",
         "transicion": "flash",
@@ -294,43 +32,65 @@
         "grafico": {
           "tipo": "escudo",
           "escudo": "img/escudos/vinotinto.png",
-          "sobre": "VINCULACIÓN CON AUCAS",
-          "texto": "NO ASCIENDE A PRIMERA"
+          "sobre": "ADMINISTRACIÓN: GRUPO ZAIMELLA",
+          "texto": "MULTIPROPIEDAD EN DEBATE"
         }
       },
       {
-        "texto": "La normativa de multipropiedad impide que dos clubes vinculados compitan en la misma división.",
+        "texto": "El reglamento impide que dos clubes bajo el mismo gerenciamiento compitan en la misma categoría sin desvinculación o filialidad avalada.",
         "voz": "andrea",
-        "foto_commons_categoria": "Estadio Gonzalo Pozo Ripalda",
+        "foto_commons_categoria": "Sociedad Deportiva Aucas",
         "foto_n": 0,
-        "movimiento": "paneo_der",
+        "movimiento": "zoom_out",
         "transicion": "barrido",
         "suspenso": true,
+        "grafico": {
+          "tipo": "escudo",
+          "escudo": "img/escudos/aucas.png",
+          "sobre": "VÍNCULO CON AUCAS",
+          "texto": "REGLA DE INTEGRIDAD"
+        }
+      },
+      {
+        "texto": "Vinotinto lo ganó en la cancha, pero la multipropiedad amenaza su ascenso.",
+        "foto_commons_categoria": "Estadio Bellavista",
+        "foto_n": 1,
+        "movimiento": "paneo_der",
+        "transicion": "glitch",
         "grafico": {
           "tipo": "ninguno"
         }
       },
       {
-        "texto": "Con ese escenario, el cupo a la Serie A pasaría al Club 9 de Octubre.",
+        "texto": "Ante ese escenario reglamentario, el cupo a la Serie A pasaría al Club 9 de Octubre.",
         "voz": "andrea",
         "foto_commons_categoria": "Estadio Bellavista",
-        "foto_n": 1,
-        "movimiento": "zoom_out",
+        "foto_n": 0,
+        "movimiento": "subir",
         "transicion": "zoom",
         "grafico": {
-          "tipo": "duo",
-          "a": "9 DE OCTUBRE",
-          "a_texto": "SUBE A SERIE A",
-          "b": "VINOTINTO",
-          "b_texto": "SIN ASCENSO",
-          "pie": "RESOLUCIÓN POR MULTIPROPIEDAD"
+          "tipo": "partido",
+          "equipos": [
+            {
+              "nombre": "9 DE OCTUBRE",
+              "color": "#8B1E2D",
+              "escudo": "img/escudos/9-de-octubre.png"
+            },
+            {
+              "nombre": "VINOTINTO",
+              "color": "#6D1A36",
+              "escudo": "img/escudos/vinotinto.png"
+            }
+          ],
+          "hora": "SERIE A",
+          "pie": "CUPOS POR REGLAMENTO · VINOTINTO Y AUCAS"
         }
       },
       {
-        "texto": "¿Te parece justo que un equipo suba o baje de categoría por decisiones administrativas?",
+        "texto": "¿Te parece justo que un equipo pierda su cupo en la cancha por decisiones de reglamento?",
         "foto_commons_categoria": "Estadio Modelo Alberto Spencer Herrera",
         "foto_n": 0,
-        "movimiento": "subir",
+        "movimiento": "bajar",
         "transicion": "rota",
         "grafico": {
           "tipo": "cierre",
