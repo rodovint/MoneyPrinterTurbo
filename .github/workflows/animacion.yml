@@ -2,6 +2,8 @@ name: Guineo Animación
 
 # Renderiza los cortos de plastilina: al subir scripts/guineo/animacion/<id>/corto.json
 # el video queda en Releases como animacion-<id>-<fecha>.
+# MODO AUTOMÁTICO (Mui 04/12): si el corto.json trae "frases" (voz clonada de Mui) y "dibujos",
+# la Action dibuja lo que falte con Cloudflare, genera la voz clonada, calcula los tiempos y renderiza.
 on:
   workflow_dispatch:
     inputs:
@@ -18,7 +20,7 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,23 +28,79 @@ jobs:
       - name: Instalar ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Instalar dependencias
-        run: pip install -q numpy pillow
+        run: pip install -q numpy pillow requests
+      - name: Cortos a renderizar
+        id: ids
+        run: |
+          if [ -n "${{ github.event.inputs.id }}" ]; then
+            IDS="${{ github.event.inputs.id }}"
+          else
+            IDS=$(git diff --name-only HEAD~1 HEAD -- 'scripts/guineo/animacion/*/corto.json' | cut -d/ -f4 | sort -u | tr '\n' ' ')
+          fi
+          AUTO=""
+          for id in $IDS; do
+            grep -q '"frases"' "scripts/guineo/animacion/$id/corto.json" && AUTO="$AUTO $id"
+          done
+          echo "ids=$IDS" >> "$GITHUB_OUTPUT"
+          echo "auto=$AUTO" >> "$GITHUB_OUTPUT"
+          echo "Cortos: $IDS · en modo automático (voz clonada):$AUTO"
+      - name: Dibujos que falten (Cloudflare)
+        if: steps.ids.outputs.auto != ''
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          set -eo pipefail
+          for id in ${{ steps.ids.outputs.auto }}; do
+            python3 scripts/guineo/animacion/corto_auto.py dibujos "scripts/guineo/animacion/$id/corto.json"
+            python3 scripts/guineo/animacion/corto_auto.py lote "scripts/guineo/animacion/$id/corto.json"
+          done
+      - name: Cache del modelo de voz clonada
+        if: steps.ids.outputs.auto != ''
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-chatterbox-mtl-v1
+      - uses: astral-sh/setup-uv@v5
+        if: steps.ids.outputs.auto != ''
+      - name: Voz clonada de Mui (Chatterbox)
+        if: steps.ids.outputs.auto != ''
+        run: |
+          set -eo pipefail
+          uv venv -q --python 3.11 /tmp/cb
+          uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81"
+          for id in ${{ steps.ids.outputs.auto }}; do
+            /tmp/cb/bin/python scripts/guineo/voz_clon.py "lotes/_corto-$id.json" 2>&1 | grep -v "Sampling" || true
+          done
       - name: Renderizar
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p out
-          if [ -n "${{ github.event.inputs.id }}" ]; then
-            IDS="${{ github.event.inputs.id }}"
-          else
-            IDS=$(git diff --name-only HEAD~1 HEAD -- 'scripts/guineo/animacion/*/corto.json' | cut -d/ -f4 | sort -u)
-          fi
-          for id in $IDS; do
+          for id in ${{ steps.ids.outputs.ids }}; do
             echo "== $id"
-            if python3 scripts/guineo/animacion/animar.py "scripts/guineo/animacion/$id/corto.json" "out/$id.mp4" 2>&1 | tee "out/$id-log.txt"; then
+            CFG="scripts/guineo/animacion/$id/corto.json"
+            if grep -q '"frases"' "$CFG"; then
+              python3 scripts/guineo/animacion/corto_auto.py resolver "$CFG" "out/$id-corto-resuelto.json" || exit 1
+              CFG="out/$id-corto-resuelto.json"
+            fi
+            set -o pipefail
+            if python3 scripts/guineo/animacion/animar.py "$CFG" "out/$id.mp4" 2>&1 | tee "out/$id-log.txt"; then
               tag="animacion-$id-$(date -u +%Y%m%d-%H%M)"
-              gh release create "$tag" "out/$id.mp4" "out/$id-log.txt" --title "Guineo Animación: $id" --notes "Render de scripts/guineo/animacion/$id/corto.json" --target "${{ github.sha }}"
+              extra=""; [ -f "out/$id-corto-resuelto.json" ] && extra="out/$id-corto-resuelto.json"
+              gh release create "$tag" "out/$id.mp4" "out/$id-log.txt" $extra --title "Guineo Animación: $id" --notes "Render de scripts/guineo/animacion/$id/corto.json" --target "${{ github.sha }}"
             else
               echo "::error::Falló el render de $id (revisa out/$id-log.txt)"; exit 1
             fi
           done
+      - name: Guardar dibujos y voz clonada en el repo
+        if: steps.ids.outputs.auto != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898599+github-actions[bot]@users.noreply.github.com"
+          for id in ${{ steps.ids.outputs.auto }}; do
+            git add -f "lotes/img/$id" "lotes/audio/$id-clon.wav" 2>/dev/null || true
+          done
+          git diff --cached --quiet && exit 0
+          git commit -m "Guineo Animación: dibujos y voz clonada de${{ steps.ids.outputs.auto }} [skip ci]"
+          git pull --rebase -q origin main && git push -q origin HEAD:main
