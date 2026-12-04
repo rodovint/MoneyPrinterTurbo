@@ -1,106 +1,340 @@
 [
   {
-    "titulo": "Macará supera a Independiente del Valle como el club más eficiente de Ecuador #Shorts",
-    "etiqueta": "LIGAECUABET · DATOS CIES",
-    "club": "macara",
-    "audio": "audio/R11",
+    "titulo": "Histórico descenso de Internacional y Botafogo a la Serie B de Brasil #Shorts",
+    "etiqueta": "BRASILEIRÃO · DESCENSO",
+    "club": "internacional",
+    "audio": "audio/R12",
     "franja": [
-      "MACARÁ: 1,42 (6.º EN SUDAMÉRICA)",
-      "IDV: 1,38 (8.º) · PALMEIRAS: 1,41 (7.º)",
-      "DATOS: CIES · IMPECT · VÍA @XAVIERSEGOVIA"
+      "INTERNACIONAL Y BOTAFOGO A SERIE B",
+      "BOMBAZO EN EL BRASILEIRÃO",
+      "FUENTE: GE GLOBO"
     ],
     "escenas": [
       {
-        "texto": "Ni Independiente del Valle ni Palmeiras superaron a este club ecuatoriano en eficiencia.",
-        "foto_commons_categoria": "Estadio Bellavista",
+        "texto": "Histórico y doloroso descenso para uno de los clubes más grandes de Brasil.",
+        "foto_commons_categoria": "Sport Club Internacional",
+        "foto_n": 0,
+        "foco": [0.5, 0.25],
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "HISTÓRICO DESCENSO EN BRASIL",
+          "sobre": "FÚTBOL SUDAMERICANO"
+        }
+      },
+      {
+        "texto": "El Botafogo consumó su caída tras ser goleado cuatro a cero por el Santos.",
+        "dicho": "El Botafogo consumó su caída tras ser goleado cuatro a cero por el Santos.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Botafogo de Futebol e Regatas",
+        "foto_n": 1,
+        "movimiento": "paneo_izq",
+        "transicion": "flash",
+        "grafico": {
+          "tipo": "marcador",
+          "equipos": [
+            {
+              "nombre": "SANTOS",
+              "color": "#FFFFFF",
+              "escudo": "img/escudos/santos.png",
+              "goles": 4
+            },
+            {
+              "nombre": "BOTAFOGO",
+              "color": "#000000",
+              "escudo": "img/escudos/botafogo.png",
+              "goles": 0
+            }
+          ],
+          "pie": "CUARTA VEZ QUE PIERDE LA CATEGORÍA"
+        }
+      },
+      {
+        "texto": "El Internacional de Félix Torres perdió la categoría en una jornada fatídica para el Colorado.",
+        "foto_commons_categoria": "Félix Torres",
+        "foto_n": 0,
+        "foco": [0.5, 0.22],
+        "movimiento": "zoom_out",
+        "transicion": "barrido",
+        "destello": true,
+        "suspenso": true,
+        "grafico": {
+          "tipo": "escudo",
+          "escudo": "img/escudos/internacional.png",
+          "sobre": "CLUB DEL ECUATORIANO FÉLIX TORRES",
+          "texto": "DRAMA EN EL COLORADO"
+        }
+      },
+      {
+        "texto": "El triunfo del Gremio, su clásico rival que se salvó en la última fecha, condenó al Colorado.",
+        "dicho": "El triunfo del Gremio, su clásico rival que se salvó en la última fecha, condenó al Colorado.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Grêmio Foot-Ball Porto Alegrense",
+        "foto_n": 1,
+        "movimiento": "paneo_der",
+        "transicion": "glitch",
+        "grafico": {
+          "tipo": "marcador",
+          "equipos": [
+            {
+              "nombre": "GRÊMIO",
+              "color": "#1C5B35",
+              "escudo": "img/escudos/gremio.png",
+              "goles": 1
+            },
+            {
+              "nombre": "INTERNACIONAL",
+              "color": "#C8102E",
+              "escudo": "img/escudos/internacional.png",
+              "goles": 0
+            }
+          ],
+          "pie": "LA SALVACIÓN DE UNO FUE EL DESCENSO DEL OTRO"
+        }
+      },
+      {
+        "texto": "¿Crees que Félix Torres debe buscar equipo en Primera o quedarse a ascender con Inter?",
+        "foto_commons_categoria": "Félix Torres",
+        "foto_n": 1,
+        "foco": [0.5, 0.25],
+        "movimiento": "subir",
+        "transicion": "rota",
+        "grafico": {
+          "tipo": "cierre",
+          "texto": "¿QUÉ DEBE HACER FÉLIX TORRES?"
+        }
+      }
+    ]
+  },
+  {
+    "titulo": "Hazard, Drogba y leyendas exigen voz y voto en el Consejo de la FIFA #Shorts",
+    "etiqueta": "FIFA · LEYENDAS",
+    "audio": "audio/R13",
+    "franja": [
+      "LEYENDAS EXIGEN VOTO EN FIFA",
+      "CAMPAÑA GLOBAL #SIGNTHEBALL",
+      "FUENTE: CAMPAÑA GLOBAL"
+    ],
+    "escenas": [
+      {
+        "texto": "Las leyendas más grandes del fútbol mundial se unieron contra la FIFA.",
+        "foto_commons_categoria": "FIFA Council",
         "foto_n": 0,
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "titular",
-          "texto": "SORPRESA EN SUDAMÉRICA",
-          "sobre": "ESTUDIO DE EFICIENCIA"
+          "texto": "REBELIÓN DE LEYENDAS",
+          "sobre": "FÚTBOL MUNDIAL"
         }
       },
       {
-        "texto": "Según el Observatorio de Fútbol CIES, el cuadro ambateño ocupa el sexto lugar de toda Sudamérica.",
-        "dicho": "Según el Observatorio de Fútbol Síes, el cuadro ambateño ocupa el sexto lugar de toda Sudamérica.",
+        "texto": "Eden Hazard, Drogba y compañía exigen asientos con voto real en la mesa chica.",
+        "dicho": "Eden Asar, Drogba y compañía exigen asientos con voto real en la mesa chica.",
+        "foto_commons_categoria": "Eden Hazard",
+        "foto_n": 0,
+        "foco": [0.5, 0.2],
+        "movimiento": "paneo_izq",
+        "transicion": "flash",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "EXIGEN ASENTARSE EN LA MESA CHICA",
+          "sobre": "CAMPAÑA #SIGNTHEBALL"
+        }
+      },
+      {
+        "texto": "Figuras como Didier Drogba, Rio Ferdinand, Juan Mata y Gary Lineker respaldan el reclamo.",
+        "dicho": "Figuras como Didier Drogba, Rio Ferdinand, Juan Mata y Gary Lineker respaldan el reclamo.",
         "voz": "andrea",
-        "foto_commons_categoria": "Club Social y Deportivo Macará",
+        "foto_commons_categoria": "Didier Drogba",
+        "foto_n": 0,
+        "foco": [0.5, 0.22],
+        "movimiento": "paneo_der",
+        "transicion": "zoom",
+        "destello": true,
+        "suspenso": true,
+        "grafico": {
+          "tipo": "ninguno"
+        }
+      },
+      {
+        "texto": "Buscan dos puestos permanentes en el Consejo de la FIFA para defender a jugadores e hinchas.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Juan Mata",
+        "foto_n": 0,
+        "foco": [0.5, 0.25],
+        "movimiento": "zoom_out",
+        "transicion": "barrido",
+        "grafico": {
+          "tipo": "escudo",
+          "escudo": "img/escudos/fifa.png",
+          "sobre": "DOS PUESTOS CON VOTO REAL",
+          "texto": "CAMPAÑA #SIGNTHEBALL"
+        }
+      },
+      {
+        "texto": "¿Apoyas esta rebelión de los exjugadores para tener poder de decisión en FIFA?",
+        "foto_commons_categoria": "Rio Ferdinand",
+        "foto_n": 0,
+        "foco": [0.5, 0.25],
+        "movimiento": "bajar",
+        "transicion": "rota",
+        "grafico": {
+          "tipo": "cierre",
+          "texto": "¿ESTÁS CON LAS LEYENDAS?"
+        }
+      }
+    ]
+  },
+  {
+    "titulo": "Manchester United en crisis: proyecciones de Opta alertan riesgo de descenso #Shorts",
+    "etiqueta": "PREMIER LEAGUE · CRISIS",
+    "club": "manchester united",
+    "audio": "audio/R14",
+    "franja": [
+      "MANCHESTER UNITED AL BORDE DEL ABISMO",
+      "PROYECCIÓN OPTA: 39,42 % DE DESCENSO",
+      "FUENTES: OPTA / SKY SPORTS"
+    ],
+    "escenas": [
+      {
+        "texto": "Crisis total en la Premier League: el Manchester United toca fondo.",
+        "foto_commons_categoria": "Manchester United F.C.",
+        "foto_n": 0,
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "TORMENTA EN OLD TRAFFORD",
+          "sobre": "FÚTBOL INGLÉS"
+        }
+      },
+      {
+        "texto": "Tras caer ante Newcastle, Gary Neville lanzó duras críticas en televisión contra el equipo.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Old Trafford",
+        "foto_n": 0,
+        "movimiento": "paneo_izq",
+        "transicion": "flash",
+        "destello": true,
+        "grafico": {
+          "tipo": "cita",
+          "texto": "CUESTIONAMIENTO TOTAL TRAS CAER ANTE NEWCASTLE",
+          "autor": "GARY NEVILLE · VÍA SKY SPORTS"
+        }
+      },
+      {
+        "texto": "Las estadísticas de Opta proyectan un riesgo real de descenso para los Diablos Rojos.",
+        "dicho": "Las estadísticas de Opta proyectan un riesgo real de descenso para los Diablos Rojos.",
+        "foto_commons_categoria": "Manchester United F.C.",
+        "foto_n": 1,
+        "movimiento": "paneo_der",
+        "transicion": "glitch",
+        "suspenso": true,
+        "grafico": {
+          "tipo": "ninguno"
+        }
+      },
+      {
+        "texto": "El modelo estadístico de Opta calcula un treinta y nueve coma cuarenta y dos por ciento de probabilidad de descenso.",
+        "dicho": "El modelo estadístico de Opta calcula un treinta y nueve coma cuarenta y dos por ciento de probabilidad de descenso.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Old Trafford",
+        "foto_n": 1,
+        "movimiento": "zoom_out",
+        "transicion": "zoom",
+        "tono": "urgente",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "39,42 %",
+          "texto": "PROBABILIDAD DE DESCENSO (OPTA)"
+        }
+      },
+      {
+        "texto": "¿Te imaginas al Manchester United jugando en la segunda división de Inglaterra?",
+        "foto_commons_categoria": "Manchester United F.C.",
+        "foto_n": 2,
+        "foco": [0.5, 0.25],
+        "movimiento": "subir",
+        "transicion": "rota",
+        "grafico": {
+          "tipo": "cierre",
+          "texto": "¿ES EL FIN DE UNA ERA?"
+        }
+      }
+    ]
+  },
+  {
+    "titulo": "Vinotinto del Ecuador se queda sin ascenso a LigaPro Serie A: sube 9 de Octubre #Shorts",
+    "etiqueta": "LIGAPRO · BATACAZO",
+    "club": "ecuador",
+    "audio": "audio/R15",
+    "franja": [
+      "BOMBAZO: VINOTINTO NO ASCIENDE",
+      "RESOLUCIÓN POR MULTIPROPIEDAD",
+      "SUSTITUTO: 9 DE OCTUBRE"
+    ],
+    "escenas": [
+      {
+        "texto": "Batacazo de último minuto en el fútbol ecuatoriano: el escritorio cambia todo.",
+        "foto_commons_categoria": "Estadio Olímpico Atahualpa",
+        "foto_n": 0,
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "GIRO INESPERADO",
+          "sobre": "LIGA PRO · ASCENSO 2026"
+        }
+      },
+      {
+        "texto": "Vinotinto se quedaría sin ascenso a la Serie A debido a la multipropiedad.",
+        "foto_commons_categoria": "Sociedad Deportiva Aucas",
         "foto_n": 0,
         "movimiento": "paneo_izq",
         "transicion": "flash",
         "destello": true,
         "grafico": {
           "tipo": "escudo",
-          "escudo": "img/escudos/macara.png",
-          "sobre": "PRIMERO DE ECUADOR",
-          "texto": "CLUB SOCIAL Y DEPORTIVO MACARÁ"
+          "escudo": "img/escudos/vinotinto.png",
+          "sobre": "VINCULACIÓN CON AUCAS",
+          "texto": "NO ASCIENDE A PRIMERA"
         }
       },
       {
-        "texto": "Macará dio la sorpresa en Sudamérica, y quedó como el equipo más eficiente del país.",
-        "foto_commons_categoria": "Estadio Bellavista",
-        "foto_n": 1,
+        "texto": "La normativa de multipropiedad impide que dos clubes vinculados compitan en la misma división.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Estadio Gonzalo Pozo Ripalda",
+        "foto_n": 0,
         "movimiento": "paneo_der",
         "transicion": "barrido",
-        "hinchada": true,
+        "suspenso": true,
         "grafico": {
           "tipo": "ninguno"
         }
       },
       {
-        "texto": "El subcampeón de la LigaEcuabet alcanzó un índice de uno coma cuarenta y dos en puntos obtenidos frente a esperados.",
-        "dicho": "El subcampeón de la Liga Ecuabet alcanzó un índice de uno coma cuarenta y dos en puntos obtenidos frente a esperados.",
+        "texto": "Con ese escenario, el cupo a la Serie A pasaría al Club 9 de Octubre.",
         "voz": "andrea",
         "foto_commons_categoria": "Estadio Bellavista",
-        "foto_n": 2,
+        "foto_n": 1,
         "movimiento": "zoom_out",
         "transicion": "zoom",
-        "tono": "celebracion",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "1,42",
-          "texto": "ÍNDICE DE EFICIENCIA DE MACARÁ"
-        }
-      },
-      {
-        "texto": "Con esa cifra superó a Palmeiras con uno coma cuarenta y uno y a Independiente del Valle con uno coma treinta y ocho.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Estadio Banco Guayaquil",
-        "foto_n": 0,
-        "movimiento": "subir",
-        "transicion": "glitch",
         "grafico": {
           "tipo": "duo",
-          "a": "1,42",
-          "a_texto": "MACARÁ (6.º)",
-          "b": "1,38",
-          "b_texto": "IDV (8.º)",
-          "pie": "SUPERÓ TAMBIÉN A PALMEIRAS (1,41)"
+          "a": "9 DE OCTUBRE",
+          "a_texto": "SUBE A SERIE A",
+          "b": "VINOTINTO",
+          "b_texto": "SIN ASCENSO",
+          "pie": "RESOLUCIÓN POR MULTIPROPIEDAD"
         }
       },
       {
-        "texto": "El ranking sudamericano lo encabezan Trinidense de Paraguay y Metropolitanos de Venezuela.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Club Social y Deportivo Macará",
-        "foto_n": 1,
-        "movimiento": "bajar",
-        "transicion": "barrido",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "TRINIDENSE 1,59 · METROPOLITANOS 1,58",
-          "sobre": "DATOS: CIES · IMPECT · VÍA @XAVIERSEGOVIA"
-        }
-      },
-      {
-        "texto": "¿Esperabas ver a Macará por encima de Independiente en este ranking mundial?",
-        "foto_commons_categoria": "Estadio Bellavista",
+        "texto": "¿Te parece justo que un equipo suba o baje de categoría por decisiones administrativas?",
+        "foto_commons_categoria": "Estadio Modelo Alberto Spencer Herrera",
         "foto_n": 0,
-        "movimiento": "zoom_in",
+        "movimiento": "subir",
         "transicion": "rota",
         "grafico": {
           "tipo": "cierre",
-          "texto": "¿ESPERABAS ESTE DATO?"
+          "texto": "¿JUSTICIA DEPORTIVA?"
         }
       }
     ]
