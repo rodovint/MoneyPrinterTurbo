@@ -2,7 +2,6 @@
   {
     "titulo": "Vinotinto sin ascenso por multipropiedad con Aucas: 9 de Octubre subiría #Shorts",
     "etiqueta": "LIGAPRO · MULTIPROPIEDAD",
-    "club": "ecuador",
     "audio": "audio/R15",
     "franja": [
       "GRUPO ZAIMELLA: VINOTINTO Y AUCAS",
@@ -30,10 +29,11 @@
         "transicion": "flash",
         "destello": true,
         "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/vinotinto.png",
-          "sobre": "ADMINISTRACIÓN: GRUPO ZAIMELLA",
-          "texto": "MULTIPROPIEDAD EN DEBATE"
+          "tipo": "protagonista",
+          "rol": "ADMINISTRACIÓN COMPARTIDA",
+          "nombre": "GRUPO ZAIMELLA",
+          "dato": "VINCULACIÓN DE VINOTINTO Y AUCAS",
+          "color": "#5E1224"
         }
       },
       {
@@ -46,9 +46,9 @@
         "suspenso": true,
         "grafico": {
           "tipo": "escudo",
-          "escudo": "img/escudos/aucas.png",
+          "escudo": "img/escudos/IMG_5642.jpeg",
           "sobre": "VÍNCULO CON AUCAS",
-          "texto": "REGLA DE INTEGRIDAD"
+          "texto": "REGLA DE MULTIPROPIEDAD"
         }
       },
       {
@@ -73,13 +73,13 @@
           "equipos": [
             {
               "nombre": "9 DE OCTUBRE",
-              "color": "#8B1E2D",
-              "escudo": "img/escudos/9-de-octubre.png"
+              "color": "#F6C90E",
+              "escudo": "img/escudos/IMG_5641.jpeg"
             },
             {
               "nombre": "VINOTINTO",
-              "color": "#6D1A36",
-              "escudo": "img/escudos/vinotinto.png"
+              "color": "#5E1224",
+              "escudo": "img/escudos/IMG_5640.jpeg"
             }
           ],
           "hora": "SERIE A",
