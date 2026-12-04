@@ -1,7 +1,15 @@
 [
   {
     "titulo": "Manchester United en crisis y en zona de descenso: 39,42 % de riesgo según Opta #Shorts",
-    "etiqueta": "PREMIER LEAGUE · ZONA ROJA",
+    "etiqueta": "PREMIER LEAGUE · CRISIS",
+    "club": "manchester united",
+    "paleta": {
+      "primario": "#D01012",
+      "secundario": "#0D1411",
+      "acento": "#D01012",
+      "texto_claro": "#FFFFFF",
+      "texto_oscuro": "#0D1411"
+    },
     "audio": "audio/R14",
     "franja": [
       "MANCHESTER UNITED 19.º EN ZONA DE DESCENSO",
@@ -17,7 +25,8 @@
         "grafico": {
           "tipo": "titular",
           "texto": "TORMENTA EN OLD TRAFFORD",
-          "sobre": "FÚTBOL INGLÉS"
+          "sobre": "FÚTBOL INGLÉS",
+          "color": "#D01012"
         }
       },
       {
@@ -31,7 +40,8 @@
         "grafico": {
           "tipo": "cita",
           "texto": "CUESTIONAMIENTO TOTAL TRAS CAER ANTE NEWCASTLE",
-          "autor": "GARY NEVILLE · VÍA SKY SPORTS"
+          "autor": "GARY NEVILLE · VÍA SKY SPORTS",
+          "color": "#0D1411"
         }
       },
       {
@@ -58,7 +68,8 @@
         "grafico": {
           "tipo": "cifra",
           "valor": "39,42 %",
-          "texto": "RIESGO DE DESCENSO (OPTA)"
+          "texto": "RIESGO DE DESCENSO (OPTA)",
+          "color": "#D01012"
         }
       },
       {
@@ -72,7 +83,8 @@
         "grafico": {
           "tipo": "titular",
           "texto": "18. SUNDERLAND 9 · 19. MAN UTD 8 · 20. PALACE 7",
-          "sobre": "PUESTO 19.º EN ZONA DE DESCENSO"
+          "sobre": "PUESTO 19.º EN ZONA DE DESCENSO",
+          "color": "#D01012"
         }
       },
       {
