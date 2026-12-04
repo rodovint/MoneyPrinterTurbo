@@ -1,89 +1,118 @@
 [
   {
-    "titulo": "Manchester United en crisis y en zona de descenso: 39,42 % de riesgo según Opta #Shorts",
-    "etiqueta": "PREMIER LEAGUE · ZONA ROJA",
-    "audio": "audio/R14",
+    "titulo": "Histórico descenso de Internacional y Botafogo a la Serie B de Brasil #Shorts",
+    "etiqueta": "BRASILEIRÃO · DESCENSO",
+    "audio": "audio/R12",
     "franja": [
-      "MANCHESTER UNITED 19.º EN ZONA DE DESCENSO",
-      "8 PTS EN 13 PJ · PROYECCIÓN OPTA: 39,42 %",
-      "FUENTES: OPTA / PREMIER LEAGUE / SKY SPORTS"
+      "INTERNACIONAL Y BOTAFOGO A SERIE B",
+      "BOTAFOGO CAYÓ ANTE SANTOS · GRÊMIO GANÓ A MIRASSOL",
+      "FUENTE: GE GLOBO"
     ],
     "escenas": [
       {
-        "texto": "Crisis total en la Premier League: el Manchester United toca fondo.",
-        "foto_commons_categoria": "Old Trafford",
+        "texto": "Histórico y doloroso descenso para uno de los clubes más grandes de Brasil.",
+        "foto_commons_categoria": "Sport Club Internacional",
         "foto_n": 0,
+        "foco": [0.5, 0.25],
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "titular",
-          "texto": "TORMENTA EN OLD TRAFFORD",
-          "sobre": "FÚTBOL INGLÉS"
+          "texto": "HISTÓRICO DESCENSO EN BRASIL",
+          "sobre": "FÚTBOL SUDAMERICANO"
         }
       },
       {
-        "texto": "Tras caer ante Newcastle, Gary Neville lanzó duras críticas en televisión contra el equipo.",
+        "texto": "Botafogo consumó su descenso tras ser goleado cuatro a cero por el Santos.",
+        "dicho": "Botafogo consumó su descenso tras ser goleado cuatro a cero por el Santos.",
         "voz": "andrea",
-        "foto_commons_categoria": "Old Trafford",
+        "foto_commons_categoria": "Botafogo de Futebol e Regatas",
         "foto_n": 1,
         "movimiento": "paneo_izq",
         "transicion": "flash",
-        "destello": true,
         "grafico": {
-          "tipo": "cita",
-          "texto": "CUESTIONAMIENTO TOTAL TRAS CAER ANTE NEWCASTLE",
-          "autor": "GARY NEVILLE · VÍA SKY SPORTS"
+          "tipo": "marcador",
+          "equipos": [
+            {
+              "nombre": "SANTOS",
+              "color": "#111111",
+              "escudo": "img/escudos/IMG_5652.png",
+              "goles": 4
+            },
+            {
+              "nombre": "BOTAFOGO",
+              "color": "#2B2B2B",
+              "escudo": "img/escudos/IMG_5653.jpeg",
+              "goles": 0
+            }
+          ],
+          "pie": "CON SU DERROTA, BOTAFOGO DESCENDIÓ A SERIE B"
         }
       },
       {
-        "texto": "Las estadísticas de Opta proyectan un riesgo real de descenso para los Diablos Rojos.",
-        "dicho": "Las estadísticas de Opta proyectan un riesgo real de descenso para los Diablos Rojos.",
-        "foto_commons_categoria": "Manchester United supporters",
+        "texto": "El Internacional de Félix Torres perdió la categoría en una jornada fatídica para el Colorado.",
+        "foto_commons_categoria": "Félix Torres",
         "foto_n": 0,
-        "movimiento": "paneo_der",
-        "transicion": "glitch",
+        "foco": [0.5, 0.22],
+        "movimiento": "zoom_out",
+        "transicion": "barrido",
+        "destello": true,
         "suspenso": true,
         "grafico": {
           "tipo": "ninguno"
         }
       },
       {
-        "texto": "El modelo de Opta calcula un treinta y nueve coma cuarenta y dos por ciento de probabilidad de descenso.",
-        "dicho": "El modelo de Opta calcula un treinta y nueve coma cuarenta y dos por ciento de probabilidad de descenso.",
+        "texto": "Inter perdió su partido y Grêmio le ganó uno a cero a Mirassol para salvarse y condenar al Colorado.",
+        "dicho": "Inter perdió su partido y Gremio le ganó uno a cero a Mirasol para salvarse y condenar al Colorado.",
         "voz": "andrea",
-        "foto_commons_categoria": "Manchester United supporters",
+        "foto_commons_categoria": "Sport Club Internacional",
         "foto_n": 1,
-        "movimiento": "zoom_out",
-        "transicion": "zoom",
-        "tono": "urgente",
+        "movimiento": "paneo_der",
+        "transicion": "glitch",
         "grafico": {
-          "tipo": "cifra",
-          "valor": "39,42 %",
-          "texto": "RIESGO DE DESCENSO (OPTA)"
+          "tipo": "escudo",
+          "escudo": "img/escudos/IMG_5654.png",
+          "sobre": "INTER CAYÓ · GRÊMIO GANÓ A MIRASSOL",
+          "texto": "CLUB DEL ECUATORIANO FÉLIX TORRES"
         }
       },
       {
-        "texto": "En la tabla actual marcha decimonoveno con ocho puntos, en plena zona roja de descenso.",
-        "dicho": "En la tabla actual marcha decimonoveno con ocho puntos, en plena zona roja de descenso.",
+        "texto": "La derrota del Internacional sumada a la victoria de Grêmio sobre Mirassol selló el descenso del club de Félix Torres.",
+        "dicho": "La derrota del Internacional sumada a la victoria de Gremio sobre Mirasol selló el descenso del club de Félix Torres.",
         "voz": "andrea",
-        "foto_commons_categoria": "Old Trafford",
-        "foto_n": 2,
+        "foto_commons_categoria": "Grêmio Foot-Ball Porto Alegrense",
+        "foto_n": 1,
         "movimiento": "subir",
-        "transicion": "barrido",
+        "transicion": "zoom",
         "grafico": {
-          "tipo": "titular",
-          "texto": "18. SUNDERLAND 9 · 19. MAN UTD 8 · 20. PALACE 7",
-          "sobre": "PUESTO 19.º EN ZONA DE DESCENSO"
+          "tipo": "marcador",
+          "equipos": [
+            {
+              "nombre": "GRÊMIO",
+              "color": "#0D47A1",
+              "escudo": "img/escudos/IMG_5655.jpeg",
+              "goles": 1
+            },
+            {
+              "nombre": "MIRASSOL",
+              "color": "#1E7E34",
+              "escudo": "img/escudos/IMG_5656.png",
+              "goles": 0
+            }
+          ],
+          "pie": "VICTORIA DE GRÊMIO ANTE MIRASSOL EN LA ÚLTIMA FECHA"
         }
       },
       {
-        "texto": "¿Te imaginas al Manchester United jugando en la segunda división de Inglaterra?",
-        "foto_commons_categoria": "Old Trafford",
-        "foto_n": 0,
+        "texto": "¿Crees que Félix Torres debe buscar equipo en Primera o quedarse a ascender con Inter?",
+        "foto_commons_categoria": "Félix Torres",
+        "foto_n": 1,
+        "foco": [0.5, 0.25],
         "movimiento": "bajar",
         "transicion": "rota",
         "grafico": {
           "tipo": "cierre",
-          "texto": "¿ES EL FIN DE UNA ERA?"
+          "texto": "¿QUÉ DEBE HACER FÉLIX TORRES?"
         }
       }
     ]
