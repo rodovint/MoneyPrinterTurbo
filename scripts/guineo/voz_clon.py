@@ -10,7 +10,7 @@ import hashlib, json, os, sys, time
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 REF = os.path.join(AQUI, "voz", "mui-ref.wav")
-VERSION = "ec-v2"  # 01/12: menos "tonada argentina"
+VERSION = "ec-v3"  # 01/12: menos "tonada argentina"; 04/12: ll/y sin "sh" (ver seseo())
 
 
 def clave(texto, ref=REF):
@@ -55,7 +55,13 @@ def seseo(t):
     asi que se le pasa el texto con s: "cero" -> "sero", "Zubeldia" -> "Subeldia". Solo cambia lo que oye el modelo."""
     import re
     t = re.sub(r"[cC](?=[eiéíEIÉÍ])", lambda m: "s" if m.group(0) == "c" else "S", t)
-    return t.replace("z", "s").replace("Z", "S")
+    t = t.replace("z", "s").replace("Z", "S")
+    # 04/12 (Mui: "el seseo me hace parecer argentina"): era la "sh" rioplatense de ll/y ("sho", "cashe").
+    # En Ecuador ll/y antes de vocal suenan como una i suave: "llegó" -> "iegó", "yo" -> "io", "Yamal" -> "Iamal".
+    v = "aeiouáéíóúAEIOUÁÉÍÓÚ"
+    t = re.sub(r"[Ll][Ll](?=[%s])" % v, lambda m: "I" if m.group(0)[0] == "L" else "i", t)
+    t = re.sub(r"[yY](?=[%s])" % v, lambda m: "I" if m.group(0) == "Y" else "i", t)
+    return t
 
 
 def puntaje(wav, sr, texto):

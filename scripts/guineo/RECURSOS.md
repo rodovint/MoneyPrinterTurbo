@@ -352,6 +352,12 @@ Material de transmisiones/canales de terceros: máx. 2–3 s por gol, sin audio 
 - **Fotos de campaña de Verduga (Mui 01/12):** en `lotes/img/verduga/trio.jpg` el de la IZQUIERDA es Matías Oyola, el del CENTRO Rafael Verduga y el de la DERECHA (sin pelo) Carlos Cueva. Recortes individuales: `oyola.jpg`, `verduga.jpg`, `cueva.jpg`; placa de campaña en vertical: `titulo-vertical.jpg`. Regla: cuando la frase habla de una persona, va SU foto (nunca la portada con otra persona); si no sabes quién es quién en una foto de grupo, pregúntale a Mui antes de usarla de portada.
 - `cespedes-cuenta-enner-le-rompio-meniscos.mp4` (Short vertical, 1:40) + `.txt` (transcripción) — Jair Céspedes cuenta entre risas cómo, en un partido contra Emelec, Enner lo enganchó y él se barrió y se rompió los meniscos ("Rompió todo ese negro"). Sirve para el SRF (anécdota/humor). Fuente: YouTube Short W0Lrh7EsHEA (lo pasó Mui, 02/12/2026).
 
+## Voz clonada sin "sh" argentina (Mui 04/12)
+- Mui: "el seseo me hace parecer argentina y no quiero eso". Lo que sonaba argentino era la "sh" de ll/y ("sho", "cashe", "shegó"). voz_clon.py (función seseo, versión "ec-v3") ahora le pasa al clon ll/y antes de vocal como una i suave ("llegó" → "iegó", "yo" → "io", "Yamal" → "Iamal"), como se oye en Ecuador. El subtítulo no cambia. Al subir la versión se regeneran todas las frases clonadas (nunca se reutilizan audios viejos).
+- Si una palabra con ll/y sigue sonando rara, ponle "dicho" con la i escrita a mano y avísale a Mui.
+- Lote del 04/12: clon de Mui (gancho, revelación y pregunta) + Andrea (datos), sin grabación.
+- Escudos agregados a ESCUDO_COMMONS (04/12): monterrey, guadalajara y chivas (Liga MX). El de Chelsea no está en Commons (no es libre): pedírselo a Mui si hace falta en una tarjeta.
+
 ## Entrega manual: primero lo que hay que subir (Mui 02/12)
 - En el PASO B, ANTES del código JSON se le manda a Mui: (1) la lista de imágenes y videos que necesita subir, con el nombre y la carpeta EXACTOS (lotes/img/AAAA-MM-DD/…, lotes/img/escudos/…), y (2) las frases de cada audio para grabar. Después van el guion de edición y los textos SEO, y al final el código completo de todos los reels.
 - Una "foto" que no existe hace caer generar.py: se le avisa a Mui que si le falta alguna lo diga para cambiarla. Los clips de TV no se piden para el repo público (usar los que ya están o retro/tv).

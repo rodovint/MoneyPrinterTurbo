@@ -166,7 +166,11 @@ ESCUDO_COMMONS = {"palmeiras": ["Palmeiras logo.svg", "SE Palmeiras.svg"],
                   # 30/11 (Mui): emblemas de México, Argentina y Platense (nombres tal cual están en Commons, "Altético" incluido)
                   "mexico": ["Federación Mexicana de Fútbol logo (2025).svg"],
                   "argentina": ["Argentine Football Association logo.svg", "Afa gold logo24.svg"],
-                  "platense": ["Club Altético Platense crest (2025).svg", "Escudo del Club Altético Platense.svg"]}
+                  "platense": ["Club Altético Platense crest (2025).svg", "Escudo del Club Altético Platense.svg"],
+                  # 04/12 (Mui: "si faltan escudos buscarlos bien"): Liga MX, semifinal Monterrey vs Chivas
+                  "monterrey": ["Club de Fútbol Monterrey 2019 Logo.svg", "Club de Fútbol Monterrey logo.svg"],
+                  "guadalajara": ["Logo del Club Deportivo Guadalajara (México).svg"],
+                  "chivas": ["Logo del Club Deportivo Guadalajara (México).svg"]}
 
 
 def escudo_de_commons(base, destino):
