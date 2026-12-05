@@ -1,92 +1,353 @@
 [
-  {
-    "titulo": "¿Deadpool quiere comprar a Emelec? El rumor de Joyasfutboleros y lo que pasa con la SAD (Mui + Andrea) #Shorts",
-    "etiqueta": "EMELEC · RUMOR Y REALIDAD SAD",
-    "club": "emelec",
-    "franja": [
-      "¿DEADPOOL INTERESADO EN EMELEC?",
-      "EL POST DE JOYASFUTBOLEROS VS. LA REALIDAD SAD",
-      "JOSÉ DAVID JIMÉNEZ · ASAMBLEA DE SOCIOS",
-      "@GUINEOCOMUNICACIONES"
-    ],
-    "version_voz": "ec-v3",
-    "audio": "audio/deadpool_emelec",
-    "escenas": [
+ {
+  "titulo": "Domingo de derbis tricolores: Hincapié, Angulo, Estupiñán y más ecuatorianos en Europa #Shorts",
+  "etiqueta": "LEGIONARIOS · AGENDA DEL DOMINGO",
+  "audio": "audio/R20-derbis",
+  "franja": [
+   "8 ECUATORIANOS EN EUROPA ESTE FIN DE SEMANA",
+   "DOS DERBIS CON SABOR TRICOLOR",
+   "HORARIOS DE ECUADOR",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Mañana, dos ecuatorianos juegan derbis que paralizan una ciudad.",
+    "video": "img/r20/video/derbi-londres.mp4",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "DERBIS CON SABOR TRICOLOR",
+     "sobre": "DOMINGO · EUROPA"
+    },
+    "hinchada": true
+   },
+   {
+    "texto": "Piero Hincapié visita al Tottenham con el Arsenal: el derbi del norte de Londres, a las once y media.",
+    "dicho": "Piero Incapié visita al Tótenam con el Arsenal: el derbi del norte de Londres, a las once y media.",
+    "voz": "andrea",
+    "foto_commons_categoria": "Piero Hincapié",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
       {
-        "texto": "En redes empezó a rodar un bombillo diciendo que el grupo de Ryan Reynolds, o sea Deadpool en persona, le habría puesto el ojo a Emelec.",
-        "voz": "mui",
-        "foto_commons_categoria": "Club Sport Emelec",
-        "foto_n": 0,
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "portada",
-          "texto": "¿DEADPOOL|EN EL|BOMBILLO?",
-          "sobre": "RUMOR EN REDES · EMELEC",
-          "fecha": "05.12.2026",
-          "equipos": [
-            {
-              "escudo": "img/escudos/emelec.png"
-            }
-          ],
-          "pie": "JOYASFUTBOLEROS"
-        },
-        "hinchada": true
+       "nombre": "TOTTENHAM",
+       "color": "#132257",
+       "escudo": "img/escudos/tottenham.png"
       },
       {
-        "texto": "La publicación apareció en la página Joyasfutboleros y se compartió en historias hablando de emisarios e inversores tras la transformación del club en Sociedad Anónima Deportiva.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Estadio George Capwell",
-        "foto_n": 0,
-        "movimiento": "paneo_der",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "ORIGEN DEL RUMOR",
-          "sobre": "POST EN JOYASFUTBOLEROS · DEBATE SAD"
-        },
-        "transicion": "barrido"
-      },
-      {
-        "texto": "No hay confirmación oficial de Ryan Reynolds por Emelec; el presidente José David Jiménez ha estimado la operación SAD entre cincuenta y sesenta millones de dólares y emitió segunda convocatoria a asamblea el cinco de diciembre.",
-        "dicho": "No hay confirmación ofisial de Raian Reinolds por Emelec; el presidente José David Jiménez ha estimado la operación SAD entre sinkuenta y sesenta millones de dólares y emitió segunda convocatoria a asamblea el sinko de disiembre.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Estadio George Capwell",
-        "foto_n": 1,
-        "movimiento": "paneo_izq",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "USD 50-60M",
-          "texto": "ESTIMACIÓN SAD · 2DA CONVOCATORIA 5 DIC"
-        },
-        "transicion": "flash",
-        "suspenso": true
-      },
-      {
-        "texto": "Imagínate a Deadpool haciendo bromas en el Capwell; suena divertido para el meme, pero el hincha eléctrico quiere hechos claros y orden.",
-        "voz": "mui",
-        "foto_commons_categoria": "Club Sport Emelec",
-        "foto_n": 1,
-        "movimiento": "subir",
-        "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/emelec.png",
-          "sobre": "DEADPOOL EN MODO MEME",
-          "texto": "EMELEC Y SU FUTURO SAD"
-        },
-        "transicion": "glitch"
-      },
-      {
-        "texto": "¿Tú le creerías este cuento a Deadpool o qué esperas de la asamblea de Emelec?",
-        "voz": "mui",
-        "foto_commons_categoria": "Estadio George Capwell",
-        "foto_n": 0,
-        "movimiento": "zoom_out",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "¿HUMO O REALIDAD?",
-          "sobre": "CLUB SPORT EMELEC"
-        },
-        "transicion": "rota"
+       "nombre": "ARSENAL",
+       "color": "#EF0107",
+       "escudo": "img/escudos/arsenal.png"
       }
-    ]
-  }
+     ],
+     "hora": "DOM · 11:30",
+     "pie": "DERBI DEL NORTE DE LONDRES · HINCAPIÉ"
+    },
+    "transicion": "glitch",
+    "tono": "urgente"
+   },
+   {
+    "texto": "Antes, a las nueve, Nilson Angulo y el Sunderland reciben al Newcastle, su eterno rival.",
+    "dicho": "Antes, a las nueve, Nilson Angulo y el Sánderland reciben al Niucásol, su eterno rival.",
+    "voz": "andrea",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "SUNDERLAND",
+       "color": "#EB172B",
+       "escudo": "img/escudos/sunderland.png"
+      },
+      {
+       "nombre": "NEWCASTLE",
+       "color": "#241F20",
+       "escudo": "img/escudos/newcastle-united.png"
+      }
+     ],
+     "hora": "DOM · 09:00",
+     "pie": "DERBI DEL NORESTE · NILSON ANGULO"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Temprano, a las ocho, Denil Castillo con el Midtjylland ante el Silkeborg, en Dinamarca.",
+    "dicho": "Temprano, a las ocho, Denil Castillo con el Midyúlan ante el Silkeborg, en Dinamarca.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/midtjylland.png",
+     "texto": "08:00 · VS SILKEBORG",
+     "sobre": "DENIL CASTILLO · DINAMARCA"
+    },
+    "transicion": "rota"
+   },
+   {
+    "texto": "Y a las tres menos cuarto, Pervis Estupiñán y el Milan reciben al Parma.",
+    "voz": "andrea",
+    "foto_commons_categoria": "Pervis Estupiñán",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "AC MILAN",
+       "color": "#FB090B",
+       "escudo": "img/escudos/ac-milan.png"
+      },
+      {
+       "nombre": "PARMA",
+       "color": "#1B3F94",
+       "escudo": "img/escudos/parma.png"
+      }
+     ],
+     "hora": "DOM · 14:45",
+     "pie": "SERIE A · PERVIS ESTUPIÑÁN"
+    },
+    "transicion": "flash"
+   },
+   {
+    "texto": "El lunes cierra John Yeboah, con el Venezia ante el Sassuolo.",
+    "dicho": "El lunes cierra Yon Yéboa, con el Venecia ante el Sasuolo.",
+    "voz": "andrea",
+    "movimiento": "bajar",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/venezia.png",
+     "texto": "LUNES · VS SASSUOLO",
+     "sobre": "JOHN YEBOAH · ITALIA"
+    },
+    "transicion": "zoom"
+   },
+   {
+    "texto": "¿Cuál de los nuestros te ilusiona más este domingo?",
+    "video": "img/r20/video/derbi-londres.mp4",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿QUIÉN BRILLA MAÑANA?",
+     "sobre": "COMENTA TU FAVORITO"
+    },
+    "transicion": "barrido",
+    "destello": true
+   }
+  ]
+ },
+ {
+  "titulo": "Boca vs Rosario Central: Enner Valencia vuelve al estadio de su triplete | Semifinal Clausura #Shorts",
+  "etiqueta": "CLAUSURA 2026 · SEMIFINAL",
+  "club": "boca",
+  "audio": "audio/R20-boca",
+  "franja": [
+   "ROSARIO CENTRAL VS BOCA · DOMINGO 20:00 (EC)",
+   "GIGANTE DE ARROYITO",
+   "EL GANADOR VA A LA FINAL EN LA PLATA",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Boca vuelve al estadio donde Enner Valencia hizo magia.",
+    "video": "img/r20/video/cabezazo-boca.mp4",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "ENNER VUELVE A ARROYITO",
+     "sobre": "SEMIFINAL · CLAUSURA"
+    },
+    "hinchada": true
+   },
+   {
+    "texto": "En septiembre, en este mismo estadio, le metió tres goles a Racing cuando Boca perdía dos a cero.",
+    "voz": "andrea",
+    "foto_commons_categoria": "Enner Valencia",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "RACING",
+       "color": "#6CACE4",
+       "escudo": "img/escudos/racing.png",
+       "goles": 2
+      },
+      {
+       "nombre": "BOCA",
+       "color": "#003C8F",
+       "escudo": "img/escudos/boca.png",
+       "goles": 3
+      }
+     ],
+     "pie": "COPA ARGENTINA · TRIPLETE DE ENNER"
+    },
+    "transicion": "flash",
+    "tono": "recuerdo"
+   },
+   {
+    "texto": "Mañana vuelve ahí: Rosario Central contra Boca, semifinal del Clausura, a las ocho de la noche.",
+    "voz": "andrea",
+    "video": "img/r20/video/gigante-arroyito.mp4",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "ROSARIO CENTRAL",
+       "color": "#1B3C8E",
+       "escudo": "img/escudos/rosario-central.png"
+      },
+      {
+       "nombre": "BOCA",
+       "color": "#003C8F",
+       "escudo": "img/escudos/boca.png"
+      }
+     ],
+     "hora": "DOM · 20:00 (EC)",
+     "pie": "GIGANTE DE ARROYITO · ÁRBITRO: FACUNDO TELLO"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Boca llega de ganar su quinta Copa Argentina, y va por su cuarto título del año.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "4.º",
+     "texto": "TÍTULO DEL 2026 EN JUEGO"
+    },
+    "transicion": "rota"
+   },
+   {
+    "texto": "Y con Enner encendido: su cabezazo en el alargue ante Gimnasia rompió una sequía que venía desde 1993.",
+    "dicho": "Y con Enner encendido: su cabezazo en el alargue ante Gimnasia rompió una sequía que venía desde mil novecientos noventa y tres.",
+    "voz": "andrea",
+    "grafico": {
+     "tipo": "tv",
+     "titulo": "ASÍ FUE EL 1-0 AL MINUTO 96",
+     "local": {
+      "nombre": "BOCA",
+      "color": "#003C8F"
+     },
+     "rival": {
+      "nombre": "GIMNASIA",
+      "color": "#FFFFFF"
+     },
+     "jugadores": [
+      {
+       "id": "7",
+       "equipo": "local",
+       "x": 85,
+       "y": 30
+      },
+      {
+       "id": "13",
+       "equipo": "local",
+       "x": 50,
+       "y": 22
+      },
+      {
+       "id": "2",
+       "equipo": "rival",
+       "x": 46,
+       "y": 16
+      },
+      {
+       "id": "6",
+       "equipo": "rival",
+       "x": 56,
+       "y": 14
+      },
+      {
+       "id": "1",
+       "equipo": "rival",
+       "x": 50,
+       "y": 4,
+       "arquero": true
+      }
+     ],
+     "balon": "7",
+     "pasos": [
+      {
+       "mover": {
+        "7": [
+         88,
+         20
+        ]
+       },
+       "balon": [
+        88,
+        20
+       ],
+       "flecha": "conduccion",
+       "texto": "DESBORDE"
+      },
+      {
+       "mover": {
+        "13": [
+         52,
+         12
+        ]
+       },
+       "balon": [
+        52,
+        12
+       ],
+       "flecha": "pase",
+       "texto": "CENTRO"
+      },
+      {
+       "balon": [
+        47,
+        -2
+       ],
+       "flecha": "tiro",
+       "gol": true,
+       "texto": "¡CABEZAZO DE ENNER!"
+      }
+     ],
+     "marcador": {
+      "local": "BOC",
+      "rival": "GIM",
+      "antes": [
+       0,
+       0
+      ],
+      "despues": [
+       1,
+       0
+      ],
+      "minuto": "96'"
+     }
+    },
+    "transicion": "glitch",
+    "destello": true
+   },
+   {
+    "texto": "Enfrente, Di María y un Central que eliminó a Barracas por penales.",
+    "voz": "andrea",
+    "foto_commons_categoria": "Ángel Di María",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "OJO CON EL FIDEO",
+     "sobre": "ROSARIO CENTRAL"
+    },
+    "transicion": "zoom",
+    "suspenso": true
+   },
+   {
+    "texto": "¿Enner vuelve a aparecer en Arroyito?",
+    "video": "img/r20/video/cabezazo-boca.mp4",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿APARECE ENNER?",
+     "sobre": "DOMINGO · 20:00"
+    },
+    "transicion": "flash"
+   }
+  ]
+ }
 ]
