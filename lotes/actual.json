@@ -4,18 +4,9 @@
     "etiqueta": "FORMATIVAS · SUB-13",
     "paleta": {
       "fondo": "#006847",
-      "texto": "#0D1411",
-      "acento": "#FFD100",
-      "oscuro": "#0D1411",
-      "claro": "#FFFFFF"
+      "texto": "#0D1411"
     },
-    "audio": "audio/R16",
-    "franja": [
-      "ORENSE CAMPEÓN CATEGORÍA SUB-13",
-      "EMPATE 0-0 Y TRIUNFO 4-3 EN PENALES ANTE IDV",
-      "CAMPEONATO DE FORMATIVAS",
-      "@GUINEOCOMUNICACIONES"
-    ],
+    "audio": "audio/R18",
     "escenas": [
       {
         "texto": "Definición dramática desde los doce pasos en el campeonato de formativas.",
@@ -23,48 +14,22 @@
         "foto_commons_categoria": "Estadio 9 de Mayo",
         "foto_n": 0,
         "movimiento": "zoom_in",
-        "hinchada": true,
         "grafico": {
-          "tipo": "portada",
-          "texto": "ORENSE|CAMPEÓN|SUB-13",
-          "sobre": "🏆 FORMATIVAS",
-          "fecha": "04.12.2026",
-          "equipos": [
-            {
-              "escudo": "img/escudos/orense.png"
-            },
-            {
-              "escudo": "img/escudos/idv.png"
-            }
-          ],
-          "pie": "PENALES 4-3 ANTE IDV"
+          "tipo": "titular",
+          "texto": "ORENSE CAMPEÓN SUB-13",
+          "sobre": "FORMATIVAS"
         }
       },
       {
         "texto": "En los noventa minutos igualaron cero a cero y todo se resolvió en la tanda de penales.",
-        "dicho": "En los noventa minutos igualaron cero a cero y todo se resolvió en la tanda de penales.",
         "voz": "andrea",
         "foto_commons_categoria": "Estadio 9 de Mayo",
         "foto_n": 1,
         "movimiento": "paneo_der",
-        "transicion": "barrido",
-        "suspenso": true,
         "grafico": {
-          "tipo": "partido",
-          "equipos": [
-            {
-              "nombre": "ORENSE",
-              "color": "#006847",
-              "escudo": "img/escudos/orense.png"
-            },
-            {
-              "nombre": "IDV",
-              "color": "#0A2240",
-              "escudo": "img/escudos/idv.png"
-            }
-          ],
-          "hora": "0 - 0",
-          "pie": "TIEMPO REGLAMENTARIO · DEFINICIÓN POR PENALES"
+          "tipo": "titular",
+          "texto": "0-0 EN PARTIDO",
+          "sobre": "ORENSE VS. IDV"
         }
       },
       {
@@ -72,60 +37,11 @@
         "voz": "clonada",
         "foto_commons_categoria": "Orense Sporting Club",
         "foto_n": 0,
-        "foco": [0.5, 0.25],
         "movimiento": "zoom_out",
-        "transicion": "flash",
-        "destello": true,
-        "hinchada": true,
-        "tono": "celebracion",
-        "grafico": {
-          "tipo": "marcador",
-          "equipos": [
-            {
-              "nombre": "ORENSE",
-              "color": "#006847",
-              "escudo": "img/escudos/orense.png",
-              "goles": 4
-            },
-            {
-              "nombre": "IDV",
-              "color": "#0A2240",
-              "escudo": "img/escudos/idv.png",
-              "goles": 3
-            }
-          ],
-          "pie": "CAMPEÓN SUB-13 EN PENALES"
-        }
-      },
-      {
-        "texto": "El marcador final desde el punto penal fue cuatro a tres a favor del conjunto orense.",
-        "dicho": "El marcador final desde el punto penal fue cuatro a tres a favor del conjunto orense.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Estadio 9 de Mayo",
-        "foto_n": 1,
-        "movimiento": "zoom_in",
-        "transicion": "zoom",
-        "hinchada": true,
         "grafico": {
           "tipo": "cifra",
           "valor": "4 - 3",
-          "texto": "CAMPEÓN SUB-13 · ORENSE",
-          "color": "#FFD100"
-        }
-      },
-      {
-        "texto": "Jugadores, cuerpo técnico y familias celebraron con lágrimas y abrazos la consagración en la cancha.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Orense Sporting Club",
-        "foto_n": 1,
-        "foco": [0.5, 0.25],
-        "movimiento": "subir",
-        "transicion": "glitch",
-        "grafico": {
-          "tipo": "cita",
-          "texto": "Celebración y lágrimas tras la consagración Sub-13.",
-          "autor": "Campeonato de Formativas · Guineo Comunicaciones",
-          "color": "#0D1411"
+          "texto": "PENALES A FAVOR DE ORENSE"
         }
       },
       {
@@ -134,13 +50,8 @@
         "foto_commons_categoria": "Estadio 9 de Mayo",
         "foto_n": 0,
         "movimiento": "bajar",
-        "transicion": "rota",
-        "tono": "celebracion",
         "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/orense.png",
-          "texto": "CAMPEÓN SUB-13",
-          "sobre": "¿QUÉ TE PARECIÓ EL TÍTULO?"
+          "tipo": "ninguno"
         }
       }
     ]
