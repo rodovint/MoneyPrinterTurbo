@@ -45,7 +45,7 @@ jobs:
         run: |
           if grep -q '"voz": *"mui"' lotes/actual.json; then
             uv venv -q --python 3.11 /tmp/cb
-            uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81"
+            uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81" faster-whisper
             /tmp/cb/bin/python scripts/guineo/voz_clon.py lotes/actual.json 2>&1 | grep -v "Sampling" || echo "::warning::La voz clonada fallo; esas frases van con Andrea"
           else
             echo "Sin frases de voz clonada"

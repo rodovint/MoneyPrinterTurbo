@@ -112,6 +112,43 @@ def puntaje(wav, sr, texto):
             f"dur {dur:.2f}/{esperado:.2f} s, pico {p_pico:.2f}, final x{sube:.2f}, corte {p_corte:.0f}, plano {p_plano:.2f}")
 
 
+_WH = None
+
+
+def _norm(t):
+    import re, unicodedata
+    t = unicodedata.normalize("NFD", t.lower())
+    t = "".join(c for c in t if unicodedata.category(c) != "Mn")
+    t = re.sub(r"c(?=[ei])", "s", t).replace("z", "s").replace("y", "i").replace("ll", "i").replace("h", "")
+    return re.findall(r"[a-zñ0-9]+", t)
+
+
+def revisar_toma(wav, sr, texto):
+    """Mui 05/12 ("errores de la voz clonada y ruidos extraños"): cada toma se transcribe con faster-whisper y se compara
+    con lo que debía decir. Castiga palabras perdidas o cambiadas ("Faltaba" -> "Cualta"), nombres destrozados
+    y los bucles del modelo ("Asamoa, asamoa, asamoa"). Devuelve (castigo, parecido 0-1, transcripción)."""
+    global _WH
+    try:
+        import difflib, numpy as np
+        from faster_whisper import WhisperModel
+        if _WH is None:
+            _WH = WhisperModel("small", device="cpu", compute_type="int8")
+        a = wav.squeeze().cpu().numpy().astype(np.float32)
+        if sr != 16000:
+            import torch, torchaudio
+            a = torchaudio.functional.resample(torch.from_numpy(a), sr, 16000).numpy()
+        segs, _ = _WH.transcribe(a, language="es", beam_size=1, vad_filter=False)
+        oido = " ".join(s.text for s in segs).strip()
+        A, B = _norm(texto), _norm(oido)
+        sim = difflib.SequenceMatcher(None, A, B).ratio() if A else 1.0
+        rep = max([B.count(w) for w in set(B) if len(w) > 3] or [0])  # misma palabra larga 3+ veces = bucle
+        castigo = 4 * (1 - sim) + (2.0 if rep >= 3 else 0) + (1.0 if A and B and A[0] != B[0] else 0)
+        return castigo, sim, oido
+    except Exception as e:  # sin whisper se sigue con el puntaje acústico
+        print(f"  (sin revisión por transcripción: {type(e).__name__})", flush=True)
+        return 0.0, 1.0, ""
+
+
 def main(lote):
     reels = json.load(open(lote, encoding="utf-8"))
     pendientes = []
@@ -150,9 +187,11 @@ def main(lote):
                                          # y temperatura 0.6 evita los quiebres de entonacion raros.
                                          exaggeration=0.5, cfg_weight=0.75, temperature=0.6), m.sr, habla)
             p, info = puntaje(w, m.sr, habla)
-            print(f"  toma {k + 1}: {info} -> {p:.2f}", flush=True)
+            c_, sim, oido = revisar_toma(w, m.sr, t)
+            p += c_
+            print(f"  toma {k + 1}: {info}, parecido {sim:.2f} [{oido}] -> {p:.2f}", flush=True)
             tomas.append((p, k, w))
-            if k >= 2 and (pregunta or min(t[0] for t in tomas) < 0.6):
+            if k >= 2 and min(x[0] for x in tomas) < (1.2 if pregunta else 0.6):
                 break
         p, k, wav = min(tomas, key=lambda x: x[0])
         dest = ruta(lote, t)

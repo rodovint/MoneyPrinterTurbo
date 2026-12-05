@@ -568,7 +568,10 @@ def main(cfg_path, out):
             if tt > 0.4:
                 f = ANTON(92); y = int(H * 0.62)
                 for linea in cierre["texto"].upper().split("|"):
-                    d.text((W / 2, y), linea.strip(), font=f, fill=acento, anchor="mm"); y += 112
+                    fz_c = 92  # 05/12: la línea larga ("UNA HISTORIA NUEVA CADA SEMANA") se salía de la pantalla
+                    while d.textlength(linea.strip(), font=ANTON(fz_c)) > W - 90 and fz_c > 48:
+                        fz_c -= 4
+                    d.text((W / 2, y), linea.strip(), font=ANTON(fz_c), fill=acento, anchor="mm"); y += 112
                 d.text((W / 2, y + 40), "@GUINEOCOMUNICACIONES", font=NEG(46), fill=(240, 240, 230), anchor="mm")
             arr = np.asarray(im.convert("RGB")).astype(np.float32)
             if kk < 6:

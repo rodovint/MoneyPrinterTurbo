@@ -68,7 +68,7 @@ jobs:
         run: |
           set -eo pipefail
           uv venv -q --python 3.11 /tmp/cb
-          uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81"
+          uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81" faster-whisper
           for id in ${{ steps.ids.outputs.auto }}; do
             /tmp/cb/bin/python scripts/guineo/voz_clon.py "lotes/_corto-$id.json" 2>&1 | grep -v "Sampling" || true
           done
