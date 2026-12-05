@@ -50,6 +50,7 @@ El generador es `scripts/guineo/generar.py` (lo corre la Action "Generar reels G
 - Paletas nuevas (28/11): `palmeiras` (verde #006437 y blanco) y `estudiantes` (rojo #C8102E y blanco).
 - **Escudos de ligas completas (Mui, 05/12):** ya están en `lotes/img/escudos/` todos los de la LigaPro Serie A (Ecuador), la Primera División argentina y la Premier League, con el nombre en slug que busca el generador (ej. `liga-de-quito`, `independiente-del-valle`, `universidad-catolica`, `deportivo-cuenca`, `guayaquil-city`, `leones-del-norte`, `river-plate`, `newells-old-boys`, `rosario-central`, `manchester-united`, `aston-villa`, `nottingham-forest`). También quedan los nombres cortos de antes (liga, idv, catolica, cuenca, mushuc). Variantes: `boca-2026`, `estudiantes-alt`, `racing-alt`, `independiente-alt`. Si el nombre del equipo en el JSON no coincide con el archivo, pon `"escudo": "img/escudos/<archivo>.png"`. Ojo: el escudo de Mushuc Runa que venía en el zip era un genérico, se dejó el anterior.
 - **Más escudos (Mui, 05/12, segundo lote):** Brasileirão (flamengo, palmeiras, sao-paulo, vasco-da-gama, athletico-paranaense, bragantino…), Serie A de Italia (napoli, inter-de-milan/inter, ac-milan/milan, juventus, roma…), LaLiga (real-madrid, **fc-barcelona** — `barcelona.png` es Barcelona SC de Ecuador —, atletico-madrid, real-betis, athletic-club…), Eredivisie (ajax, psv, feyenoord…), confederaciones (fifa, conmebol, concacaf, uefa, caf, afc, ofc) y unas 90 selecciones por su nombre en español sin tildes (ecuador, estados-unidos/usa, paises-bajos/holanda, corea-del-sur, costa-de-marfil, cabo-verde…). En las selecciones del Mundial 2026 se usó la versión nueva (Argentina con 3 estrellas); `argentina-alt` y `napoli-alt` son variantes.
+- Dinamarca (05/12): `midtjylland`, `silkeborg`.
 - Están en `lotes/img/escudos/<club>.png` (barcelona, catolica, idv, liga, tecnico, macara, orense, mushuc, aucas, cuenca, manta, delfin, fef). Se usan con `"escudo": "img/escudos/<club>.png"` en cada equipo de `partido`/`marcador`, o con el gráfico `{"tipo": "escudo", "escudo": ..., "sobre": ..., "texto": ...}`.
 - Si falta un club: TheSportsDB (`searchteams.php?t=<club>`, campo strBadge) o Wikimedia Commons, bajados desde una Action (este entorno no llega a esas webs).
 - Una agenda de fecha va con una tarjeta `partido` por cada partido (todos los partidos, todos con escudo), no en texto chico.
@@ -370,3 +371,9 @@ Material de transmisiones/canales de terceros: máx. 2–3 s por gol, sin audio 
 - No repetir la misma ilustración en medio del corto; solo se permite volver a la imagen del gancho en la pregunta final (bucle).
 - En definiciones por penales, el marcador dice "PENALES 4-2", nunca solo "4-2".
 - Las líneas del cierre se achican solas si no caben en el ancho.
+
+## Guía para Mui sin Claude (05/12)
+- `scripts/guineo/GUIA-PASO-A-PASO.md`: súper prompt + pasos (voz grabada o clonada, escudos, fotos, dibujos de Cloudflare, clips de Hugging Face, subir a GitHub, generar, revisar, publicar). Mantenerla al día cuando cambie el flujo.
+- Un audio con frases de dos reels se sube partido en dos (`R20-derbis.m4a`, `R20-boca.m4a`); el generador reparte por silencios dentro de cada audio.
+- Dibujos de Cloudflare: si la referencia de estilo copia la composición (sale la misma escena dos veces o caras borrosas), repetir con `"referencias": []`, otro seed y "seen from behind / face not visible".
+- No inventar alineaciones: si no hay una "posible formación" publicada para ESE partido, la escena de alineación se omite y se avisa a Mui.
