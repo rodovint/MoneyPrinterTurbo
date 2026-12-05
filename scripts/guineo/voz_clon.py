@@ -1,164 +1,173 @@
-"""Genera con Chatterbox Multilingual (MIT, CPU) la voz clonada de Mui para las escenas con "voz": "mui".
-
-Uso: python voz_clon.py lotes/actual.json
-Deja cada frase en lotes/audio/clon/<clave>.wav (la clave sale del texto y de la referencia),
-asi que una frase ya generada no se vuelve a generar. generar.py las lee de ahi.
-Referencia: scripts/guineo/voz/mui-ref.wav (28/11 (2): 15,8 s de su audio bsc-quito, el mas vivo: tono mas alto, mas variacion
-y 7 silabas/s, sin pausas largas). Anteriores: voz/mui-ref-rattin.wav (sonaba adormilada) y voz/mui-ref-ronaldinho.wav.
-"""
-import hashlib, json, os, sys, time
-
-AQUI = os.path.dirname(os.path.abspath(__file__))
-REF = os.path.join(AQUI, "voz", "mui-ref.wav")
-VERSION = "ec-v3"  # 01/12: menos "tonada argentina"; 04/12: ll/y sin "sh" (ver seseo())
-
-
-def clave(texto, ref=REF):
-    h = hashlib.sha1()
-    h.update(texto.strip().encode("utf-8"))
-    h.update(open(ref, "rb").read() if os.path.exists(ref) else b"")
-    h.update(VERSION.encode())  # cambia la clave cuando cambia la forma de generar (no reusa audios viejos)
-    return h.hexdigest()[:16]
-
-
-def ruta(lote, texto):
-    return os.path.join(os.path.dirname(os.path.abspath(lote)), "audio", "clon", clave(texto) + ".wav")
-
-
-def recortar_cola(wav, sr, texto):
-    """Quita el "eeehh" que Chatterbox a veces agrega al final: corta donde termina la voz
-    (ultimo tramo a menos de 10 dB del nivel tipico) y nunca deja mas de ~0.095 s por letra."""
-    import numpy as np
-    import torch
-    a = wav.squeeze().cpu().numpy().astype(np.float32)
-    v = max(1, int(0.02 * sr))
-    rms = np.array([np.sqrt(np.mean(a[i:i + v] ** 2)) + 1e-9 for i in range(0, len(a), v)])
-    db = 20 * np.log10(rms)
-    # 28/11 (Mui: "se corta de forma antinatural"): el umbral de -10 dB comia las silabas finales
-    # suaves y las "s"; ahora se corta solo donde la voz baja 24 dB, con 0,25 s de aire y fundido largo.
-    voz = np.where(db > np.percentile(db, 90) - 24)[0]
-    fin = (voz[-1] + 1) * v if len(voz) else len(a)
-    fin = min(fin + int(0.25 * sr), int((0.13 * len(texto) + 1.5) * sr), len(a))
-    a = a[:fin].copy()
-    f = min(len(a), int(0.15 * sr))
-    a[-f:] *= np.cos(np.linspace(0, np.pi / 2, f)) ** 2
-    # Mui pidio su voz mas fuerte (16/11): nivel parejo a -16 dBFS RMS (Andrea queda mas baja).
-    rms_voz = np.sqrt(np.mean(a[a != 0] ** 2)) if np.any(a) else 0
-    if rms_voz > 0:
-        a = np.clip(a * (0.16 / rms_voz), -0.99, 0.99)
-    print(f"cola recortada: {len(wav.squeeze()) / sr:.2f} s -> {len(a) / sr:.2f} s", flush=True)
-    return torch.from_numpy(a).unsqueeze(0)
-
-
-def seseo(t):
-    """28/11 (Mui: "no tanto acento espanol"): Chatterbox lee c/z como en Espana (zeta). En Ecuador se sesea,
-    asi que se le pasa el texto con s: "cero" -> "sero", "Zubeldia" -> "Subeldia". Solo cambia lo que oye el modelo."""
-    import re
-    t = re.sub(r"[cC](?=[eiéíEIÉÍ])", lambda m: "s" if m.group(0) == "c" else "S", t)
-    t = t.replace("z", "s").replace("Z", "S")
-    # 04/12 (Mui: "el seseo me hace parecer argentina"): era la "sh" rioplatense de ll/y ("sho", "cashe").
-    # En Ecuador ll/y antes de vocal suenan como una i suave: "llegó" -> "iegó", "yo" -> "io", "Yamal" -> "Iamal".
-    v = "aeiouáéíóúAEIOUÁÉÍÓÚ"
-    t = re.sub(r"[Ll][Ll](?=[%s])" % v, lambda m: "I" if m.group(0)[0] == "L" else "i", t)
-    t = re.sub(r"[yY](?=[%s])" % v, lambda m: "I" if m.group(0) == "Y" else "i", t)
-    return t
-
-
-def puntaje(wav, sr, texto):
-    """Menor es mejor: duracion fuera de lo normal, picos (gritos/ruidos) y tono que sube al final
-    en frases que no son pregunta."""
-    import numpy as np
-    a = wav.squeeze().cpu().numpy().astype(np.float32)
-    dur = len(a) / sr
-    esperado = 0.06 * len(texto) + 0.3  # 28/11 (2): Mui la quiere con viveza, ritmo de noticiero
-    p_dur = abs(dur - esperado) / esperado
-    v = int(0.02 * sr)
-    rms = np.array([np.sqrt(np.mean(a[i:i + v] ** 2)) for i in range(0, len(a) - v, v)]) + 1e-9
-    voz = rms[rms > np.percentile(rms, 30)]
-    p_pico = max(0.0, 20 * np.log10(rms.max() / np.median(voz)) - 9) / 3 if len(voz) else 0
-    f0 = []
-    n = int(0.04 * sr)
-    lo, hi = int(sr / 320), int(sr / 70)
-    for i in range(0, len(a) - n, n // 2):
-        x = a[i:i + n] - a[i:i + n].mean()
-        if np.sqrt(np.mean(x ** 2)) < np.median(voz) * 0.5:
-            continue
-        c = np.correlate(x, x, "full")[n - 1:]
-        if c[0] <= 0:
-            continue
-        j = lo + int(np.argmax(c[lo:hi]))
-        if c[j] / c[0] > 0.45:
-            f0.append(sr / j)
-    p_tono = 0.0
-    sube = 1.0
-    if len(f0) >= 8:
-        sube = float(np.median(f0[-3:]) / np.median(f0))
-        if not texto.strip().endswith("?"):
-            # Mui (17/11): toda frase que cierra (no pregunta) debe terminar con el tono HACIA ABAJO.
-            # Se castiga cualquier final que no baje (antes solo se castigaba si subia mas de 8 %).
-            p_tono = max(0.0, sube - 0.96) * 12
-    # 28/11 (2): castiga la toma plana/adormilada (poca variacion de tono).
-    p_plano = 0.0
-    if len(f0) >= 8:
-        st = 12 * np.log2(np.array(f0) / np.median(f0))
-        p_plano = max(0.0, 3.0 - float(np.std(st))) * 0.5
-    # 28/11: castiga la toma que termina con la voz todavia fuerte (palabra cortada).
-    p_corte = 0.0
-    if len(voz) and len(rms) > 20:
-        cola = rms[-int(0.35 / 0.02):-int(0.15 / 0.02)]
-        if len(cola) and np.mean(cola) > np.median(voz) * 0.7:
-            p_corte = 1.0
-    return (p_dur + p_pico + p_tono + p_corte + p_plano,
-            f"dur {dur:.2f}/{esperado:.2f} s, pico {p_pico:.2f}, final x{sube:.2f}, corte {p_corte:.0f}, plano {p_plano:.2f}")
-
-
-def main(lote):
-    reels = json.load(open(lote, encoding="utf-8"))
-    pendientes = []
-    for r in reels:
-        for e in r["escenas"]:
-            if str(e.get("voz", "")).lower() == "mui":
-                t = e.get("dicho", e["texto"])
-                if not os.path.exists(ruta(lote, t)):
-                    pendientes.append(t)
-    pendientes = list(dict.fromkeys(pendientes))
-    print(f"Frases con voz de Mui por generar: {len(pendientes)}", flush=True)
-    if not pendientes:
-        return
-    import torchaudio as ta
-    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-    t0 = time.time()
-    m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-    print(f"Modelo cargado en {time.time() - t0:.0f} s", flush=True)
-    import torch
-    for t in pendientes:
-        t1 = time.time()
-        # Mui (16/11): sin tono arriba al cerrar las afirmaciones y sin ruidos raros.
-        # Las exclamaciones se leen como afirmacion; se hacen 3 tomas y queda la mejor.
-        habla = t.replace("¡", "").replace("!", ".").replace("..", ".").strip()
-        habla = seseo(habla)
-        # 17/11: hasta 6 tomas; se para antes si una ya cierra con el tono hacia abajo y sin fallas.
-        pregunta = habla.endswith("?")
-        tomas = []
-        for k in range(6):
-            torch.manual_seed(1000 + k)
-            w = recortar_cola(m.generate(habla, language_id="es", audio_prompt_path=REF,
-                                         # 28/11 (2), Mui: "parece adormitado, mas viveza, mejor diccion, no tanto acento espanol":
-                                         # exag 0.7 = energia; cfg 0.6 = se pega mas a su voz y acento ecuatoriano y articula mejor
-                                         # 01/12 (Mui: "por momentos parece tonada argentina"): la exageracion 0.7 le daba un vaiven
-                                         # cantado; 0.5 la deja mas plana y ecuatoriana, cfg 0.75 se pega mas a SU acento
-                                         # y temperatura 0.6 evita los quiebres de entonacion raros.
-                                         exaggeration=0.5, cfg_weight=0.75, temperature=0.6), m.sr, habla)
-            p, info = puntaje(w, m.sr, habla)
-            print(f"  toma {k + 1}: {info} -> {p:.2f}", flush=True)
-            tomas.append((p, k, w))
-            if k >= 2 and (pregunta or min(t[0] for t in tomas) < 0.6):
-                break
-        p, k, wav = min(tomas, key=lambda x: x[0])
-        dest = ruta(lote, t)
-        os.makedirs(os.path.dirname(dest), exist_ok=True)
-        ta.save(dest, wav, m.sr)
-        print(f"ok ({time.time() - t1:.0f} s, toma {k + 1}): {t}", flush=True)
-
-if __name__ == "__main__":
-    main(sys.argv[1])
+[
+  {
+    "titulo": "Chelsea goleó 3-0 a Liverpool: lo que dejó el resultado en la Premier League #Shorts",
+    "etiqueta": "FÚTBOL MUNDIAL · PREMIER LEAGUE",
+    "paleta": {
+      "fondo": "#034694",
+      "texto": "#FFFFFF"
+    },
+    "audio": "audio/R18",
+    "escenas": [
+      {
+        "texto": "Chelsea golpeó con autoridad y le ganó tres a cero a Liverpool.",
+        "voz": "mui",
+        "foto_commons_categoria": "Stamford Bridge",
+        "foto_n": 0,
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "3 - 0",
+          "texto": "CHELSEA SOBRE LIVERPOOL"
+        }
+      },
+      {
+        "texto": "El marcador reflejó contundencia y sacudió la parte alta de la Premier League.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Stamford Bridge",
+        "foto_n": 1,
+        "movimiento": "paneo_der",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "CONTUNDENCIA BLUE",
+          "sobre": "PREMIER LEAGUE"
+        }
+      },
+      {
+        "texto": "Un triunfo clave que marca el pulso del fútbol internacional este fin de semana.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Stamford Bridge",
+        "foto_n": 0,
+        "movimiento": "zoom_out",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "GOLPE EN LA TABLA",
+          "sobre": "CHELSEA 3-0 LIVERPOOL"
+        }
+      },
+      {
+        "texto": "¿Qué te pareció este tres a cero del Chelsea ante Liverpool?",
+        "voz": "mui",
+        "foto_commons_categoria": "Stamford Bridge",
+        "foto_n": 1,
+        "movimiento": "bajar",
+        "grafico": {
+          "tipo": "ninguno"
+        }
+      }
+    ]
+  },
+  {
+    "titulo": "China Taipéi vs. Ecuador hoy en el repechaje al Mundial Femenino 2027 #Shorts",
+    "etiqueta": "LA TRI FEMENINA · REPECHAJE",
+    "paleta": {
+      "fondo": "#FFD100",
+      "texto": "#0D1411"
+    },
+    "audio": "audio/R18",
+    "escenas": [
+      {
+        "texto": "La selección femenina de Ecuador enfrenta hoy a China Taipéi en el repechaje mundialista.",
+        "voz": "mui",
+        "foto_commons_categoria": "Ecuador national football team",
+        "foto_n": 0,
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "CHINA TAIPÉI VS. ECUADOR",
+          "sobre": "REPECHAJE MUNDIAL FEMENINO"
+        }
+      },
+      {
+        "texto": "El partido se disputa a las doce del mediodía, hora de Ecuador, en Marruecos.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Ecuador national football team",
+        "foto_n": 1,
+        "movimiento": "paneo_der",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "12:00",
+          "texto": "HORA DE ECUADOR · EN VIVO"
+        }
+      },
+      {
+        "texto": "La Tri busca cerrar su participación dejando una buena imagen en cancha.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Ecuador national football team",
+        "foto_n": 0,
+        "movimiento": "zoom_out",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "CIERRE DE LA TRI",
+          "sobre": "FÚTBOL FEMENINO"
+        }
+      },
+      {
+        "texto": "¿Qué balance haces del camino de la selección femenina?",
+        "voz": "mui",
+        "foto_commons_categoria": "Ecuador national football team",
+        "foto_n": 1,
+        "movimiento": "bajar",
+        "grafico": {
+          "tipo": "ninguno"
+        }
+      }
+    ]
+  },
+  {
+    "titulo": "LigaPro 2026: Liga de Quito vs. Independiente del Valle hoy en la fecha 9 #Shorts",
+    "etiqueta": "LIGAPRO 2026 · FECHA 9",
+    "paleta": {
+      "fondo": "#006847",
+      "texto": "#0D1411"
+    },
+    "audio": "audio/R18",
+    "escenas": [
+      {
+        "texto": "La LigaPro entra en su recta decisiva con Liga de Quito recibiendo a Independiente del Valle.",
+        "voz": "mui",
+        "foto_commons_categoria": "Estadio Rodrigo Paz Delgado",
+        "foto_n": 0,
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "LDU VS. INDEPENDIENTE DEL VALLE",
+          "sobre": "LIGAPRO 2026 · FECHA 9"
+        }
+      },
+      {
+        "texto": "El encuentro se juega hoy a las dieciséis y treinta en horario unificado en la pelea por cupos internacionales.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Estadio Rodrigo Paz Delgado",
+        "foto_n": 1,
+        "movimiento": "paneo_der",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "16:30",
+          "texto": "HORARIO UNIFICADO · ECUADOR"
+        }
+      },
+      {
+        "texto": "Cada punto en este hexagonal define posiciones clave antes del cierre del torneo.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Estadio Rodrigo Paz Delgado",
+        "foto_n": 0,
+        "movimiento": "zoom_out",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "RECTA FINAL DE LIGAPRO",
+          "sobre": "HEXAGONAL POR EL TÍTULO"
+        }
+      },
+      {
+        "texto": "¿Quién se queda con los tres puntos esta tarde?",
+        "voz": "mui",
+        "foto_commons_categoria": "Estadio Rodrigo Paz Delgado",
+        "foto_n": 1,
+        "movimiento": "bajar",
+        "grafico": {
+          "tipo": "ninguno"
+        }
+      }
+    ]
+  }
+]
