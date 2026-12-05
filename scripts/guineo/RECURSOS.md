@@ -361,3 +361,10 @@ Material de transmisiones/canales de terceros: máx. 2–3 s por gol, sin audio 
 ## Entrega manual: primero lo que hay que subir (Mui 02/12)
 - En el PASO B, ANTES del código JSON se le manda a Mui: (1) la lista de imágenes y videos que necesita subir, con el nombre y la carpeta EXACTOS (lotes/img/AAAA-MM-DD/…, lotes/img/escudos/…), y (2) las frases de cada audio para grabar. Después van el guion de edición y los textos SEO, y al final el código completo de todos los reels.
 - Una "foto" que no existe hace caer generar.py: se le avisa a Mui que si le falta alguna lo diga para cambiarla. Los clips de TV no se piden para el repo público (usar los que ya están o retro/tv).
+
+## Voz clonada revisada con whisper (05/12, corto mano-suarez)
+- Cada toma de Chatterbox se transcribe con faster-whisper y se compara con el texto: se descarta la que pierde palabras, repite una palabra en bucle ("Asamoa, asamoa…") o cambia la primera palabra ("Cualta" por "Faltaba"). Versión de caché ec-v3.
+- Nombres extranjeros difíciles (Asamoah Gyan, Adiyiah) NO se narran: la voz dice "el goleador de Gana" y el nombre va escrito en pantalla.
+- No repetir la misma ilustración en medio del corto; solo se permite volver a la imagen del gancho en la pregunta final (bucle).
+- En definiciones por penales, el marcador dice "PENALES 4-2", nunca solo "4-2".
+- Las líneas del cierre se achican solas si no caben en el ancho.
