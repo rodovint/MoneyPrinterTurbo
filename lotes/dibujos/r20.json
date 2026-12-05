@@ -1,0 +1,12 @@
+{
+  "modelo": "4b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic lighting, rich saturated colors. No text, no letters, no numbers, no logos, no crests, no sponsors anywhere. No recognizable real people, no visible faces.",
+  "ancho": 1080,
+  "alto": 1920,
+  "escenas": [
+    {"id": "derbi-londres", "seed": 2061, "referencias": [0], "prompt": "Vertical illustration: a packed English football stadium at a cold winter afternoon, one stand full of fans in red and white scarves, the opposite stand in navy blue and white, flares and smoke, two players in plain red shirts and plain white shirts shoulder to shoulder chasing the ball seen from behind, rain-wet grass, epic derby atmosphere."},
+    {"id": "cabezazo-boca", "seed": 2062, "referencias": [0], "prompt": "Vertical illustration: a tall dark-skinned striker in a plain blue shirt with a wide yellow horizontal band, seen from behind, jumping high above defenders to head the ball toward goal at night, stadium floodlights, blue and yellow confetti in the air, crowd exploding."},
+    {"id": "gigante-arroyito", "seed": 2063, "referencias": [0], "prompt": "Vertical illustration: a steep Argentine football stadium at night completely full of fans in blue and yellow, giant flags, smoke and paper rain falling onto the pitch, empty green pitch in the foreground with the white center circle, intense semifinal atmosphere."}
+  ]
+}
