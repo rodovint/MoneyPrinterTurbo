@@ -1,27 +1,44 @@
 [
   {
-    "titulo": "Chelsea goleó 3-0 a Liverpool: gol de cabeza de Caicedo en 8 bits, Emegha y Estevao #Shorts",
-    "etiqueta": "PREMIER LEAGUE · FECHA 14",
-    "paleta": {
-      "fondo": "#FFD100",
-      "texto": "#0D1411",
-      "acento": "#034694",
-      "oscuro": "#0D1411",
-      "claro": "#FFFFFF"
-    },
-    "audio": "audio/clon/chatterbox_t1",
+    "titulo": "Chelsea goleó 3-0 a Liverpool: gol de cabeza de Caicedo, Emegha y Estevao (Mui + Andrea) #Shorts",
+    "etiqueta": "PREMIER LEAGUE · JORNADA 14",
+    "club": "chelsea",
     "franja": [
-      "CHELSEA 3 - 0 LIVERPOOL · STAMFORD BRIDGE",
-      "CAICEDO 17' · EMEGHA 82' · ESTEVAO 87' · XG 2.76 VS 0.55",
-      "MAYOR TRIUNFO ANTE LIVERPOOL EN 21 AÑOS · GUINEO COMUNICACIONES"
+      "CHELSEA 3 - 0 LIVERPOOL",
+      "CAICEDO 17' · EMEGHA 82' · ESTEVAO 87'",
+      "STAMFORD BRIDGE · MAYOR TRIUNFO EN 21 AÑOS",
+      "@GUINEOCOMUNICACIONES"
     ],
+    "version_voz": "ec-v3",
     "escenas": [
       {
-        "texto": "Chelsea aplastó tres a cero a Liverpool en Stamford Bridge, firmando su triunfo más amplio ante los Reds en veintiún años.",
+        "texto": "Chelsea golpeó con autoridad y le ganó tres a cero a Liverpool en un partidazo que dio de qué hablar.",
         "voz": "mui",
         "foto_commons_categoria": "Stamford Bridge",
         "foto_n": 0,
         "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "portada",
+          "texto": "CHELSEA|3 - 0|LIVERPOOL",
+          "sobre": "PREMIER LEAGUE · JORNADA 14",
+          "fecha": "05.12.2026",
+          "equipos": [
+            {
+              "escudo": "img/escudos/chelsea.png"
+            },
+            {
+              "escudo": "img/escudos/liverpool.png"
+            }
+          ],
+          "pie": "STAMFORD BRIDGE"
+        },
+        "hinchada": true
+      },
+      {
+        "texto": "A los diecisiete minutos, Moisés Caicedo abrió el marcador de cabeza; luego, tras la roja a Barcola al sesenta, anotaron Emegha al ochenta y dos y Estevao al ochenta y siete.",
+        "voz": "andrea",
+        "foto_commons": "Moises Caicedo Ecuador v Germany 25 June 2026-051 (cropped).jpg",
+        "movimiento": "paneo_der",
         "grafico": {
           "tipo": "marcador",
           "equipos": [
@@ -38,94 +55,107 @@
               "goles": 0
             }
           ],
-          "pie": "PREMIER LEAGUE · JORNADA 14"
-        }
-      },
-      {
-        "texto": "A los diecisiete minutos Moisés Caicedo ganó por arriba y conectó de cabeza para abrir el marcador en Stamford Bridge.",
-        "voz": "mui",
-        "foto_commons_categoria": "Moises Caicedo",
-        "foto_n": 0,
-        "movimiento": "paneo_der",
+          "pie": "CAICEDO 17' · EMEGHA 82' · ESTEVAO 87'"
+        },
         "transicion": "flash",
-        "destello": true,
-        "grafico": {
-          "tipo": "gol_8bits",
-          "jugador": "MOISÉS CAICEDO",
-          "minuto": "17'",
-          "tipo_gol": "CABEZAZO",
-          "detalle": "Cabezazo en el área chica para abrir la cuenta",
-          "escudo": "img/escudos/chelsea.png",
-          "estilo": "8bit"
-        }
+        "destello": true
       },
       {
-        "texto": "El once de Xabi Alonso alineó a Emiliano Martínez en el arco, Cole Palmer, Morgan Rogers y Danny Welbeck en ataque.",
+        "texto": "Fue la mayor victoria del Chelsea ante Liverpool en veintiún años, con veintitrés remates a seis y un xG de dos coma setenta y seis frente a cero coma cincuenta y cinco.",
         "voz": "andrea",
         "foto_commons_categoria": "Stamford Bridge",
         "foto_n": 1,
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "ONCE DE XABI ALONSO",
-          "sobre": "MARTÍNEZ · PALMER · ROGERS · WELBECK",
-          "color": "#0D1411"
-        }
-      },
-      {
-        "texto": "Tras la roja a Barcola al minuto sesenta, Emegha empujó el rebote al ochenta y dos y Estevao sentenció al ochenta y siete con veintitrés remates a seis.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Stamford Bridge",
-        "foto_n": 0,
-        "movimiento": "subir",
-        "transicion": "glitch",
+        "movimiento": "paneo_izq",
         "grafico": {
           "tipo": "cifra",
           "valor": "3 - 0",
-          "texto": "EMEGHA 82' · ESTEVAO 87' · XG 2.76 VS 0.55",
-          "color": "#0D1411"
-        }
+          "texto": "XG 2.76 VS 0.55 · REMATES 23 VS 6"
+        },
+        "transicion": "barrido"
       },
       {
-        "texto": "¿Qué te pareció el partidazo de Moisés Caicedo y este tres a cero contundente del Chelsea?",
+        "texto": "Ver a Moisés marcando de cabeza y al equipo respondiendo así le da un sabor especial a la jornada.",
         "voz": "mui",
-        "foto_commons_categoria": "Moises Caicedo",
-        "foto_n": 1,
-        "movimiento": "bajar",
-        "transicion": "rota",
+        "foto_commons": "Moises Caicedo 2022 (cropped).jpg",
+        "movimiento": "subir",
         "grafico": {
           "tipo": "escudo",
           "escudo": "img/escudos/chelsea.png",
-          "texto": "CHELSEA 3 - 0 LIVERPOOL",
-          "sobre": "PREMIER LEAGUE"
-        }
+          "sobre": "PREMIER LEAGUE",
+          "texto": "CHELSEA 3 - 0 LIVERPOOL"
+        },
+        "transicion": "glitch",
+        "suspenso": true
+      },
+      {
+        "texto": "¿Qué te pareció el gol de cabeza de Moisés Caicedo y este tres a cero del Chelsea?",
+        "voz": "mui",
+        "foto_commons_categoria": "Stamford Bridge",
+        "foto_n": 0,
+        "movimiento": "zoom_out",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "¿PARTIDAZO DE CAICEDO?",
+          "sobre": "CHELSEA 3 - 0 LIVERPOOL"
+        },
+        "transicion": "rota"
       }
     ]
   },
   {
-    "titulo": "China Taipéi vs. Ecuador hoy a las 12:00 en el repechaje al Mundial Femenino 2027 #Shorts",
-    "etiqueta": "LA TRI FEMENINA · REPECHAJE",
-    "paleta": {
-      "fondo": "#FFD100",
-      "texto": "#00529B",
-      "acento": "#EF3340",
-      "oscuro": "#00529B",
-      "claro": "#FFFFFF"
-    },
-    "audio": "audio/clon/chatterbox_t2",
+    "titulo": "China Taipéi vs. Ecuador hoy a las 12:00 en el repechaje al Mundial Femenino 2027 (Mui + Andrea) #Shorts",
+    "etiqueta": "REPECHAJE MUNDIAL FEMENINO 2027 · RABAT",
+    "club": "ecuador",
     "franja": [
-      "CHINA TAIPÉI VS. ECUADOR · HOY 12:00 (ECU)",
+      "CHINA TAIPÉI VS. ECUADOR",
+      "HOY · 12:00 (HORA DE ECUADOR)",
       "COMPLEJO MOHAMMED VI · RABAT, MARRUECOS",
-      "REPECHAJE MUNDIAL FEMENINO 2027 · GUINEO COMUNICACIONES"
+      "@GUINEOCOMUNICACIONES"
     ],
+    "version_voz": "ec-v3",
     "escenas": [
       {
-        "texto": "La selección femenina de Ecuador enfrenta hoy a China Taipéi a las doce del mediodía en Rabat, Marruecos, por el repechaje mundialista.",
+        "texto": "La selección femenina de Ecuador sale hoy a la cancha en Marruecos para cerrar su camino en el repechaje.",
         "voz": "mui",
         "foto_commons_categoria": "Ecuador national football team",
         "foto_n": 0,
         "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "portada",
+          "texto": "CHINA TAIPÉI|VS|ECUADOR",
+          "sobre": "REPECHAJE MUNDIAL FEMENINO",
+          "fecha": "05.12.2026",
+          "equipos": [
+            {
+              "escudo": "img/escudos/china_taipei.png"
+            },
+            {
+              "escudo": "img/escudos/fef.png"
+            }
+          ],
+          "pie": "HOY · 12:00 (ECU)"
+        },
+        "hinchada": true
+      },
+      {
+        "texto": "El partido se juega hoy a las doce del mediodía, hora de Ecuador, en Rabat, tras las caídas dos a uno ante Ghana y uno a cero frente a Sudáfrica.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Ecuador national football team",
+        "foto_n": 1,
+        "movimiento": "paneo_der",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "12:00",
+          "texto": "HORA ECUADOR · TRAS 1-2 VS GHANA Y 0-1 VS SUDÁFRICA"
+        },
+        "transicion": "barrido"
+      },
+      {
+        "texto": "China Taipéi suma tres puntos luego de caer ante Sudáfrica y golear cinco a uno a Papúa Nueva Guinea.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Ecuador national football team",
+        "foto_n": 0,
+        "movimiento": "paneo_izq",
         "grafico": {
           "tipo": "partido",
           "equipos": [
@@ -137,80 +167,97 @@
             {
               "nombre": "ECUADOR",
               "color": "#FFD100",
-              "escudo": "img/escudos/ecuador.png"
+              "escudo": "img/escudos/fef.png"
             }
           ],
-          "hora": "12:00",
-          "pie": "REPECHAJE MUNDIALISTA · RABAT"
-        }
+          "hora": "HOY · 12:00",
+          "pie": "RABAT, MARRUECOS"
+        },
+        "transicion": "flash"
       },
       {
-        "texto": "El conjunto de Eva Espejo llega sin margen para clasificar tras caer dos a uno ante Ghana y uno a cero frente a Sudáfrica.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Ecuador national football team",
-        "foto_n": 1,
-        "movimiento": "paneo_der",
-        "transicion": "barrido",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "CIERRE DE LA TRI EN MARRUECOS",
-          "sobre": "TRAS CAÍDAS VS. GHANA (1-2) Y SUDÁFRICA (0-1)",
-          "color": "#EF3340"
-        }
-      },
-      {
-        "texto": "China Taipéi suma tres unidades tras golear cinco a uno a Papúa Nueva Guinea, mientras Ecuador busca despedirse con un triunfo.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Ecuador national football team",
-        "foto_n": 0,
-        "movimiento": "zoom_out",
-        "transicion": "flash",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "12:00",
-          "texto": "HORA ECUADOR · RABAT, MARRUECOS",
-          "color": "#00529B"
-        }
-      },
-      {
-        "texto": "¿Qué balance te deja este repechaje de La Tri femenina rumbo al Mundial de dos mil veintisiete?",
+        "texto": "Más allá de cómo se dio el torneo, cerrar dejando todo en la cancha siempre importa para el crecimiento del grupo.",
         "voz": "mui",
         "foto_commons_categoria": "Ecuador national football team",
         "foto_n": 1,
-        "movimiento": "bajar",
-        "transicion": "rota",
+        "movimiento": "subir",
         "grafico": {
           "tipo": "escudo",
-          "escudo": "img/escudos/ecuador.png",
-          "texto": "VAMOS LA TRI",
+          "escudo": "img/escudos/fef.png",
+          "sobre": "REPECHAJE MUNDIALISTA",
+          "texto": "VAMOS LA TRI"
+        },
+        "transicion": "glitch"
+      },
+      {
+        "texto": "¿Qué balance te deja este repechaje de La Tri femenina rumbo al Mundial?",
+        "voz": "mui",
+        "foto_commons_categoria": "Ecuador national football team",
+        "foto_n": 0,
+        "movimiento": "zoom_out",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "¿QUÉ BALANCE HACES?",
           "sobre": "CHINA TAIPÉI VS. ECUADOR"
-        }
+        },
+        "transicion": "rota"
       }
     ]
   },
   {
-    "titulo": "LigaPro 2026: Liga de Quito vs. Independiente del Valle hoy a las 16:30 en el Rodrigo Paz #Shorts",
-    "etiqueta": "LIGAPRO 2026 · FECHA 9",
-    "paleta": {
-      "fondo": "#7DBA2F",
-      "texto": "#0D1411",
-      "acento": "#FFD100",
-      "oscuro": "#0D1411",
-      "claro": "#FFFFFF"
-    },
-    "audio": "audio/clon/chatterbox_t3",
+    "titulo": "Liga de Quito vs. Independiente del Valle hoy a las 16:30 en el Rodrigo Paz (Mui + Andrea) #Shorts",
+    "etiqueta": "LIGAPRO 2026 · FECHA 9 HEXAGONAL",
+    "club": "liga",
     "franja": [
-      "LIGA DE QUITO VS. INDEPENDIENTE DEL VALLE · HOY 16:30",
-      "ESTADIO RODRIGO PAZ DELGADO · FECHA 9 HEXAGONAL",
-      "LIGAPRO 2026 · GUINEO COMUNICACIONES"
+      "LIGA DE QUITO VS. INDEPENDIENTE DEL VALLE",
+      "HOY · 16:30 · ESTADIO RODRIGO PAZ DELGADO",
+      "FECHA 9 DEL HEXAGONAL · LIGAPRO 2026",
+      "@GUINEOCOMUNICACIONES"
     ],
+    "version_voz": "ec-v3",
     "escenas": [
       {
-        "texto": "Liga de Quito e Independiente del Valle chocan hoy a las dieciséis y treinta en el Estadio Rodrigo Paz Delgado por la fecha nueve.",
+        "texto": "Casa Blanca se prepara para un choque fuerte de LigaPro entre Liga de Quito e Independiente del Valle.",
         "voz": "mui",
         "foto_commons_categoria": "Estadio Rodrigo Paz Delgado",
         "foto_n": 0,
         "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "portada",
+          "texto": "LIGA DE QUITO|VS|IDV",
+          "sobre": "LIGAPRO 2026 · FECHA 9",
+          "fecha": "05.12.2026",
+          "equipos": [
+            {
+              "escudo": "img/escudos/liga.png"
+            },
+            {
+              "escudo": "img/escudos/idv.png"
+            }
+          ],
+          "pie": "HOY · 16:30 (ECU)"
+        },
+        "hinchada": true
+      },
+      {
+        "texto": "El partido se juega hoy a las dieciséis y treinta en el Estadio Rodrigo Paz Delgado, tras tres cruces en LigaPro 2026: victoria alba dos a cero en abril y dos triunfos de Independiente por dos a cero.",
+        "voz": "andrea",
+        "foto_commons_categoria": "Estadio Rodrigo Paz Delgado",
+        "foto_n": 1,
+        "movimiento": "paneo_der",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "16:30",
+          "texto": "FECHA 9 · 3 DUELOS EN LIGAPRO 2026"
+        },
+        "transicion": "barrido"
+      },
+      {
+        "texto": "Es el tipo de partido que define el pulso del hexagonal y marca quién llega mejor al cierre del año.",
+        "voz": "mui",
+        "foto_commons_categoria": "Estadio Rodrigo Paz Delgado",
+        "foto_n": 0,
+        "movimiento": "subir",
         "grafico": {
           "tipo": "partido",
           "equipos": [
@@ -225,51 +272,24 @@
               "escudo": "img/escudos/idv.png"
             }
           ],
-          "hora": "16:30",
-          "pie": "FECHA 9 · HEXAGONAL LIGAPRO"
-        }
-      },
-      {
-        "texto": "En el historial del año ya se midieron tres veces en LigaPro: triunfo albo dos a cero en abril y dos victorias rayadas por dos a cero.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Estadio Rodrigo Paz Delgado",
-        "foto_n": 1,
-        "movimiento": "paneo_der",
+          "hora": "HOY · 16:30",
+          "pie": "RODRIGO PAZ DELGADO · QUITO"
+        },
         "transicion": "flash",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "DUELO DIRECTO EN CASA BLANCA",
-          "sobre": "LDU VS. INDEPENDIENTE DEL VALLE · 16:30",
-          "color": "#0D1411"
-        }
+        "destello": true
       },
       {
-        "texto": "Cada punto de esta jornada pesa en la tabla del hexagonal y en la carrera por los cupos a torneos Conmebol.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Estadio Rodrigo Paz Delgado",
-        "foto_n": 0,
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "16:30",
-          "texto": "FECHA 9 · RODRIGO PAZ DELGADO",
-          "color": "#FFD100"
-        }
-      },
-      {
-        "texto": "¿Quién se queda con este partidazo en Quito esta tarde: Liga o Independiente del Valle?",
+        "texto": "¿Quién se queda con los tres puntos esta tarde en Quito?",
         "voz": "mui",
         "foto_commons_categoria": "Estadio Rodrigo Paz Delgado",
         "foto_n": 1,
-        "movimiento": "bajar",
-        "transicion": "rota",
+        "movimiento": "zoom_out",
         "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/liga.png",
-          "texto": "LDU VS. IDV",
-          "sobre": "LIGAPRO 2026"
-        }
+          "tipo": "titular",
+          "texto": "¿QUIÉN GANA EN QUITO?",
+          "sobre": "LDU VS. IDV · 16:30"
+        },
+        "transicion": "rota"
       }
     ]
   }
