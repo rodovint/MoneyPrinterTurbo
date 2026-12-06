@@ -1,17 +1,61 @@
 {
- "fecha": "2026-12-06T14:15-05:00",
+ "fecha": "2026-12-06T15:06-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
    {
-    "tema": "milan - parma",
+    "tema": "ac milan",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-06T11:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "GdS: A chance to go second – Moreira and Rabiot lead Milan’s mission under Ancelotti’s gaze (SempreMilan)",
+     "Preview: AC Milan vs Parma - prediction, team news, lineups (Sports Mole)"
+    ]
+   },
+   {
+    "tema": "deportivo cuenca",
     "volumen": "200+",
     "volumen_min": 200,
+    "desde": "2026-12-06T11:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "(EN VIVO) D. Cuenca Vs. Delfín || LigaPro Serie A 2026 (Studiofutbol)",
+     "Delfín visita a Deportivo Cuenca obligado a sumar para seguir vivo en la LigaPro (El Diario Ecuador)"
+    ]
+   },
+   {
+    "tema": "atlético madrid - real betis",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-06T11:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Once con sorpresas del Atlético ante el Betis: Descansan Julián o Grimaldo (Mundo Deportivo)",
+     "Juventus goleó a Udinese en la Serie A (espn.com.pe)"
+    ]
+   },
+   {
+    "tema": "milan - parma",
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-06T11:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Milan-Parma, i numeri: 18 punti su 18 se il Milan segna per primo (365Scores)",
-     "SportMediaset XXL: Stasera Parma-Milan, Amorim ritrova Modric Video (Mediaset Infinity)"
+     "LIVE Alle 20.45 Milan-Parma, le ufficiali: Modric torna titolare. Gilardino con l'ex Lontani (La Gazzetta dello Sport)",
+     "milan-⁠parma: le formazioni ufficiali (AC Milan)"
+    ]
+   },
+   {
+    "tema": "técnico universitario - orense",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-06T10:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "(EN VIVO) Técnico Universitario Vs. Orense || LigaPro Serie A 2026 (Studiofutbol)",
+     "Orense se juega la permanencia en la Serie A, este domingo en Ambato (Machala Móvil)"
     ]
    },
    {
@@ -22,18 +66,7 @@
     "deporte_probable": true,
     "titulares": [
      "Arsenal y Tottenham empatan en el derbi de Londres por Premier League con Piero Hincapié en cancha (El Universo)",
-     "Gabriel Magalhaes salva al Arsenal de la derrota (Ecuagol)"
-    ]
-   },
-   {
-    "tema": "técnico universitario - orense",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-06T10:40:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "(EN VIVO) Técnico Universitario Vs. Orense || LigaPro Serie A 2026 (Studiofutbol)",
-     "Técnico Universitario vs. Orense EN VIVO LigaPro Hexagonal del No Descenso (Ecuavisa)"
+     "Un coloso y muchas grietas en Londres (Diario AS)"
     ]
    },
    {
@@ -43,19 +76,19 @@
     "desde": "2026-12-06T10:20:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Saiba quanto vai ganhar o campeão da Copa do Brasil (Poder360)",
-     "Torcida do Grêmio faz festa em Brasília e provoca Inter: “Vai jogar a Série B” (شبكة تواصل الإخبارية)"
+     "Você acha que foi pênalti de Wallace na final da Copa do Brasil? Vote na enquete (GZH)",
+     "Kannemann 'pede pênalti' após bola bater em braço de jogador do Grêmio (UOL)"
     ]
    },
    {
     "tema": "getafe - valencia c. f.",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2026-12-06T09:40:00-08:00",
-    "deporte_probable": false,
+    "deporte_probable": true,
     "titulares": [
-     "Final anticipada en el Coliseum (Diario AS)",
-     "Satriano y Ünal, la pareja a la que se agarra el Getafe (Mundo Deportivo)"
+     "Danjuma deja atrás 14 meses sin marcar con un doblete y se reencuentra con el gol tras el golpe más duro (MARCA)",
+     "Está es la historia patria entre el Getafe y el Valencia (HSB Noticias)"
     ]
    },
    {
@@ -70,290 +103,312 @@
     ]
    },
    {
-    "tema": "la liga",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-06T09:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Breaking: injury keeps Mbappe out of starting line-up against Bilbao (شبكة تواصل الإخبارية)",
-     "Licensable picture: Athletic Club v Real Madrid - LaLiga EA Sports 2026/27 (Reuters Connect)"
-    ]
-   },
-   {
-    "tema": "juventus - udinese",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-06T08:50:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Juve, Spalletti replica a Sabatini e spiega perché Gatti all'89' a Como: \"'Videino', cambio chi mi pare\" (Virgilio)",
-     "Serie A | Juventus-Udinese | La partita (Juventus.com)"
-    ]
-   },
-   {
-    "tema": "posiciones de schalke 04 contra borussia dortmund",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-06T08:50:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Schalke and Dortmund fans clash ahead of kickoff in one of Germany's biggest soccer rivalries (AP News)",
-     "Borussia Dortmund player ratings vs Schalke: Serhou Guirassy decides a tactical Revierderby (Yahoo Sports)"
-    ]
-   },
-   {
-    "tema": "arsenal",
+    "tema": "laliga",
     "volumen": "2000+",
     "volumen_min": 2000,
-    "desde": "2026-12-06T08:30:00-08:00",
+    "desde": "2026-12-06T09:10:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Tottenham Hotspur vs Arsenal: Premier League preview, team news, stats & head-to-head (BBC)",
-     "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test (The Guardian)"
+     "Why Kylian Mbappé did not start for Real Madrid vs Athletic Club (Get Spanish Football News)",
+     "Licensable picture: Athletic Club v Real Madrid - LaLiga EA Sports 2026/27 (Reuters Connect)"
     ]
    }
   ],
   "US": [
    {
-    "tema": "carson schwesinger",
+    "tema": "birmingham bowl",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-06T11:50:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "South Carolina locks in bowl destination. Here are the details (The State)",
+     "Sunday morning thoughts on South Carolina's bowl game, possible opponent (247Sports)"
+    ]
+   },
+   {
+    "tema": "cincinnati football",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-06T11:50:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Cincinnati hires Michigan DC Jay Hill as its new head coach (Yahoo Sports)",
+     "Gordon Monson: Jay Hill, who once might’ve been BYU’s next head coach, takes the helm at Cincinnati (The Salt Lake Tribune)"
+    ]
+   },
+   {
+    "tema": "silo",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-06T11:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Forget ‘Silo,’ This 7-Part Sci-Fi Series Is Now Surging on Streaming (Collider)",
+     "Forget The Hunger Games, 1 of the Best Post-Apocalyptic Sci-Fi Series Surges on Streaming (Comic Book Resources)"
+    ]
+   },
+   {
+    "tema": "suns vs rockets",
+    "volumen": "10000+",
+    "volumen_min": 10000,
+    "desde": "2026-12-06T11:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Suns vs. Rockets (Dec 6, 2026) Pregame (ESPN)",
+     "Game Preview: Dejounte Murray’s debut looms as Suns face Rockets (Bright Side Of The Sun)"
+    ]
+   },
+   {
+    "tema": "von miller",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-06T11:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Von Miller released by Cowboys ahead of matchup vs. Seahawks (Dallas Cowboys | Official Site of the Dallas Cowboys)",
+     "John Harbaugh: Von Miller brings style and wisdom to Giants defense (Yahoo Sports)"
+    ]
+   },
+   {
+    "tema": "st. louis vs dallas",
     "volumen": "2000+",
     "volumen_min": 2000,
-    "desde": "2026-12-06T11:00:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-06T11:40:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "How Schwesinger avoided the dreaded sophomore slump (Cleveland.com)",
-     "Carson Schwesinger's 116 Tackles Hide a Coverage Flaw Joe Burrow Can Exploit for Bengals (Yahoo Sports)"
+     "Match Preview | St. Louis CITY SC Travels to Face FC Dallas in Western Conference Semifinal on Sunday at Toyota Stadium (St. Louis CITY SC)",
+     "Hochman: Blood, sweat, no fears: How City SC is equipped for Dallas in conference semis (STLtoday.com)"
     ]
    },
    {
-    "tema": "cam little",
+    "tema": "jontay porter",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-06T11:00:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-06T11:40:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "Cam Little Wins AFC Special Teams Player of the Month (Jacksonville Jaguars)",
-     "Jaguars K Cam Little named AFC special teams player of the month (Yahoo Sports)"
+     "Why Jontay Porter took a 'blowtorch' to NBA career amid gambling addiction: 'I was risking everything' (CBS Sports)",
+     "\"You wanted this lifestyle that I had\" - Michael Porter Jr. gets brutally honest about brother Jontay's gambling downfall (Basketball Network)"
     ]
    },
    {
-    "tema": "dre greenlaw",
+    "tema": "lamppost pizza",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-06T11:00:00-08:00",
+    "desde": "2026-12-06T11:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "How DeForest Buckner ‘set the standard’ for 49ers’ D-line, from dinners to training to fishing (San Francisco Chronicle)",
-     "How 49ers D-line bonded despite constant tumult: Fly fishing, bowling, Friday dinners - The Athletic (The New York Times)"
+     "Father critically injured, daughter hospitalized after DUI suspect crashes into Lamppost Pizza in Torrance (KTLA)",
+     "8 injured, including 2 children, after vehicle crashes into Torrance restaurant (NBC Los Angeles)"
     ]
    },
    {
-    "tema": "jim harbaugh",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-06T11:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Why those who know Derek Kerr say new Michigan interim AD will 'shine' (The Detroit News)",
-     "Michigan's one-year Kyle Whittingham era will cost about $62 million, including bonues, buyouts and staff pay (FootballScoop.com)"
-    ]
-   },
-   {
-    "tema": "milan - parma",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-06T11:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Milan-Parma, le probabili formazioni di Amorim e Gilardino (La Gazzetta dello Sport)",
-     "milan-⁠parma: le formazioni ufficiali (AC Milan)"
-    ]
-   },
-   {
-    "tema": "giants qb",
+    "tema": "alabama football bowl game",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-06T11:00:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-06T11:40:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "J.J. McCarthy's future with the Giants remains uncertain (ESPN)",
-     "The Giants need a faster answer for J.J. McCarthy when the pocket goes (Yahoo Sports)"
+     "Alabama tumbles out of playoff position in the CFP rankings, while Iowa nudges into the top 10 (AP News)",
+     "Alabama plummets out of 12-team CFP field, Indiana jumps back in at No. 11 (ESPN)"
     ]
    },
    {
-    "tema": "vin diesel",
+    "tema": "gadi eisenkot",
     "volumen": "2000+",
     "volumen_min": 2000,
-    "desde": "2026-12-06T11:00:00-08:00",
+    "desde": "2026-12-06T11:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Michael Caine Was the Most Impersonated Voice in the Business (The New York Times)",
-     "I made Michael Caine’s last film: he and his brilliant wife ran the show (The Times)"
-    ]
-   },
-   {
-    "tema": "penn state wrestling",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T11:00:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "MATCH DAY: Penn State WREST at Lehigh (gopsusports.com)",
-     "Penn State vs. Lehigh Live Updates: Match-By-Match Results And Highlights (Yahoo Sports)"
-    ]
-   },
-   {
-    "tema": "qadir ismail",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T11:00:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Hallas Hall Notebook 12/4: Next man up mentality for Chicago Bears (247Sports)",
-     "Bears Elevate TE Qadir Ismail, Rule Promising Rookie Out for Week 13 vs Jaguars (Sports Illustrated)"
-    ]
-   },
-   {
-    "tema": "alamo bowl",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T11:00:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Report: Arizona to face Houston in Alamo Bowl (Arizona Sports)",
-     "Live updates: Tracking bowl selections for Texas college football teams (KSAT)"
+     "Live Updates: Gadi Eisenkot Reaches Deal to Form Government in Israel (The New York Times)",
+     "Netanyahu on course to be ousted as Gadi Eisenkot announces new Israeli government (CNN)"
     ]
    }
   ],
   "ES": [
    {
+    "tema": "televisión digital terrestre",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-06T11:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "RTVE, en el 4K HDR Summit: reivindica la TDT y propone culminar su transición a la UHD antes de 2031 (RTVE.es)",
+     "La TDT va a cambiar con grandes novedades: 5G Broadcast, emisiones interactivas y más (ADSLZone)"
+    ]
+   },
+   {
+    "tema": "lando norris",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-06T11:50:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Norris handed post-race penalty at Abu Dhabi Grand Prix (Formula 1)",
+     "McLaren lose third in 2026 F1 Constructors' Championship to Red Bull after Lando Norris given post-Abu Dhabi GP time penalty (Sky Sports)"
+    ]
+   },
+   {
+    "tema": "eisenkot",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-06T11:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Eisenkot set to become Israel’s new PM, ousting Netanyahu and promising change (The Guardian)",
+     "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms (The New York Times)"
+    ]
+   },
+   {
+    "tema": "sd huesca",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-06T11:30:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Resumen del partido SD Huesca-Real Murcia: goles, polémicas y protagonistas (3-1) (Heraldo de Aragón)",
+     "En directo: SD Huesca-Real Murcia (La Opinión de Murcia)"
+    ]
+   },
+   {
+    "tema": "atlético madrid - real betis",
+    "volumen": "50000+",
+    "volumen_min": 50000,
+    "desde": "2026-12-06T11:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Atlético de Madrid - Betis, hoy en directo: última hora de LaLiga EA Sports en vivo (Diario AS)",
+     "Descubre las alineaciones titulares del Atlético de Madrid-Real Betis Balompié (Página oficial del Atlético de Madrid)"
+    ]
+   },
+   {
+    "tema": "posiciones de getafe cf contra valencia c. f.",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-06T11:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Getafe vs Valencia: Spanish La Liga stats & head-to-head (BBC)",
+     "Danjuma ends 14-month goal drought with a brace at Getafe (Tu Futbolero)"
+    ]
+   },
+   {
+    "tema": "girona - valladolid",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-06T11:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Girona - Real Valladolid, en directo: LaLiga Hypermotion hoy en vivo (Diario AS)",
+     "Girona - Real Valladolid: alineaciones, horario, dónde ver, pronósticos y estadísticas (Betfair)"
+    ]
+   },
+   {
     "tema": "milan - parma",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T11:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Milan-Parma, le probabili formazioni di Amorim e Gilardino (La Gazzetta dello Sport)",
-     "Milan-Parma, i numeri: 18 punti su 18 se il Milan segna per primo (365Scores)"
-    ]
-   },
-   {
-    "tema": "tca",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T11:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "“Hay que desterrar la idea de que los TCA son siempre crónicos: se sale” (Deia)",
-     "Isabel Campos (ANYRE): “De los Trastornos de la Conducta Alimentaria se sale; pedir ayuda no es malo” (La Crónica de Salamanca)"
-    ]
-   },
-   {
-    "tema": "kfc",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T11:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Roscoe’s House of Chicken ‘N Waffles shutting down all restaurant locations (KTLA)",
-     "LA's world-famous Roscoe's has closed all locations out of nowhere (SFGATE)"
-    ]
-   },
-   {
-    "tema": "tottenham vs arsenal f.c. standings",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-06T10:50:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Tottenham Hotspur vs Arsenal: Premier League preview, team news, stats & head-to-head (BBC)",
-     "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test (The Guardian)"
-    ]
-   },
-   {
-    "tema": "tottenham contra arsenal",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T10:50:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Tottenham - Arsenal en directo | Última hora de Premier League en vivo hoy (MARCA)",
-     "Tottenham - Arsenal: alineaciones, horario, dónde ver, pronósticos y estadísticas (Betfair)"
-    ]
-   },
-   {
-    "tema": "trackhouse racing",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-06T10:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Travis Peterson joins Trackhouse as Director of Vehicle Performance (Motorsport.com)",
-     "Veteran Crew Chief Opens Up on Truth Behind Leaving Spire Motorsports for Key Trackhouse Role (NewsBreak: Local News & Alerts)"
-    ]
-   },
-   {
-    "tema": "giants - 49ers",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-06T10:40:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "San Francisco 49ers vs New York Giants: Where to Watch Today's Game and What Time Brock Purdy Plays (MARCA)",
-     "Fanatics Sportsbook Promo Code FOXNEWS: Get up to $1000 in FanCash for Giants vs 49ers (Fox News)"
-    ]
-   },
-   {
-    "tema": "mañana es festivo",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-06T10:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Dónde es festivo mañana, lunes, y el martes en España: comunidades que disfrutan del puente de diciembre y no tendrán que trabajar (ABC)",
-     "Dónde es festivo el lunes 7 de diciembre de 2026 y en qué comunidades hay cuatro días libres (El Confidencial)"
-    ]
-   },
-   {
-    "tema": "marta sánchez",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T10:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Marta Sánchez: \"Mi hija es la única motivación en estas fechas, pero desde que murió mi hermana ya no soy de Navidad\" (Lecturas)",
-     "Marta Sánchez y su hija Paula Cabanas protagonizan su posado más esperado y confirman el tejido estrella en Navidad (HOLA)"
-    ]
-   },
-   {
-    "tema": "vinicius",
     "volumen": "1000+",
     "volumen_min": 1000,
-    "desde": "2026-12-06T10:30:00-08:00",
+    "desde": "2026-12-06T11:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Nuevo cabreo de Vinicius tras ser sustituido (MARCA)",
-     "Duro enfado de Vinícius tras ser sustituido por Mbappé ante el Athletic Club (LaSexta)"
+     "LIVE Alle 20.45 Milan-Parma, le ufficiali: Modric torna titolare. Gilardino con l'ex Lontani (La Gazzetta dello Sport)",
+     "milan-⁠parma: le formazioni ufficiali (AC Milan)"
+    ]
+   },
+   {
+    "tema": "día de la constitución",
+    "volumen": "10000+",
+    "volumen_min": 10000,
+    "desde": "2026-12-06T11:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Armengol apela al espíritu de 1977 para equipararlo al nuevo “cambio de ciclo” libre y legítimo (EL PAÍS)",
+     "El histórico Día de la Constitución en imágenes: los adioses de Sánchez y Armengol, el izado de bandera y el besamanos (El Mundo)"
+    ]
+   },
+   {
+    "tema": "india martinez",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-06T11:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "India Martínez se convierte en madre a los 41 años y comparte la primera imagen de su bebé: \"Romeo ya está aquí con nosotros\" (HOLA)",
+     "India Martínez anuncia el nacimiento de su primer hijo, Romeo: \"No sabía que se puede llorar tanto de amor y felicidad\" (Diez Minutos ES)"
     ]
    }
   ],
   "AR": [
    {
-    "tema": "atlético madrid - real betis",
+    "tema": "posiciones de getafe cf contra valencia c. f.",
     "volumen": "200+",
     "volumen_min": 200,
+    "desde": "2026-12-06T11:50:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Getafe vs Valencia: Spanish La Liga stats & head-to-head (BBC)",
+     "Danjuma ends 14-month goal drought with a brace at Getafe (Tu Futbolero)"
+    ]
+   },
+   {
+    "tema": "milan",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-06T11:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Cuándo juegan Milan vs. Parma por la Serie A 2026/27: equipo, fecha, hora y TV en vivo (ESPN Argentina)",
+     "Milan vs Parma, en vivo, por la Serie A de Italia: minuto a minuto y qué canal pasa el partido por TV (TN)"
+    ]
+   },
+   {
+    "tema": "pinamar",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-06T11:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Rebelión churrera en Pinamar: declararon el boicot al nuevo régimen de venta ambulante en la playa y corre riesgo de caer (Infobae)",
+     "Marcha atrás en Pinamar con la licitación para la venta de churros en la playa para el verano: “Cambia el camino” (La Nación)"
+    ]
+   },
+   {
+    "tema": "gremio vs palmeiras",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-06T11:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Palmeiras y Gremio juegan la final de la Copa Brasil: los argentinos que pueden salir campeones (Olé)",
+     "José Manuel López quiere sumar la Copa de Brasil con Palmeiras (Diario Época Corrientes)"
+    ]
+   },
+   {
+    "tema": "lando norris",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-06T11:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Penalización en el GP de Abu Dabi y cambio de lugares en el Campeonato de Constructores de la F1 (TyC Sports)",
+     "Bomba en la Fórmula 1 por US$10 millones: sancionaron a Norris y Red Bull le quitó el tercer puesto a McLaren (Olé)"
+    ]
+   },
+   {
+    "tema": "atlético madrid - real betis",
+    "volumen": "10000+",
+    "volumen_min": 10000,
     "desde": "2026-12-06T11:00:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Atlético de Madrid - Betis, hoy en directo: última hora de LaLiga EA Sports en vivo (Diario AS)",
-     "Atlético Madrid vs Betis, en vivo, por La Liga de España: minuto a minuto y qué canal pasa el partido por TV (TN)"
+     "¡EN VIVO! Atlético de Madrid y Betis juegan un gran duelo por LaLiga (ESPN Argentina)",
+     "Atlético - Betis, en directo | Última hora de LaLiga EA Sports hoy en vivo (MARCA)"
     ]
    },
    {
     "tema": "milan - parma",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2026-12-06T11:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
@@ -363,199 +418,147 @@
    },
    {
     "tema": "clima necochea",
-    "volumen": "100+",
-    "volumen_min": 100,
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2026-12-06T10:30:00-08:00",
     "deporte_probable": false,
-    "titulares": []
+    "titulares": [
+     "Clima en Necochea hoy: cuál es el pronóstico del tiempo para el 6 de diciembre de 2026 (La Nación)",
+     "Cómo estará el clima este domingo en Necochea y Quequén (Diario Necochea)"
+    ]
    },
    {
     "tema": "grêmio - palmeiras",
-    "volumen": "5000+",
-    "volumen_min": 5000,
+    "volumen": "10000+",
+    "volumen_min": 10000,
     "desde": "2026-12-06T10:10:00-08:00",
     "deporte_probable": true,
     "titulares": [
      "Grêmio x Palmeiras: onde assistir ao vivo, horário e escalações para final da Copa do Brasil (ge)",
-     "Saiba quanto vai ganhar o campeão da Copa do Brasil (Poder360)"
+     "Paulo Vinicius Coelho (PVC): Copa do Brasil pode ser decidida por quem tem menos o planeta nas costas (UOL)"
     ]
    },
    {
-    "tema": "guillermina valdés",
-    "volumen": "100+",
-    "volumen_min": 100,
+    "tema": "oriana sabatini",
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2026-12-06T10:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El mensaje de Dante Ortega a Guillermina Valdés tras ser eliminado de Es mi Sueño: “La única que me apoyó incondicionalmente” (Infobae)",
-     "Dante Ortega, el nieto de Palito Ortega, se despidió de “Es mi sueño”: “Tuve que romper muchos miedos e insegu... (Caras)"
-    ]
-   },
-   {
-    "tema": "raphael",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-06T10:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Political rally of Raphael Glucksmann, centre-left candidate for the 2027 French presidential election, in Paris (Reuters Connect)",
-     "France Elections (Bluefield Daily Telegraph)"
-    ]
-   },
-   {
-    "tema": "charlotte fc - cincinnati",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-06T10:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "It's a Charlotte back to back! (roundtable.io)",
-     "Tee Higgins stars in FC Cincinnati video ahead of MLS conference semi (Yahoo Sports)"
-    ]
-   },
-   {
-    "tema": "naufragio",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T09:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Tras la tragedia migratoria, Dakar clama: \"¡Un visado denegado. Una vida en peligro!\" (Infobae)",
-     "Mauritania: Al menos 224 muertos en un naufragio, nuevas victimas de la \"Europa Fortaleza\" (La Izquierda Diario)"
-    ]
-   },
-   {
-    "tema": "kim kardashian",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T09:40:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Kim Kardashian's and Lewis Hamilton lead the stars in Abu Dhabi (Daily Mail)",
-     "Celebrity sightings at Abu Dhabi F1 2026: From Kim Kardashian to Matt Damon (The National)"
-    ]
-   },
-   {
-    "tema": "madrid",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-06T09:40:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Athletic 1-1 Real Madrid (Dec 6, 2026) Game Analysis (ESPN)",
-     "European football: Real Madrid held at Athletic Club after Tchouaméni sees red (The Guardian)"
+     "La transformación de Oriana Sabatini que desató comparaciones con Catherine Fulop (Infobae)",
+     "El rotundo cambio de look de Oriana Sabatini que despertó las comparaciones con su mamá Catherine Fulop (A24.com)"
     ]
    }
   ],
   "MX": [
    {
-    "tema": "milan - parma",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-06T11:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Milan-Parma, le formazioni ufficiali: Amorim ritrova Modric, Gilardino con Lontani (La Gazzetta dello Sport)",
-     "Milan-Parma, i numeri: 18 punti su 18 se il Milan segna per primo (365Scores)"
-    ]
-   },
-   {
-    "tema": "valencia vs",
+    "tema": "fc dallas - st. louis city sc",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-06T11:00:00-08:00",
+    "desde": "2026-12-06T12:00:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Cómo comprar entradas para el Valencia-Espanyol: precios, información del partido y venta de última hora (Goal.com)",
-     "Conoce el calendario de partidos del Valencia CF en LALIGA EA SPORTS para diciembre de 2026 (Valencia CF)"
+     "Match Preview | St. Louis CITY SC Travels to Face FC Dallas in Western Conference Semifinal on Sunday at Toyota Stadium (St. Louis CITY SC)",
+     "The Numbers Game: Two of the West's top dogs face off in semifinals (beIN SPORTS)"
     ]
    },
    {
-    "tema": "san francisco 49ers",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-06T10:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "49ers fumble away interception, Giants lead 10-6 (Yahoo Sports)",
-     "WRs Christian Watson, Matthew Golden both active for Green Bay | Packers-Saints inactives (Green Bay Packers – packers.com)"
-    ]
-   },
-   {
-    "tema": "falcons vs lions",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-06T10:50:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Michael Penix Jr. downgraded to out with shoulder injury (NBC Sports)",
-     "Atlanta Falcons Week 13 inactives vs. Detroit Lions (Big News Network.com)"
-    ]
-   },
-   {
-    "tema": "chargers vs buccaneers",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T10:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Buccaneers Face Chargers as Justin Herbert Returns at Tampa Bay (cwibc.co.id)",
-     "Best NFL Picks and Predictions Today for Week 13 (Bet the UNDER in Chargers vs. Buccaneers) (Sports Illustrated)"
-    ]
-   },
-   {
-    "tema": "grêmio - palmeiras",
+    "tema": "posiciones de getafe cf contra valencia c. f.",
     "volumen": "2000+",
     "volumen_min": 2000,
-    "desde": "2026-12-06T10:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Grêmio x Palmeiras hoje: onde assistir ao vivo e escalações (Jovem Pan)",
-     "Escalação do Grêmio: Renato reforça o meio-campo para a decisão contra o Palmeiras (Correio do Povo)"
-    ]
-   },
-   {
-    "tema": "rubén sánchez manzo",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T10:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Fallece Rubén Sánchez Manzo, esposo de Xóchitl Gálvez (El Universal)",
-     "Muere Rubén Sánchez Manzo, esposo de la excandidata presidencial, Xóchitl Gálvez (Nación321)"
-    ]
-   },
-   {
-    "tema": "lions vs falcons",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T10:20:00-08:00",
+    "desde": "2026-12-06T11:40:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Lions' Penei Sewell Carted Off With Leg Injury (Wisevoter)",
-     "Daniels (ankle) returns after locker room visit (NBC Sports)"
+     "Getafe vs Valencia: Spanish La Liga stats & head-to-head (BBC)",
+     "Emotional Arnaut Danjuma scores first Valencia goals two weeks after father's death (Goal.com)"
     ]
    },
    {
-    "tema": "pedri",
+    "tema": "shedeur sanders",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-06T10:20:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-06T11:40:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "Pedri se une a lista de lesionados de Barcelona (ESPN México)",
-     "Marc Bernal, novedad en el entrenamiento del Barcelona (Yahoo)"
+     "Deshaun Watson set for March surgery after LCL repair, but QB's future in doubt (ESPN)",
+     "NFL Network: Deshaun Watson out until late 2027 after surgeries; Browns to release QB in March (NFL.com)"
     ]
    },
    {
-    "tema": "milan vs parma",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-06T09:50:00-08:00",
+    "tema": "juventus contra udinese",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-06T11:30:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Preview: AC Milan vs Parma - prediction, team news, lineups (Sports Mole)",
-     "GdS: A chance to go second – Moreira and Rabiot lead Milan’s mission under Ancelotti’s gaze (SempreMilan)"
+     "¡EN VIVO! Juventus recibe a Udinese en una nueva jornada de la Serie A (ESPN México)",
+     "La Juve golea y convence (Plano Informativo)"
+    ]
+   },
+   {
+    "tema": "commanders vs titans",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-06T11:30:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Titans Open Against Commanders With Tate's 83 Yard Touchdown (cwibc.co.id)",
+     "Carnell Tate Posts Eye-Popping Stats & Highlights in Breakout Game for Titans vs. Commanders (Bleacher Report)"
+    ]
+   },
+   {
+    "tema": "cuando se estrena avengers doomsday",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-06T11:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "The Real ‘Avengers: Doomsday’ Watch Guide (The Ringer)",
+     "Your 'Avengers: Doomsday' Prep is Whatever You Want It to Be (Gizmodo)"
+    ]
+   },
+   {
+    "tema": "marsella - niza",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-06T11:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Marsella-Niza, un duelo al rojo vivo: choque egipcio-argelino con sabor marroquí (Goal.com)",
+     "Olympique Marsella vs Niza: Pronósticos de Apuestas, Cuotas y Alineaciones 06/12/2026 (Oddschecker)"
+    ]
+   },
+   {
+    "tema": "new york giants contra 49ers",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-06T11:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Giants descartan a Cam Skattebo; Nabers y Carter cuestionables (ESPN México)",
+     "49ers visitan a Gigantes en duelo de líderes de la Semana (Tiempo La Noticia Digital)"
+    ]
+   },
+   {
+    "tema": "atlético madrid - real betis",
+    "volumen": "20000+",
+    "volumen_min": 20000,
+    "desde": "2026-12-06T11:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "¡EN VIVO! Atlético de Madrid y Betis juegan un gran duelo por LaLiga (ESPN México)",
+     "Atlético de Madrid-Real Betis: once iniciales para un duelo directo por la parte alta (Yahoo)"
+    ]
+   },
+   {
+    "tema": "posiciones de sv elversberg contra vfb stuttgart",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-06T11:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Elversberg vs Stuttgart: German Bundesliga stats & head-to-head (BBC)",
+     "Birthday boy Noel Futkeu scores brace to lead Elversberg to stunning win over Stuttgart (Bundesliga | official website)"
     ]
    }
   ]
