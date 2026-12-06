@@ -1,0 +1,239 @@
+{
+ "titulo_fijo": "Cabeza Mágica: el rey de la Libertadores",
+ "color": "#F6C90E",
+ "lluvia": false,
+ "ambiente": "hinchada",
+ "voz": "lotes/audio/spencer.m4a",
+ "tramos": [
+  [
+   0.1,
+   5.72
+  ],
+  [
+   7.08,
+   13.86
+  ],
+  [
+   15.45,
+   19.23
+  ],
+  [
+   20.17,
+   24.99
+  ],
+  [
+   26.08,
+   31.11
+  ],
+  [
+   31.97,
+   40.08
+  ],
+  [
+   41.15,
+   46.52
+  ],
+  [
+   47.37,
+   52.54
+  ],
+  [
+   54.56,
+   58.56
+  ],
+  [
+   59.26,
+   62.12
+  ]
+ ],
+ "silencios": {
+  "52.6": 1.0
+ },
+ "subtitulos": [
+  [
+   0.1,
+   5.72,
+   "Nació en un pueblo petrolero de Santa Elena… y ningún goleador de América lo ha podido alcanzar."
+  ],
+  [
+   7.08,
+   13.86,
+   "19 de abril de 1960: primer partido de la historia de la Libertadores… y él mete cuatro goles."
+  ],
+  [
+   15.45,
+   19.23,
+   "En Montevideo no entendían por qué Peñarol había traído a un delantero ecuatoriano."
+  ],
+  [
+   20.17,
+   24.99,
+   "Lo entendieron rápido: cabezazo tras cabezazo, le pusieron Cabeza Mágica."
+  ],
+  [
+   26.08,
+   31.11,
+   "Ganó tres Libertadores: en el 60, en el 61 y en el 66."
+  ],
+  [
+   31.97,
+   40.08,
+   "Y fue dos veces campeón del mundo de clubes: le ganó al Benfica de Eusebio… y al Real Madrid, 2-0 en Montevideo y 2-0 en el Bernabéu."
+  ],
+  [
+   41.15,
+   46.52,
+   "Volvió a Guayaquil, al Barcelona, y siguió marcando en la Copa hasta 1972."
+  ],
+  [
+   47.37,
+   52.54,
+   "54 goles. Más de sesenta años después, nadie lo ha alcanzado."
+  ],
+  [
+   54.56,
+   58.56,
+   "Alberto Spencer Herrera. El ecuatoriano más grande de todos los tiempos."
+  ],
+  [
+   59.26,
+   62.12,
+   "¿Algún ecuatoriano volverá a ser el rey goleador de América?"
+  ]
+ ],
+ "escenas": [
+  {
+   "t": 0.1,
+   "img": "lotes/img/spencer/cabezazo.png",
+   "depth": "lotes/img/spencer/depth/cabezazo.png",
+   "mov": "zoom_in",
+   "texto": "EL REY DE AMÉRICA",
+   "sfx": [
+    "golpe"
+   ],
+   "video": "lotes/img/spencer/video/cabezazo.mp4"
+  },
+  {
+   "t": 7.08,
+   "img": "lotes/img/spencer/centenario.png",
+   "depth": "lotes/img/spencer/depth/centenario.png",
+   "mov": "pan_der",
+   "texto": "19/04/1960 · 4 GOLES",
+   "sfx": [
+    "whoosh"
+   ],
+   "video": "lotes/img/spencer/video/centenario.mp4",
+   "efecto": "flash"
+  },
+  {
+   "t": 15.45,
+   "img": "lotes/img/spencer/hinchas.png",
+   "depth": "lotes/img/spencer/depth/hinchas.png",
+   "mov": "sacudon",
+   "texto": "¿UN ECUATORIANO?",
+   "sfx": [
+    "zumbido"
+   ]
+  },
+  {
+   "t": 20.17,
+   "img": "lotes/img/spencer/cabeza.png",
+   "depth": "lotes/img/spencer/depth/cabeza.png",
+   "mov": "zoom_in",
+   "texto": "CABEZA MÁGICA",
+   "sfx": [
+    "golpe"
+   ],
+   "video": "lotes/img/spencer/video/cabeza.mp4",
+   "efecto": "camara_lenta"
+  },
+  {
+   "t": 26.08,
+   "img": "lotes/img/spencer/copas.png",
+   "depth": "lotes/img/spencer/depth/copas.png",
+   "mov": "pan_izq",
+   "texto": "3 LIBERTADORES · 60 · 61 · 66",
+   "sfx": [
+    "redoble"
+   ]
+  },
+  {
+   "t": 31.97,
+   "img": "lotes/img/spencer/madrid.png",
+   "depth": "lotes/img/spencer/depth/madrid.png",
+   "mov": "zoom_out",
+   "texto": "CAMPEÓN DEL MUNDO ×2",
+   "sfx": [
+    "whoosh"
+   ],
+   "efecto": "glitch"
+  },
+  {
+   "t": 36.0,
+   "img": "lotes/img/spencer/madrid.png",
+   "depth": "lotes/img/spencer/depth/madrid.png",
+   "mov": "pan_der",
+   "texto": "2-0 EN MONTEVIDEO · 2-0 EN EL BERNABÉU",
+   "marcador": [
+    "PEÑ",
+    2,
+    "RMA",
+    0
+   ],
+   "marcador_pos": "centro",
+   "efecto": "flash",
+   "sfx": [
+    "golpe"
+   ]
+  },
+  {
+   "t": 41.15,
+   "img": "lotes/img/spencer/barcelona.png",
+   "depth": "lotes/img/spencer/depth/barcelona.png",
+   "mov": "pan_izq",
+   "texto": "DE VUELTA EN GUAYAQUIL",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "t": 47.37,
+   "img": "lotes/img/spencer/marcador.png",
+   "depth": "lotes/img/spencer/depth/marcador.png",
+   "mov": "zoom_in",
+   "texto": "NADIE LO HA ALCANZADO",
+   "sfx": [
+    "redoble"
+   ],
+   "titulo": "54 GOLES",
+   "titulo_desfase": 0.3,
+   "efecto": "camara_lenta"
+  },
+  {
+   "t": 54.56,
+   "img": "lotes/img/spencer/bandera.png",
+   "depth": "lotes/img/spencer/depth/bandera.png",
+   "mov": "pan_der",
+   "texto": "CABEZA MÁGICA · 1937-2006",
+   "sfx": [
+    "golpe"
+   ],
+   "video": "lotes/img/spencer/video/bandera.mp4",
+   "titulo": "ALBERTO SPENCER"
+  },
+  {
+   "t": 59.26,
+   "img": "lotes/img/spencer/cabezazo.png",
+   "depth": "lotes/img/spencer/depth/cabezazo.png",
+   "mov": "zoom_out",
+   "texto": "¿OTRO REY DE AMÉRICA?",
+   "sfx": [
+    "click"
+   ]
+  }
+ ],
+ "cierre": {
+  "texto": "Suscríbete|una historia nueva cada semana",
+  "dur": 1.0
+ }
+}
