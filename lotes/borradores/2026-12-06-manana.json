@@ -1,0 +1,109 @@
+[
+  {
+    "titulo": "Barcelona SC vs Macará y la pelea por no descender: la racha que hoy está en juego #Shorts",
+    "etiqueta": "LIGAPRO 2026 · PENÚLTIMA FECHA",
+    "audio": "audio/74",
+    "franja": [
+      "HOY 14:00 · DEPORTIVO CUENCA VS DELFÍN · TÉCNICO VS ORENSE",
+      "HOY 16:30 · BARCELONA SC VS MACARÁ · MONUMENTAL",
+      "HORARIO UNIFICADO EN LA PELEA POR NO DESCENDER",
+      "@GUINEOCOMUNICACIONES"
+    ],
+    "escenas": [
+      {
+        "texto": "Hay un equipo que a Barcelona no lo deja ganar, y hoy llega al Monumental.",
+        "foto_commons_categoria": "Darío Benedetto",
+        "foto_n": 0,
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "portada",
+          "texto": "EL EQUIPO QUE|NO LO DEJA|GANAR",
+          "sobre": "LIGAPRO · DOMINGO DE FÚTBOL",
+          "fecha": "06.12.2026",
+          "equipos": [{"escudo": "img/escudos/barcelona.png"}, {"escudo": "img/escudos/macara.png"}],
+          "pie": "HOY 16:30 · MONUMENTAL"
+        },
+        "hinchada": true
+      },
+      {
+        "texto": "Antes, a las dos, el descenso se juega en dos canchas a la vez.",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "HORARIO UNIFICADO",
+          "sobre": "HOY 14:00 · PELEA POR NO DESCENDER"
+        },
+        "movimiento": "paneo_der",
+        "transicion": "glitch",
+        "tono": "urgente"
+      },
+      {
+        "texto": "Delfín visita a Cuenca, y si pierde, puede bajar hoy mismo.",
+        "grafico": {
+          "tipo": "partido",
+          "equipos": [
+            {"nombre": "DEP. CUENCA", "color": "#C8102E", "escudo": "img/escudos/cuenca.png"},
+            {"nombre": "DELFÍN", "color": "#003DA5", "escudo": "img/escudos/delfin.png"}
+          ],
+          "hora": "HOY · 14:00",
+          "pie": "ESTADIO ALEJANDRO SERRANO AGUILAR · CUENCA"
+        },
+        "movimiento": "zoom_out",
+        "transicion": "barrido"
+      },
+      {
+        "texto": "En Ambato, Técnico y Orense se juegan la vida por un punto.",
+        "grafico": {
+          "tipo": "partido",
+          "equipos": [
+            {"nombre": "TÉCNICO U.", "color": "#D52B1E", "escudo": "img/escudos/tecnico.png"},
+            {"nombre": "ORENSE", "color": "#1E8A4C", "escudo": "img/escudos/orense.png"}
+          ],
+          "hora": "HOY · 14:00",
+          "pie": "ESTADIO BELLAVISTA · AMBATO · TÉCNICO 43 · ORENSE 42 · DELFÍN 39"
+        },
+        "movimiento": "subir",
+        "transicion": "flash",
+        "suspenso": true
+      },
+      {
+        "texto": "Y a las cuatro y media, Barcelona recibe a Macará.",
+        "foto_commons": "Estadio Monumental Isidro Romero Carbo.jpg",
+        "movimiento": "paneo_izq",
+        "grafico": {
+          "tipo": "partido",
+          "equipos": [
+            {"nombre": "BARCELONA SC", "color": "#FFD100", "escudo": "img/escudos/barcelona.png"},
+            {"nombre": "MACARÁ", "color": "#7CC6EA", "escudo": "img/escudos/macara.png"}
+          ],
+          "hora": "HOY · 16:30",
+          "pie": "ESTADIO MONUMENTAL · GUAYAQUIL"
+        },
+        "transicion": "zoom",
+        "hinchada": true
+      },
+      {
+        "texto": "Macará le ganó las últimas cuatro, la última, tres a cero.",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "4",
+          "texto": "TRIUNFOS SEGUIDOS DE MACARÁ · 2-0 · 3-1 · 2-1 · 3-0"
+        },
+        "movimiento": "quieto",
+        "transicion": "rota",
+        "destello": true
+      },
+      {
+        "texto": "¿Hoy se rompe la racha, o Macará le hace la quinta?",
+        "foto_commons_categoria": "Darío Benedetto",
+        "foto_n": 0,
+        "movimiento": "zoom_out",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "¿SE ROMPE LA RACHA?",
+          "sobre": "BARCELONA SC VS MACARÁ · HOY 16:30"
+        },
+        "transicion": "flash"
+      }
+    ]
+  }
+]
