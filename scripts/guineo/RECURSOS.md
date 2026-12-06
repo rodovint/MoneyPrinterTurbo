@@ -388,3 +388,9 @@ Material de transmisiones/canales de terceros: máx. 2–3 s por gol, sin audio 
 ## Escudo de Barcelona SC y logo de LigaPro (Mui 06/12)
 - El escudo correcto de **Barcelona SC** es `img/escudos/Barcelonasc.png` (B.S.C. con balón). NO usar `barcelona.png` en tarjetas `partido`/`marcador`/`portada`: salió un escudo equivocado. Poner siempre `"escudo": "img/escudos/Barcelonasc.png"`.
 - Logo de LigaPro: `img/escudos/LigaPro .png` (el nombre lleva un espacio antes de .png). Mui lo pidió como foto de portada en las previas de jornada con varios partidos de la LigaPro.
+
+## Personajes reales en Guineo Animación (Mui, 06/12, corto de Spencer)
+- Cada protagonista real se dibuja con SUS rasgos: color de piel, pelo, contextura y la camiseta exacta de su época (ej. Alberto Spencer: afroecuatoriano, piel morena oscura, pelo corto negro rizado, camiseta de malla de Peñarol de los 60 a rayas negras y doradas con cuello). Nunca la figura genérica de plastilina igual al resto.
+- El protagonista debe diferenciarse de los demás muñecos (otro color de piel, camiseta, altura); el resto son genéricos.
+- Las escenas salen de detalles reales de su historia (pueblo natal, primer club, goles famosos, sus clubes; ej. Spencer: niño descalzo en Ancón entre torres petroleras, gol con Barcelona SC). Investigar la biografía antes de escribir los prompts.
+- Sin caras reconocibles igual: rasgos y vestuario sí, retrato fiel no.
