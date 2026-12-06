@@ -12,15 +12,21 @@
     "escenas": [
       {
         "texto": "Hay un equipo que a Barcelona no lo deja ganar, y hoy llega al Monumental.",
-        "foto_commons_categoria": "Darío Benedetto",
-        "foto_n": 0,
+        "foto": "img/escudos/LigaPro .png",
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "portada",
           "texto": "EL EQUIPO QUE|NO LO DEJA|GANAR",
           "sobre": "LIGAPRO · DOMINGO DE FÚTBOL",
           "fecha": "06.12.2026",
-          "equipos": [{"escudo": "img/escudos/barcelona.png"}, {"escudo": "img/escudos/macara.png"}],
+          "equipos": [
+            {
+              "escudo": "img/escudos/Barcelonasc.png"
+            },
+            {
+              "escudo": "img/escudos/macara.png"
+            }
+          ],
           "pie": "HOY 16:30 · MONUMENTAL"
         },
         "hinchada": true
@@ -41,8 +47,16 @@
         "grafico": {
           "tipo": "partido",
           "equipos": [
-            {"nombre": "DEP. CUENCA", "color": "#C8102E", "escudo": "img/escudos/cuenca.png"},
-            {"nombre": "DELFÍN", "color": "#003DA5", "escudo": "img/escudos/delfin.png"}
+            {
+              "nombre": "DEP. CUENCA",
+              "color": "#C8102E",
+              "escudo": "img/escudos/cuenca.png"
+            },
+            {
+              "nombre": "DELFÍN",
+              "color": "#003DA5",
+              "escudo": "img/escudos/delfin.png"
+            }
           ],
           "hora": "HOY · 14:00",
           "pie": "ESTADIO ALEJANDRO SERRANO AGUILAR · CUENCA"
@@ -55,8 +69,16 @@
         "grafico": {
           "tipo": "partido",
           "equipos": [
-            {"nombre": "TÉCNICO U.", "color": "#D52B1E", "escudo": "img/escudos/tecnico.png"},
-            {"nombre": "ORENSE", "color": "#1E8A4C", "escudo": "img/escudos/orense.png"}
+            {
+              "nombre": "TÉCNICO U.",
+              "color": "#D52B1E",
+              "escudo": "img/escudos/tecnico.png"
+            },
+            {
+              "nombre": "ORENSE",
+              "color": "#1E8A4C",
+              "escudo": "img/escudos/orense.png"
+            }
           ],
           "hora": "HOY · 14:00",
           "pie": "ESTADIO BELLAVISTA · AMBATO · TÉCNICO 43 · ORENSE 42 · DELFÍN 39"
@@ -72,8 +94,16 @@
         "grafico": {
           "tipo": "partido",
           "equipos": [
-            {"nombre": "BARCELONA SC", "color": "#FFD100", "escudo": "img/escudos/barcelona.png"},
-            {"nombre": "MACARÁ", "color": "#7CC6EA", "escudo": "img/escudos/macara.png"}
+            {
+              "nombre": "BARCELONA SC",
+              "color": "#FFD100",
+              "escudo": "img/escudos/Barcelonasc.png"
+            },
+            {
+              "nombre": "MACARÁ",
+              "color": "#7CC6EA",
+              "escudo": "img/escudos/macara.png"
+            }
           ],
           "hora": "HOY · 16:30",
           "pie": "ESTADIO MONUMENTAL · GUAYAQUIL"
@@ -94,8 +124,7 @@
       },
       {
         "texto": "¿Hoy se rompe la racha, o Macará le hace la quinta?",
-        "foto_commons_categoria": "Darío Benedetto",
-        "foto_n": 0,
+        "foto": "img/escudos/LigaPro .png",
         "movimiento": "zoom_out",
         "grafico": {
           "tipo": "titular",

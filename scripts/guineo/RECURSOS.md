@@ -384,3 +384,7 @@ Material de transmisiones/canales de terceros: máx. 2–3 s por gol, sin audio 
 - Se baja con la skill descargar-videos (buzón de la laptop). Si este chat no está conectado a la laptop, se le dice EN LA PRIMERA LÍNEA y se le pide abrir el chat en la app de escritorio o mandar el archivo; mientras, se deja todo listo.
 - Máximo 3 segundos del clip, dentro de una escena con el estilo de siempre (karaoke, franja, etiqueta, transición), con `"video": "img/<carpeta>/<clip>.mp4"`, `"video_inicio": <seg>`, `"video_dur": 3` y `"credito": "Video: <dueño> (@cuenta)"`.
 - El clip ajeno NO se sube al repo público: el reel se renderiza en la sesión de Claude (o en guineo-privado cuando exista) y se le entrega el mp4.
+
+## Escudo de Barcelona SC y logo de LigaPro (Mui 06/12)
+- El escudo correcto de **Barcelona SC** es `img/escudos/Barcelonasc.png` (B.S.C. con balón). NO usar `barcelona.png` en tarjetas `partido`/`marcador`/`portada`: salió un escudo equivocado. Poner siempre `"escudo": "img/escudos/Barcelonasc.png"`.
+- Logo de LigaPro: `img/escudos/LigaPro .png` (el nombre lleva un espacio antes de .png). Mui lo pidió como foto de portada en las previas de jornada con varios partidos de la LigaPro.
