@@ -144,7 +144,6 @@
    "sfx": [
     "golpe"
    ],
-   "video": "lotes/img/spencer/video/cabeza.mp4",
    "efecto": "camara_lenta"
   },
   {
@@ -218,7 +217,6 @@
    "sfx": [
     "golpe"
    ],
-   "video": "lotes/img/spencer/video/bandera.mp4",
    "titulo": "ALBERTO SPENCER"
   },
   {
@@ -235,5 +233,6 @@
  "cierre": {
   "texto": "Suscríbete|una historia nueva cada semana",
   "dur": 1.0
- }
+ },
+ "nota": "05/12: clips LTX en cabezazo y centenario; cabeza y bandera en 2.5D (cupo de ZeroGPU agotado)"
 }
