@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Job 52 (2026-12-05): revisar la voz clonada de mano-suarez (whisper con tiempos y probabilidad por palabra)
+# Job 53 (2026-12-06): transcribir la voz de Mui para Spencer v2
 set -u
-mkdir -p cinecode/out/suarez
+mkdir -p cinecode/out/spencer
 pip install -q faster-whisper numpy >/dev/null 2>&1
-ffmpeg -loglevel error -y -i lotes/audio/mano-suarez-clon.wav -ac 1 -ar 16000 -f f32le /tmp/v.raw
+ffmpeg -loglevel error -y -i lotes/audio/spencer.m4a -ac 1 -ar 16000 -f f32le /tmp/v.raw
 python3 - <<'PY'
 import json, numpy as np
 from faster_whisper import WhisperModel
-m = WhisperModel("small", compute_type="int8")
+m = WhisperModel("medium", compute_type="int8")
 segs, _ = m.transcribe(np.fromfile("/tmp/v.raw", dtype=np.float32), language="es", word_timestamps=True, vad_filter=False)
 out = []
 for s in segs:
@@ -16,5 +16,5 @@ for s in segs:
     print(f"{s.start:6.2f}-{s.end:6.2f} {s.text}")
     for w in ws:
         if w[3] < 0.5: print("   dudosa:", w)
-json.dump(out, open("cinecode/out/suarez/whisper.json", "w"), ensure_ascii=False, indent=1)
+json.dump(out, open("cinecode/out/spencer/whisper.json", "w"), ensure_ascii=False, indent=1)
 PY
