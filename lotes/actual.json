@@ -1,84 +1,73 @@
 [
-  {
-    "titulo": "¿Deadpool quiere comprar a Emelec? El rumor de Joyasfutboleros y la realidad SAD #Shorts",
-    "etiqueta": "EMELEC · DEBATE SAD Y REDES",
-    "club": "emelec",
-    "franja": [
-      "EMELEC · RUMOR EN REDES VS. REALIDAD SAD",
-      "POST DE JOYASFUTBOLEROS · ASAMBLEA DE SOCIOS",
-      "DEBATE SAD · GUINEO COMUNICACIONES",
-      "@GUINEOCOMUNICACIONES"
-    ],
-    "version_voz": "ec-v3",
-    "audio": "audio/deadpool_emelec",
-    "escenas": [
-      {
-        "texto": "En redes sociales empezó a circular un post que encendió el debate alrededor del Bombillo.",
-        "voz": "mui",
-        "foto": "img/IMG_5706.jpeg",
-        "movimiento": "paneo_der",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "MOVIMIENTO EN REDES",
-          "sobre": "CLUB SPORT EMELEC"
-        },
-        "transicion": "corte",
-        "hinchada": true
-      },
-      {
-        "texto": "La publicación apareció en la página Joyasfutboleros y se compartió en historias asegurando que el grupo de Ryan Reynolds, conocido como Deadpool, habría puesto su mirada en Emelec tras pasar a Sociedad Anónima Deportiva.",
-        "voz": "andrea",
-        "foto": "img/IMG_5707.png",
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "POST DE JOYASFUTBOLEROS",
-          "sobre": "RYAN REYNOLDS · DEBATE SAD"
-        },
-        "transicion": "barrido"
-      },
-      {
-        "texto": "No existe confirmación oficial de Ryan Reynolds por el club; la dirigencia ha estimado la operación SAD entre cincuenta y sesenta millones de dólares y convocó a segunda asamblea este cinco de diciembre.",
-        "dicho": "No existe confirmación ofisial de Raian Reinolds por el club; la dirigensia ha estimado la operasión SAD entre sinkuenta y sesenta millones de dólares y konbokó a segunda asamblea este sinko de disiembre.",
-        "voz": "andrea",
-        "foto": "img/IMG_5705.jpeg",
-        "movimiento": "paneo_izq",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "USD 50-60M",
-          "texto": "ESTIMACIÓN SAD · ASAMBLEA 5 DIC"
-        },
-        "transicion": "flash",
-        "suspenso": true
-      },
-      {
-        "texto": "Imagínate a Deadpool tirando chistes en el Capwell; suena chistoso para el meme, pero el hincha quiere certezas y orden.",
-        "voz": "mui",
-        "foto_commons_categoria": "Estadio George Capwell",
-        "foto_n": 0,
-        "movimiento": "subir",
-        "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/emelec.png",
-          "color": "#0A2240",
-          "sobre": "MODO MEME · DEADPOOL",
-          "texto": "FUTURO DE EMELEC"
-        },
-        "transicion": "glitch"
-      },
-      {
-        "texto": "¿Tú le creerías este cuento a Deadpool o qué esperas que pase con Emelec en este debate?",
-        "voz": "mui",
-        "foto_commons_categoria": "Estadio George Capwell",
-        "foto_n": 1,
-        "movimiento": "zoom_out",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "¿HUMO O REALIDAD?",
-          "sobre": "CLUB SPORT EMELEC"
-        },
-        "transicion": "rota"
-      }
-    ]
-  }
+ {
+  "titulo": "John Mercado, doble asistencia con el Sparta Praga ante el Mladá Boleslav #Shorts",
+  "etiqueta": "LEGIONARIOS · REPÚBLICA CHECA",
+  "franja": ["SPARTA PRAGA 2-2 MLADÁ BOLESLAV", "DOBLE ASISTENCIA DE JOHN MERCADO", "8 GOLES Y 5 ASISTENCIAS EN LA TEMPORADA", "@GUINEOCOMUNICACIONES"],
+  "escenas": [
+   {
+    "texto": "Dos pases, dos goles: el ecuatoriano que manda en el Sparta Praga.",
+    "voz": "mui",
+    "foto_commons_categoria": "John Mercado",
+    "movimiento": "zoom_in",
+    "grafico": {"tipo": "titular", "texto": "DOS PASES, DOS GOLES", "sobre": "SPARTA PRAGA · REP. CHECA"},
+    "hinchada": true
+   },
+   {
+    "texto": "John Mercado le sirvió los dos goles a Jonatan Brunes ante el Mladá Boleslav.",
+    "dicho": "Yon Mercado le sirvió los dos goles a Yónatan Brúnes ante el Mlada Bóleslaf.",
+    "voz": "andrea",
+    "movimiento": "quieto",
+    "grafico": {"tipo": "marcador", "equipos": [{"nombre": "SPARTA PRAGA", "color": "#8B1E2D", "goles": 2}, {"nombre": "MLADÁ BOLESLAV", "color": "#1C3F95", "goles": 2}], "pie": "CHANCE LIGA · FECHA 17 · 2 ASISTENCIAS DE MERCADO"},
+    "transicion": "flash",
+    "tono": "urgente"
+   },
+   {
+    "texto": "Primero, al minuto veintitrés: centro rasante desde la izquierda y Brunes la empujó desde el punto penal.",
+    "dicho": "Primero, al minuto veintitrés: centro rasante desde la izquierda y Brúnes la empujó desde el punto penal.",
+    "voz": "andrea",
+    "grafico": {"tipo": "tv", "titulo": "ASÍ FUE EL 1-1 AL MINUTO 23",
+     "local": {"nombre": "SPARTA", "color": "#8B1E2D"}, "rival": {"nombre": "BOLESLAV", "color": "#FFFFFF"},
+     "jugadores": [{"id": "7", "equipo": "local", "x": 15, "y": 30}, {"id": "9", "equipo": "local", "x": 55, "y": 26},
+                   {"id": "4", "equipo": "rival", "x": 42, "y": 16}, {"id": "5", "equipo": "rival", "x": 58, "y": 15}, {"id": "1", "equipo": "rival", "x": 50, "y": 4, "arquero": true}],
+     "balon": "7",
+     "pasos": [{"mover": {"7": [12, 16]}, "balon": [12, 16], "flecha": "conduccion", "texto": "MERCADO POR IZQUIERDA"},
+               {"mover": {"9": [50, 12]}, "balon": [50, 12], "flecha": "pase", "texto": "CENTRO RASANTE"},
+               {"balon": [52, -2], "flecha": "tiro", "gol": true, "texto": "¡GOL DE BRUNES!"}],
+     "marcador": {"local": "SPA", "rival": "MBL", "antes": [0, 1], "despues": [1, 1], "minuto": "23'"}},
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Y en el descuento del primer tiempo, se la dejó solo en el área para el dos a uno.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "grafico": {"tipo": "escudo", "escudo": "img/escudos/sparta.png", "texto": "45+3' · OTRA VEZ MERCADO", "sobre": "SEGUNDA ASISTENCIA"},
+    "transicion": "barrido",
+    "destello": true
+   },
+   {
+    "texto": "Al final fue empate a dos, en el debut en casa del técnico Ronny Deila.",
+    "dicho": "Al final fue empate a dos, en el debut en casa del técnico Roni Déila.",
+    "voz": "andrea",
+    "movimiento": "paneo_izq",
+    "grafico": {"tipo": "titular", "texto": "EMPATE EN LETNÁ", "sobre": "DEBUT EN CASA DE RONNY DEILA"},
+    "transicion": "rota"
+   },
+   {
+    "texto": "Mercado ya suma ocho goles y cinco asistencias en la temporada.",
+    "voz": "andrea",
+    "movimiento": "bajar",
+    "grafico": {"tipo": "cifra", "valor": "13", "texto": "GOLES + ASISTENCIAS (8 + 5) EN LA TEMPORADA"},
+    "transicion": "zoom"
+   },
+   {
+    "texto": "¿Mercado merece más minutos en la Tri?",
+    "voz": "mui",
+    "foto_commons_categoria": "John Mercado",
+    "foto_n": 1,
+    "movimiento": "zoom_out",
+    "grafico": {"tipo": "titular", "texto": "¿MÁS MINUTOS EN LA TRI?", "sobre": "COMENTA"},
+    "transicion": "flash"
+   }
+  ]
+ }
 ]
