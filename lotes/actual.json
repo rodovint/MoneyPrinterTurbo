@@ -6,7 +6,7 @@
     "franja": [
       "EMELEC · RUMOR EN REDES VS. REALIDAD SAD",
       "POST DE JOYASFUTBOLEROS · ASAMBLEA DE SOCIOS",
-      "JOSÉ DAVID JIMÉNEZ · GUINEO COMUNICACIONES",
+      "DEBATE SAD · GUINEO COMUNICACIONES",
       "@GUINEOCOMUNICACIONES"
     ],
     "version_voz": "ec-v3",
@@ -15,13 +15,13 @@
       {
         "texto": "En redes sociales empezó a circular un post que encendió el debate alrededor del Bombillo.",
         "voz": "mui",
-        "foto_commons_categoria": "Club Sport Emelec",
-        "foto_n": 0,
-        "movimiento": "zoom_in",
+        "foto": "img/IMG_5706.jpeg",
+        "movimiento": "paneo_der",
         "grafico": {
           "tipo": "titular",
           "texto": "MOVIMIENTO EN REDES",
-          "sobre": "CLUB SPORT EMELEC"
+          "sobre": "CLUB SPORT EMELEC",
+          "posicion": "abajo"
         },
         "transicion": "corte",
         "hinchada": true
@@ -29,9 +29,8 @@
       {
         "texto": "La publicación apareció en la página Joyasfutboleros y se compartió en historias asegurando que el grupo de Ryan Reynolds, conocido como Deadpool, habría puesto su mirada en Emelec tras pasar a Sociedad Anónima Deportiva.",
         "voz": "andrea",
-        "foto_commons_categoria": "Estadio George Capwell",
-        "foto_n": 1,
-        "movimiento": "paneo_der",
+        "foto": "img/IMG_5710.png",
+        "movimiento": "zoom_in",
         "grafico": {
           "tipo": "titular",
           "texto": "POST DE JOYASFUTBOLEROS",
@@ -40,11 +39,10 @@
         "transicion": "barrido"
       },
       {
-        "texto": "No existe confirmación oficial de Ryan Reynolds por el club; la dirigencia de José David Jiménez ha estimado la operación SAD entre cincuenta y sesenta millones de dólares y convocó a segunda asamblea este cinco de diciembre.",
-        "dicho": "No existe confirmación ofisial de Raian Reinolds por el club; la dirigensia de José David Jiménez ha estimado la operasión SAD entre sinkuenta y sesenta millones de dólares y konbokó a segunda asamblea este sinko de disiembre.",
+        "texto": "No existe confirmación oficial de Ryan Reynolds por el club; la dirigencia ha estimado la operación SAD entre cincuenta y sesenta millones de dólares y convocó a segunda asamblea este cinco de diciembre.",
+        "dicho": "No existe confirmación ofisial de Raian Reinolds por el club; la dirigensia ha estimado la operasión SAD entre sinkuenta y sesenta millones de dólares y konbokó a segunda asamblea este sinko de disiembre.",
         "voz": "andrea",
-        "foto_commons_categoria": "Guayaquil",
-        "foto_n": 2,
+        "foto": "img/IMG_5705.jpeg",
         "movimiento": "paneo_izq",
         "grafico": {
           "tipo": "cifra",
@@ -58,7 +56,7 @@
         "texto": "Imagínate a Deadpool tirando chistes en el Capwell; suena chistoso para el meme, pero el hincha quiere certezas y orden.",
         "voz": "mui",
         "foto_commons_categoria": "Club Sport Emelec",
-        "foto_n": 3,
+        "foto_n": 1,
         "movimiento": "subir",
         "grafico": {
           "tipo": "escudo",
@@ -73,7 +71,7 @@
         "texto": "¿Tú le creerías este cuento a Deadpool o qué esperas que pase con Emelec en este debate?",
         "voz": "mui",
         "foto_commons_categoria": "Estadio George Capwell",
-        "foto_n": 4,
+        "foto_n": 2,
         "movimiento": "zoom_out",
         "grafico": {
           "tipo": "titular",
