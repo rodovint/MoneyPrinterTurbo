@@ -1,67 +1,84 @@
 [
   {
-    "titulo": "Liga de Quito remontó 2-1 a Independiente del Valle: doblete de Estrada y pelea por Libertadores #Shorts",
-    "etiqueta": "LIGAPRO 2026 · FECHA 9 HEXAGONAL",
-    "club": "liga",
+    "titulo": "¿Deadpool quiere comprar a Emelec? El rumor de Joyasfutboleros y la realidad SAD #Shorts",
+    "etiqueta": "EMELEC · DEBATE SAD Y REDES",
+    "club": "emelec",
     "franja": [
-      "LIGA DE QUITO 2 - 1 INDEPENDIENTE DEL VALLE",
-      "ESTADIO RODRIGO PAZ DELGADO · 05.12.2026 · 16:30 ECT",
-      "DOBLETE DE MICHAEL ESTRADA · PELEA POR LIBERTADORES 2027",
+      "EMELEC · RUMOR EN REDES VS. REALIDAD SAD",
+      "POST DE JOYASFUTBOLEROS · ASAMBLEA DE SOCIOS",
+      "JOSÉ DAVID JIMÉNEZ · GUINEO COMUNICACIONES",
       "@GUINEOCOMUNICACIONES"
     ],
     "version_voz": "ec-v3",
-    "audio": "audio/R22",
+    "audio": "audio/deadpool_emelec",
     "escenas": [
       {
-        "texto": "¡Qué remontada se armó en el Rodrigo Paz y cómo se apretó la recta final del hexagonal!",
+        "texto": "En redes sociales empezó a circular un post que encendió el debate alrededor del Bombillo.",
         "voz": "mui",
-        "foto_commons_categoria": "Estadio Rodrigo Paz Delgado",
+        "foto_commons_categoria": "Club Sport Emelec",
         "foto_n": 0,
         "movimiento": "zoom_in",
         "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/LigaPro .png",
-          "sobre": "LIGAPRO 2026 · FECHA 9",
-          "texto": "REMONTADA EN QUITO"
+          "tipo": "titular",
+          "texto": "MOVIMIENTO EN REDES",
+          "sobre": "CLUB SPORT EMELEC"
         },
-        "transicion": "corte"
+        "transicion": "corte",
+        "hinchada": true
       },
       {
-        "texto": "Este sábado cinco de diciembre a las dieciséis y treinta en el Estadio Rodrigo Paz Delgado, Liga de Quito remontó y venció dos a uno a Independiente del Valle con doblete de Michael Estrada, incluyendo un penal en el segundo tiempo.",
+        "texto": "La publicación apareció en la página Joyasfutboleros y se compartió en historias asegurando que el grupo de Ryan Reynolds, conocido como Deadpool, habría puesto su mirada en Emelec tras pasar a Sociedad Anónima Deportiva.",
         "voz": "andrea",
-        "foto_commons_categoria": "Quito",
-        "foto_n": 0,
+        "foto_commons_categoria": "Estadio George Capwell",
+        "foto_n": 1,
         "movimiento": "paneo_der",
         "grafico": {
-          "tipo": "cifra",
-          "valor": "2 - 1",
-          "texto": "LDU VS IDV · DOBLETE DE MICHAEL ESTRADA"
+          "tipo": "titular",
+          "texto": "POST DE JOYASFUTBOLEROS",
+          "sobre": "RYAN REYNOLDS · DEBATE SAD"
         },
         "transicion": "barrido"
       },
       {
-        "texto": "Con este triunfo, Liga cortó la racha de tres derrotas ante Independiente del Valle en la temporada y se mantiene con vida en la pelea por un cupo a la Copa Libertadores dos mil veintisiete a falta de una fecha.",
+        "texto": "No existe confirmación oficial de Ryan Reynolds por el club; la dirigencia de José David Jiménez ha estimado la operación SAD entre cincuenta y sesenta millones de dólares y convocó a segunda asamblea este cinco de diciembre.",
+        "dicho": "No existe confirmación ofisial de Raian Reinolds por el club; la dirigensia de José David Jiménez ha estimado la operasión SAD entre sinkuenta y sesenta millones de dólares y konbokó a segunda asamblea este sinko de disiembre.",
         "voz": "andrea",
-        "foto_commons_categoria": "Estadio Rodrigo Paz Delgado",
-        "foto_n": 1,
+        "foto_commons_categoria": "Guayaquil",
+        "foto_n": 2,
         "movimiento": "paneo_izq",
         "grafico": {
-          "tipo": "titular",
-          "texto": "SIGUE VIVA LA PELEA A LIBERTADORES",
-          "sobre": "A UNA FECHA DEL FINAL DEL HEXAGONAL"
+          "tipo": "cifra",
+          "valor": "USD 50-60M",
+          "texto": "ESTIMACIÓN SAD · ASAMBLEA 5 DIC"
         },
-        "transicion": "flash"
+        "transicion": "flash",
+        "suspenso": true
       },
       {
-        "texto": "¿Crees que esta remontada de Liga le alcanza para meterse a la Libertadores o qué te dejó la fecha?",
+        "texto": "Imagínate a Deadpool tirando chistes en el Capwell; suena chistoso para el meme, pero el hincha quiere certezas y orden.",
         "voz": "mui",
-        "foto_commons_categoria": "Quito",
-        "foto_n": 1,
+        "foto_commons_categoria": "Club Sport Emelec",
+        "foto_n": 3,
         "movimiento": "subir",
         "grafico": {
+          "tipo": "escudo",
+          "escudo": "img/escudos/emelec.png",
+          "color": "#0A2240",
+          "sobre": "MODO MEME · DEADPOOL",
+          "texto": "FUTURO DE EMELEC"
+        },
+        "transicion": "glitch"
+      },
+      {
+        "texto": "¿Tú le creerías este cuento a Deadpool o qué esperas que pase con Emelec en este debate?",
+        "voz": "mui",
+        "foto_commons_categoria": "Estadio George Capwell",
+        "foto_n": 4,
+        "movimiento": "zoom_out",
+        "grafico": {
           "tipo": "titular",
-          "texto": "¿ALCANZA PARA LIBERTADORES?",
-          "sobre": "LIGA DE QUITO 2 - 1 IDV · FECHA 9"
+          "texto": "¿HUMO O REALIDAD?",
+          "sobre": "CLUB SPORT EMELEC"
         },
         "transicion": "rota"
       }
