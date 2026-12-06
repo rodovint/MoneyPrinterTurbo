@@ -6,127 +6,134 @@
  "voz": "lotes/audio/spencer.m4a",
  "tramos": [
   [
-   0.1,
-   5.72
+   1.3,
+   6.7
   ],
   [
-   7.08,
-   13.86
+   7.5,
+   13.96
   ],
   [
-   15.45,
-   19.23
+   15.1,
+   18.9
   ],
   [
-   20.17,
-   24.99
+   19.75,
+   24.08
   ],
   [
-   26.08,
-   31.11
+   25.18,
+   29.2
   ],
   [
-   31.97,
-   40.08
+   30.35,
+   38.5
   ],
   [
-   41.15,
-   46.52
+   39.25,
+   44.95
   ],
   [
-   47.37,
-   52.54
+   46.03,
+   47.32
   ],
   [
-   54.56,
-   58.56
+   49.38,
+   50.82
   ],
   [
-   59.26,
-   62.12
+   52.1,
+   55.7
+  ],
+  [
+   56.65,
+   59.5
   ]
  ],
  "silencios": {
-  "52.6": 1.0
+  "51.0": 1.0
  },
  "subtitulos": [
   [
-   0.1,
-   5.72,
+   1.3,
+   6.7,
    "Nació en un pueblo petrolero de Santa Elena… y ningún goleador de América lo ha podido alcanzar."
   ],
   [
-   7.08,
-   13.86,
+   7.5,
+   13.96,
    "19 de abril de 1960: primer partido de la historia de la Libertadores… y él mete cuatro goles."
   ],
   [
-   15.45,
-   19.23,
+   15.1,
+   18.9,
    "En Montevideo no entendían por qué Peñarol había traído a un delantero ecuatoriano."
   ],
   [
-   20.17,
-   24.99,
+   19.75,
+   24.08,
    "Lo entendieron rápido: cabezazo tras cabezazo, le pusieron Cabeza Mágica."
   ],
   [
-   26.08,
-   31.11,
+   25.18,
+   29.2,
    "Ganó tres Libertadores: en el 60, en el 61 y en el 66."
   ],
   [
-   31.97,
-   40.08,
-   "Y fue dos veces campeón del mundo de clubes: le ganó al Benfica de Eusebio… y al Real Madrid, 2-0 en Montevideo y 2-0 en el Bernabéu."
+   30.35,
+   38.5,
+   "Y fue dos veces campeón del mundo de clubes: le ganó al Benfica de Eusebio y al Real Madrid, 2-0 en Montevideo y 2-0 en el Bernabéu."
   ],
   [
-   41.15,
-   46.52,
+   39.25,
+   44.95,
    "Volvió a Guayaquil, al Barcelona, y siguió marcando en la Copa hasta 1972."
   ],
   [
-   47.37,
-   52.54,
-   "54 goles. Más de sesenta años después, nadie lo ha alcanzado."
+   46.03,
+   47.32,
+   "54 goles…"
   ],
   [
-   54.56,
-   58.56,
+   49.38,
+   50.82,
+   "nadie lo ha alcanzado."
+  ],
+  [
+   52.1,
+   55.7,
    "Alberto Spencer Herrera. El ecuatoriano más grande de todos los tiempos."
   ],
   [
-   59.26,
-   62.12,
+   56.65,
+   59.5,
    "¿Algún ecuatoriano volverá a ser el rey goleador de América?"
   ]
  ],
  "escenas": [
   {
-   "t": 0.1,
-   "img": "lotes/img/spencer/cabezazo.png",
-   "depth": "lotes/img/spencer/depth/cabezazo.png",
+   "t": 1.3,
+   "img": "lotes/img/spencer/ancon.png",
+   "depth": "lotes/img/spencer/depth/ancon.png",
    "mov": "zoom_in",
    "texto": "EL REY DE AMÉRICA",
    "sfx": [
     "golpe"
-   ],
-   "video": "lotes/img/spencer/video/cabezazo.mp4"
+   ]
   },
   {
-   "t": 7.08,
-   "img": "lotes/img/spencer/centenario.png",
-   "depth": "lotes/img/spencer/depth/centenario.png",
+   "t": 7.5,
+   "img": "lotes/img/spencer/cabezazo.png",
+   "depth": "lotes/img/spencer/depth/cabezazo.png",
    "mov": "pan_der",
    "texto": "19/04/1960 · 4 GOLES",
    "sfx": [
     "whoosh"
    ],
-   "video": "lotes/img/spencer/video/centenario.mp4",
    "efecto": "flash"
   },
   {
-   "t": 15.45,
+   "t": 15.1,
    "img": "lotes/img/spencer/hinchas.png",
    "depth": "lotes/img/spencer/depth/hinchas.png",
    "mov": "sacudon",
@@ -136,7 +143,7 @@
    ]
   },
   {
-   "t": 20.17,
+   "t": 19.75,
    "img": "lotes/img/spencer/cabeza.png",
    "depth": "lotes/img/spencer/depth/cabeza.png",
    "mov": "zoom_in",
@@ -147,7 +154,7 @@
    "efecto": "camara_lenta"
   },
   {
-   "t": 26.08,
+   "t": 25.18,
    "img": "lotes/img/spencer/copas.png",
    "depth": "lotes/img/spencer/depth/copas.png",
    "mov": "pan_izq",
@@ -157,7 +164,7 @@
    ]
   },
   {
-   "t": 31.97,
+   "t": 30.35,
    "img": "lotes/img/spencer/madrid.png",
    "depth": "lotes/img/spencer/depth/madrid.png",
    "mov": "zoom_out",
@@ -168,11 +175,14 @@
    "efecto": "glitch"
   },
   {
-   "t": 36.0,
+   "t": 35.0,
    "img": "lotes/img/spencer/madrid.png",
    "depth": "lotes/img/spencer/depth/madrid.png",
    "mov": "pan_der",
    "texto": "2-0 EN MONTEVIDEO · 2-0 EN EL BERNABÉU",
+   "sfx": [
+    "golpe"
+   ],
    "marcador": [
     "PEÑ",
     2,
@@ -180,39 +190,37 @@
     0
    ],
    "marcador_pos": "centro",
-   "efecto": "flash",
-   "sfx": [
-    "golpe"
-   ]
+   "efecto": "flash"
   },
   {
-   "t": 41.15,
+   "t": 39.25,
    "img": "lotes/img/spencer/barcelona.png",
    "depth": "lotes/img/spencer/depth/barcelona.png",
-   "mov": "pan_izq",
-   "texto": "DE VUELTA EN GUAYAQUIL",
+   "mov": "zoom_in",
+   "texto": "GOLES CON BARCELONA SC",
    "sfx": [
-    "whoosh"
-   ]
+    "golpe"
+   ],
+   "efecto": "flash"
   },
   {
-   "t": 47.37,
+   "t": 46.03,
    "img": "lotes/img/spencer/marcador.png",
    "depth": "lotes/img/spencer/depth/marcador.png",
-   "mov": "zoom_in",
+   "mov": "pan_izq",
    "texto": "NADIE LO HA ALCANZADO",
    "sfx": [
     "redoble"
    ],
    "titulo": "54 GOLES",
-   "titulo_desfase": 0.3,
+   "titulo_desfase": 0.2,
    "efecto": "camara_lenta"
   },
   {
-   "t": 54.56,
+   "t": 52.1,
    "img": "lotes/img/spencer/bandera.png",
    "depth": "lotes/img/spencer/depth/bandera.png",
-   "mov": "pan_der",
+   "mov": "zoom_out",
    "texto": "CABEZA MÁGICA · 1937-2006",
    "sfx": [
     "golpe"
@@ -220,10 +228,10 @@
    "titulo": "ALBERTO SPENCER"
   },
   {
-   "t": 59.26,
-   "img": "lotes/img/spencer/cabezazo.png",
-   "depth": "lotes/img/spencer/depth/cabezazo.png",
-   "mov": "zoom_out",
+   "t": 56.65,
+   "img": "lotes/img/spencer/ancon.png",
+   "depth": "lotes/img/spencer/depth/ancon.png",
+   "mov": "pan_der",
    "texto": "¿OTRO REY DE AMÉRICA?",
    "sfx": [
     "click"
@@ -234,5 +242,5 @@
   "texto": "Suscríbete|una historia nueva cada semana",
   "dur": 1.0
  },
- "nota": "05/12: clips LTX en cabezazo y centenario; cabeza y bandera en 2.5D (cupo de ZeroGPU agotado)"
+ "nota": "06/12 v2: ilustraciones de Mui (ChatGPT, estilo Kodachrome 60s, Spencer afroecuatoriano). Se corta 'más de 70 años después' (dato inexacto). Sin clips LTX: cupo ZeroGPU agotado."
 }
