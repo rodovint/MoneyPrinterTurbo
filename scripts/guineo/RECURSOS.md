@@ -394,3 +394,10 @@ Material de transmisiones/canales de terceros: máx. 2–3 s por gol, sin audio 
 - El protagonista debe diferenciarse de los demás muñecos (otro color de piel, camiseta, altura); el resto son genéricos.
 - Las escenas salen de detalles reales de su historia (pueblo natal, primer club, goles famosos, sus clubes; ej. Spencer: niño descalzo en Ancón entre torres petroleras, gol con Barcelona SC). Investigar la biografía antes de escribir los prompts.
 - Sin caras reconocibles igual: rasgos y vestuario sí, retrato fiel no.
+
+## Identidad visual de cada corto (Mui, 06/12, corto Spencer)
+- Cada Guineo Animación tiene su LOOK propio dentro de la plastilina (paleta, luz, época, textura de película), como Rattín vs Berna. Nunca el mismo estadio nocturno genérico para todos.
+- Los protagonistas reales se dibujan con sus rasgos verdaderos (etnia, color de piel, pelo, contextura, camiseta de la época), sin cara reconocible: Spencer era afroecuatoriano, piel oscura, pelo negro corto, camiseta de malla con cuello a rayas negras y doradas (Peñarol años 60).
+- Las escenas salen de detalles reales de la historia (Ancón y sus pozos petroleros, la torre del Centenario, el mate de los hinchas uruguayos, su gol con Barcelona SC), no de planos genéricos.
+- Fotos de terceros que manda Mui para referencia (ej. foto de Spencer de Nilson Tapia Suárez) sirven para describir rasgos; no se usan como referencia directa de la IA (saldría la cara real) ni se suben al repo público.
+- Cupo de Cloudflare: unos 15 dibujos del modelo 9b por día; si se va a rehacer, pedir solo las escenas que fallaron.
