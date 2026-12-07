@@ -401,3 +401,8 @@ Material de transmisiones/canales de terceros: máx. 2–3 s por gol, sin audio 
 - Las escenas salen de detalles reales de la historia (Ancón y sus pozos petroleros, la torre del Centenario, el mate de los hinchas uruguayos, su gol con Barcelona SC), no de planos genéricos.
 - Fotos de terceros que manda Mui para referencia (ej. foto de Spencer de Nilson Tapia Suárez) sirven para describir rasgos; no se usan como referencia directa de la IA (saldría la cara real) ni se suben al repo público.
 - Cupo de Cloudflare: unos 15 dibujos del modelo 9b por día; si se va a rehacer, pedir solo las escenas que fallaron.
+
+## Imagen con texto que manda Mui (Mui, 07/12, reel despedida de Benedetto)
+- Si Mui manda una publicación con texto + jugador (carta, comunicado), la PORTADA es la imagen recortada y centrada en el JUGADOR (cara visible, sin las letras). El texto de la publicación se usa más adelante en el clip, en su propia escena (recorte solo del texto, sin medias caras en el borde).
+- Recortes guardados: lotes/img/2026-12-07/benedetto-despedida.jpg (jugador), benedetto-carta.jpg (texto), benedetto-carta-completa.jpg (original).
+- Cuando Mui pide "genéralo tú aquí", el agente produce el reel (sube JSON e imágenes, espera el Release, revisa la hoja de contacto y entrega mp4 + textos SEO), aunque el agente de la mañana esté en modo manual. Sin grabación de Mui: tándem clon de Mui (gancho, revelación, pregunta) + Andrea (datos).
