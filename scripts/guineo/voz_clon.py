@@ -142,7 +142,8 @@ def revisar_toma(wav, sr, texto):
         A, B = _norm(texto), _norm(oido)
         sim = difflib.SequenceMatcher(None, A, B).ratio() if A else 1.0
         rep = max([B.count(w) for w in set(B) if len(w) > 3] or [0])  # misma palabra larga 3+ veces = bucle
-        castigo = 4 * (1 - sim) + (2.0 if rep >= 3 else 0) + (1.0 if A and B and A[0] != B[0] else 0)
+        # 07/12: una palabra mal dicha ("Enel" por "Enner") pesa más que el tono
+        castigo = 12 * (1 - sim) + (3.0 if sim < 0.95 else 0) +  (2.0 if rep >= 3 else 0) + (1.0 if A and B and A[0] != B[0] else 0)
         return castigo, sim, oido
     except Exception as e:  # sin whisper se sigue con el puntaje acústico
         print(f"  (sin revisión por transcripción: {type(e).__name__})", flush=True)
