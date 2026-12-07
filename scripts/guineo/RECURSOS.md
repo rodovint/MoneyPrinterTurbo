@@ -406,3 +406,9 @@ Material de transmisiones/canales de terceros: máx. 2–3 s por gol, sin audio 
 - Si Mui manda una publicación con texto + jugador (carta, comunicado), la PORTADA es la imagen recortada y centrada en el JUGADOR (cara visible, sin las letras). El texto de la publicación se usa más adelante en el clip, en su propia escena (recorte solo del texto, sin medias caras en el borde).
 - Recortes guardados: lotes/img/2026-12-07/benedetto-despedida.jpg (jugador), benedetto-carta.jpg (texto), benedetto-carta-completa.jpg (original).
 - Cuando Mui pide "genéralo tú aquí", el agente produce el reel (sube JSON e imágenes, espera el Release, revisa la hoja de contacto y entrega mp4 + textos SEO), aunque el agente de la mañana esté en modo manual. Sin grabación de Mui: tándem clon de Mui (gancho, revelación, pregunta) + Andrea (datos).
+
+## Clips sacados de grabaciones de pantalla (Mui, 07/12 — todos los agentes)
+- Videos que Mui graba de la pantalla del celular (con botones, logo, nombre de la cuenta, notificaciones): se recorta SOLO la imagen principal, acercando un poco, sin que se vea ningún botón, texto de la app, barra del celular ni cuenta.
+- Con estas capturas se pueden usar hasta **6 segundos** (no 3), pero nunca más de 2 s con el mismo encuadre: en el medio va un efecto (flash/corte) o la toma se va cerrando o abriendo en zoom. Prioridad: movimientos de cámara y zoom a la CARA del protagonista o al objeto del que trata el reel (el arco, el travesaño, la pelota).
+- Receta ffmpeg: `crop` fijo de la zona limpia → `scale=1080:1920` → `zoompan=z='1+0.2*on/N':x/y centrados en el punto de interés:d=1:s=1080x1920:fps=30`; dos tramos unidos con `xfade=fadewhite` de 0,25 s. Sin audio de la app. Crédito con `"credito": "Video: <cuenta>"`.
+- Sigue siendo material de terceros: el clip no va al repo público, el reel se renderiza en la sesión de Claude.
