@@ -16,14 +16,19 @@
     "foto": "img/util/verde-chroma.png",
     "movimiento": "quieto",
     "hinchada": true,
-    "dicho": "El travesaño le dijo que no a Éner… y Boca se despidió del año."
+    "dicho": "El travesaño le dijo que no a Éner… y Boca se despidió del año.",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "EL TRAVESAÑO DIJO NO",
+     "sobre": "SEMIFINAL"
+    }
    },
    {
     "texto": "Enner Valencia la tuvo en Arroyito: su cabezazo se estrelló en el travesaño.",
     "voz": "andrea",
     "foto": "img/util/verde-chroma.png",
     "movimiento": "zoom_in",
-    "transicion": "flash",
+    "transicion": "zoom",
     "credito": "Video: Fanatiz"
    },
    {
@@ -95,7 +100,7 @@
      "texto": "¿LE COSTÓ LA FINAL?",
      "sobre": "COMENTA"
     },
-    "transicion": "zoom"
+    "transicion": "flash"
    }
   ]
  }
