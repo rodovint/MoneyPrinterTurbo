@@ -1,131 +1,101 @@
 [
-  {
-    "titulo": "Darío Benedetto se va de Barcelona SC: lo que escribió en su carta #Shorts",
-    "etiqueta": "BARCELONA SC · DESPEDIDA",
-    "club": "barcelona",
-    "franja": [
-      "DARÍO BENEDETTO · BARCELONA SC 2026",
-      "SU CONTRATO TERMINA EL 31 DE DICIEMBRE",
-      "BARCELONA SC ELIGE PRESIDENTE EL 26/12",
-      "@GUINEOCOMUNICACIONES"
-    ],
-    "escenas": [
+ {
+  "titulo": "El travesaño le negó el gol a Enner Valencia y Boca se despidió del 2026 #Shorts",
+  "etiqueta": "CLAUSURA 2026 · SEMIFINAL",
+  "club": "boca",
+  "franja": [
+   "ROSARIO CENTRAL 2-0 BOCA",
+   "EL TRAVESAÑO LE NEGÓ EL GOL A ENNER",
+   "CENTRAL VS RIVER, LA FINAL",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "El travesaño le dijo que no a Enner… y Boca se despidió del año.",
+    "voz": "mui",
+    "foto": "img/util/verde-chroma.png",
+    "movimiento": "quieto",
+    "hinchada": true
+   },
+   {
+    "texto": "Enner Valencia la tuvo en Arroyito: su cabezazo se estrelló en el travesaño.",
+    "voz": "andrea",
+    "foto": "img/util/verde-chroma.png",
+    "movimiento": "zoom_in",
+    "transicion": "flash",
+    "credito": "Video: Fanatiz"
+   },
+   {
+    "texto": "Rosario Central ganó dos a cero, con goles de Di María de penal y de Vicente Pizarro.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
       {
-        "texto": "El Pipa Benedetto se va de Barcelona, y no se fue callado.",
-        "voz": "mui",
-        "foto": "img/2026-12-07/benedetto-despedida.jpg",
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "portada",
-          "texto": "EL PIPA|NO SE FUE|CALLADO",
-          "sobre": "BARCELONA SC · DESPEDIDA",
-          "fecha": "07.12.2026",
-          "pie": "LO QUE ESCRIBIÓ EN SU CARTA"
-        },
-        "hinchada": true,
-        "credito": "Foto: publicación de Darío Benedetto",
-        "foco": [
-          0.28,
-          0.23
-        ]
+       "nombre": "ROSARIO CENTRAL",
+       "color": "#1B3C8E",
+       "escudo": "img/escudos/rosario-central.png",
+       "goles": 2
       },
       {
-        "texto": "Ni siquiera lo convocaron para el último partido del año en el Monumental.",
-        "voz": "andrea",
-        "foto_commons": "Estadio Monumental Isidro Romero Carbo.jpg",
-        "movimiento": "paneo_der",
-        "grafico": {
-          "tipo": "partido",
-          "equipos": [
-            {
-              "nombre": "BARCELONA SC",
-              "color": "#FFD100",
-              "escudo": "img/escudos/Barcelonasc.png"
-            },
-            {
-              "nombre": "MACARÁ",
-              "color": "#7CC6EA",
-              "escudo": "img/escudos/macara.png"
-            }
-          ],
-          "hora": "SIN EL PIPA",
-          "pie": "06.12.2026 · DECISIÓN TÉCNICA"
-        },
-        "transicion": "glitch"
-      },
-      {
-        "texto": "Había llegado con treinta y cinco años, y con dudas por su físico.",
-        "voz": "andrea",
-        "foto_commons_categoria": "Darío Benedetto",
-        "foto_n": 1,
-        "movimiento": "zoom_out",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "35",
-          "texto": "AÑOS AL LLEGAR · CASI 2 AÑOS SIN GOL OFICIAL"
-        },
-        "transicion": "barrido"
-      },
-      {
-        "texto": "Dijo que prefería descansar antes que entrenar extra, y le llovieron críticas.",
-        "voz": "andrea",
-        "movimiento": "subir",
-        "grafico": {
-          "tipo": "cita",
-          "texto": "Descansar, porque mucha agua mata planta.",
-          "autor": "Darío Benedetto · febrero 2026"
-        },
-        "transicion": "flash"
-      },
-      {
-        "texto": "Y en mayo, dos lesiones musculares lo sacaron de la cancha.",
-        "voz": "andrea",
-        "movimiento": "paneo_izq",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "DOS LESIONES EN MAYO",
-          "sobre": "CONTRACTURA · DISTENSIÓN MUSCULAR"
-        },
-        "transicion": "rota",
-        "tono": "urgente"
-      },
-      {
-        "texto": "Pero cerró el año con diez goles, en treinta y nueve partidos.",
-        "voz": "mui",
-        "movimiento": "quieto",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "10",
-          "texto": "GOLES EN 39 PARTIDOS · 2.201 MINUTOS"
-        },
-        "transicion": "zoom",
-        "destello": true
-      },
-      {
-        "texto": "Y en su carta soltó que la verdad molesta a gente que está sucia.",
-        "voz": "mui",
-        "foto": "img/2026-12-07/benedetto-carta-vertical.png",
-        "movimiento": "quieto",
-        "transicion": "flash",
-        "suspenso": true,
-        "credito": "Carta: publicación de Darío Benedetto"
-      },
-      {
-        "texto": "¿A quién le habla el Pipa, y quién no lo dejó despedirse?",
-        "voz": "mui",
-        "foto": "img/2026-12-07/benedetto-despedida.jpg",
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "¿A QUIÉN LE HABLA?",
-          "sobre": "EL PIPA BENEDETTO"
-        },
-        "transicion": "glitch",
-        "foco": [
-          0.28,
-          0.23
-        ]
+       "nombre": "BOCA",
+       "color": "#003C8F",
+       "escudo": "img/escudos/boca.png",
+       "goles": 0
       }
-    ]
-  }
+     ],
+     "pie": "DI MARÍA (P) · PIZARRO"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Boca, que venía de ganar la Copa Argentina, se quedó sin final y cerró su temporada.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/boca.png",
+     "texto": "ADIÓS AL 2026",
+     "sobre": "ELIMINADO EN SEMIFINALES"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "La final del Clausura será Rosario Central contra River.",
+    "voz": "andrea",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "ROSARIO CENTRAL",
+       "color": "#1B3C8E",
+       "escudo": "img/escudos/rosario-central.png"
+      },
+      {
+       "nombre": "RIVER",
+       "color": "#E30613",
+       "escudo": "img/escudos/river-plate.png"
+      }
+     ],
+     "hora": "FINAL",
+     "pie": "TORNEO CLAUSURA 2026"
+    },
+    "transicion": "rota"
+   },
+   {
+    "texto": "¿Ese travesaño le costó la final a Boca?",
+    "voz": "mui",
+    "foto_commons_categoria": "Enner Valencia",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿LE COSTÓ LA FINAL?",
+     "sobre": "COMENTA"
+    },
+    "transicion": "zoom"
+   }
+  ]
+ }
 ]
