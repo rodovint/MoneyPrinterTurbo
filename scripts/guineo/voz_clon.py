@@ -10,7 +10,8 @@ import hashlib, json, os, sys, time
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 REF = os.path.join(AQUI, "voz", "mui-ref.wav")
-VERSION = "ec-v3"  # 01/12: menos "tonada argentina"; 04/12: ll/y sin "sh" (ver seseo())
+VERSION = "ec-v4"  # 07/12: voz 5 % más grave (pedido de Mui)
+_VIEJA = "ec-v3"  # 01/12: menos "tonada argentina"; 04/12: ll/y sin "sh" (ver seseo())
 
 
 def clave(texto, ref=REF):
@@ -197,6 +198,10 @@ def main(lote):
         p, k, wav = min(tomas, key=lambda x: x[0])
         dest = ruta(lote, t)
         os.makedirs(os.path.dirname(dest), exist_ok=True)
+        try:  # 07/12 (Mui): voz clonada 5 % mas grave en todos los reels (-0,89 semitonos, misma duracion)
+            wav = ta.functional.pitch_shift(wav, m.sr, n_steps=-0.89)
+        except Exception as e:
+            print("pitch_shift fallo, voz sin cambio:", e, flush=True)
         ta.save(dest, wav, m.sr)
         print(f"ok ({time.time() - t1:.0f} s, toma {k + 1}): {t}", flush=True)
 

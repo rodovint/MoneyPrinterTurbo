@@ -413,3 +413,9 @@ Material de transmisiones/canales de terceros: máx. 2–3 s por gol, sin audio 
 - Con estas capturas se pueden usar hasta **6 segundos** (no 3), pero nunca más de 2 s con el mismo encuadre: en el medio va un efecto (flash/corte) o la toma se va cerrando o abriendo en zoom. Prioridad: movimientos de cámara y zoom a la CARA del protagonista o al objeto del que trata el reel (el arco, el travesaño, la pelota).
 - Receta ffmpeg: `crop` fijo de la zona limpia → `scale=1080:1920` → `zoompan=z='1+0.2*on/N':x/y centrados en el punto de interés:d=1:s=1080x1920:fps=30`; dos tramos unidos con `xfade=fadewhite` de 0,25 s. Sin audio de la app. Crédito con `"credito": "Video: <cuenta>"`.
 - Sigue siendo material de terceros: el clip no va al repo público, el reel se renderiza en la sesión de Claude.
+
+## Voz clonada 5 % más grave (Mui, 07/12 — todos los agentes)
+- voz_clon.py baja cada toma 0,89 semitonos (≈5 %) con torchaudio pitch_shift, sin cambiar la duración. Versión de caché ec-v4 (generar.py usa el mismo valor).
+## Clips de pantalla: lo CLAVE de la jugada siempre en cuadro (Mui, 07/12)
+- Antes de recortar, ubicar cuadro a cuadro la acción que destaca el reel (el cabezazo, el remate, la atajada) y asegurarse de que quede dentro del encuadre. Si el recorte vertical la corta, usar el cuadro completo de la jugada (botones de la app borrados con delogo) sobre fondo desenfocado, y hacer zoom/cámara lenta a esa acción.
+- La toma con el estilo Guineo: la acción con acercamiento progresivo, repetición en cámara lenta con zoom a la acción clave, flash y cierre con zoom a la cara del protagonista.

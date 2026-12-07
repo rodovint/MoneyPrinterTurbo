@@ -1,105 +1,55 @@
 [
  {
-  "titulo": "El travesaño le negó el gol a Enner Valencia y Boca se despidió del 2026 #Shorts",
+  "titulo": "El travesaño le dijo que no a Enner: Rosario Central 2-0 Boca #Shorts",
   "etiqueta": "CLAUSURA 2026 · SEMIFINAL",
   "club": "boca",
-  "franja": [
-   "ROSARIO CENTRAL 2-0 BOCA",
-   "EL TRAVESAÑO LE NEGÓ EL GOL A ENNER",
-   "CENTRAL VS RIVER, LA FINAL",
-   "@GUINEOCOMUNICACIONES"
-  ],
+  "franja": ["ROSARIO CENTRAL 2-0 BOCA", "EL CABEZAZO DE ENNER DIO EN EL TRAVESAÑO", "LA FINAL: CENTRAL VS RIVER", "@GUINEOCOMUNICACIONES"],
   "escenas": [
    {
-    "texto": "El travesaño le dijo que no a Enner… y Boca se despidió del año.",
+    "texto": "El travesaño le dijo que no a Enner, y Boca se despidió del año.",
     "voz": "mui",
-    "foto": "img/util/verde-chroma.png",
-    "movimiento": "quieto",
-    "hinchada": true,
-    "dicho": "El travesaño le dijo que no a Éner… y Boca se despidió del año.",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "EL TRAVESAÑO DIJO NO",
-     "sobre": "SEMIFINAL"
-    }
+    "foto_commons_categoria": "Enner Valencia",
+    "movimiento": "zoom_in",
+    "grafico": {"tipo": "titular", "texto": "EL TRAVESAÑO DIJO NO", "sobre": "SEMIFINAL · ARROYITO"},
+    "hinchada": true
    },
    {
     "texto": "Enner Valencia la tuvo en Arroyito: su cabezazo se estrelló en el travesaño.",
     "voz": "andrea",
-    "foto": "img/util/verde-chroma.png",
-    "movimiento": "zoom_in",
-    "transicion": "zoom",
-    "credito": "Video: Fanatiz"
+    "foto": "img/r20/gigante-arroyito.png",
+    "movimiento": "quieto",
+    "credito": "Video: Fanatiz",
+    "transicion": "flash",
+    "tono": "urgente"
    },
    {
     "texto": "Rosario Central ganó dos a cero, con goles de Di María de penal y de Vicente Pizarro.",
     "voz": "andrea",
     "movimiento": "paneo_der",
-    "grafico": {
-     "tipo": "marcador",
-     "equipos": [
-      {
-       "nombre": "ROSARIO CENTRAL",
-       "color": "#1B3C8E",
-       "escudo": "img/escudos/rosario-central.png",
-       "goles": 2
-      },
-      {
-       "nombre": "BOCA",
-       "color": "#003C8F",
-       "escudo": "img/escudos/boca.png",
-       "goles": 0
-      }
-     ],
-     "pie": "DI MARÍA (P) · PIZARRO"
-    },
+    "grafico": {"tipo": "marcador", "equipos": [{"nombre": "ROSARIO CENTRAL", "color": "#1B3C8E", "escudo": "img/escudos/rosario-central.png", "goles": 2}, {"nombre": "BOCA", "color": "#003C8F", "escudo": "img/escudos/boca.png", "goles": 0}], "pie": "DI MARÍA (P) · PIZARRO"},
     "transicion": "glitch"
    },
    {
     "texto": "Boca, que venía de ganar la Copa Argentina, se quedó sin final y cerró su temporada.",
     "voz": "andrea",
     "movimiento": "subir",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/boca.png",
-     "texto": "ADIÓS AL 2026",
-     "sobre": "ELIMINADO EN SEMIFINALES"
-    },
+    "grafico": {"tipo": "escudo", "escudo": "img/escudos/boca.png", "texto": "ADIÓS AL 2026", "sobre": "SE QUEDÓ SIN FINAL"},
     "transicion": "barrido"
    },
    {
     "texto": "La final del Clausura será Rosario Central contra River.",
     "voz": "andrea",
-    "movimiento": "quieto",
-    "grafico": {
-     "tipo": "partido",
-     "equipos": [
-      {
-       "nombre": "ROSARIO CENTRAL",
-       "color": "#1B3C8E",
-       "escudo": "img/escudos/rosario-central.png"
-      },
-      {
-       "nombre": "RIVER",
-       "color": "#E30613",
-       "escudo": "img/escudos/river-plate.png"
-      }
-     ],
-     "hora": "FINAL",
-     "pie": "TORNEO CLAUSURA 2026"
-    },
+    "movimiento": "paneo_izq",
+    "grafico": {"tipo": "partido", "equipos": [{"nombre": "ROSARIO CENTRAL", "color": "#1B3C8E", "escudo": "img/escudos/rosario-central.png"}, {"nombre": "RIVER", "color": "#E30613", "escudo": "img/escudos/river-plate.png"}], "hora": "FINAL", "pie": "TORNEO CLAUSURA 2026"},
     "transicion": "rota"
    },
    {
     "texto": "¿Ese travesaño le costó la final a Boca?",
     "voz": "mui",
     "foto_commons_categoria": "Enner Valencia",
+    "foto_n": 1,
     "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "¿LE COSTÓ LA FINAL?",
-     "sobre": "COMENTA"
-    },
+    "grafico": {"tipo": "titular", "texto": "¿LE COSTÓ LA FINAL?", "sobre": "COMENTA"},
     "transicion": "flash"
    }
   ]
