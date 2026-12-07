@@ -83,3 +83,5 @@ CAMPOS:
 - NO pongas "voz" en las escenas (las grabo yo con el audio NN). NO pongas "inicio" ni "fin" (el generador corta mi audio por las pausas).
 
 Antes de entregar, revisa: ¿el gancho revela el final? ¿la pregunta está al final y no a mitad? ¿la frase 2 evita el contexto narrado? ¿la última frase enlaza con la primera? ¿los escudos están completos o no hay ninguno? ¿el JSON es válido?
+
+- (Mui 07/12) REEL CON DECLARACIONES: si te paso un clip de alguien hablando (streamer, DT, exjugador, periodista), arma el guion INTERCALADO: mi frase → pedazo del clip con su voz (3–6 s, cita textual marcada "→ 🎬 CLIP X") → mi frase → otro pedazo… Gancho y pregunta final son míos. Verifica lo que reclama y muestra los dos lados. Detalles técnicos en RECURSOS.md, sección "REEL CON CLIPS DE DECLARACIONES".
