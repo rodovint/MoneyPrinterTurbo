@@ -419,3 +419,13 @@ Material de transmisiones/canales de terceros: máx. 2–3 s por gol, sin audio 
 ## Clips de pantalla: lo CLAVE de la jugada siempre en cuadro (Mui, 07/12)
 - Antes de recortar, ubicar cuadro a cuadro la acción que destaca el reel (el cabezazo, el remate, la atajada) y asegurarse de que quede dentro del encuadre. Si el recorte vertical la corta, usar el cuadro completo de la jugada (botones de la app borrados con delogo) sobre fondo desenfocado, y hacer zoom/cámara lenta a esa acción.
 - La toma con el estilo Guineo: la acción con acercamiento progresivo, repetición en cámara lenta con zoom a la acción clave, flash y cierre con zoom a la cara del protagonista.
+
+## ESTILO GUINEO PARA CLIPS DE GOLES Y JUGADAS (Mui, 07/12 — OBLIGATORIO para todo agente o conversación que edite o genere videos)
+Referencia aprobada: reel "El travesaño le dijo que no a Enner" (07/12).
+1. **Lo clave siempre en cuadro.** Antes de editar, revisar el clip cuadro a cuadro y ubicar la acción que destaca el reel (gol, cabezazo, remate, atajada, travesaño). Si un recorte la deja fuera, ese recorte NO sirve.
+2. **Limpiar la captura.** Fuera botones, logos de la app, notificaciones, nombre de cuenta y barra del celular (crop de la zona limpia; si un ícono queda en la orilla, `delogo` pequeño). Nunca recortar tanto que se pierda la acción.
+3. **Ventana de TV dentro de la escena:** la jugada va en una ventana horizontal 1080×900 con borde de 6 px del color del club (Boca #FDB913), sobre la escena del reel (y ≈ 258), dejando a la vista la etiqueta de arriba, el karaoke y la franja de abajo. Crédito "Video: <dueño>" en la esquina inferior derecha de la ventana.
+4. **Montaje (máx. 6 s de clip, ningún encuadre quieto más de 2 s):** llegada con acercamiento progresivo (zoompan 1.0→1.12) → flash blanco 0,2 s → la acción clave en cámara lenta ×2 con zoom a la acción (1.2→1.45) → flash → cierre con zoom a la cara del protagonista. El clip se ajusta a la duración de la escena (setpts).
+5. **Voz:** si Mui no puede grabar, sus frases van con la voz clonada (5 % más grave, ec-v4).
+6. **Material de terceros:** el clip no va al repo público; el reel base se genera en GitHub (la escena del clip con una foto de relleno y "credito") y la ventana se compone en la sesión de Claude con ffmpeg (`overlay=...:enable='between(t,ini,fin)'`, audio copiado).
+7. Entregar siempre mp4 + textos SEO de YouTube, TikTok y Facebook→Instagram con el crédito del video.
