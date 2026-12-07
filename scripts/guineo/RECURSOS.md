@@ -429,3 +429,4 @@ Referencia aprobada: reel "El travesaño le dijo que no a Enner" (07/12).
 5. **Voz:** si Mui no puede grabar, sus frases van con la voz clonada (5 % más grave, ec-v4).
 6. **Material de terceros:** el clip no va al repo público; el reel base se genera en GitHub (la escena del clip con una foto de relleno y "credito") y la ventana se compone en la sesión de Claude con ffmpeg (`overlay=...:enable='between(t,ini,fin)'`, audio copiado).
 7. Entregar siempre mp4 + textos SEO de YouTube, TikTok y Facebook→Instagram con el crédito del video.
+- (07/12) Tarjeta `partido` con color blanco (#FFFFFF, ej. Inglaterra) deja el nombre BLANCO SOBRE BLANCO, ilegible. Usa el segundo color del equipo (Inglaterra: azul #1D2A5D). Revisa en la hoja de contacto que se lea cada nombre.

@@ -1,99 +1,5 @@
 [
   {
-    "titulo": "Luis Noboa va por la presidencia de Barcelona SC: lo que carga su historia #Shorts",
-    "etiqueta": "BARCELONA SC · ELECCIONES 26/12",
-    "club": "barcelona",
-    "franja": [
-      "ELECCIONES EN BARCELONA SC · 26 DE DICIEMBRE",
-      "LISTAS HASTA EL 14 DE DICIEMBRE",
-      "4.003 SOCIOS EN EL PADRÓN",
-      "@GUINEOCOMUNICACIONES"
-    ],
-    "escenas": [
-      {
-        "texto": "Luis Noboa estaba fuera del padrón, y ahora va por la presidencia de Barcelona.",
-        "voz": "mui",
-        "foto": "img/2026-12-07/luis-noboa.jpg",
-        "foco": [0.57, 0.25],
-        "movimiento": "zoom_in",
-        "grafico": {"tipo": "portada", "texto": "UN NOBOA|VA POR|BARCELONA", "sobre": "BARCELONA SC · ELECCIONES", "fecha": "07.12.2026", "pie": "LO QUE CARGA SU HISTORIA"},
-        "hinchada": true,
-        "credito": "Foto: vía @sbasantes (X)"
-      },
-      {
-        "texto": "Según el periodista Sergio Basantes, vuelve al padrón y tendrá su propia lista.",
-        "voz": "andrea",
-        "movimiento": "paneo_der",
-        "grafico": {"tipo": "cita", "texto": "Será restablecido en el padrón electoral y participará con su propia lista.", "autor": "Sergio Basantes · periodista"},
-        "transicion": "glitch"
-      },
-      {
-        "texto": "Fue vicepresidente con Eduardo Maruri, y en 2009 lo destituyeron por faltar a los directorios.",
-        "voz": "andrea",
-        "movimiento": "zoom_out",
-        "grafico": {"tipo": "cifra", "valor": "16", "texto": "DE 19 DIRECTORIOS FALTÓ · DESTITUIDO EN 2009"},
-        "transicion": "barrido"
-      },
-      {
-        "texto": "En esa etapa se gastaron unos diez millones en dieciséis fichajes, y el equipo fracasó.",
-        "voz": "andrea",
-        "movimiento": "subir",
-        "grafico": {"tipo": "titular", "texto": "10 MILLONES EN 16 FICHAJES", "sobre": "BARCELONA SC · 2008"},
-        "transicion": "flash"
-      },
-      {
-        "texto": "Su hermano Antonio presidió el club de 2011 a 2015, con un título y muchas deudas.",
-        "voz": "andrea",
-        "movimiento": "paneo_izq",
-        "grafico": {"tipo": "titular", "texto": "CAMPEÓN EN 2012 · DEUDAS EN 2015", "sobre": "ANTONIO NOBOA · PRESIDENTE 2011-2015"},
-        "transicion": "rota"
-      },
-      {
-        "texto": "Hoy dice que Barcelona le debe más de ocho millones, y dos expresidentes lo niegan.",
-        "voz": "andrea",
-        "movimiento": "quieto",
-        "grafico": {"tipo": "cifra", "valor": "8", "texto": "MILLONES QUE DICE QUE LE DEBEN · CEVALLOS Y ÁLVAREZ LO NIEGAN"},
-        "transicion": "zoom",
-        "tono": "urgente"
-      },
-      {
-        "texto": "Y hay un detalle que pesa: es primo del presidente de la República, Daniel Noboa.",
-        "voz": "mui",
-        "foto": "img/2026-12-07/luis-noboa.jpg",
-        "foco": [0.57, 0.25],
-        "movimiento": "zoom_out",
-        "grafico": {"tipo": "titular", "texto": "PRIMO DEL PRESIDENTE", "sobre": "SU PADRE ERA HERMANO DE ÁLVARO NOBOA"},
-        "transicion": "flash",
-        "destello": true
-      },
-      {
-        "texto": "Unos ven en su apellido respaldo y contactos, otros temen que la política se meta al club.",
-        "voz": "andrea",
-        "movimiento": "bajar",
-        "grafico": {"tipo": "titular", "texto": "¿VENTAJA O RIESGO?", "sobre": "A FAVOR: RESPALDO Y CONTACTOS · EN CONTRA: LA POLÍTICA EN EL CLUB"},
-        "transicion": "glitch",
-        "suspenso": true
-      },
-      {
-        "texto": "Al frente estaría Rafael Verduga, y las listas se cierran el catorce de diciembre.",
-        "voz": "andrea",
-        "foto": "img/verduga/verduga.jpg",
-        "movimiento": "zoom_in",
-        "grafico": {"tipo": "titular", "texto": "NOBOA VS VERDUGA", "sobre": "INSCRIPCIÓN DE LISTAS HASTA EL 14/12"},
-        "transicion": "barrido"
-      },
-      {
-        "texto": "¿Le darías tu voto a un Noboa para salvar a Barcelona?",
-        "voz": "mui",
-        "foto": "img/2026-12-07/luis-noboa.jpg",
-        "foco": [0.57, 0.25],
-        "movimiento": "paneo_der",
-        "grafico": {"tipo": "titular", "texto": "¿TU VOTO VA PARA NOBOA?", "sobre": "BARCELONA SC · 26/12"},
-        "transicion": "flash"
-      }
-    ]
-  },
-  {
     "titulo": "Sorteo Eurocopa 2028: los grupos y el partido que lo decide todo #Shorts",
     "etiqueta": "EURO 2028 · CLASIFICATORIAS",
     "franja": [
@@ -108,14 +14,36 @@
         "voz": "mui",
         "foto": "img/2026-12-07/euro2028-sorteo-vertical.png",
         "movimiento": "zoom_in",
-        "grafico": {"tipo": "portada", "texto": "EL SORTEO|DE LA|EURO 2028", "sobre": "EUROCOPA 2028 · CLASIFICATORIAS", "fecha": "07.12.2026", "equipos": [{"escudo": "img/escudos/espana.png"}, {"escudo": "img/escudos/francia.png"}], "pie": "UN PARTIDO LO DECIDE TODO"},
+        "grafico": {
+          "tipo": "portada",
+          "texto": "EL SORTEO|DE LA|EURO 2028",
+          "sobre": "EUROCOPA 2028 · CLASIFICATORIAS",
+          "fecha": "07.12.2026",
+          "pie": "UN PARTIDO LO DECIDE TODO"
+        },
         "credito": "Gráfico: UEFA EURO (@UEFAEURO)"
       },
       {
         "texto": "Se enfrentan en los cuartos de la Liga de Naciones, y el ganador va al grupo A.",
         "voz": "andrea",
         "movimiento": "paneo_der",
-        "grafico": {"tipo": "partido", "equipos": [{"nombre": "ESPAÑA", "color": "#C60B1E", "escudo": "img/escudos/espana.png"}, {"nombre": "FRANCIA", "color": "#002395", "escudo": "img/escudos/francia.png"}], "hora": "VS", "pie": "CUARTOS DE LA LIGA DE NACIONES"},
+        "grafico": {
+          "tipo": "partido",
+          "equipos": [
+            {
+              "nombre": "ESPAÑA",
+              "color": "#C60B1E",
+              "escudo": "img/escudos/espana.png"
+            },
+            {
+              "nombre": "FRANCIA",
+              "color": "#002395",
+              "escudo": "img/escudos/francia.png"
+            }
+          ],
+          "hora": "VS",
+          "pie": "CUARTOS DE LA LIGA DE NACIONES"
+        },
         "transicion": "glitch"
       },
       {
@@ -131,7 +59,23 @@
         "dicho": "Lo mismo pasa con Inglaterra y la Noruega de Jáland.",
         "voz": "andrea",
         "movimiento": "zoom_out",
-        "grafico": {"tipo": "partido", "equipos": [{"nombre": "NORUEGA", "color": "#BA0C2F", "escudo": "img/escudos/noruega.png"}, {"nombre": "INGLATERRA", "color": "#FFFFFF", "escudo": "img/escudos/inglaterra.png"}], "hora": "VS", "pie": "EL GANADOR VA AL GRUPO E · CON SUECIA Y RUMANIA"},
+        "grafico": {
+          "tipo": "partido",
+          "equipos": [
+            {
+              "nombre": "NORUEGA",
+              "color": "#BA0C2F",
+              "escudo": "img/escudos/noruega.png"
+            },
+            {
+              "nombre": "INGLATERRA",
+              "color": "#1D2A5D",
+              "escudo": "img/escudos/inglaterra.png"
+            }
+          ],
+          "hora": "VS",
+          "pie": "EL GANADOR VA AL GRUPO E · CON SUECIA Y RUMANIA"
+        },
         "transicion": "barrido"
       },
       {
@@ -154,7 +98,11 @@
         "texto": "Clasifican los doce primeros y los ocho mejores segundos, directo a la Euro.",
         "voz": "mui",
         "movimiento": "paneo_izq",
-        "grafico": {"tipo": "cifra", "valor": "20", "texto": "CLASIFICADOS DIRECTOS · 12 PRIMEROS + 8 MEJORES SEGUNDOS"},
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "20",
+          "texto": "CLASIFICADOS DIRECTOS · 12 PRIMEROS + 8 MEJORES SEGUNDOS"
+        },
         "transicion": "flash",
         "hinchada": true,
         "tono": "celebracion"
@@ -163,7 +111,23 @@
         "texto": "¿Quién quieres que gane, España o Francia?",
         "voz": "mui",
         "movimiento": "zoom_in",
-        "grafico": {"tipo": "partido", "equipos": [{"nombre": "ESPAÑA", "color": "#C60B1E", "escudo": "img/escudos/espana.png"}, {"nombre": "FRANCIA", "color": "#002395", "escudo": "img/escudos/francia.png"}], "hora": "¿QUIÉN?", "pie": "EL GANADOR VA AL GRUPO A"},
+        "grafico": {
+          "tipo": "partido",
+          "equipos": [
+            {
+              "nombre": "ESPAÑA",
+              "color": "#C60B1E",
+              "escudo": "img/escudos/espana.png"
+            },
+            {
+              "nombre": "FRANCIA",
+              "color": "#002395",
+              "escudo": "img/escudos/francia.png"
+            }
+          ],
+          "hora": "¿QUIÉN?",
+          "pie": "EL GANADOR VA AL GRUPO A"
+        },
         "transicion": "glitch"
       }
     ]
