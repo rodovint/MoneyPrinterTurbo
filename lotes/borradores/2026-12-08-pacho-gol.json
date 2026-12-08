@@ -1,0 +1,228 @@
+[
+ {
+  "titulo": "Aston Villa vs PSG: la noche que a Willian Pacho le pasó de todo #Shorts",
+  "etiqueta": "CHAMPIONS LEAGUE · FASE DE LIGA · FECHA 6",
+  "paleta": {
+   "fondo": "#004170",
+   "texto": "#FFFFFF"
+  },
+  "audio": "audio/82",
+  "franja": [
+   "ASTON VILLA vs PSG · VILLA PARK",
+   "CHAMPIONS LEAGUE · FECHA 6",
+   "DATOS: MISTERCHIP (@2010MisterChip)",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Pacho llevaba casi tres mil seiscientos minutos de Champions sin una amarilla, y hoy le pasó de todo.",
+    "foto_commons": "Willian Pacho Ecuador v Germany 25 June 2026-228.jpg",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "LA NOCHE|QUE LE PASÓ|DE TODO",
+     "sobre": "WILLIAN PACHO · PSG",
+     "fecha": "08.12.2026",
+     "equipos": [
+      {
+       "escudo": "img/escudos/aston-villa.png"
+      },
+      {
+       "escudo": "img/escudos/psg.png"
+      }
+     ],
+     "pie": "VILLA PARK · CHAMPIONS"
+    }
+   },
+   {
+    "texto": "Al minuto sesenta vio su primera tarjeta en el torneo.",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "3.586",
+     "texto": "MINUTOS SIN TARJETA · 40 PARTIDOS"
+    },
+    "transicion": "glitch",
+    "tono": "urgente"
+   },
+   {
+    "texto": "Y el PSG perdía en Villa Park, por un gol de Goretzka.",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "ASTON VILLA",
+       "color": "#670E36",
+       "escudo": "img/escudos/aston-villa.png",
+       "goles": 1
+      },
+      {
+       "nombre": "PSG",
+       "color": "#004170",
+       "escudo": "img/escudos/psg.png",
+       "goles": 0
+      }
+     ],
+     "pie": "GORETZKA 35'"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Safonov sacó todo, pero el invicto se les iba.",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SAFONOV SOSTIENE AL PSG",
+     "sobre": "VILLA PARK · SEGUNDO TIEMPO"
+    },
+    "transicion": "rota"
+   },
+   {
+    "texto": "Minuto ochenta y nueve, pelota parada, centro de Vitinha desde la derecha.",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "ASTON VILLA",
+       "color": "#670E36",
+       "escudo": "img/escudos/aston-villa.png"
+      },
+      {
+       "nombre": "PSG",
+       "color": "#004170",
+       "escudo": "img/escudos/psg.png"
+      }
+     ],
+     "hora": "89'",
+     "pie": "BALÓN PARADO · CENTRO DE VITINHA"
+    },
+    "transicion": "flash",
+    "suspenso": true
+   },
+   {
+    "texto": "Y Pacho, solo, de cabeza, uno a uno.",
+    "grafico": {
+     "tipo": "tv",
+     "titulo": "ASÍ FUE EL 1-1",
+     "local": {
+      "nombre": "PSG",
+      "color": "#004170",
+      "color2": "#DA291C"
+     },
+     "rival": {
+      "nombre": "ASTON VILLA",
+      "color": "#670E36"
+     },
+     "jugadores": [
+      {
+       "id": "17",
+       "equipo": "local",
+       "x": 92,
+       "y": 22,
+       "nombre": "VITINHA"
+      },
+      {
+       "id": "51",
+       "equipo": "local",
+       "x": 60,
+       "y": 24,
+       "nombre": "PACHO",
+       "destacado": true
+      },
+      {
+       "id": "5",
+       "equipo": "rival",
+       "x": 45,
+       "y": 12
+      },
+      {
+       "id": "4",
+       "equipo": "rival",
+       "x": 38,
+       "y": 16
+      },
+      {
+       "id": "1",
+       "equipo": "rival",
+       "x": 50,
+       "y": 3,
+       "arquero": true
+      }
+     ],
+     "balon": "17",
+     "pasos": [
+      {
+       "balon": [
+        54,
+        11
+       ],
+       "flecha": "pase",
+       "curva": true,
+       "texto": "CENTRO DE VITINHA"
+      },
+      {
+       "mover": {
+        "51": [
+         54,
+         11
+        ]
+       },
+       "texto": "PACHO, SIN MARCA"
+      },
+      {
+       "balon": [
+        47,
+        -2
+       ],
+       "flecha": "tiro",
+       "gol": true,
+       "texto": "¡DE CABEZA!"
+      }
+     ],
+     "marcador": {
+      "local": "PSG",
+      "rival": "AVL",
+      "antes": [
+       0,
+       1
+      ],
+      "despues": [
+       1,
+       1
+      ],
+      "minuto": "89'"
+     }
+    },
+    "transicion": "zoom",
+    "destello": true,
+    "hinchada": true
+   },
+   {
+    "texto": "Es su tercer gol en Champions, y ya iguala a Cristian Noboa entre los ecuatorianos.",
+    "foto_commons_categoria": "Willian Pacho",
+    "foto_n": 1,
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "ANTONIO VALENCIA 6 · PACHO 3 · NOBOA 3",
+     "sobre": "GOLEADORES ECUATORIANOS EN CHAMPIONS"
+    },
+    "transicion": "barrido",
+    "tono": "celebracion"
+   },
+   {
+    "texto": "Síguenos para no perderte a los nuestros en Europa. ¿Fue la noche de Pacho, sí o no?",
+    "foto_commons": "Willian Pacho Ecuador v Germany 25 June 2026-228.jpg",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿LA NOCHE DE PACHO?",
+     "sobre": "SÍ · NO"
+    },
+    "transicion": "glitch"
+   }
+  ]
+ }
+]
