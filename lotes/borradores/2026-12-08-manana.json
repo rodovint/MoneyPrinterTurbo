@@ -299,46 +299,54 @@
   "club": "emelec",
   "audio": "audio/79",
   "franja": [
-   "JEFFERSON CAMACHO · ESMERALDAS",
-   "EMELEC 1972-1977",
+   "JEFFERSON CAMACHO · 1949-2026",
+   "EMELEC CAMPEÓN 1972",
    "COPA AMÉRICA 1975",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "Este esmeraldeño estuvo a un paso del Fluminense de Brasil, y volvió sin firmar.",
+    "texto": "Su primer partido con Emelec fue contra Liga, y ese año terminó con una estrella.",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "portada",
      "texto": "EL ZAGUERO|DE LA CUARTA|ESTRELLA",
      "sobre": "JEFFERSON CAMACHO · EMELEC",
      "fecha": "08.12.2026",
-     "pie": "LO QUISO EL FLUMINENSE"
+     "equipos": [
+      {
+       "escudo": "img/escudos/emelec.png"
+      },
+      {
+       "escudo": "img/escudos/liga-de-quito.png"
+      }
+     ],
+     "pie": "DEBUT: 25.06.1972 · ESTADIO MODELO"
     }
    },
    {
-    "texto": "Había llegado a Emelec como volante, y terminó de zaguero central.",
+    "texto": "Entró como volante de marca, y pronto pasó a la zaga central.",
     "movimiento": "paneo_izq",
     "grafico": {
      "tipo": "escudo",
      "escudo": "img/escudos/emelec.png",
-     "sobre": "DEBUT: 25 DE JUNIO DE 1972",
+     "sobre": "DT: JORGE LAZO",
      "texto": "DE VOLANTE A ZAGUERO"
     },
     "transicion": "zoom"
    },
    {
-    "texto": "Al lado del uruguayo Píriz, aprendió a salir jugando desde el fondo.",
+    "texto": "Sobrio, con técnica, fuerte por arriba, y con salida limpia desde el fondo.",
     "movimiento": "paneo_der",
     "grafico": {
      "tipo": "titular",
-     "texto": "CAMACHO Y PÍRIZ",
-     "sobre": "LA ZAGA AZUL DE LOS 70"
+     "texto": "SOBRIO · TÉCNICO · JUEGO AÉREO",
+     "sobre": "ASÍ JUGABA"
     },
     "transicion": "barrido"
    },
    {
-    "texto": "Ese mismo año, Emelec gritó campeón, y llegó la cuarta estrella.",
+    "texto": "Y ese mismo año, Emelec gritó campeón, y llegó la cuarta estrella.",
     "movimiento": "zoom_out",
     "grafico": {
      "tipo": "cifra",
@@ -350,7 +358,7 @@
     "tono": "celebracion"
    },
    {
-    "texto": "Jugó la Copa América del setenta y cinco con la Selección.",
+    "texto": "Con la Selección jugó la Copa América del setenta y cinco.",
     "movimiento": "subir",
     "grafico": {
      "tipo": "escudo",
@@ -373,12 +381,12 @@
     "tono": "recuerdo"
    },
    {
-    "texto": "Pocho Harb lo cuenta entre los mejores defensas de la historia de Emelec.",
+    "texto": "Allí había cerrado su carrera, con la camiseta de Liga de Portoviejo.",
     "movimiento": "bajar",
     "grafico": {
      "tipo": "titular",
-     "texto": "DE LOS MEJORES DE LA HISTORIA AZUL",
-     "sobre": "SEGÚN ALFONSO HARB · EL UNIVERSO"
+     "texto": "SU ÚLTIMO CLUB: LIGA DE PORTOVIEJO",
+     "sobre": "EMELEC · LIGA DE PORTOVIEJO"
     },
     "transicion": "barrido",
     "tono": "recuerdo"
@@ -389,7 +397,7 @@
     "grafico": {
      "tipo": "titular",
      "texto": "¿LO VISTE JUGAR?",
-     "sobre": "💙 SÍ · ⚪ NO"
+     "sobre": "SÍ · NO"
     },
     "transicion": "flash",
     "tono": "recuerdo"
@@ -552,7 +560,7 @@
     "grafico": {
      "tipo": "titular",
      "texto": "¿VUELVE A SER CAMPEÓN?",
-     "sobre": "🔴 SÍ · ⚪ NO"
+     "sobre": "SÍ · NO"
     },
     "transicion": "glitch",
     "tono": "recuerdo"

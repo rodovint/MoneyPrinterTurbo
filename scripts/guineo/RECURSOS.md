@@ -469,3 +469,8 @@ Dato: 83 mil vistas en Facebook/Instagram dejaron +2 seguidores y casi 0 comenta
 - Facebook, últimos 7 días: reels de 30–45 s promedian 1.623 vistas; los de 15–30 s, 570; los de 45–60 s, 684; los de más de 60 s, 404 (ventaja de 137 % para 30–45 s).
 - Desde ahora: reels de noticias 30–40 s; Guineo Animación y Rebobina 40–45 s. Nunca menos de 30 s ni más de 45 s salvo que Mui lo pida.
 - YouTube, reel del travesaño: 57,8 % se quedó a mirar (meta >55 % cumplida). Repetir la fórmula: clip real de la jugada en los primeros segundos + publicación la misma noche.
+
+## Fuentes vetadas: Alfonso "Pocho" Harb y Radio Centro (Mui, 08/12 — OBLIGATORIO para TODOS los agentes)
+- NUNCA citar a Alfonso "Pocho" Harb ni reproducir NADA que venga de él (opiniones, anécdotas, datos, juicios), ni de nadie de Radio Centro.
+- Si una nota de prensa se apoya en él (ej. El Universo y Studiofutbol sobre Jefferson Camacho citan su post), esos datos se descartan aunque los repita el medio; se usan solo los datos que el medio da por cuenta propia o que confirma otra fuente (Extra, Vistazo, Wikipedia, Transfermarkt…).
+- Antes de usar una anécdota, revisar de dónde sale; si el origen es Harb o Radio Centro, fuera.
