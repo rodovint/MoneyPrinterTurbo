@@ -474,3 +474,7 @@ Dato: 83 mil vistas en Facebook/Instagram dejaron +2 seguidores y casi 0 comenta
 - NUNCA citar a Alfonso "Pocho" Harb ni reproducir NADA que venga de él (opiniones, anécdotas, datos, juicios), ni de nadie de Radio Centro.
 - Si una nota de prensa se apoya en él (ej. El Universo y Studiofutbol sobre Jefferson Camacho citan su post), esos datos se descartan aunque los repita el medio; se usan solo los datos que el medio da por cuenta propia o que confirma otra fuente (Extra, Vistazo, Wikipedia, Transfermarkt…).
 - Antes de usar una anécdota, revisar de dónde sale; si el origen es Harb o Radio Centro, fuera.
+
+## Portadas distintas en el mismo día (Mui, 08/12 — todos los agentes)
+- Dos reels del mismo protagonista el mismo día NO repiten la foto de portada (el 82 de Pacho salió con la misma de la previa 77 y Mui pidió cambiarla). Revisar las portadas de los reels de HOY antes de elegir.
+- En un post-partido, preferir la foto con la camiseta del club del partido y el dorsal a la vista (Pacho PSG: "FC Salzburg gegen Paris Saint-Germain UEFA Champions League 50.jpg", sin "foco": sale el 51 de PACHO). Ojo: en esa foto la cara de frente es de otro jugador del PSG; Pacho está de espaldas con el 51.
