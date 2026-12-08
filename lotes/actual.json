@@ -1,49 +1,552 @@
 [
-{"titulo": "Willian Pacho vs Aston Villa: el dato que lo pone entre los mejores del mundo #Shorts", "etiqueta": "CHAMPIONS LEAGUE · FASE DE LIGA · FECHA 6", "paleta": {"fondo": "#004170", "texto": "#FFFFFF"}, "audio": "audio/77", "franja": ["ASTON VILLA vs PSG · HOY 15:00", "VILLA PARK · BIRMINGHAM", "GLOBE SOCCER AWARDS · 28/12 · DUBÁI", "@GUINEOCOMUNICACIONES"], "escenas": [
-  {"texto": "Hay un ecuatoriano entre los seis mejores defensas del mundo, y hoy juega en Inglaterra.", "foto_commons_categoria": "Willian Pacho", "foto_n": 0, "movimiento": "zoom_in", "grafico": {"tipo": "portada", "texto": "ENTRE LOS 6|MEJORES|DEL MUNDO", "sobre": "WILLIAN PACHO · PSG", "fecha": "08.12.2026", "equipos": [{"escudo": "img/escudos/aston-villa.png"}, {"escudo": "img/escudos/psg.png"}], "pie": "HOY 15:00 · VILLA PARK"}},
-  {"texto": "Llega a Villa Park con el PSG, sin tres figuras de su ataque.", "movimiento": "paneo_der", "grafico": {"tipo": "partido", "equipos": [{"nombre": "ASTON VILLA", "color": "#670E36", "escudo": "img/escudos/aston-villa.png"}, {"nombre": "PSG", "color": "#004170", "escudo": "img/escudos/psg.png"}], "hora": "HOY · 15:00", "pie": "SIN KVARATSKHELIA, DOUÉ NI FABIÁN RUIZ"}, "transicion": "glitch"},
-  {"texto": "El PSG es segundo en la Champions, y no quiere soltar ese lugar.", "movimiento": "zoom_out", "grafico": {"tipo": "cifra", "valor": "13", "texto": "PUNTOS · 2.º EN LA FASE DE LIGA"}, "transicion": "barrido"},
-  {"texto": "Pero el dato es otro: de los seis finalistas, tres son del PSG.", "foto_commons_categoria": "Willian Pacho", "foto_n": 1, "movimiento": "subir", "grafico": {"tipo": "titular", "texto": "HAKIMI · NUNO MENDES · PACHO", "sobre": "3 DE 6 FINALISTAS · MEJOR DEFENSA"}, "transicion": "flash", "destello": true},
-  {"texto": "Y uno de ellos nació en Quinindé, y ya ganó dos Champions.", "movimiento": "paneo_izq", "grafico": {"tipo": "cifra", "valor": "2", "texto": "CHAMPIONS LEAGUE · 2025 Y 2026"}, "transicion": "rota", "hinchada": true},
-  {"texto": "La gala es el veintiocho de diciembre en Dubái, y también votan los hinchas.", "movimiento": "bajar", "grafico": {"tipo": "titular", "texto": "28 DE DICIEMBRE · DUBÁI", "sobre": "GLOBE SOCCER AWARDS 2026"}, "transicion": "zoom"},
-  {"texto": "Síguenos para ver a los nuestros en Europa. ¿Pacho es el mejor defensa del mundo, sí o no?", "foto_commons_categoria": "Willian Pacho", "foto_n": 0, "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "¿EL MEJOR DEFENSA DEL MUNDO?", "sobre": "✅ SÍ · ❌ NO"}, "transicion": "glitch"}
- ]},
-{"titulo": "Barcelona vs Manchester City: el estadio donde el City nunca ganó #Shorts", "etiqueta": "CHAMPIONS LEAGUE · FASE DE LIGA · FECHA 6", "audio": "audio/78", "franja": ["BARCELONA vs MAN. CITY · HOY 15:00", "SPOTIFY CAMP NOU", "ÁRBITRO: CLÉMENT TURPIN", "@GUINEOCOMUNICACIONES"], "escenas": [
-  {"texto": "Haaland vuelve al Camp Nou, un estadio donde el City nunca ganó en Champions.", "foto_commons_categoria": "Erling Haaland", "foto_n": 0, "movimiento": "zoom_in", "grafico": {"tipo": "portada", "texto": "EL ESTADIO|QUE EL CITY|NO CONQUISTA", "sobre": "BARCELONA vs MANCHESTER CITY", "fecha": "08.12.2026", "equipos": [{"escudo": "img/escudos/fc-barcelona.png"}, {"escudo": "img/escudos/manchester-city.png"}], "pie": "HOY 15:00 · CHAMPIONS"}},
-  {"texto": "Y el Barcelona lo recibe sin Lamine Yamal ni Pedri, los dos lesionados.", "movimiento": "quieto", "grafico": {"tipo": "alineacion", "equipo": "BARCELONA", "color": "#A50044", "escudo": "img/escudos/fc-barcelona.png", "sobre": "POSIBLE ALINEACIÓN · EFE", "lineas": [["Joan García"], ["Koundé", "Eric García", "Cubarsí", "Gerard Martín"], ["Rodri", "Gavi"], ["Adeyemi", "Fermín", "Gordon"], ["Raphinha"]], "dt": "Hansi Flick"}, "transicion": "barrido"},
-  {"texto": "El Barça es cuarto, y el City, octavo, apenas dos puntos abajo.", "movimiento": "paneo_der", "grafico": {"tipo": "partido", "equipos": [{"nombre": "BARCELONA", "color": "#A50044", "escudo": "img/escudos/fc-barcelona.png"}, {"nombre": "MAN. CITY", "color": "#6CABDD", "escudo": "img/escudos/manchester-city.png"}], "hora": "HOY · 15:00", "pie": "4.º CON 12 PTS vs 8.º CON 10 PTS"}, "transicion": "flash"},
-  {"texto": "Y el último partido ahí terminó Barcelona cuatro, City cero.", "movimiento": "zoom_out", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "BARCELONA", "color": "#A50044", "escudo": "img/escudos/fc-barcelona.png", "goles": 4}, {"nombre": "MAN. CITY", "color": "#6CABDD", "escudo": "img/escudos/manchester-city.png", "goles": 0}], "pie": "CAMP NOU · CHAMPIONS 2016"}, "transicion": "glitch", "suspenso": true, "tono": "urgente"},
-  {"texto": "Pero este City de Maresca llega con Haaland y casi todo su plantel.", "foto_commons_categoria": "Erling Haaland", "foto_n": 1, "movimiento": "subir", "grafico": {"tipo": "alineacion", "equipo": "MAN. CITY", "color": "#6CABDD", "escudo": "img/escudos/manchester-city.png", "sobre": "POSIBLE ALINEACIÓN · EFE", "lineas": [["Donnarumma"], ["Nunes", "Guéhi", "Gvardiol", "O'Reilly"], ["Anderson", "Bouaddi"], ["Semenyo", "Fernández", "Doku"], ["Haaland"]], "dt": "Enzo Maresca"}, "transicion": "rota"},
-  {"texto": "Los ocho primeros van directo a octavos; los demás, al repechaje.", "movimiento": "bajar", "grafico": {"tipo": "cifra", "valor": "8", "texto": "PRIMEROS VAN DIRECTO A OCTAVOS"}, "transicion": "zoom", "hinchada": true},
-  {"texto": "Síguenos para enterarte de partidos como este. ¿El City por fin gana en el Camp Nou, sí o no?", "foto_commons_categoria": "Erling Haaland", "foto_n": 0, "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "¿POR FIN GANA EL CITY?", "sobre": "🔵 SÍ · 🔴 NO"}, "transicion": "flash"}
- ]},
-{"titulo": "Jefferson Camacho, el zaguero de la cuarta estrella de Emelec #Shorts", "etiqueta": "EMELEC · CAMPEÓN 1972", "club": "emelec", "audio": "audio/79", "franja": ["JEFFERSON CAMACHO · ESMERALDAS", "EMELEC 1972-1977", "COPA AMÉRICA 1975", "@GUINEOCOMUNICACIONES"], "escenas": [
-  {"texto": "Este esmeraldeño estuvo a un paso del Fluminense de Brasil, y volvió sin firmar.", "movimiento": "zoom_in", "grafico": {"tipo": "portada", "texto": "EL ZAGUERO|DE LA CUARTA|ESTRELLA", "sobre": "JEFFERSON CAMACHO · EMELEC", "fecha": "08.12.2026", "pie": "LO QUISO EL FLUMINENSE"}},
-  {"texto": "Había llegado a Emelec como volante, y terminó de zaguero central.", "movimiento": "paneo_izq", "grafico": {"tipo": "escudo", "escudo": "img/escudos/emelec.png", "sobre": "DEBUT: 25 DE JUNIO DE 1972", "texto": "DE VOLANTE A ZAGUERO"}, "transicion": "zoom"},
-  {"texto": "Al lado del uruguayo Píriz, aprendió a salir jugando desde el fondo.", "movimiento": "paneo_der", "grafico": {"tipo": "titular", "texto": "CAMACHO Y PÍRIZ", "sobre": "LA ZAGA AZUL DE LOS 70"}, "transicion": "barrido"},
-  {"texto": "Ese mismo año, Emelec gritó campeón, y llegó la cuarta estrella.", "movimiento": "zoom_out", "grafico": {"tipo": "cifra", "valor": "4", "texto": "ESTRELLA · EMELEC CAMPEÓN 1972"}, "transicion": "flash", "hinchada": true, "tono": "celebracion"},
-  {"texto": "Jugó la Copa América del setenta y cinco con la Selección.", "movimiento": "subir", "grafico": {"tipo": "escudo", "escudo": "img/escudos/ecuador.png", "sobre": "SELECCIÓN DE ECUADOR", "texto": "COPA AMÉRICA 1975"}, "transicion": "rota"},
-  {"texto": "Este domingo, Jefferson Camacho murió en Portoviejo.", "movimiento": "quieto", "grafico": {"tipo": "titular", "texto": "ADIÓS, JEFFERSON CAMACHO", "sobre": "1949 · 2026"}, "transicion": "zoom", "suspenso": true, "tono": "recuerdo"},
-  {"texto": "Pocho Harb lo cuenta entre los mejores defensas de la historia de Emelec.", "movimiento": "bajar", "grafico": {"tipo": "titular", "texto": "DE LOS MEJORES DE LA HISTORIA AZUL", "sobre": "SEGÚN ALFONSO HARB · EL UNIVERSO"}, "transicion": "barrido", "tono": "recuerdo"},
-  {"texto": "Síguenos para recordar a los que hicieron grande nuestro fútbol. ¿Lo viste jugar, sí o no?", "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "¿LO VISTE JUGAR?", "sobre": "💙 SÍ · ⚪ NO"}, "transicion": "flash", "tono": "recuerdo"}
- ]},
-{"titulo": "Aucas vs Deportivo Cuenca 2004: la noche que Cuenca fue campeón #Shorts", "etiqueta": "UN DÍA COMO HOY · 8 DE DICIEMBRE DE 2004", "club": "deportivo cuenca", "audio": "audio/80", "franja": ["8 DE DICIEMBRE DE 2004", "ESTADIO GONZALO POZO RIPALDA · QUITO", "LIGUILLA FINAL · FECHA 8", "@GUINEOCOMUNICACIONES"], "escenas": [
-  {"texto": "A los cuatro minutos, Cuenca ya ganaba dos a cero, y todavía no era campeón.", "movimiento": "zoom_in", "grafico": {"tipo": "portada", "texto": "LA NOCHE|DEL EXPRESO|AUSTRAL", "sobre": "UN DÍA COMO HOY · 2004", "fecha": "08.12.2004", "equipos": [{"escudo": "img/escudos/aucas.png"}, {"escudo": "img/escudos/deportivo-cuenca.png"}], "pie": "AUCAS vs DEPORTIVO CUENCA"}},
-  {"texto": "Calderón y Velazco lo pusieron arriba, casi sin que Aucas se acomode.", "movimiento": "paneo_der", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "AUCAS", "color": "#D71920", "escudo": "img/escudos/aucas.png", "goles": 0}, {"nombre": "DEP. CUENCA", "color": "#C8102E", "escudo": "img/escudos/deportivo-cuenca.png", "goles": 2}], "pie": "CALDERÓN 2' · VELAZCO 4'"}, "transicion": "rota", "tono": "recuerdo"},
-  {"texto": "Pero Figueroa descontó a la media hora.", "movimiento": "zoom_out", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "AUCAS", "color": "#D71920", "escudo": "img/escudos/aucas.png", "goles": 1}, {"nombre": "DEP. CUENCA", "color": "#C8102E", "escudo": "img/escudos/deportivo-cuenca.png", "goles": 2}], "pie": "GUSTAVO FIGUEROA 30'"}, "transicion": "glitch"},
-  {"texto": "Y al cincuenta y siete, Guerrón empató el partido.", "movimiento": "quieto", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "AUCAS", "color": "#D71920", "escudo": "img/escudos/aucas.png", "goles": 2}, {"nombre": "DEP. CUENCA", "color": "#C8102E", "escudo": "img/escudos/deportivo-cuenca.png", "goles": 2}], "pie": "JOFFRE GUERRÓN 57'"}, "transicion": "flash", "suspenso": true},
-  {"texto": "En la otra cancha, El Nacional le ganaba a Liga.", "movimiento": "paneo_izq", "grafico": {"tipo": "titular", "texto": "EL NACIONAL 1 · LIGA 0", "sobre": "MIENTRAS TANTO"}, "transicion": "barrido"},
-  {"texto": "Al sesenta y cuatro, David Valencia hizo el tres a dos, y Cuenca fue campeón.", "movimiento": "zoom_in", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "AUCAS", "color": "#D71920", "escudo": "img/escudos/aucas.png", "goles": 2}, {"nombre": "DEP. CUENCA", "color": "#C8102E", "escudo": "img/escudos/deportivo-cuenca.png", "goles": 3}], "pie": "VALENCIA 64' · ¡CUENCA CAMPEÓN!"}, "transicion": "zoom", "destello": true, "hinchada": true, "tono": "celebracion"},
-  {"texto": "Por primera y única vez, y con dos fechas de sobra.", "movimiento": "subir", "grafico": {"tipo": "escudo", "escudo": "img/escudos/deportivo-cuenca.png", "sobre": "CAMPEÓN 2004 · DT JULIO ASAD", "texto": "SU ÚNICA ESTRELLA"}, "transicion": "rota", "hinchada": true},
-  {"texto": "Síguenos para revivir noches como esta. ¿Cuenca vuelve a ser campeón, sí o no?", "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "¿VUELVE A SER CAMPEÓN?", "sobre": "🔴 SÍ · ⚪ NO"}, "transicion": "glitch", "tono": "recuerdo"}
- ]},
-{"titulo": "Chelsea vs Liverpool: lo que hizo Moisés Caicedo con la cinta de capitán #Shorts", "etiqueta": "PREMIER LEAGUE · FECHA 14", "paleta": {"fondo": "#034694", "texto": "#FFFFFF"}, "audio": "audio/81", "franja": ["CHELSEA 3-0 LIVERPOOL", "STAMFORD BRIDGE · FECHA 14", "EQUIPO DE LA SEMANA DE ALAN SHEARER", "@GUINEOCOMUNICACIONES"], "escenas": [
-  {"texto": "Moisés Caicedo se puso la cinta de capitán del Chelsea, y el Liverpool lo sufrió.", "foto_commons": "Moises Caicedo Ecuador v Germany 25 June 2026-051 (cropped).jpg", "movimiento": "zoom_in", "grafico": {"tipo": "portada", "texto": "CAPITÁN|NIÑO MOI", "sobre": "CHELSEA vs LIVERPOOL", "fecha": "08.12.2026", "equipos": [{"escudo": "img/escudos/chelsea.png"}, {"escudo": "img/escudos/liverpool.png"}], "pie": "FECHA 14 · PREMIER LEAGUE"}},
-  {"texto": "Recuperó pelotas y repartió el juego como un capitán de verdad.", "movimiento": "paneo_izq", "grafico": {"tipo": "titular", "texto": "RECUPERA Y REPARTE", "sobre": "CON LA CINTA · STAMFORD BRIDGE"}, "transicion": "barrido"},
-  {"texto": "Pero lo mejor llegó en un tiro de esquina de Pedro Neto.", "movimiento": "quieto", "grafico": {"tipo": "partido", "equipos": [{"nombre": "CHELSEA", "color": "#034694", "escudo": "img/escudos/chelsea.png"}, {"nombre": "LIVERPOOL", "color": "#C8102E", "escudo": "img/escudos/liverpool.png"}], "hora": "0-0", "pie": "CÓRNER DE PEDRO NETO"}, "transicion": "glitch", "suspenso": true},
-  {"texto": "Cabezazo del Niño Moi, minuto dieciséis, y el Chelsea arriba.", "grafico": {"tipo": "tv", "titulo": "ASÍ FUE EL 1-0", "local": {"nombre": "CHELSEA", "color": "#034694", "color2": "#FFFFFF"}, "rival": {"nombre": "LIVERPOOL", "color": "#C8102E"}, "jugadores": [{"id": "7", "equipo": "local", "x": 98, "y": 0, "nombre": "NETO"}, {"id": "25", "equipo": "local", "x": 58, "y": 22, "nombre": "CAICEDO", "destacado": true}, {"id": "4", "equipo": "rival", "x": 50, "y": 12}, {"id": "5", "equipo": "rival", "x": 40, "y": 10}, {"id": "1", "equipo": "rival", "x": 50, "y": 3, "arquero": true}], "balon": "7", "pasos": [{"balon": [54, 12], "flecha": "pase", "curva": true, "texto": "CÓRNER DE NETO"}, {"mover": {"25": [54, 12]}, "texto": "CAICEDO VA ARRIBA"}, {"balon": [48, -2], "flecha": "tiro", "gol": true, "texto": "¡CABEZAZO!"}], "marcador": {"local": "CHE", "rival": "LIV", "antes": [0, 0], "despues": [1, 0], "minuto": "16'"}}, "transicion": "flash", "destello": true, "hinchada": true},
-  {"texto": "Después participó en el tercero, de Estevão, para el tres a cero.", "foto_commons": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-43 (cropped).jpg", "movimiento": "zoom_out", "grafico": {"tipo": "marcador", "equipos": [{"nombre": "CHELSEA", "color": "#034694", "escudo": "img/escudos/chelsea.png", "goles": 3}, {"nombre": "LIVERPOOL", "color": "#C8102E", "escudo": "img/escudos/liverpool.png", "goles": 0}], "pie": "CAICEDO 16' · ESTEVÃO"}, "transicion": "rota", "tono": "celebracion"},
-  {"texto": "Shearer lo puso en su equipo de la semana, y la Premier lo nominó.", "movimiento": "subir", "grafico": {"tipo": "titular", "texto": "EQUIPO DE LA SEMANA", "sobre": "ALAN SHEARER · NOMINADO A JUGADOR DE LA FECHA"}, "transicion": "zoom"},
-  {"texto": "Síguenos para más del Niño Moi. ¿Es el mejor volante de la Premier, sí o no?", "foto_commons": "Moises Caicedo Ecuador v Germany 25 June 2026-051 (cropped).jpg", "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "¿EL MEJOR VOLANTE DE LA PREMIER?", "sobre": "💙 SÍ · ❌ NO"}, "transicion": "glitch"}
- ]}
+  {
+    "titulo": "Willian Pacho vs Aston Villa: el dato que lo pone entre los mejores del mundo #Shorts",
+    "etiqueta": "CHAMPIONS LEAGUE · FASE DE LIGA · FECHA 6",
+    "paleta": {
+      "fondo": "#004170",
+      "texto": "#FFFFFF"
+    },
+    "audio": "audio/77",
+    "franja": [
+      "ASTON VILLA vs PSG · HOY 15:00",
+      "VILLA PARK · BIRMINGHAM",
+      "GLOBE SOCCER AWARDS · 28/12 · DUBÁI",
+      "@GUINEOCOMUNICACIONES"
+    ],
+    "escenas": [
+      {
+        "texto": "Hay un ecuatoriano entre los seis mejores defensas del mundo, y hoy juega en Inglaterra.",
+        "foto_commons_categoria": "Willian Pacho",
+        "foto_n": 0,
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "portada",
+          "texto": "ENTRE LOS 6|MEJORES|DEL MUNDO",
+          "sobre": "WILLIAN PACHO · PSG",
+          "fecha": "08.12.2026",
+          "equipos": [
+            {
+              "escudo": "img/escudos/aston-villa.png"
+            },
+            {
+              "escudo": "img/escudos/psg.png"
+            }
+          ],
+          "pie": "HOY 15:00 · VILLA PARK"
+        },
+        "inicio": 1.03,
+        "fin": 5.53
+      },
+      {
+        "texto": "Llega a Villa Park con el PSG, sin tres figuras de su ataque.",
+        "movimiento": "paneo_der",
+        "grafico": {
+          "tipo": "partido",
+          "equipos": [
+            {
+              "nombre": "ASTON VILLA",
+              "color": "#670E36",
+              "escudo": "img/escudos/aston-villa.png"
+            },
+            {
+              "nombre": "PSG",
+              "color": "#004170",
+              "escudo": "img/escudos/psg.png"
+            }
+          ],
+          "hora": "HOY · 15:00",
+          "pie": "SIN KVARATSKHELIA, DOUÉ NI FABIÁN RUIZ"
+        },
+        "transicion": "glitch",
+        "inicio": 6.32,
+        "fin": 10.21
+      },
+      {
+        "texto": "El PSG es segundo en la Champions, y no quiere soltar ese lugar.",
+        "movimiento": "zoom_out",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "13",
+          "texto": "PUNTOS · 2.º EN LA FASE DE LIGA"
+        },
+        "transicion": "barrido",
+        "inicio": 11.07,
+        "fin": 14.59
+      },
+      {
+        "texto": "Pero el dato es otro: de los seis finalistas, tres son del PSG.",
+        "foto_commons_categoria": "Willian Pacho",
+        "foto_n": 1,
+        "movimiento": "subir",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "HAKIMI · NUNO MENDES · PACHO",
+          "sobre": "3 DE 6 FINALISTAS · MEJOR DEFENSA"
+        },
+        "transicion": "flash",
+        "destello": true,
+        "inicio": 15.21,
+        "fin": 18.75
+      },
+      {
+        "texto": "Y uno de ellos nació en Quinindé, y ya ganó dos Champions.",
+        "movimiento": "paneo_izq",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "2",
+          "texto": "CHAMPIONS LEAGUE · 2025 Y 2026"
+        },
+        "transicion": "rota",
+        "hinchada": true,
+        "inicio": 19.39,
+        "fin": 22.76
+      },
+      {
+        "texto": "La gala es el veintiocho de diciembre en Dubái, y también votan los hinchas.",
+        "movimiento": "bajar",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "28 DE DICIEMBRE · DUBÁI",
+          "sobre": "GLOBE SOCCER AWARDS 2026"
+        },
+        "transicion": "zoom",
+        "inicio": 23.06,
+        "fin": 27.16
+      },
+      {
+        "texto": "Síguenos para ver a los nuestros en Europa. ¿Pacho es el mejor defensa del mundo, sí o no?",
+        "foto_commons_categoria": "Willian Pacho",
+        "foto_n": 0,
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "¿EL MEJOR DEFENSA DEL MUNDO?",
+          "sobre": "✅ SÍ · ❌ NO"
+        },
+        "transicion": "glitch",
+        "inicio": 27.64,
+        "fin": 31.92
+      }
+    ]
+  },
+  {
+    "titulo": "Barcelona vs Manchester City: el estadio donde el City nunca ganó #Shorts",
+    "etiqueta": "CHAMPIONS LEAGUE · FASE DE LIGA · FECHA 6",
+    "audio": "audio/78",
+    "franja": [
+      "BARCELONA vs MAN. CITY · HOY 15:00",
+      "SPOTIFY CAMP NOU",
+      "ÁRBITRO: CLÉMENT TURPIN",
+      "@GUINEOCOMUNICACIONES"
+    ],
+    "escenas": [
+      {
+        "texto": "Haaland vuelve al Camp Nou, un estadio donde el City nunca ganó en Champions.",
+        "foto_commons_categoria": "Erling Haaland",
+        "foto_n": 0,
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "portada",
+          "texto": "EL ESTADIO|QUE EL CITY|NO CONQUISTA",
+          "sobre": "BARCELONA vs MANCHESTER CITY",
+          "fecha": "08.12.2026",
+          "equipos": [
+            {
+              "escudo": "img/escudos/fc-barcelona.png"
+            },
+            {
+              "escudo": "img/escudos/manchester-city.png"
+            }
+          ],
+          "pie": "HOY 15:00 · CHAMPIONS"
+        },
+        "inicio": 1.04,
+        "fin": 5.06
+      },
+      {
+        "texto": "Y el Barcelona lo recibe sin Lamine Yamal ni Pedri, los dos lesionados.",
+        "movimiento": "quieto",
+        "grafico": {
+          "tipo": "alineacion",
+          "equipo": "BARCELONA",
+          "color": "#A50044",
+          "escudo": "img/escudos/fc-barcelona.png",
+          "sobre": "POSIBLE ALINEACIÓN · EFE",
+          "lineas": [
+            [
+              "Joan García"
+            ],
+            [
+              "Koundé",
+              "Eric García",
+              "Cubarsí",
+              "Gerard Martín"
+            ],
+            [
+              "Rodri",
+              "Gavi"
+            ],
+            [
+              "Adeyemi",
+              "Fermín",
+              "Gordon"
+            ],
+            [
+              "Raphinha"
+            ]
+          ],
+          "dt": "Hansi Flick"
+        },
+        "transicion": "barrido",
+        "inicio": 5.69,
+        "fin": 9.68
+      },
+      {
+        "texto": "El Barça es cuarto, y el City, octavo, apenas dos puntos abajo.",
+        "movimiento": "paneo_der",
+        "grafico": {
+          "tipo": "partido",
+          "equipos": [
+            {
+              "nombre": "BARCELONA",
+              "color": "#A50044",
+              "escudo": "img/escudos/fc-barcelona.png"
+            },
+            {
+              "nombre": "MAN. CITY",
+              "color": "#6CABDD",
+              "escudo": "img/escudos/manchester-city.png"
+            }
+          ],
+          "hora": "HOY · 15:00",
+          "pie": "4.º CON 12 PTS vs 8.º CON 10 PTS"
+        },
+        "transicion": "flash",
+        "inicio": 10.34,
+        "fin": 13.67
+      },
+      {
+        "texto": "Y el último partido ahí terminó Barcelona cuatro, City cero.",
+        "movimiento": "zoom_out",
+        "grafico": {
+          "tipo": "marcador",
+          "equipos": [
+            {
+              "nombre": "BARCELONA",
+              "color": "#A50044",
+              "escudo": "img/escudos/fc-barcelona.png",
+              "goles": 4
+            },
+            {
+              "nombre": "MAN. CITY",
+              "color": "#6CABDD",
+              "escudo": "img/escudos/manchester-city.png",
+              "goles": 0
+            }
+          ],
+          "pie": "CAMP NOU · CHAMPIONS 2016"
+        },
+        "transicion": "glitch",
+        "suspenso": true,
+        "tono": "urgente",
+        "inicio": 14.54,
+        "fin": 18.56
+      },
+      {
+        "texto": "Pero este City de Maresca llega con Haaland y casi todo su plantel.",
+        "foto_commons_categoria": "Erling Haaland",
+        "foto_n": 1,
+        "movimiento": "subir",
+        "grafico": {
+          "tipo": "alineacion",
+          "equipo": "MAN. CITY",
+          "color": "#6CABDD",
+          "escudo": "img/escudos/manchester-city.png",
+          "sobre": "POSIBLE ALINEACIÓN · EFE",
+          "lineas": [
+            [
+              "Donnarumma"
+            ],
+            [
+              "Nunes",
+              "Guéhi",
+              "Gvardiol",
+              "O'Reilly"
+            ],
+            [
+              "Anderson",
+              "Bouaddi"
+            ],
+            [
+              "Semenyo",
+              "Fernández",
+              "Doku"
+            ],
+            [
+              "Haaland"
+            ]
+          ],
+          "dt": "Enzo Maresca"
+        },
+        "transicion": "rota",
+        "inicio": 19.3,
+        "fin": 22.73
+      },
+      {
+        "texto": "Los ocho primeros van directo a octavos; los demás, al repechaje.",
+        "movimiento": "bajar",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "8",
+          "texto": "PRIMEROS VAN DIRECTO A OCTAVOS"
+        },
+        "transicion": "zoom",
+        "hinchada": true,
+        "inicio": 23.55,
+        "fin": 26.84
+      },
+      {
+        "texto": "Síguenos para enterarte de partidos como este. ¿El City por fin gana en el Camp Nou, sí o no?",
+        "foto_commons_categoria": "Erling Haaland",
+        "foto_n": 0,
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "¿POR FIN GANA EL CITY?",
+          "sobre": "🔵 SÍ · 🔴 NO"
+        },
+        "transicion": "flash",
+        "inicio": 27.21,
+        "fin": 31.52
+      }
+    ]
+  },
+  {
+    "titulo": "Chelsea vs Liverpool: lo que hizo Moisés Caicedo con la cinta de capitán #Shorts",
+    "etiqueta": "PREMIER LEAGUE · FECHA 14",
+    "paleta": {
+      "fondo": "#034694",
+      "texto": "#FFFFFF"
+    },
+    "audio": "audio/81",
+    "franja": [
+      "CHELSEA 3-0 LIVERPOOL",
+      "STAMFORD BRIDGE · FECHA 14",
+      "EQUIPO DE LA SEMANA DE ALAN SHEARER",
+      "@GUINEOCOMUNICACIONES"
+    ],
+    "escenas": [
+      {
+        "texto": "Moisés Caicedo se puso la cinta de capitán del Chelsea, y el Liverpool lo sufrió.",
+        "foto_commons": "Moises Caicedo Ecuador v Germany 25 June 2026-051 (cropped).jpg",
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "portada",
+          "texto": "CAPITÁN|NIÑO MOI",
+          "sobre": "CHELSEA vs LIVERPOOL",
+          "fecha": "08.12.2026",
+          "equipos": [
+            {
+              "escudo": "img/escudos/chelsea.png"
+            },
+            {
+              "escudo": "img/escudos/liverpool.png"
+            }
+          ],
+          "pie": "FECHA 14 · PREMIER LEAGUE"
+        },
+        "inicio": 1.38,
+        "fin": 5.92
+      },
+      {
+        "texto": "Recuperó pelotas y repartió el juego como un capitán de verdad.",
+        "movimiento": "paneo_izq",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "RECUPERA Y REPARTE",
+          "sobre": "CON LA CINTA · STAMFORD BRIDGE"
+        },
+        "transicion": "barrido",
+        "inicio": 6.53,
+        "fin": 9.61
+      },
+      {
+        "texto": "Pero lo mejor llegó en un tiro de esquina de Pedro Neto.",
+        "movimiento": "quieto",
+        "grafico": {
+          "tipo": "partido",
+          "equipos": [
+            {
+              "nombre": "CHELSEA",
+              "color": "#034694",
+              "escudo": "img/escudos/chelsea.png"
+            },
+            {
+              "nombre": "LIVERPOOL",
+              "color": "#C8102E",
+              "escudo": "img/escudos/liverpool.png"
+            }
+          ],
+          "hora": "0-0",
+          "pie": "CÓRNER DE PEDRO NETO"
+        },
+        "transicion": "glitch",
+        "suspenso": true,
+        "inicio": 10.08,
+        "fin": 12.81
+      },
+      {
+        "texto": "Cabezazo del Niño Moi, minuto dieciséis, y el Chelsea arriba.",
+        "grafico": {
+          "tipo": "tv",
+          "titulo": "ASÍ FUE EL 1-0",
+          "local": {
+            "nombre": "CHELSEA",
+            "color": "#034694",
+            "color2": "#FFFFFF"
+          },
+          "rival": {
+            "nombre": "LIVERPOOL",
+            "color": "#C8102E"
+          },
+          "jugadores": [
+            {
+              "id": "7",
+              "equipo": "local",
+              "x": 98,
+              "y": 0,
+              "nombre": "NETO"
+            },
+            {
+              "id": "25",
+              "equipo": "local",
+              "x": 58,
+              "y": 22,
+              "nombre": "CAICEDO",
+              "destacado": true
+            },
+            {
+              "id": "4",
+              "equipo": "rival",
+              "x": 50,
+              "y": 12
+            },
+            {
+              "id": "5",
+              "equipo": "rival",
+              "x": 40,
+              "y": 10
+            },
+            {
+              "id": "1",
+              "equipo": "rival",
+              "x": 50,
+              "y": 3,
+              "arquero": true
+            }
+          ],
+          "balon": "7",
+          "pasos": [
+            {
+              "balon": [
+                54,
+                12
+              ],
+              "flecha": "pase",
+              "curva": true,
+              "texto": "CÓRNER DE NETO"
+            },
+            {
+              "mover": {
+                "25": [
+                  54,
+                  12
+                ]
+              },
+              "texto": "CAICEDO VA ARRIBA"
+            },
+            {
+              "balon": [
+                48,
+                -2
+              ],
+              "flecha": "tiro",
+              "gol": true,
+              "texto": "¡CABEZAZO!"
+            }
+          ],
+          "marcador": {
+            "local": "CHE",
+            "rival": "LIV",
+            "antes": [
+              0,
+              0
+            ],
+            "despues": [
+              1,
+              0
+            ],
+            "minuto": "16'"
+          }
+        },
+        "transicion": "flash",
+        "destello": true,
+        "hinchada": true,
+        "inicio": 13.35,
+        "fin": 16.62
+      },
+      {
+        "texto": "Después participó en el tercero, de Estevão, para el tres a cero.",
+        "foto_commons": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-43 (cropped).jpg",
+        "movimiento": "zoom_out",
+        "grafico": {
+          "tipo": "marcador",
+          "equipos": [
+            {
+              "nombre": "CHELSEA",
+              "color": "#034694",
+              "escudo": "img/escudos/chelsea.png",
+              "goles": 3
+            },
+            {
+              "nombre": "LIVERPOOL",
+              "color": "#C8102E",
+              "escudo": "img/escudos/liverpool.png",
+              "goles": 0
+            }
+          ],
+          "pie": "CAICEDO 16' · ESTEVÃO"
+        },
+        "transicion": "rota",
+        "tono": "celebracion",
+        "inicio": 17.09,
+        "fin": 20.53
+      },
+      {
+        "texto": "Shearer lo puso en su equipo de la semana, y la Premier lo nominó.",
+        "movimiento": "subir",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "EQUIPO DE LA SEMANA",
+          "sobre": "ALAN SHEARER · NOMINADO A JUGADOR DE LA FECHA"
+        },
+        "transicion": "zoom",
+        "inicio": 20.77,
+        "fin": 24.28
+      },
+      {
+        "texto": "Síguenos para más del Niño Moi. ¿Es el mejor volante de la Premier, sí o no?",
+        "foto_commons": "Moises Caicedo Ecuador v Germany 25 June 2026-051 (cropped).jpg",
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "¿EL MEJOR VOLANTE DE LA PREMIER?",
+          "sobre": "💙 SÍ · ❌ NO"
+        },
+        "transicion": "glitch",
+        "inicio": 24.61,
+        "fin": 28.32
+      }
+    ]
+  }
 ]
