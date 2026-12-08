@@ -1,307 +1,268 @@
 [
   {
-    "titulo": "Jefferson Camacho, el zaguero de la cuarta estrella de Emelec #Shorts",
-    "etiqueta": "EMELEC · CAMPEÓN 1972",
-    "club": "emelec",
-    "audio": "audio/79",
+    "titulo": "Aston Villa vs PSG: la noche que a Willian Pacho le pasó de todo #Shorts",
+    "etiqueta": "CHAMPIONS LEAGUE · FASE DE LIGA · FECHA 6",
+    "paleta": {
+      "fondo": "#004170",
+      "texto": "#FFFFFF"
+    },
+    "audio": "audio/82",
     "franja": [
-      "JEFFERSON CAMACHO · 1949-2026",
-      "EMELEC CAMPEÓN 1972",
-      "COPA AMÉRICA 1975",
+      "ASTON VILLA vs PSG · VILLA PARK",
+      "CHAMPIONS LEAGUE · FECHA 6",
+      "DATOS: MISTERCHIP (@2010MisterChip)",
       "@GUINEOCOMUNICACIONES"
     ],
     "escenas": [
       {
-        "texto": "Su primer partido con Emelec fue contra Liga, y ese año terminó con una estrella.",
+        "texto": "Pacho llevaba casi tres mil seiscientos minutos de Champions sin una amarilla, y hoy le pasó de todo.",
+        "foto_commons": "Willian Pacho Ecuador v Germany 25 June 2026-228.jpg",
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "portada",
-          "texto": "EL ZAGUERO|DE LA CUARTA|ESTRELLA",
-          "sobre": "JEFFERSON CAMACHO · EMELEC",
+          "texto": "LA NOCHE|QUE LE PASÓ|DE TODO",
+          "sobre": "WILLIAN PACHO · PSG",
           "fecha": "08.12.2026",
           "equipos": [
             {
-              "escudo": "img/escudos/emelec.png"
+              "escudo": "img/escudos/aston-villa.png"
             },
             {
-              "escudo": "img/escudos/liga-de-quito.png"
+              "escudo": "img/escudos/psg.png"
             }
           ],
-          "pie": "DEBUT: 25.06.1972 · ESTADIO MODELO"
+          "pie": "VILLA PARK · CHAMPIONS"
         },
-        "inicio": 1.53,
-        "fin": 5.73
+        "inicio": 0.84,
+        "fin": 5.71
       },
       {
-        "texto": "Entró como volante de marca, y pronto pasó a la zaga central.",
-        "movimiento": "paneo_izq",
-        "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/emelec.png",
-          "sobre": "DT: JORGE LAZO",
-          "texto": "DE VOLANTE A ZAGUERO"
-        },
-        "transicion": "zoom",
-        "inicio": 6.29,
-        "fin": 9.17
-      },
-      {
-        "texto": "Sobrio, con técnica, fuerte por arriba, y con salida limpia desde el fondo.",
-        "movimiento": "paneo_der",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "SOBRIO · TÉCNICO · JUEGO AÉREO",
-          "sobre": "ASÍ JUGABA"
-        },
-        "transicion": "barrido",
-        "inicio": 9.87,
-        "fin": 13.37
-      },
-      {
-        "texto": "Y ese mismo año, Emelec gritó campeón, y llegó la cuarta estrella.",
+        "texto": "Al minuto sesenta vio su primera tarjeta en el torneo.",
         "movimiento": "zoom_out",
         "grafico": {
           "tipo": "cifra",
-          "valor": "4",
-          "texto": "ESTRELLA · EMELEC CAMPEÓN 1972"
+          "valor": "3.586",
+          "texto": "MINUTOS SIN TARJETA · 40 PARTIDOS"
         },
-        "transicion": "flash",
-        "hinchada": true,
-        "tono": "celebracion",
-        "inicio": 13.95,
-        "fin": 17.76
+        "transicion": "glitch",
+        "tono": "urgente",
+        "inicio": 6.11,
+        "fin": 9.07
       },
       {
-        "texto": "Con la Selección jugó la Copa América del setenta y cinco.",
-        "movimiento": "subir",
-        "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/ecuador.png",
-          "sobre": "SELECCIÓN DE ECUADOR",
-          "texto": "COPA AMÉRICA 1975"
-        },
-        "transicion": "rota",
-        "inicio": 18.3,
-        "fin": 20.91
-      },
-      {
-        "texto": "Este domingo, Jefferson Camacho murió en Portoviejo.",
-        "movimiento": "quieto",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "ADIÓS, JEFFERSON CAMACHO",
-          "sobre": "1949 · 2026"
-        },
-        "transicion": "zoom",
-        "suspenso": true,
-        "tono": "recuerdo",
-        "inicio": 21.6,
-        "fin": 24.09
-      },
-      {
-        "texto": "Allí había cerrado su carrera, con la camiseta de Liga de Portoviejo.",
-        "movimiento": "bajar",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "SU ÚLTIMO CLUB: LIGA DE PORTOVIEJO",
-          "sobre": "EMELEC · LIGA DE PORTOVIEJO"
-        },
-        "transicion": "barrido",
-        "tono": "recuerdo",
-        "inicio": 24.55,
-        "fin": 28.01
-      },
-      {
-        "texto": "Síguenos para recordar a los que hicieron grande nuestro fútbol. ¿Lo viste jugar, sí o no?",
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "¿LO VISTE JUGAR?",
-          "sobre": "SÍ · NO"
-        },
-        "transicion": "flash",
-        "tono": "recuerdo",
-        "inicio": 28.71,
-        "fin": 32.8
-      }
-    ]
-  },
-  {
-    "titulo": "Aucas vs Deportivo Cuenca 2004: la noche que Cuenca fue campeón #Shorts",
-    "etiqueta": "UN DÍA COMO HOY · 8 DE DICIEMBRE DE 2004",
-    "club": "deportivo cuenca",
-    "audio": "audio/80",
-    "franja": [
-      "8 DE DICIEMBRE DE 2004",
-      "ESTADIO GONZALO POZO RIPALDA · QUITO",
-      "LIGUILLA FINAL · FECHA 8",
-      "@GUINEOCOMUNICACIONES"
-    ],
-    "escenas": [
-      {
-        "texto": "A los cuatro minutos, Cuenca ya ganaba dos a cero, y todavía no era campeón.",
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "portada",
-          "texto": "LA NOCHE|DEL EXPRESO|AUSTRAL",
-          "sobre": "UN DÍA COMO HOY · 2004",
-          "fecha": "08.12.2004",
-          "equipos": [
-            {
-              "escudo": "img/escudos/aucas.png"
-            },
-            {
-              "escudo": "img/escudos/deportivo-cuenca.png"
-            }
-          ],
-          "pie": "AUCAS vs DEPORTIVO CUENCA"
-        },
-        "inicio": 1.74,
-        "fin": 5.4
-      },
-      {
-        "texto": "Calderón y Velazco lo pusieron arriba, casi sin que Aucas se acomode.",
+        "texto": "Y el PSG perdía en Villa Park, por un gol de Goretzka.",
         "movimiento": "paneo_der",
         "grafico": {
           "tipo": "marcador",
           "equipos": [
             {
-              "nombre": "AUCAS",
-              "color": "#D71920",
-              "escudo": "img/escudos/aucas.png",
-              "goles": 0
-            },
-            {
-              "nombre": "DEP. CUENCA",
-              "color": "#C8102E",
-              "escudo": "img/escudos/deportivo-cuenca.png",
-              "goles": 2
-            }
-          ],
-          "pie": "CALDERÓN 2' · VELAZCO 4'"
-        },
-        "transicion": "rota",
-        "tono": "recuerdo",
-        "inicio": 5.91,
-        "fin": 9.44
-      },
-      {
-        "texto": "Pero Figueroa descontó a la media hora.",
-        "movimiento": "zoom_out",
-        "grafico": {
-          "tipo": "marcador",
-          "equipos": [
-            {
-              "nombre": "AUCAS",
-              "color": "#D71920",
-              "escudo": "img/escudos/aucas.png",
+              "nombre": "ASTON VILLA",
+              "color": "#670E36",
+              "escudo": "img/escudos/aston-villa.png",
               "goles": 1
             },
             {
-              "nombre": "DEP. CUENCA",
-              "color": "#C8102E",
-              "escudo": "img/escudos/deportivo-cuenca.png",
-              "goles": 2
+              "nombre": "PSG",
+              "color": "#004170",
+              "escudo": "img/escudos/psg.png",
+              "goles": 0
             }
           ],
-          "pie": "GUSTAVO FIGUEROA 30'"
+          "pie": "GORETZKA 35'"
         },
-        "transicion": "glitch",
-        "inicio": 9.98,
+        "transicion": "barrido",
+        "inicio": 8.99,
         "fin": 11.95
       },
       {
-        "texto": "Y al cincuenta y siete, Guerrón empató el partido.",
+        "texto": "Safonov sacó todo, pero el invicto se les iba.",
+        "movimiento": "subir",
+        "grafico": {
+          "tipo": "alineacion",
+          "equipo": "PSG",
+          "color": "#004170",
+          "escudo": "img/escudos/psg.png",
+          "sobre": "ALINEACIÓN",
+          "esquema": "4-3-3",
+          "lineas": [
+            [
+              "Safonov"
+            ],
+            [
+              "Hakimi",
+              "Zabarnyi",
+              "Pacho",
+              "Nuno Mendes"
+            ],
+            [
+              "Vitinha",
+              "João Neves",
+              "Zaire-Emery"
+            ],
+            [
+              "Akliouche",
+              "Dembélé",
+              "Mayulu"
+            ]
+          ],
+          "dt": "Luis Enrique"
+        },
+        "transicion": "rota",
+        "inicio": 12.53,
+        "fin": 14.78
+      },
+      {
+        "texto": "Minuto ochenta y nueve, pelota parada, centro de Vitinha desde la derecha.",
         "movimiento": "quieto",
         "grafico": {
-          "tipo": "marcador",
+          "tipo": "partido",
           "equipos": [
             {
-              "nombre": "AUCAS",
-              "color": "#D71920",
-              "escudo": "img/escudos/aucas.png",
-              "goles": 2
+              "nombre": "ASTON VILLA",
+              "color": "#670E36",
+              "escudo": "img/escudos/aston-villa.png"
             },
             {
-              "nombre": "DEP. CUENCA",
-              "color": "#C8102E",
-              "escudo": "img/escudos/deportivo-cuenca.png",
-              "goles": 2
+              "nombre": "PSG",
+              "color": "#004170",
+              "escudo": "img/escudos/psg.png"
             }
           ],
-          "pie": "JOFFRE GUERRÓN 57'"
+          "hora": "89'",
+          "pie": "BALÓN PARADO · CENTRO DE VITINHA"
         },
         "transicion": "flash",
         "suspenso": true,
-        "inicio": 12.36,
-        "fin": 14.79
+        "inicio": 15.17,
+        "fin": 18.92
       },
       {
-        "texto": "En la otra cancha, El Nacional le ganaba a Liga.",
-        "movimiento": "paneo_izq",
+        "texto": "Y Pacho, solo, de cabeza, uno a uno.",
         "grafico": {
-          "tipo": "titular",
-          "texto": "EL NACIONAL 1 · LIGA 0",
-          "sobre": "MIENTRAS TANTO"
-        },
-        "transicion": "barrido",
-        "inicio": 15.5,
-        "fin": 17.37
-      },
-      {
-        "texto": "Al sesenta y cuatro, David Valencia hizo el tres a dos, y Cuenca fue campeón.",
-        "movimiento": "zoom_in",
-        "grafico": {
-          "tipo": "marcador",
-          "equipos": [
+          "tipo": "tv",
+          "titulo": "ASÍ FUE EL 1-1",
+          "local": {
+            "nombre": "PSG",
+            "color": "#004170",
+            "color2": "#DA291C"
+          },
+          "rival": {
+            "nombre": "ASTON VILLA",
+            "color": "#670E36"
+          },
+          "jugadores": [
             {
-              "nombre": "AUCAS",
-              "color": "#D71920",
-              "escudo": "img/escudos/aucas.png",
-              "goles": 2
+              "id": "17",
+              "equipo": "local",
+              "x": 92,
+              "y": 22,
+              "nombre": "VITINHA"
             },
             {
-              "nombre": "DEP. CUENCA",
-              "color": "#C8102E",
-              "escudo": "img/escudos/deportivo-cuenca.png",
-              "goles": 3
+              "id": "51",
+              "equipo": "local",
+              "x": 60,
+              "y": 24,
+              "nombre": "PACHO",
+              "destacado": true
+            },
+            {
+              "id": "5",
+              "equipo": "rival",
+              "x": 45,
+              "y": 12
+            },
+            {
+              "id": "4",
+              "equipo": "rival",
+              "x": 38,
+              "y": 16
+            },
+            {
+              "id": "1",
+              "equipo": "rival",
+              "x": 50,
+              "y": 3,
+              "arquero": true
             }
           ],
-          "pie": "VALENCIA 64' · ¡CUENCA CAMPEÓN!"
+          "balon": "17",
+          "pasos": [
+            {
+              "balon": [
+                54,
+                11
+              ],
+              "flecha": "pase",
+              "curva": true,
+              "texto": "CENTRO DE VITINHA"
+            },
+            {
+              "mover": {
+                "51": [
+                  54,
+                  11
+                ]
+              },
+              "texto": "PACHO, SIN MARCA"
+            },
+            {
+              "balon": [
+                47,
+                -2
+              ],
+              "flecha": "tiro",
+              "gol": true,
+              "texto": "¡DE CABEZA!"
+            }
+          ],
+          "marcador": {
+            "local": "PSG",
+            "rival": "AVL",
+            "antes": [
+              0,
+              1
+            ],
+            "despues": [
+              1,
+              1
+            ],
+            "minuto": "89'"
+          }
         },
         "transicion": "zoom",
         "destello": true,
         "hinchada": true,
-        "tono": "celebracion",
-        "inicio": 17.77,
-        "fin": 22.61
+        "inicio": 19.33,
+        "fin": 21.38
       },
       {
-        "texto": "Por primera y única vez, y con dos fechas de sobra.",
-        "movimiento": "subir",
+        "texto": "Es su tercer gol en Champions, y ya iguala a Cristian Noboa entre los ecuatorianos.",
+        "foto_commons_categoria": "Willian Pacho",
+        "foto_n": 1,
+        "movimiento": "paneo_izq",
         "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/deportivo-cuenca.png",
-          "sobre": "CAMPEÓN 2004 · DT JULIO ASAD",
-          "texto": "SU ÚNICA ESTRELLA"
+          "tipo": "titular",
+          "texto": "ANTONIO VALENCIA 6 · PACHO 3 · NOBOA 3",
+          "sobre": "GOLEADORES ECUATORIANOS EN CHAMPIONS"
         },
-        "transicion": "rota",
-        "hinchada": true,
-        "inicio": 23.25,
-        "fin": 26.01
+        "transicion": "barrido",
+        "tono": "celebracion",
+        "inicio": 21.98,
+        "fin": 25.57
       },
       {
-        "texto": "Síguenos para revivir noches como esta. ¿Cuenca vuelve a ser campeón, sí o no?",
+        "texto": "Síguenos para no perderte a los nuestros en Europa. ¿Fue la noche de Pacho, sí o no?",
+        "foto_commons": "Willian Pacho Ecuador v Germany 25 June 2026-228.jpg",
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "titular",
-          "texto": "¿VUELVE A SER CAMPEÓN?",
+          "texto": "¿LA NOCHE DE PACHO?",
           "sobre": "SÍ · NO"
         },
         "transicion": "glitch",
-        "tono": "recuerdo",
-        "inicio": 26.87,
-        "fin": 30.89
+        "inicio": 25.98,
+        "fin": 29.54
       }
     ]
   }

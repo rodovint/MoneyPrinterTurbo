@@ -32,7 +32,9 @@
       }
      ],
      "pie": "VILLA PARK · CHAMPIONS"
-    }
+    },
+    "inicio": 0.84,
+    "fin": 5.71
    },
    {
     "texto": "Al minuto sesenta vio su primera tarjeta en el torneo.",
@@ -43,7 +45,9 @@
      "texto": "MINUTOS SIN TARJETA · 40 PARTIDOS"
     },
     "transicion": "glitch",
-    "tono": "urgente"
+    "tono": "urgente",
+    "inicio": 6.11,
+    "fin": 9.07
    },
    {
     "texto": "Y el PSG perdía en Villa Park, por un gol de Goretzka.",
@@ -66,17 +70,46 @@
      ],
      "pie": "GORETZKA 35'"
     },
-    "transicion": "barrido"
+    "transicion": "barrido",
+    "inicio": 8.99,
+    "fin": 11.95
    },
    {
     "texto": "Safonov sacó todo, pero el invicto se les iba.",
     "movimiento": "subir",
     "grafico": {
-     "tipo": "titular",
-     "texto": "SAFONOV SOSTIENE AL PSG",
-     "sobre": "VILLA PARK · SEGUNDO TIEMPO"
+     "tipo": "alineacion",
+     "equipo": "PSG",
+     "color": "#004170",
+     "escudo": "img/escudos/psg.png",
+     "sobre": "ALINEACIÓN",
+     "esquema": "4-3-3",
+     "lineas": [
+      [
+       "Safonov"
+      ],
+      [
+       "Hakimi",
+       "Zabarnyi",
+       "Pacho",
+       "Nuno Mendes"
+      ],
+      [
+       "Vitinha",
+       "João Neves",
+       "Zaire-Emery"
+      ],
+      [
+       "Akliouche",
+       "Dembélé",
+       "Mayulu"
+      ]
+     ],
+     "dt": "Luis Enrique"
     },
-    "transicion": "rota"
+    "transicion": "rota",
+    "inicio": 12.53,
+    "fin": 14.78
    },
    {
     "texto": "Minuto ochenta y nueve, pelota parada, centro de Vitinha desde la derecha.",
@@ -99,7 +132,9 @@
      "pie": "BALÓN PARADO · CENTRO DE VITINHA"
     },
     "transicion": "flash",
-    "suspenso": true
+    "suspenso": true,
+    "inicio": 15.17,
+    "fin": 18.92
    },
    {
     "texto": "Y Pacho, solo, de cabeza, uno a uno.",
@@ -197,7 +232,9 @@
     },
     "transicion": "zoom",
     "destello": true,
-    "hinchada": true
+    "hinchada": true,
+    "inicio": 19.33,
+    "fin": 21.38
    },
    {
     "texto": "Es su tercer gol en Champions, y ya iguala a Cristian Noboa entre los ecuatorianos.",
@@ -210,7 +247,9 @@
      "sobre": "GOLEADORES ECUATORIANOS EN CHAMPIONS"
     },
     "transicion": "barrido",
-    "tono": "celebracion"
+    "tono": "celebracion",
+    "inicio": 21.98,
+    "fin": 25.57
    },
    {
     "texto": "Síguenos para no perderte a los nuestros en Europa. ¿Fue la noche de Pacho, sí o no?",
@@ -221,7 +260,9 @@
      "texto": "¿LA NOCHE DE PACHO?",
      "sobre": "SÍ · NO"
     },
-    "transicion": "glitch"
+    "transicion": "glitch",
+    "inicio": 25.98,
+    "fin": 29.54
    }
   ]
  }
