@@ -85,3 +85,9 @@ CAMPOS:
 Antes de entregar, revisa: ¿el gancho revela el final? ¿la pregunta está al final y no a mitad? ¿la frase 2 evita el contexto narrado? ¿la última frase enlaza con la primera? ¿los escudos están completos o no hay ninguno? ¿el JSON es válido?
 
 - (Mui 07/12) REEL CON DECLARACIONES: si te paso un clip de alguien hablando (streamer, DT, exjugador, periodista), arma el guion INTERCALADO: mi frase → pedazo del clip con su voz (3–6 s, cita textual marcada "→ 🎬 CLIP X") → mi frase → otro pedazo… Gancho y pregunta final son míos. Verifica lo que reclama y muestra los dos lados. Detalles técnicos en RECURSOS.md, sección "REEL CON CLIPS DE DECLARACIONES".
+
+## Cierre que consigue seguidores (Mui, 07/12 — obligatorio)
+- La pregunta final es CERRADA (sí/no, A/B o emoji) con las opciones escritas en pantalla y en la descripción.
+- Antes o junto a la pregunta, una invitación a seguir a Guineo Comunicaciones según el tipo de video, SIN adelantar temas: "para más historias como esta", "para recordar más partidos como este", "para enterarte de partidos como estos". Cambia la frase en cada video.
+- Primera línea de la descripción de Facebook: nombre de la página y por qué seguirla.
+- Detalle completo en RECURSOS.md → "Convertir vistas en seguidores".

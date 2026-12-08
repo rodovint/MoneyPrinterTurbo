@@ -447,3 +447,20 @@ Modelo: reel de Davoo Xeneize (07/12) — borrador en lotes/borradores/2026-12-0
 ## Conector API-Football (07/12)
 - Código en `mcp/api-football/` (Cloudflare Worker, MCP sin estado, SDK v2). Despliegue con la Action "Desplegar conector API-Football" (requiere secretos API_FOOTBALL_KEY, MCP_ACCESO y CF_API_TOKEN con permisos de Workers y KV).
 - Cuando esté conectado, los agentes usan sus herramientas `futbol_*` para resultados, goleadores con minuto, alineaciones, tablas y escudos ANTES de buscar en la web. Plan gratis: 100 consultas/día (reinicio 19:00 Ecuador); usar el caché y no repetir consultas.
+
+## CONVERTIR VISTAS EN SEGUIDORES (Mui, 07/12 — OBLIGATORIO en todos los agentes y conversaciones)
+Dato: 83 mil vistas en Facebook/Instagram dejaron +2 seguidores y casi 0 comentarios; TikTok convierte ~30 veces mejor. La prioridad es que nos sigan y comenten.
+1. **Cierre con invitación a seguir SIN adelantar temas:** la última frase (o la penúltima, antes de la pregunta) invita a seguir a Guineo Comunicaciones según DE QUÉ TRATÓ el video. Ejemplos (CAMBIAR la frase en cada video, nunca repetir la del día anterior):
+   - Historias: "Sigue a Guineo Comunicaciones para más historias como esta." / "…si te gustan las historias que no te contaron."
+   - Recuerdos/efemérides: "Síguenos para recordar más partidos como este." / "…para revivir noches como esta."
+   - Partidos/noticias: "Síguenos para enterarte de partidos como estos." / "…para no perderte lo que hacen los nuestros afuera."
+   - Polémica: "Síguenos para más polémicas como esta."
+   Nunca prometer un tema concreto que todavía no tenemos ("mañana te cuento X"), y nunca "síguenos" a mitad del video.
+2. **Preguntas cerradas que se respondan con un toque:** la pregunta final se contesta con sí/no, A/B o un emoji, y la opción va escrita en pantalla y en la descripción (ej. "🔵 si entraba el cabezazo · 🔴 si igual perdían"). Nada de "¿qué opinas?" abierto.
+3. **Primera línea de cada descripción de Facebook:** el nombre de la página y por qué seguirla (ej. "Guineo Comunicaciones: los ecuatorianos por el mundo, todos los días.").
+4. **Series con nombre y número de capítulo** cuando el tema se repite (Legionarios de la semana, Guineo Rebobina, Guineo Animación): da motivo para seguir.
+5. **Reparto por red:** LigaPro y polémica local → primero TikTok. Enner, Boca, legionarios, fútbol argentino y animaciones → primero Facebook/Instagram. El agente de noticias marca en cada tema la red principal.
+6. **Horario:** publicar entre 12:00 y 18:00 (pico: domingo 16–17 h). Reacciones a un partido, apenas termina (el reel del travesaño, publicado esa noche, fue récord: 12 mil en 10 h).
+7. **Primera hora:** recordarle a Mui responder cada comentario en la primera hora (sobre todo TikTok).
+8. **Público:** hombres 35–44 años de Ecuador que también miran TyC, Olé y El Chiringuito: nostalgia, polémica, fútbol argentino y ecuatorianos afuera.
+9. **Medir:** pedir a Mui la retención (dónde abandonan) de los 3 mejores y 3 peores reels por red para ajustar ganchos.

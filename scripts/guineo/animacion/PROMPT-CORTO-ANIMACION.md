@@ -123,3 +123,9 @@ Si te pido una efeméride o "Rebobina", usa todo lo anterior con estos cambios:
 - La pregunta va en la última frase ("¿Dónde estabas tú ese día?"). En Rebobina NO pongas el campo "cierre": el video termina solo con "◀◀ REBOBINA" sobre la última imagen y el botón SUSCRÍBETE.
 
 - Listas de YouTube: Guineo Animación va en la lista "Guineo Animación · Historias de plastilina" y Guineo Rebobina en "Guineo Rebobina · Un día como hoy". Menciona la lista al final de la descripción y en el comentario fijado.
+
+## Cierre que consigue seguidores (Mui, 07/12 — obligatorio)
+- La pregunta final es CERRADA (sí/no, A/B o emoji) con las opciones escritas en pantalla y en la descripción.
+- Antes o junto a la pregunta, una invitación a seguir a Guineo Comunicaciones según el tipo de video, SIN adelantar temas: "para más historias como esta", "para recordar más partidos como este", "para enterarte de partidos como estos". Cambia la frase en cada video.
+- Primera línea de la descripción de Facebook: nombre de la página y por qué seguirla.
+- Detalle completo en RECURSOS.md → "Convertir vistas en seguidores".
