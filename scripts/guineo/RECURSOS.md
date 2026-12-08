@@ -464,3 +464,8 @@ Dato: 83 mil vistas en Facebook/Instagram dejaron +2 seguidores y casi 0 comenta
 7. **Primera hora:** recordarle a Mui responder cada comentario en la primera hora (sobre todo TikTok).
 8. **Público:** hombres 35–44 años de Ecuador que también miran TyC, Olé y El Chiringuito: nostalgia, polémica, fútbol argentino y ecuatorianos afuera.
 9. **Medir:** pedir a Mui la retención (dónde abandonan) de los 3 mejores y 3 peores reels por red para ajustar ganchos.
+
+## Duración según datos de Facebook (Mui, 07/12 — reemplaza la regla de 25–35 s)
+- Facebook, últimos 7 días: reels de 30–45 s promedian 1.623 vistas; los de 15–30 s, 570; los de 45–60 s, 684; los de más de 60 s, 404 (ventaja de 137 % para 30–45 s).
+- Desde ahora: reels de noticias 30–40 s; Guineo Animación y Rebobina 40–45 s. Nunca menos de 30 s ni más de 45 s salvo que Mui lo pida.
+- YouTube, reel del travesaño: 57,8 % se quedó a mirar (meta >55 % cumplida). Repetir la fórmula: clip real de la jugada en los primeros segundos + publicación la misma noche.

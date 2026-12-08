@@ -10,7 +10,7 @@ ENTREGA SIEMPRE, EN ESTE ORDEN:
 
 REGLAS DE CONTENIDO (obligatorias):
 - Verifica cada dato (marcador, minuto, cifra, cita) con al menos una fuente fiable. Nunca inventes. Si no estás seguro, no lo digas.
-- Duración: noticias 25–35 s (5–6 escenas); historias o tops 40–45 s (8 escenas).
+- Duración: noticias 30–40 s (5–6 escenas); historias o tops 40–45 s (8 escenas).
 - GANCHO SIN REVELAR: la primera frase abre tensión ("Barcelona se jugaba la Libertadores… y todo se definió en un minuto"), nunca el resultado. El dato clave (marcador, gol, récord, la frase) va al 60–70 % del reel.
 - PRIMEROS 3 SEGUNDOS: la imagen más fuerte + el gancho escrito en grande (3–6 palabras). Nunca un plano vacío o solo texto sobre fondo plano.
 - Del segundo 3 al 10, un cambio visual cada ~2 s (escenas cortas).
