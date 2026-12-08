@@ -16,7 +16,7 @@
   "escenas": [
    {
     "texto": "Pacho llevaba casi tres mil seiscientos minutos de Champions sin una amarilla, y hoy le pasó de todo.",
-    "foto_commons": "Willian Pacho Ecuador v Germany 25 June 2026-228.jpg",
+    "foto_commons": "FC Salzburg gegen Paris Saint-Germain UEFA Champions League 50.jpg",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "portada",
@@ -34,7 +34,11 @@
      "pie": "VILLA PARK · CHAMPIONS"
     },
     "inicio": 0.84,
-    "fin": 5.71
+    "fin": 5.71,
+    "foco": [
+     0.72,
+     0.3
+    ]
    },
    {
     "texto": "Al minuto sesenta vio su primera tarjeta en el torneo.",
@@ -238,8 +242,6 @@
    },
    {
     "texto": "Es su tercer gol en Champions, y ya iguala a Cristian Noboa entre los ecuatorianos.",
-    "foto_commons_categoria": "Willian Pacho",
-    "foto_n": 1,
     "movimiento": "paneo_izq",
     "grafico": {
      "tipo": "titular",
@@ -249,11 +251,12 @@
     "transicion": "barrido",
     "tono": "celebracion",
     "inicio": 21.98,
-    "fin": 25.57
+    "fin": 25.57,
+    "foto_commons": "Paris Saint-Germain - Manchester City FC, 22 January 2025 (952) (Willian Pacho).jpg"
    },
    {
     "texto": "Síguenos para no perderte a los nuestros en Europa. ¿Fue la noche de Pacho, sí o no?",
-    "foto_commons": "Willian Pacho Ecuador v Germany 25 June 2026-228.jpg",
+    "foto_commons": "FC Salzburg gegen Paris Saint-Germain UEFA Champions League 50.jpg",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "titular",
@@ -262,7 +265,11 @@
     },
     "transicion": "glitch",
     "inicio": 25.98,
-    "fin": 29.54
+    "fin": 29.54,
+    "foco": [
+     0.72,
+     0.3
+    ]
    }
   ]
  }
