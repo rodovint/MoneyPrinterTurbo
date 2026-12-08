@@ -1,0 +1,9 @@
+name = "api-football-mcp"
+main = "src/index.ts"
+compatibility_date = "2025-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# El id lo pone solo la Action "Desplegar conector API-Football" (crea el KV si no existe).
+[[kv_namespaces]]
+binding = "CACHE"
+id = "KV_ID_PENDIENTE"

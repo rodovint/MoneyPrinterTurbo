@@ -1,0 +1,45 @@
+name: Desplegar conector API-Football
+on:
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mcp/api-football
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Revisar secretos
+        env:
+          AF: ${{ secrets.API_FOOTBALL_KEY }}
+          AC: ${{ secrets.MCP_ACCESO }}
+        run: |
+          for v in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID AF AC; do
+            if [ -z "${!v}" ]; then echo "::error::Falta un secreto ($v). Mira mcp/api-football/README.md"; exit 1; fi; done
+      - run: npm ci --no-audit --no-fund
+      - name: Probar sin gastar consultas
+        run: npx tsc --noEmit && npx wrangler deploy --dry-run --outdir dist && node test/prueba.mjs
+      - name: Crear o reutilizar el KV del caché
+        run: |
+          ID=$(npx wrangler kv namespace list 2>/dev/null | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{const l=JSON.parse(s);const n=l.find(x=>x.title.endsWith("api-football-cache"));console.log(n?n.id:"")}catch{console.log("")}})')
+          if [ -z "$ID" ]; then
+            ID=$(npx wrangler kv namespace create api-football-cache 2>&1 | grep -oE '[0-9a-f]{32}' | head -1)
+          fi
+          [ -n "$ID" ] || { echo "::error::No pude crear el KV: revisa que CF_API_TOKEN tenga permiso Workers KV Storage: Edit"; exit 1; }
+          sed -i "s/KV_ID_PENDIENTE/$ID/" wrangler.toml
+      - name: Desplegar
+        run: npx wrangler deploy
+      - name: Guardar secretos en el Worker
+        env:
+          AF: ${{ secrets.API_FOOTBALL_KEY }}
+          AC: ${{ secrets.MCP_ACCESO }}
+        run: |
+          printf '%s' "$AF" | npx wrangler secret put API_FOOTBALL_KEY
+          printf '%s' "$AC" | npx wrangler secret put ACCESO
+          echo "::notice::Listo. URL del conector: https://api-football-mcp.<tu-subdominio>.workers.dev/mcp/<MCP_ACCESO>"

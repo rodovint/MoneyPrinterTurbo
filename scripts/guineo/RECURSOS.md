@@ -443,3 +443,7 @@ Cuando el reel gira en torno a lo que dijo una personalidad, un streamer, un per
 8. **Dónde se arma:** los clips son de terceros → NUNCA al repo público. Todo va en `lotes/privado/<id>/` (está en .gitignore: pedazos, audio combinado, cuadros y el JSON `reel.json`) y se renderiza en la sesión de Claude con `python3 scripts/guineo/generar.py lotes/privado/<id>/reel.json <salida>` (rutas de imágenes y audio relativas a `lotes/`; ojo: el lote debe estar en `lotes/` o las rutas deben resolverse desde ahí). Al repo solo sube el audio de Mui (`lotes/audio/NN.m4a`, commit "[skip ci] audios") y el borrador .md.
 9. **Entrega:** mp4 + portada + textos SEO de las 3 redes, avisando que lleva voz e imágenes de terceros (posible reclamo, sobre todo en YouTube).
 Modelo: reel de Davoo Xeneize (07/12) — borrador en lotes/borradores/2026-12-07-davoo.md.
+
+## Conector API-Football (07/12)
+- Código en `mcp/api-football/` (Cloudflare Worker, MCP sin estado, SDK v2). Despliegue con la Action "Desplegar conector API-Football" (requiere secretos API_FOOTBALL_KEY, MCP_ACCESO y CF_API_TOKEN con permisos de Workers y KV).
+- Cuando esté conectado, los agentes usan sus herramientas `futbol_*` para resultados, goleadores con minuto, alineaciones, tablas y escudos ANTES de buscar en la web. Plan gratis: 100 consultas/día (reinicio 19:00 Ecuador); usar el caché y no repetir consultas.
