@@ -1,129 +1,307 @@
 [
   {
-    "titulo": "Willian Pacho vs Aston Villa: el dato que lo pone entre los mejores del mundo #Shorts",
-    "etiqueta": "CHAMPIONS LEAGUE · FASE DE LIGA · FECHA 6",
-    "paleta": {
-      "fondo": "#004170",
-      "texto": "#FFFFFF"
-    },
-    "audio": "audio/77",
+    "titulo": "Jefferson Camacho, el zaguero de la cuarta estrella de Emelec #Shorts",
+    "etiqueta": "EMELEC · CAMPEÓN 1972",
+    "club": "emelec",
+    "audio": "audio/79",
     "franja": [
-      "ASTON VILLA vs PSG · HOY 15:00",
-      "VILLA PARK · BIRMINGHAM",
-      "GLOBE SOCCER AWARDS · 28/12 · DUBÁI",
+      "JEFFERSON CAMACHO · 1949-2026",
+      "EMELEC CAMPEÓN 1972",
+      "COPA AMÉRICA 1975",
       "@GUINEOCOMUNICACIONES"
     ],
     "escenas": [
       {
-        "texto": "Hay un ecuatoriano entre los seis mejores defensas del mundo, y hoy juega en Inglaterra.",
+        "texto": "Su primer partido con Emelec fue contra Liga, y ese año terminó con una estrella.",
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "portada",
-          "texto": "ENTRE LOS 6|MEJORES|DEL MUNDO",
-          "sobre": "WILLIAN PACHO · PSG",
+          "texto": "EL ZAGUERO|DE LA CUARTA|ESTRELLA",
+          "sobre": "JEFFERSON CAMACHO · EMELEC",
           "fecha": "08.12.2026",
           "equipos": [
             {
-              "escudo": "img/escudos/aston-villa.png"
+              "escudo": "img/escudos/emelec.png"
             },
             {
-              "escudo": "img/escudos/psg.png"
+              "escudo": "img/escudos/liga-de-quito.png"
             }
           ],
-          "pie": "HOY 15:00 · VILLA PARK"
+          "pie": "DEBUT: 25.06.1972 · ESTADIO MODELO"
         },
-        "inicio": 1.03,
-        "fin": 5.53,
-        "foto_commons": "Willian Pacho Ecuador v Germany 25 June 2026-228.jpg"
+        "inicio": 1.53,
+        "fin": 5.73
       },
       {
-        "texto": "Llega a Villa Park con el PSG, sin tres figuras de su ataque.",
+        "texto": "Entró como volante de marca, y pronto pasó a la zaga central.",
+        "movimiento": "paneo_izq",
+        "grafico": {
+          "tipo": "escudo",
+          "escudo": "img/escudos/emelec.png",
+          "sobre": "DT: JORGE LAZO",
+          "texto": "DE VOLANTE A ZAGUERO"
+        },
+        "transicion": "zoom",
+        "inicio": 6.29,
+        "fin": 9.17
+      },
+      {
+        "texto": "Sobrio, con técnica, fuerte por arriba, y con salida limpia desde el fondo.",
         "movimiento": "paneo_der",
         "grafico": {
-          "tipo": "partido",
-          "equipos": [
-            {
-              "nombre": "ASTON VILLA",
-              "color": "#670E36",
-              "escudo": "img/escudos/aston-villa.png"
-            },
-            {
-              "nombre": "PSG",
-              "color": "#004170",
-              "escudo": "img/escudos/psg.png"
-            }
-          ],
-          "hora": "HOY · 15:00",
-          "pie": "SIN KVARATSKHELIA, DOUÉ NI FABIÁN RUIZ"
+          "tipo": "titular",
+          "texto": "SOBRIO · TÉCNICO · JUEGO AÉREO",
+          "sobre": "ASÍ JUGABA"
         },
-        "transicion": "glitch",
-        "inicio": 6.32,
-        "fin": 10.21
+        "transicion": "barrido",
+        "inicio": 9.87,
+        "fin": 13.37
       },
       {
-        "texto": "El PSG es segundo en la Champions, y no quiere soltar ese lugar.",
+        "texto": "Y ese mismo año, Emelec gritó campeón, y llegó la cuarta estrella.",
         "movimiento": "zoom_out",
         "grafico": {
           "tipo": "cifra",
-          "valor": "13",
-          "texto": "PUNTOS · 2.º EN LA FASE DE LIGA"
-        },
-        "transicion": "barrido",
-        "inicio": 11.07,
-        "fin": 14.59
-      },
-      {
-        "texto": "Pero el dato es otro: de los seis finalistas, tres son del PSG.",
-        "foto_commons_categoria": "Willian Pacho",
-        "foto_n": 1,
-        "movimiento": "subir",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "HAKIMI · NUNO MENDES · PACHO",
-          "sobre": "3 DE 6 FINALISTAS · MEJOR DEFENSA"
+          "valor": "4",
+          "texto": "ESTRELLA · EMELEC CAMPEÓN 1972"
         },
         "transicion": "flash",
-        "destello": true,
-        "inicio": 15.21,
-        "fin": 18.75
+        "hinchada": true,
+        "tono": "celebracion",
+        "inicio": 13.95,
+        "fin": 17.76
       },
       {
-        "texto": "Y uno de ellos nació en Quinindé, y ya ganó dos Champions.",
-        "movimiento": "paneo_izq",
+        "texto": "Con la Selección jugó la Copa América del setenta y cinco.",
+        "movimiento": "subir",
         "grafico": {
-          "tipo": "cifra",
-          "valor": "2",
-          "texto": "CHAMPIONS LEAGUE · 2025 Y 2026"
+          "tipo": "escudo",
+          "escudo": "img/escudos/ecuador.png",
+          "sobre": "SELECCIÓN DE ECUADOR",
+          "texto": "COPA AMÉRICA 1975"
         },
         "transicion": "rota",
-        "hinchada": true,
-        "inicio": 19.39,
-        "fin": 22.76
+        "inicio": 18.3,
+        "fin": 20.91
       },
       {
-        "texto": "La gala es el veintiocho de diciembre en Dubái, y también votan los hinchas.",
+        "texto": "Este domingo, Jefferson Camacho murió en Portoviejo.",
+        "movimiento": "quieto",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "ADIÓS, JEFFERSON CAMACHO",
+          "sobre": "1949 · 2026"
+        },
+        "transicion": "zoom",
+        "suspenso": true,
+        "tono": "recuerdo",
+        "inicio": 21.6,
+        "fin": 24.09
+      },
+      {
+        "texto": "Allí había cerrado su carrera, con la camiseta de Liga de Portoviejo.",
         "movimiento": "bajar",
         "grafico": {
           "tipo": "titular",
-          "texto": "28 DE DICIEMBRE · DUBÁI",
-          "sobre": "GLOBE SOCCER AWARDS 2026"
+          "texto": "SU ÚLTIMO CLUB: LIGA DE PORTOVIEJO",
+          "sobre": "EMELEC · LIGA DE PORTOVIEJO"
         },
-        "transicion": "zoom",
-        "inicio": 23.06,
-        "fin": 27.16
+        "transicion": "barrido",
+        "tono": "recuerdo",
+        "inicio": 24.55,
+        "fin": 28.01
       },
       {
-        "texto": "Síguenos para ver a los nuestros en Europa. ¿Pacho es el mejor defensa del mundo, sí o no?",
+        "texto": "Síguenos para recordar a los que hicieron grande nuestro fútbol. ¿Lo viste jugar, sí o no?",
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "titular",
-          "texto": "¿EL MEJOR DEFENSA DEL MUNDO?",
+          "texto": "¿LO VISTE JUGAR?",
+          "sobre": "SÍ · NO"
+        },
+        "transicion": "flash",
+        "tono": "recuerdo",
+        "inicio": 28.71,
+        "fin": 32.8
+      }
+    ]
+  },
+  {
+    "titulo": "Aucas vs Deportivo Cuenca 2004: la noche que Cuenca fue campeón #Shorts",
+    "etiqueta": "UN DÍA COMO HOY · 8 DE DICIEMBRE DE 2004",
+    "club": "deportivo cuenca",
+    "audio": "audio/80",
+    "franja": [
+      "8 DE DICIEMBRE DE 2004",
+      "ESTADIO GONZALO POZO RIPALDA · QUITO",
+      "LIGUILLA FINAL · FECHA 8",
+      "@GUINEOCOMUNICACIONES"
+    ],
+    "escenas": [
+      {
+        "texto": "A los cuatro minutos, Cuenca ya ganaba dos a cero, y todavía no era campeón.",
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "portada",
+          "texto": "LA NOCHE|DEL EXPRESO|AUSTRAL",
+          "sobre": "UN DÍA COMO HOY · 2004",
+          "fecha": "08.12.2004",
+          "equipos": [
+            {
+              "escudo": "img/escudos/aucas.png"
+            },
+            {
+              "escudo": "img/escudos/deportivo-cuenca.png"
+            }
+          ],
+          "pie": "AUCAS vs DEPORTIVO CUENCA"
+        },
+        "inicio": 1.74,
+        "fin": 5.4
+      },
+      {
+        "texto": "Calderón y Velazco lo pusieron arriba, casi sin que Aucas se acomode.",
+        "movimiento": "paneo_der",
+        "grafico": {
+          "tipo": "marcador",
+          "equipos": [
+            {
+              "nombre": "AUCAS",
+              "color": "#D71920",
+              "escudo": "img/escudos/aucas.png",
+              "goles": 0
+            },
+            {
+              "nombre": "DEP. CUENCA",
+              "color": "#C8102E",
+              "escudo": "img/escudos/deportivo-cuenca.png",
+              "goles": 2
+            }
+          ],
+          "pie": "CALDERÓN 2' · VELAZCO 4'"
+        },
+        "transicion": "rota",
+        "tono": "recuerdo",
+        "inicio": 5.91,
+        "fin": 9.44
+      },
+      {
+        "texto": "Pero Figueroa descontó a la media hora.",
+        "movimiento": "zoom_out",
+        "grafico": {
+          "tipo": "marcador",
+          "equipos": [
+            {
+              "nombre": "AUCAS",
+              "color": "#D71920",
+              "escudo": "img/escudos/aucas.png",
+              "goles": 1
+            },
+            {
+              "nombre": "DEP. CUENCA",
+              "color": "#C8102E",
+              "escudo": "img/escudos/deportivo-cuenca.png",
+              "goles": 2
+            }
+          ],
+          "pie": "GUSTAVO FIGUEROA 30'"
+        },
+        "transicion": "glitch",
+        "inicio": 9.98,
+        "fin": 11.95
+      },
+      {
+        "texto": "Y al cincuenta y siete, Guerrón empató el partido.",
+        "movimiento": "quieto",
+        "grafico": {
+          "tipo": "marcador",
+          "equipos": [
+            {
+              "nombre": "AUCAS",
+              "color": "#D71920",
+              "escudo": "img/escudos/aucas.png",
+              "goles": 2
+            },
+            {
+              "nombre": "DEP. CUENCA",
+              "color": "#C8102E",
+              "escudo": "img/escudos/deportivo-cuenca.png",
+              "goles": 2
+            }
+          ],
+          "pie": "JOFFRE GUERRÓN 57'"
+        },
+        "transicion": "flash",
+        "suspenso": true,
+        "inicio": 12.36,
+        "fin": 14.79
+      },
+      {
+        "texto": "En la otra cancha, El Nacional le ganaba a Liga.",
+        "movimiento": "paneo_izq",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "EL NACIONAL 1 · LIGA 0",
+          "sobre": "MIENTRAS TANTO"
+        },
+        "transicion": "barrido",
+        "inicio": 15.5,
+        "fin": 17.37
+      },
+      {
+        "texto": "Al sesenta y cuatro, David Valencia hizo el tres a dos, y Cuenca fue campeón.",
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "marcador",
+          "equipos": [
+            {
+              "nombre": "AUCAS",
+              "color": "#D71920",
+              "escudo": "img/escudos/aucas.png",
+              "goles": 2
+            },
+            {
+              "nombre": "DEP. CUENCA",
+              "color": "#C8102E",
+              "escudo": "img/escudos/deportivo-cuenca.png",
+              "goles": 3
+            }
+          ],
+          "pie": "VALENCIA 64' · ¡CUENCA CAMPEÓN!"
+        },
+        "transicion": "zoom",
+        "destello": true,
+        "hinchada": true,
+        "tono": "celebracion",
+        "inicio": 17.77,
+        "fin": 22.61
+      },
+      {
+        "texto": "Por primera y única vez, y con dos fechas de sobra.",
+        "movimiento": "subir",
+        "grafico": {
+          "tipo": "escudo",
+          "escudo": "img/escudos/deportivo-cuenca.png",
+          "sobre": "CAMPEÓN 2004 · DT JULIO ASAD",
+          "texto": "SU ÚNICA ESTRELLA"
+        },
+        "transicion": "rota",
+        "hinchada": true,
+        "inicio": 23.25,
+        "fin": 26.01
+      },
+      {
+        "texto": "Síguenos para revivir noches como esta. ¿Cuenca vuelve a ser campeón, sí o no?",
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "¿VUELVE A SER CAMPEÓN?",
           "sobre": "SÍ · NO"
         },
         "transicion": "glitch",
-        "inicio": 27.64,
-        "fin": 31.92,
-        "foto_commons": "Willian Pacho Ecuador v Germany 25 June 2026-228.jpg"
+        "tono": "recuerdo",
+        "inicio": 26.87,
+        "fin": 30.89
       }
     ]
   }
