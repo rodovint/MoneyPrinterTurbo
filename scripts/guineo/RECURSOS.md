@@ -483,3 +483,15 @@ Dato: 83 mil vistas en Facebook/Instagram dejaron +2 seguidores y casi 0 comenta
 - Cuando Mui pide "postéalos/publícalo", se publica ÚNICAMENTE el reel que ella nombró, nunca otros "por si acaso" (el 08/12 se programó también el de Caicedo sin que lo pidiera y hubo que pasarlo a borrador).
 - Metricool tiene cupo limitado: cada post programado cuenta. Ante la duda, preguntar qué reels y en qué redes antes de programar.
 - La API de Metricool no permite borrar: para frenar un post se pasa a borrador ("draft": true) y se le avisa a Mui que lo borre en la app. La API tampoco muestra cuántos usos quedan.
+
+## Ideas 3D de Finn (@finnardley) "Top 1% 3D Animations With Claude + Blender" (Mui, 09/12) — referencia para TODOS los agentes
+Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12). Su kit "finn-x-blender-mcp.zip" (finnvault-56v.pages.dev) es un plugin de terceros: NO está instalado; Mui lo descarga y nos lo pasa para revisarlo antes de instalarlo (Claude → Plugins → Add → Upload Plugin). Requiere Blender + Blender MCP abiertos en su laptop, así que solo funciona en chats de la app de escritorio, no en las tareas programadas en la nube.
+**Formatos 3D que pegan ahora (adaptarlos al fútbol):**
+- Frame 1 en plena acción, cero intro (Zack D. Films) → ya es nuestra regla del primer cuadro.
+- Estilo cómic/pictórico con ángulos dramáticos (Zelva) y personajes 2D dentro de mundos 3D (Ricks Clips) → para Guineo Animación y Rebobina.
+- Narración oscura con empujes lentos de cámara (fern), líneas blancas de llamada y mapas limpios (LEMMiNO), titulares de diario y paralaje 3D de fotos (MagnatesMedia).
+- Despieces y cortes etiquetados (Jared Owen) → "rayos X" de una camiseta, un balón o un estadio.
+- Globos de vidrio y rutas que brillan sobre mapas (neo) → viajes de legionarios ecuatorianos.
+**Plantillas que encajan con Guineo:** "case file" de detective (la página se desliza y revela el dato), escaneo HUD, mesa de luz, titulares de diario, marco de TV retro (ya lo usa Rebobina), objeto héroe oscuro con llamadas blancas, mesa táctica de guerra con fichas que se mueven (pizarra 3D de una jugada), ruta en mapa, paralaje 3D de foto, comparación "versus", barras 3D que suben (estadísticas), cuenta de multitudes, y "widgets" de 3 s para retener (huella, escaneo de mapa, código de 6 dígitos, pantalla de celular, título que se rompe como vidrio).
+**Ángulos de gancho de canales chicos:** "cómo un [algo común] se vuelve [algo increíble]" (Dig Deep 3D), "el error de todos los días" (cove3D), construcciones históricas en time-lapse (BuildUp 3D: ej. el Capwell o el Monumental en el tiempo).
+**Mientras no haya Blender:** se imitan con lo que ya tenemos: paralaje 2.5D con profundidad (animar.py), cinecode/three.js, jugadas tv/retro y gráficos de generar.py. Nunca copiar sus videos ni guiones; solo la idea del formato.
