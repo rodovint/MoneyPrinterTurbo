@@ -308,7 +308,9 @@
      "sobre": "KENDRY PÁEZ · CHELSEA",
      "fecha": "08.12.2026",
      "pie": "EFL TROPHY"
-    }
+    },
+    "inicio": 0.85,
+    "fin": 4.5
    },
    {
     "texto": "Volvió de River con pocos minutos, y Xabi Alonso no lo llama al primer equipo.",
@@ -319,7 +321,9 @@
      "sobre": "SU 2026"
     },
     "transicion": "glitch",
-    "tono": "recuerdo"
+    "tono": "recuerdo",
+    "inicio": 4.85,
+    "fin": 8.45
    },
    {
     "texto": "Anoche fue titular con la Sub-21, en la cancha del MK Dons.",
@@ -340,7 +344,9 @@
      "hora": "VS",
      "pie": "EFL TROPHY · STADIUM MK"
     },
-    "transicion": "barrido"
+    "transicion": "barrido",
+    "inicio": 8.7,
+    "fin": 12.05
    },
    {
     "texto": "A los cuatro minutos ya perdían, y ahí apareció el ecuatoriano.",
@@ -363,7 +369,9 @@
      "pie": "NELSON 4'"
     },
     "transicion": "flash",
-    "suspenso": true
+    "suspenso": true,
+    "inicio": 12.2,
+    "fin": 15.1
    },
    {
     "texto": "Minuto quince, primer gol de Kendry con la camiseta del Chelsea.",
@@ -387,7 +395,9 @@
     },
     "transicion": "zoom",
     "destello": true,
-    "tono": "celebracion"
+    "tono": "celebracion",
+    "inicio": 15.33,
+    "fin": 18.2
    },
    {
     "texto": "Pero al descanso ya perdían tres a uno, y después les sacaron un jugador.",
@@ -410,7 +420,9 @@
      "pie": "CROWLEY 31' · PERNISKIE 40' · OSAGIE EXPULSADO 51'"
     },
     "transicion": "rota",
-    "tono": "urgente"
+    "tono": "urgente",
+    "inicio": 18.55,
+    "fin": 22.8
    },
    {
     "texto": "Terminó cuatro a uno, y el Chelsea quedó afuera del torneo.",
@@ -432,7 +444,9 @@
      ],
      "pie": "MATETE 68' · ELIMINADOS"
     },
-    "transicion": "glitch"
+    "transicion": "glitch",
+    "inicio": 23.25,
+    "fin": 26.05
    },
    {
     "texto": "Síguenos para no perderle la pista a los ecuatorianos en Europa.",
@@ -442,7 +456,9 @@
      "valor": "19",
      "texto": "AÑOS TIENE KENDRY"
     },
-    "transicion": "barrido"
+    "transicion": "barrido",
+    "inicio": 26.2,
+    "fin": 29.3
    },
    {
     "foto_commons_categoria": "Kendry Páez",
@@ -454,7 +470,9 @@
      "texto": "¿SÍ O NO?",
      "sobre": "¿AL PRIMER EQUIPO?"
     },
-    "transicion": "flash"
+    "transicion": "flash",
+    "inicio": 29.6,
+    "fin": 31.85
    }
   ],
   "audio": "audio/85"
@@ -484,7 +502,9 @@
      "sobre": "BAYERN vs SLAVIA PRAGA",
      "fecha": "08.12.2026",
      "pie": "ALLIANZ ARENA · CHAMPIONS"
-    }
+    },
+    "inicio": 1.0,
+    "fin": 5.1
    },
    {
     "texto": "Jurásek lo empató al diecinueve, y el Slavia se animó.",
@@ -506,7 +526,9 @@
      ],
      "pie": "ITO 5' · JURÁSEK 19'"
     },
-    "transicion": "glitch"
+    "transicion": "glitch",
+    "inicio": 5.85,
+    "fin": 10.35
    },
    {
     "texto": "Kubiak y otra vez Jurásek lo dieron vuelta antes del descanso.",
@@ -529,7 +551,9 @@
      "pie": "KUBIAK 40' · JURÁSEK 45+1'"
     },
     "transicion": "flash",
-    "hinchada": true
+    "hinchada": true,
+    "inicio": 10.95,
+    "fin": 14.4
    },
    {
     "texto": "En el segundo tiempo, el Bayern se acercaba, y el Slavia volvía a golpear.",
@@ -552,7 +576,9 @@
      "pie": "KARL 49' · KUBIAK 64' · OLISE 76'"
     },
     "transicion": "barrido",
-    "tono": "urgente"
+    "tono": "urgente",
+    "inicio": 14.8,
+    "fin": 18.2
    },
    {
     "texto": "Minuto setenta y ocho, gol de Suleiman, y cinco a tres en Múnich.",
@@ -576,7 +602,9 @@
     },
     "transicion": "zoom",
     "destello": true,
-    "suspenso": true
+    "suspenso": true,
+    "inicio": 18.4,
+    "fin": 23.0
    },
    {
     "texto": "Nunca un visitante le había hecho cinco goles al Bayern en un torneo UEFA.",
@@ -586,7 +614,9 @@
      "valor": "5",
      "texto": "GOLES DE UN VISITANTE AL BAYERN · PRIMERA VEZ EN TORNEOS UEFA"
     },
-    "transicion": "rota"
+    "transicion": "rota",
+    "inicio": 23.8,
+    "fin": 27.5
    },
    {
     "texto": "Y el Slavia lo hizo con este once, sin ninguna estrella.",
@@ -622,7 +652,9 @@
      ],
      "dt": "Jindřich Trpišovský"
     },
-    "transicion": "glitch"
+    "transicion": "glitch",
+    "inicio": 27.9,
+    "fin": 30.95
    },
    {
     "texto": "Síguenos para enterarte de partidos como estos.",
@@ -659,7 +691,9 @@
      ],
      "dt": "Vincent Kompany"
     },
-    "transicion": "barrido"
+    "transicion": "barrido",
+    "inicio": 31.3,
+    "fin": 33.8
    },
    {
     "texto": "¿Es el batacazo de la temporada, sí o no?",
@@ -671,7 +705,9 @@
      "texto": "¿SÍ O NO?",
      "sobre": "¿EL BATACAZO DEL AÑO?"
     },
-    "transicion": "flash"
+    "transicion": "flash",
+    "inicio": 34.0,
+    "fin": 35.75
    }
   ],
   "audio": "audio/84"
