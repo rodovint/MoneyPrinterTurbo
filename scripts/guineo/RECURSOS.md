@@ -478,3 +478,8 @@ Dato: 83 mil vistas en Facebook/Instagram dejaron +2 seguidores y casi 0 comenta
 ## Portadas distintas en el mismo día (Mui, 08/12 — todos los agentes)
 - Dos reels del mismo protagonista el mismo día NO repiten la foto de portada (el 82 de Pacho salió con la misma de la previa 77 y Mui pidió cambiarla). Revisar las portadas de los reels de HOY antes de elegir.
 - En un post-partido, preferir la foto con la camiseta del club del partido y el dorsal a la vista (Pacho PSG: "FC Salzburg gegen Paris Saint-Germain UEFA Champions League 50.jpg", sin "foco": sale el 51 de PACHO). Ojo: en esa foto la cara de frente es de otro jugador del PSG; Pacho está de espaldas con el 51.
+
+## Publicar en Metricool: SOLO lo que Mui nombra (Mui, 08/12 — todos los agentes)
+- Cuando Mui pide "postéalos/publícalo", se publica ÚNICAMENTE el reel que ella nombró, nunca otros "por si acaso" (el 08/12 se programó también el de Caicedo sin que lo pidiera y hubo que pasarlo a borrador).
+- Metricool tiene cupo limitado: cada post programado cuenta. Ante la duda, preguntar qué reels y en qué redes antes de programar.
+- La API de Metricool no permite borrar: para frenar un post se pasa a borrador ("draft": true) y se le avisa a Mui que lo borre en la app. La API tampoco muestra cuántos usos quedan.
