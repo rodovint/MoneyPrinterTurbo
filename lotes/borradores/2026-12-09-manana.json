@@ -1,0 +1,717 @@
+[
+ {
+  "titulo": "Arsenal vs Real Madrid: lo que espera Hincapié esta tarde en el Emirates #Shorts",
+  "etiqueta": "CHAMPIONS LEAGUE · FASE DE LIGA · FECHA 6",
+  "franja": [
+   "ARSENAL vs REAL MADRID · HOY 15:00",
+   "EMIRATES STADIUM · LONDRES",
+   "ESPN · DISNEY+",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Hincapié recibe hoy al Madrid de Mbappé, y el Arsenal llega con una racha rara.",
+    "dicho": "Hincapié recibe hoy al Madrid de Embapé, y el Arsenal llega con una racha rara.",
+    "voz": "mui",
+    "foto_commons": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "HINCAPIÉ|CONTRA EL|MADRID",
+     "sobre": "ARSENAL vs REAL MADRID",
+     "fecha": "09.12.2026",
+     "equipos": [
+      {
+       "escudo": "img/escudos/arsenal.png"
+      },
+      {
+       "escudo": "img/escudos/real-madrid.png"
+      }
+     ],
+     "pie": "HOY · 15:00 · CHAMPIONS"
+    }
+   },
+   {
+    "texto": "El equipo de Arteta suma cinco empates seguidos, el último ante el Tottenham.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "5",
+     "texto": "EMPATES SEGUIDOS DEL ARSENAL"
+    },
+    "transicion": "glitch",
+    "tono": "urgente"
+   },
+   {
+    "texto": "El Madrid, en cambio, viene de golearle cinco a uno al PSV.",
+    "voz": "mui",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "REAL MADRID",
+       "color": "#00529F",
+       "escudo": "img/escudos/real-madrid.png",
+       "goles": 5
+      },
+      {
+       "nombre": "PSV",
+       "color": "#ED1C24",
+       "escudo": "img/escudos/psv.png",
+       "goles": 1
+      }
+     ],
+     "pie": "CHAMPIONS · FECHA 5"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Pero la última vez que se cruzaron en Champions, Londres fue una pesadilla blanca.",
+    "voz": "mui",
+    "movimiento": "quieto",
+    "credito": "Video: (clip pendiente)",
+    "grafico": {
+     "tipo": "tv",
+     "titulo": "ABRIL 2025 · TIRO LIBRE DE RICE",
+     "local": {
+      "nombre": "ARSENAL",
+      "color": "#EF0107",
+      "color2": "#FFFFFF"
+     },
+     "rival": {
+      "nombre": "REAL MADRID",
+      "color": "#FFFFFF"
+     },
+     "jugadores": [
+      {
+       "id": "41",
+       "equipo": "local",
+       "x": 62,
+       "y": 30,
+       "nombre": "RICE",
+       "destacado": true
+      },
+      {
+       "id": "5",
+       "equipo": "rival",
+       "x": 47,
+       "y": 18
+      },
+      {
+       "id": "8",
+       "equipo": "rival",
+       "x": 51,
+       "y": 18
+      },
+      {
+       "id": "14",
+       "equipo": "rival",
+       "x": 55,
+       "y": 18
+      },
+      {
+       "id": "1",
+       "equipo": "rival",
+       "x": 50,
+       "y": 3,
+       "arquero": true
+      }
+     ],
+     "balon": "41",
+     "pasos": [
+      {
+       "balon": [
+        62,
+        30
+       ],
+       "texto": "TIRO LIBRE"
+      },
+      {
+       "balon": [
+        42,
+        -2
+       ],
+       "flecha": "tiro",
+       "curva": 0.35,
+       "gol": true,
+       "texto": "POR ENCIMA DE LA BARRERA"
+      }
+     ],
+     "marcador": {
+      "local": "ARS",
+      "rival": "RMA",
+      "antes": [
+       0,
+       0
+      ],
+      "despues": [
+       1,
+       0
+      ],
+      "minuto": "58'"
+     }
+    },
+    "transicion": "flash",
+    "tono": "recuerdo"
+   },
+   {
+    "texto": "Tres a cero en el Emirates, con dos tiros libres de Declan Rice.",
+    "dicho": "Tres a cero en el Emirates, con dos tiros libres de Déclan Rais.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "ARSENAL",
+       "color": "#EF0107",
+       "escudo": "img/escudos/arsenal.png",
+       "goles": 3
+      },
+      {
+       "nombre": "REAL MADRID",
+       "color": "#00529F",
+       "escudo": "img/escudos/real-madrid.png",
+       "goles": 0
+      }
+     ],
+     "pie": "CUARTOS 2024-25 · RICE 58' Y 70' · MERINO 75'"
+    },
+    "transicion": "zoom",
+    "destello": true,
+    "hinchada": true
+   },
+   {
+    "texto": "Y Hincapié puede ser titular por la izquierda, en la posible alineación.",
+    "voz": "mui",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "alineacion",
+     "equipo": "ARSENAL",
+     "color": "#EF0107",
+     "escudo": "img/escudos/arsenal.png",
+     "sobre": "POSIBLE ALINEACIÓN · EL UNIVERSO",
+     "lineas": [
+      [
+       "Raya"
+      ],
+      [
+       "White",
+       "Konsa",
+       "Gabriel",
+       "Hincapié"
+      ],
+      [
+       "Rice",
+       "Lewis-Skelly"
+      ],
+      [
+       "Madueke",
+       "Ødegaard",
+       "Tzolis"
+      ],
+      [
+       "Gyökeres"
+      ]
+     ],
+     "dt": "Mikel Arteta"
+    },
+    "transicion": "rota"
+   },
+   {
+    "texto": "Hoy, a las tres de la tarde, el Madrid busca la revancha en Londres.",
+    "voz": "mui",
+    "movimiento": "bajar",
+    "grafico": {
+     "tipo": "alineacion",
+     "equipo": "REAL MADRID",
+     "color": "#1D2A5D",
+     "escudo": "img/escudos/real-madrid.png",
+     "sobre": "POSIBLE ALINEACIÓN · EL UNIVERSO",
+     "lineas": [
+      [
+       "Courtois"
+      ],
+      [
+       "Valverde",
+       "Militão",
+       "Huijsen",
+       "Cucurella"
+      ],
+      [
+       "Bernardo Silva",
+       "Tchouaméni"
+      ],
+      [
+       "Güler",
+       "Bellingham",
+       "Diomande"
+      ],
+      [
+       "Mbappé"
+      ]
+     ]
+    },
+    "transicion": "barrido",
+    "suspenso": true
+   },
+   {
+    "texto": "Síguenos para no perderte lo que hacen los nuestros afuera.",
+    "voz": "mui",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "ARSENAL",
+       "color": "#EF0107",
+       "escudo": "img/escudos/arsenal.png"
+      },
+      {
+       "nombre": "REAL MADRID",
+       "color": "#00529F",
+       "escudo": "img/escudos/real-madrid.png"
+      }
+     ],
+     "hora": "HOY · 15:00",
+     "pie": "EMIRATES STADIUM · LONDRES"
+    },
+    "transicion": "flash"
+   },
+   {
+    "texto": "¿Hincapié le gana al Madrid de Mbappé, sí o no?",
+    "dicho": "¿Hincapié le gana al Madrid de Embapé, sí o no?",
+    "voz": "mui",
+    "foto_commons": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "✅ SÍ · ❌ NO",
+     "sobre": "¿HINCAPIÉ LE GANA AL MADRID?"
+    },
+    "transicion": "glitch"
+   }
+  ]
+ },
+ {
+  "titulo": "Kendry Páez y su primer gol con el Chelsea: la noche que no terminó como soñaba #Shorts",
+  "etiqueta": "LEGIONARIOS · EFL TROPHY · 16AVOS",
+  "paleta": {
+   "fondo": "#034694",
+   "texto": "#FFFFFF"
+  },
+  "franja": [
+   "CHELSEA SUB-21 vs MK DONS",
+   "EFL TROPHY · STADIUM MK",
+   "KENDRY PÁEZ · 19 AÑOS",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "foto_commons_categoria": "Kendry Páez",
+    "foto_n": 0,
+    "texto": "Kendry Páez esperó meses por este momento, y no terminó como soñaba.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "EL GOL|QUE TARDÓ|MESES",
+     "sobre": "KENDRY PÁEZ · CHELSEA",
+     "fecha": "08.12.2026",
+     "pie": "EFL TROPHY"
+    }
+   },
+   {
+    "texto": "Volvió de River con pocos minutos, y Xabi Alonso no lo llama al primer equipo.",
+    "dicho": "Volvió de River con pocos minutos, y Chabi Alonso no lo llama al primer equipo.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "DE RIVER A LA SUB-21",
+     "sobre": "SU 2026"
+    },
+    "transicion": "glitch",
+    "tono": "recuerdo"
+   },
+   {
+    "texto": "Anoche fue titular con la Sub-21, en la cancha del MK Dons.",
+    "dicho": "Anoche fue titular con la sub veintiuno, en la cancha del Em Ké Dons.",
+    "voz": "mui",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "MK DONS",
+       "color": "#1A1A1A"
+      },
+      {
+       "nombre": "CHELSEA SUB-21",
+       "color": "#034694",
+       "escudo": "img/escudos/chelsea.png"
+      }
+     ],
+     "hora": "VS",
+     "pie": "EFL TROPHY · STADIUM MK"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "A los cuatro minutos ya perdían, y ahí apareció el ecuatoriano.",
+    "voz": "mui",
+    "movimiento": "quieto",
+    "credito": "Video: (clip pendiente)",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "MK DONS",
+       "color": "#1A1A1A",
+       "goles": 1
+      },
+      {
+       "nombre": "CHELSEA SUB-21",
+       "color": "#034694",
+       "escudo": "img/escudos/chelsea.png",
+       "goles": 0
+      }
+     ],
+     "pie": "NELSON 4'"
+    },
+    "transicion": "flash",
+    "suspenso": true
+   },
+   {
+    "texto": "Minuto quince, primer gol de Kendry con la camiseta del Chelsea.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "MK DONS",
+       "color": "#1A1A1A",
+       "goles": 1
+      },
+      {
+       "nombre": "CHELSEA SUB-21",
+       "color": "#034694",
+       "escudo": "img/escudos/chelsea.png",
+       "goles": 1
+      }
+     ],
+     "pie": "KENDRY PÁEZ 15'"
+    },
+    "transicion": "zoom",
+    "destello": true,
+    "tono": "celebracion"
+   },
+   {
+    "texto": "Pero al descanso ya perdían tres a uno, y después les sacaron un jugador.",
+    "voz": "mui",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "MK DONS",
+       "color": "#1A1A1A",
+       "goles": 3
+      },
+      {
+       "nombre": "CHELSEA SUB-21",
+       "color": "#034694",
+       "escudo": "img/escudos/chelsea.png",
+       "goles": 1
+      }
+     ],
+     "pie": "CROWLEY 31' · PERNISKIE 40' · OSAGIE EXPULSADO 51'"
+    },
+    "transicion": "rota",
+    "tono": "urgente"
+   },
+   {
+    "texto": "Terminó cuatro a uno, y el Chelsea quedó afuera del torneo.",
+    "voz": "mui",
+    "movimiento": "bajar",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "MK DONS",
+       "color": "#1A1A1A",
+       "goles": 4
+      },
+      {
+       "nombre": "CHELSEA SUB-21",
+       "color": "#034694",
+       "escudo": "img/escudos/chelsea.png",
+       "goles": 1
+      }
+     ],
+     "pie": "MATETE 68' · ELIMINADOS"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Síguenos para no perderle la pista a los ecuatorianos en Europa.",
+    "voz": "mui",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "19",
+     "texto": "AÑOS TIENE KENDRY"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "foto_commons_categoria": "Kendry Páez",
+    "foto_n": 0,
+    "texto": "¿Kendry merece una oportunidad en el primer equipo, sí o no?",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "✅ SÍ · ❌ NO",
+     "sobre": "¿AL PRIMER EQUIPO?"
+    },
+    "transicion": "flash"
+   }
+  ]
+ },
+ {
+  "titulo": "Bayern vs Slavia Praga: lo que pasó en Múnich no tiene explicación #Shorts",
+  "etiqueta": "CHAMPIONS LEAGUE · FASE DE LIGA · FECHA 6",
+  "paleta": {
+   "fondo": "#C8102E",
+   "texto": "#FFFFFF"
+  },
+  "franja": [
+   "BAYERN vs SLAVIA PRAGA",
+   "ALLIANZ ARENA · MÚNICH",
+   "CHAMPIONS · FECHA 6",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "El Bayern ganaba a los cinco minutos, y nadie imaginó lo que venía.",
+    "voz": "mui",
+    "foto_commons_categoria": "Vincent Kompany",
+    "foto_n": 0,
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "LA NOCHE|QUE MÚNICH|NO OLVIDA",
+     "sobre": "BAYERN vs SLAVIA PRAGA",
+     "fecha": "08.12.2026",
+     "pie": "ALLIANZ ARENA · CHAMPIONS"
+    }
+   },
+   {
+    "texto": "Jurásek lo empató al diecinueve, y el Slavia se animó.",
+    "dicho": "Iúrasek lo empató al diecinueve, y el Eslavia se animó.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "BAYERN",
+       "color": "#DC052D",
+       "escudo": "img/escudos/bayernmunchen.png",
+       "goles": 1
+      },
+      {
+       "nombre": "SLAVIA PRAGA",
+       "color": "#E30613",
+       "goles": 1
+      }
+     ],
+     "pie": "ITO 5' · JURÁSEK 19'"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Kubiak y otra vez Jurásek lo dieron vuelta antes del descanso.",
+    "dicho": "Kúbiak y otra vez Iúrasek lo dieron vuelta antes del descanso.",
+    "voz": "mui",
+    "movimiento": "quieto",
+    "credito": "Video: (clip pendiente)",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "BAYERN",
+       "color": "#DC052D",
+       "escudo": "img/escudos/bayernmunchen.png",
+       "goles": 1
+      },
+      {
+       "nombre": "SLAVIA PRAGA",
+       "color": "#E30613",
+       "goles": 3
+      }
+     ],
+     "pie": "KUBIAK 40' · JURÁSEK 45+1'"
+    },
+    "transicion": "flash",
+    "hinchada": true
+   },
+   {
+    "texto": "En el segundo tiempo, el Bayern se acercaba, y el Slavia volvía a golpear.",
+    "dicho": "En el segundo tiempo, el Báyern se acercaba, y el Eslavia volvía a golpear.",
+    "voz": "mui",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "BAYERN",
+       "color": "#DC052D",
+       "escudo": "img/escudos/bayernmunchen.png",
+       "goles": 3
+      },
+      {
+       "nombre": "SLAVIA PRAGA",
+       "color": "#E30613",
+       "goles": 4
+      }
+     ],
+     "pie": "KARL 49' · KUBIAK 64' · OLISE 76'"
+    },
+    "transicion": "barrido",
+    "tono": "urgente"
+   },
+   {
+    "texto": "Minuto setenta y ocho, gol de Suleiman, y cinco a tres en Múnich.",
+    "dicho": "Minuto setenta y ocho, gol de Suléiman, y cinco a tres en Múnich.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "BAYERN",
+       "color": "#DC052D",
+       "escudo": "img/escudos/bayernmunchen.png",
+       "goles": 3
+      },
+      {
+       "nombre": "SLAVIA PRAGA",
+       "color": "#E30613",
+       "goles": 5
+      }
+     ],
+     "pie": "SULEIMAN 78' · FINAL"
+    },
+    "transicion": "zoom",
+    "destello": true,
+    "suspenso": true
+   },
+   {
+    "texto": "Nunca un visitante le había hecho cinco goles al Bayern en un torneo UEFA.",
+    "dicho": "Nunca un visitante le había hecho cinco goles al Báyern en un torneo UEFA.",
+    "voz": "mui",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "5",
+     "texto": "GOLES DE UN VISITANTE AL BAYERN · PRIMERA VEZ EN TORNEOS UEFA"
+    },
+    "transicion": "rota"
+   },
+   {
+    "texto": "Y el Slavia lo hizo con este once, sin ninguna estrella.",
+    "dicho": "Y el Eslavia lo hizo con este once, sin ninguna estrella.",
+    "voz": "mui",
+    "movimiento": "bajar",
+    "grafico": {
+     "tipo": "alineacion",
+     "equipo": "SLAVIA PRAGA",
+     "color": "#E30613",
+     "sobre": "ALINEACIÓN",
+     "esquema": "3-4-2-1",
+     "lineas": [
+      [
+       "Markovič"
+      ],
+      [
+       "Holeš",
+       "Zima",
+       "N'Guessan"
+      ],
+      [
+       "Vlček",
+       "Nowak",
+       "Sadílek",
+       "Jurásek"
+      ],
+      [
+       "Kubiak",
+       "Suleiman"
+      ],
+      [
+       "Ayaosi"
+      ]
+     ],
+     "dt": "Jindřich Trpišovský"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Síguenos para enterarte de partidos como estos.",
+    "voz": "mui",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "alineacion",
+     "equipo": "BAYERN",
+     "color": "#DC052D",
+     "escudo": "img/escudos/bayernmunchen.png",
+     "sobre": "ALINEACIÓN",
+     "esquema": "4-2-3-1",
+     "lineas": [
+      [
+       "Ulreich"
+      ],
+      [
+       "Stanišić",
+       "Upamecano",
+       "Kim",
+       "Ito"
+      ],
+      [
+       "Kimmich",
+       "Pavlović"
+      ],
+      [
+       "Olise",
+       "Bischof",
+       "Karl"
+      ],
+      [
+       "Luis Díaz"
+      ]
+     ],
+     "dt": "Vincent Kompany"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Es el batacazo de la temporada, sí o no?",
+    "voz": "mui",
+    "foto_commons_categoria": "Vincent Kompany",
+    "foto_n": 0,
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "✅ SÍ · ❌ NO",
+     "sobre": "¿EL BATACAZO DEL AÑO?"
+    },
+    "transicion": "flash"
+   }
+  ]
+ }
+]
