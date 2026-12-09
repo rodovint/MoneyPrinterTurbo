@@ -499,3 +499,9 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 ## Emojis en los gráficos (09/12)
 - La fuente de los gráficos NO tiene emojis: "✅ SÍ · ❌ NO" sale como cuadros vacíos. En textos de gráficos (titular, pie, sobre) escribir solo "SÍ · NO" o "A · B"; los círculos de color se dibujan aparte. Los emojis solo van en las descripciones SEO.
 - Publicar con Metricool necesita un enlace público al mp4. Si el reel lleva clip de terceros no va al Release público: se sube a Drive de Mui y ella activa "cualquier persona con el enlace" (Claude no puede hacerlo), o ella lo sube a mano.
+
+## Voz clonada completa y Metricool desde la tarea de la mañana (09/12)
+- Mui pidió el lote del 09/12 TODO con su voz clonada y programado en Metricool. Chatterbox tardó 49 min para 9 frases (un reel): 27 frases en una sola corrida pasan los 70 min de la Action y se pierde todo. Con voz clonada completa: UN reel por corrida (máx. ~10 frases), uno tras otro (la concurrencia "generar-reels" deja solo una corrida en cola).
+- Nunca dejar "credito" de relleno ("clip pendiente") en el JSON: se imprime en el video.
+- Las tareas programadas en la nube no pueden crear Releases (403): el mp4 corregido en la sesión se sube a lotes/borradores/AAAA-MM-DD/ con [skip ci] y Metricool lo toma por raw.githubusercontent.com.
+- Metricool (marca 7695435, America/Guayaquil): redes conectadas YouTube, Instagram y TikTok (Facebook NO). TikTok exige "title" en tiktokData.
