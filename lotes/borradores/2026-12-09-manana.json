@@ -27,7 +27,9 @@
       }
      ],
      "pie": "HOY · 15:00 · CHAMPIONS"
-    }
+    },
+    "inicio": 0.0,
+    "fin": 6.25
    },
    {
     "texto": "El equipo de Arteta suma cinco empates seguidos, el último ante el Tottenham.",
@@ -38,10 +40,12 @@
      "texto": "EMPATES SEGUIDOS DEL ARSENAL"
     },
     "transicion": "glitch",
-    "tono": "urgente"
+    "tono": "urgente",
+    "inicio": 6.75,
+    "fin": 11.25
    },
    {
-    "texto": "El Madrid, en cambio, viene de golearle cinco a uno al PSV.",
+    "texto": "El Madrid, en cambio, viene de golear cinco a uno al PSV.",
     "movimiento": "paneo_der",
     "grafico": {
      "tipo": "marcador",
@@ -61,7 +65,9 @@
      ],
      "pie": "CHAMPIONS · FECHA 5"
     },
-    "transicion": "barrido"
+    "transicion": "barrido",
+    "inicio": 11.55,
+    "fin": 15.7
    },
    {
     "texto": "Pero la última vez que se cruzaron en Champions, Londres fue una pesadilla blanca.",
@@ -148,7 +154,9 @@
      }
     },
     "transicion": "flash",
-    "tono": "recuerdo"
+    "tono": "recuerdo",
+    "inicio": 15.9,
+    "fin": 20.35
    },
    {
     "texto": "Tres a cero en el Emirates, con dos tiros libres de Declan Rice.",
@@ -173,10 +181,12 @@
     },
     "transicion": "zoom",
     "destello": true,
-    "hinchada": true
+    "hinchada": true,
+    "inicio": 20.7,
+    "fin": 24.65
    },
    {
-    "texto": "Y Hincapié puede ser titular por la izquierda, en la posible alineación.",
+    "texto": "Hincapié puede ser titular por la izquierda, en la posible alineación.",
     "movimiento": "subir",
     "grafico": {
      "tipo": "alineacion",
@@ -209,7 +219,9 @@
      ],
      "dt": "Mikel Arteta"
     },
-    "transicion": "rota"
+    "transicion": "rota",
+    "inicio": 24.85,
+    "fin": 29.25
    },
    {
     "texto": "Hoy, a las tres de la tarde, el Madrid busca la revancha en Londres.",
@@ -245,7 +257,9 @@
      ]
     },
     "transicion": "barrido",
-    "suspenso": true
+    "suspenso": true,
+    "inicio": 29.5,
+    "fin": 33.3
    },
    {
     "texto": "Síguenos para no perderte lo que hacen los nuestros afuera.",
@@ -267,7 +281,9 @@
      "hora": "HOY · 15:00",
      "pie": "EMIRATES STADIUM · LONDRES"
     },
-    "transicion": "flash"
+    "transicion": "flash",
+    "inicio": 33.4,
+    "fin": 36.05
    },
    {
     "texto": "¿Hincapié le gana al Madrid de Mbappé, sí o no?",
@@ -278,10 +294,12 @@
      "texto": "¿SÍ O NO?",
      "sobre": "¿HINCAPIÉ LE GANA AL MADRID?"
     },
-    "transicion": "glitch"
+    "transicion": "glitch",
+    "inicio": 36.15,
+    "fin": 38.8
    }
   ],
-  "audio": "audio/83"
+  "audio": "audio/86"
  },
  {
   "titulo": "Kendry Páez y su primer gol con el Chelsea: la noche que no terminó como soñaba #Shorts",
