@@ -1,21 +1,223 @@
 [
  {
-  "titulo": "Arsenal vs Real Madrid: lo que espera Hincapié esta tarde en el Emirates #Shorts",
-  "etiqueta": "CHAMPIONS LEAGUE · FASE DE LIGA · FECHA 6",
+  "titulo": "Independiente del Valle vs Universidad Católica: la final que vale un año perfecto #Shorts",
+  "etiqueta": "COPA ECUADOR · FINAL",
+  "audio": "audio/87",
   "franja": [
-   "ARSENAL vs REAL MADRID · HOY 15:00",
-   "EMIRATES STADIUM · LONDRES",
-   "ESPN · DISNEY+",
+   "FINAL COPA ECUADOR · HOY 19:00",
+   "ESTADIO ALEJANDRO SERRANO AGUILAR · CUENCA",
+   "CATÓLICA, CAMPEÓN 2025",
+   "TELEAMAZONAS · DSPORTS",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "Hincapié recibe hoy al Madrid de Mbappé, y el Arsenal llega con una racha rara.",
-    "foto_commons": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
+    "texto": "El Valle está a noventa minutos del año perfecto, pero enfrente está el campeón.",
+    "foto_commons": "Estadio Alejandro Serrano Aguilar.jpg",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "portada",
-     "texto": "HINCAPIÉ|CONTRA EL|MADRID",
+     "texto": "A 90 MINUTOS|DEL AÑO|PERFECTO",
+     "sobre": "FINAL COPA ECUADOR",
+     "fecha": "10.12.2026",
+     "equipos": [
+      {
+       "escudo": "img/escudos/independiente-del-valle.png"
+      },
+      {
+       "escudo": "img/escudos/universidad-catolica.png"
+      }
+     ],
+     "pie": "HOY · 19:00 · CUENCA"
+    },
+    "inicio": 1.34,
+    "fin": 5.44
+   },
+   {
+    "texto": "Y Católica, en cinco partidos este año, no le ha podido ganar.",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "5",
+     "texto": "PARTIDOS EN 2026 SIN GANARLE AL VALLE"
+    },
+    "transicion": "glitch",
+    "inicio": 5.89,
+    "fin": 9.07
+   },
+   {
+    "texto": "En mayo perdió tres a cero en la Supercopa.",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "INDEPENDIENTE DEL VALLE",
+       "color": "#1F6FC5",
+       "escudo": "img/escudos/independiente-del-valle.png",
+       "goles": 3
+      },
+      {
+       "nombre": "U. CATÓLICA",
+       "color": "#003DA5",
+       "escudo": "img/escudos/universidad-catolica.png",
+       "goles": 0
+      }
+     ],
+     "pie": "SUPERCOPA · 13 DE MAYO"
+    },
+    "transicion": "barrido",
+    "inicio": 9.41,
+    "fin": 11.96
+   },
+   {
+    "texto": "Papa confía en Sornoza y en Carlos González.",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "alineacion",
+     "equipo": "INDEPENDIENTE DEL VALLE",
+     "color": "#1F6FC5",
+     "escudo": "img/escudos/independiente-del-valle.png",
+     "sobre": "POSIBLE ALINEACIÓN · EFE",
+     "lineas": [
+      [
+       "A. Quintana"
+      ],
+      [
+       "Romero",
+       "Schunke",
+       "Carabajal",
+       "Loor"
+      ],
+      [
+       "Alcívar",
+       "H. Quintana",
+       "Sornoza",
+       "Rodríguez"
+      ],
+      [
+       "Vásquez",
+       "C. González"
+      ]
+     ],
+     "dt": "Joaquín Papa"
+    },
+    "transicion": "rota",
+    "inicio": 12.75,
+    "fin": 15.5
+   },
+   {
+    "texto": "Martínez responde con Fajardo y Londoño arriba.",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "alineacion",
+     "equipo": "U. CATÓLICA",
+     "color": "#003DA5",
+     "escudo": "img/escudos/universidad-catolica.png",
+     "sobre": "POSIBLE ALINEACIÓN · EFE",
+     "lineas": [
+      [
+       "Lara"
+      ],
+      [
+       "Anangonó",
+       "J. García",
+       "Cangá",
+       "Mejía"
+      ],
+      [
+       "Cacciabue",
+       "F. Martínez",
+       "Clavijo",
+       "Alonso"
+      ],
+      [
+       "Londoño",
+       "Fajardo"
+      ]
+     ],
+     "dt": "Diego Martínez"
+    },
+    "transicion": "barrido",
+    "inicio": 16.38,
+    "fin": 18.88
+   },
+   {
+    "texto": "Si gana el Valle, junta Supercopa, LigaPro y Copa, el triplete.",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SUPERCOPA + LIGAPRO + COPA",
+     "sobre": "EL TRIPLETE"
+    },
+    "transicion": "zoom",
+    "suspenso": true,
+    "tono": "celebracion",
+    "inicio": 19.54,
+    "fin": 23.44
+   },
+   {
+    "texto": "Síguenos para más finales como esta, hoy a las siete en Cuenca.",
+    "foto_commons": "Estadio Alejandro Serrano Aguilar.jpg",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "INDEPENDIENTE DEL VALLE",
+       "color": "#1F6FC5",
+       "escudo": "img/escudos/independiente-del-valle.png"
+      },
+      {
+       "nombre": "U. CATÓLICA",
+       "color": "#003DA5",
+       "escudo": "img/escudos/universidad-catolica.png"
+      }
+     ],
+     "hora": "HOY · 19:00",
+     "pie": "TELEAMAZONAS · DSPORTS"
+    },
+    "transicion": "glitch",
+    "inicio": 23.8,
+    "fin": 27.1
+   },
+   {
+    "texto": "¿Cierra el año perfecto el Valle, o el campeón le da el golpe?",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "A: EL VALLE · B: CATÓLICA",
+     "sobre": "¿QUIÉN GANA LA FINAL?"
+    },
+    "transicion": "flash",
+    "hinchada": true,
+    "inicio": 27.42,
+    "fin": 31.59
+   }
+  ]
+ },
+ {
+  "titulo": "Arsenal vs Real Madrid: la nota de la prensa inglesa que le dolió a Hincapié #Shorts",
+  "etiqueta": "CHAMPIONS LEAGUE · FASE DE LIGA · FECHA 6",
+  "audio": "audio/88",
+  "paleta": {
+   "fondo": "#EF0107",
+   "texto": "#FFFFFF"
+  },
+  "franja": [
+   "ARSENAL vs REAL MADRID · EMIRATES STADIUM",
+   "HINCAPIÉ TITULAR",
+   "CHAMPIONS · FECHA 6",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "La prensa inglesa no tuvo piedad con Piero Hincapié, y una nota dolió más que el resultado.",
+    "foto_commons": "Piero Hincapié, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "LA NOTA|QUE LE|DOLIÓ",
      "sobre": "ARSENAL vs REAL MADRID",
      "fecha": "09.12.2026",
      "equipos": [
@@ -26,141 +228,15 @@
        "escudo": "img/escudos/real-madrid.png"
       }
      ],
-     "pie": "HOY · 15:00 · CHAMPIONS"
+     "pie": "LO QUE DIJO INGLATERRA"
     },
-    "inicio": 0.0,
-    "fin": 6.25
+    "inicio": 0.7,
+    "fin": 5.74
    },
    {
-    "texto": "El equipo de Arteta suma cinco empates seguidos, el último ante el Tottenham.",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "5",
-     "texto": "EMPATES SEGUIDOS DEL ARSENAL"
-    },
-    "transicion": "glitch",
-    "tono": "urgente",
-    "inicio": 6.75,
-    "fin": 11.25
-   },
-   {
-    "texto": "El Madrid, en cambio, viene de golear cinco a uno al PSV.",
+    "texto": "En cuatro minutos, Mbappé y Diomandé ya le habían hecho dos.",
+    "foto_commons": "Yan Diomande Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-126.jpg",
     "movimiento": "paneo_der",
-    "grafico": {
-     "tipo": "marcador",
-     "equipos": [
-      {
-       "nombre": "REAL MADRID",
-       "color": "#00529F",
-       "escudo": "img/escudos/real-madrid.png",
-       "goles": 5
-      },
-      {
-       "nombre": "PSV",
-       "color": "#ED1C24",
-       "escudo": "img/escudos/psv.png",
-       "goles": 1
-      }
-     ],
-     "pie": "CHAMPIONS · FECHA 5"
-    },
-    "transicion": "barrido",
-    "inicio": 11.55,
-    "fin": 15.7
-   },
-   {
-    "texto": "Pero la última vez que se cruzaron en Champions, Londres fue una pesadilla blanca.",
-    "movimiento": "quieto",
-    "grafico": {
-     "tipo": "tv",
-     "titulo": "ABRIL 2025 · TIRO LIBRE DE RICE",
-     "local": {
-      "nombre": "ARSENAL",
-      "color": "#EF0107",
-      "color2": "#FFFFFF"
-     },
-     "rival": {
-      "nombre": "REAL MADRID",
-      "color": "#FFFFFF"
-     },
-     "jugadores": [
-      {
-       "id": "41",
-       "equipo": "local",
-       "x": 62,
-       "y": 30,
-       "nombre": "RICE",
-       "destacado": true
-      },
-      {
-       "id": "5",
-       "equipo": "rival",
-       "x": 47,
-       "y": 18
-      },
-      {
-       "id": "8",
-       "equipo": "rival",
-       "x": 51,
-       "y": 18
-      },
-      {
-       "id": "14",
-       "equipo": "rival",
-       "x": 55,
-       "y": 18
-      },
-      {
-       "id": "1",
-       "equipo": "rival",
-       "x": 50,
-       "y": 3,
-       "arquero": true
-      }
-     ],
-     "balon": "41",
-     "pasos": [
-      {
-       "balon": [
-        62,
-        30
-       ],
-       "texto": "TIRO LIBRE"
-      },
-      {
-       "balon": [
-        42,
-        -2
-       ],
-       "flecha": "tiro",
-       "curva": 0.35,
-       "gol": true,
-       "texto": "POR ENCIMA DE LA BARRERA"
-      }
-     ],
-     "marcador": {
-      "local": "ARS",
-      "rival": "RMA",
-      "antes": [
-       0,
-       0
-      ],
-      "despues": [
-       1,
-       0
-      ],
-      "minuto": "58'"
-     }
-    },
-    "transicion": "flash",
-    "tono": "recuerdo",
-    "inicio": 15.9,
-    "fin": 20.35
-   },
-   {
-    "texto": "Tres a cero en el Emirates, con dos tiros libres de Declan Rice.",
-    "movimiento": "zoom_in",
     "grafico": {
      "tipo": "marcador",
      "equipos": [
@@ -168,137 +244,352 @@
        "nombre": "ARSENAL",
        "color": "#EF0107",
        "escudo": "img/escudos/arsenal.png",
-       "goles": 3
+       "goles": 0
       },
       {
        "nombre": "REAL MADRID",
        "color": "#00529F",
        "escudo": "img/escudos/real-madrid.png",
-       "goles": 0
+       "goles": 2
       }
      ],
-     "pie": "CUARTOS 2024-25 · RICE 58' Y 70' · MERINO 75'"
+     "pie": "MBAPPÉ 2' · DIOMANDÉ 4'"
     },
-    "transicion": "zoom",
-    "destello": true,
-    "hinchada": true,
-    "inicio": 20.7,
-    "fin": 24.65
+    "transicion": "glitch",
+    "inicio": 6.09,
+    "fin": 9.36
    },
    {
-    "texto": "Hincapié puede ser titular por la izquierda, en la posible alineación.",
+    "texto": "Él tuvo el suyo, pero Courtois le sacó el cabezazo.",
+    "foto_commons": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
     "movimiento": "subir",
     "grafico": {
-     "tipo": "alineacion",
-     "equipo": "ARSENAL",
-     "color": "#EF0107",
-     "escudo": "img/escudos/arsenal.png",
-     "sobre": "POSIBLE ALINEACIÓN · EL UNIVERSO",
-     "lineas": [
-      [
-       "Raya"
-      ],
-      [
-       "White",
-       "Konsa",
-       "Gabriel",
-       "Hincapié"
-      ],
-      [
-       "Rice",
-       "Lewis-Skelly"
-      ],
-      [
-       "Madueke",
-       "Ødegaard",
-       "Tzolis"
-      ],
-      [
-       "Gyökeres"
-      ]
-     ],
-     "dt": "Mikel Arteta"
+     "tipo": "titular",
+     "texto": "COURTOIS LE DIJO QUE NO",
+     "sobre": "SU CABEZAZO"
     },
     "transicion": "rota",
-    "inicio": 24.85,
-    "fin": 29.25
+    "inicio": 9.76,
+    "fin": 12.6
    },
    {
-    "texto": "Hoy, a las tres de la tarde, el Madrid busca la revancha en Londres.",
-    "movimiento": "bajar",
+    "texto": "Al final, cuatro a dos, con doblete de Mbappé.",
+    "movimiento": "quieto",
     "grafico": {
-     "tipo": "alineacion",
-     "equipo": "REAL MADRID",
-     "color": "#1D2A5D",
-     "escudo": "img/escudos/real-madrid.png",
-     "sobre": "POSIBLE ALINEACIÓN · EL UNIVERSO",
-     "lineas": [
-      [
-       "Courtois"
-      ],
-      [
-       "Valverde",
-       "Militão",
-       "Huijsen",
-       "Cucurella"
-      ],
-      [
-       "Bernardo Silva",
-       "Tchouaméni"
-      ],
-      [
-       "Güler",
-       "Bellingham",
-       "Diomande"
-      ],
-      [
-       "Mbappé"
-      ]
-     ]
-    },
-    "transicion": "barrido",
-    "suspenso": true,
-    "inicio": 29.5,
-    "fin": 33.3
-   },
-   {
-    "texto": "Síguenos para no perderte lo que hacen los nuestros afuera.",
-    "movimiento": "paneo_izq",
-    "grafico": {
-     "tipo": "partido",
+     "tipo": "marcador",
      "equipos": [
       {
        "nombre": "ARSENAL",
        "color": "#EF0107",
-       "escudo": "img/escudos/arsenal.png"
+       "escudo": "img/escudos/arsenal.png",
+       "goles": 2
       },
       {
        "nombre": "REAL MADRID",
        "color": "#00529F",
-       "escudo": "img/escudos/real-madrid.png"
+       "escudo": "img/escudos/real-madrid.png",
+       "goles": 4
       }
      ],
-     "hora": "HOY · 15:00",
-     "pie": "EMIRATES STADIUM · LONDRES"
+     "pie": "MBAPPÉ 2' 19' · DIOMANDÉ 4' · BELLINGHAM 45+3' | ØDEGAARD 13' · GYÖKERES 38'"
     },
-    "transicion": "flash",
-    "inicio": 33.4,
-    "fin": 36.05
+    "transicion": "barrido",
+    "inicio": 12.97,
+    "fin": 15.48
    },
    {
-    "texto": "¿Hincapié le gana al Madrid de Mbappé, sí o no?",
-    "foto_commons": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
+    "texto": "Y la BBC fue la más dura, le puso un cuatro sobre diez.",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "4",
+     "texto": "LA NOTA DE LA BBC A HINCAPIÉ"
+    },
+    "transicion": "glitch",
+    "destello": true,
+    "tono": "urgente",
+    "inicio": 16.43,
+    "fin": 20.68
+   },
+   {
+    "texto": "The Sun le dio cinco, y salió en el segundo tiempo.",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "duo",
+     "a": "4",
+     "a_texto": "BBC",
+     "b": "5",
+     "b_texto": "THE SUN",
+     "pie": "SALIÓ EN EL 2.º TIEMPO POR CALAFIORI"
+    },
+    "transicion": "flash",
+    "inicio": 20.77,
+    "fin": 23.48
+   },
+   {
+    "texto": "Síguenos para no perderte lo que hacen los nuestros afuera.",
+    "foto_commons": "Piero Hincapié, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "ECUATORIANOS EN EL MUNDO",
+     "sobre": "GUINEO COMUNICACIONES"
+    },
+    "transicion": "zoom",
+    "inicio": 23.61,
+    "fin": 26.4
+   },
+   {
+    "texto": "¿Fue tan malo Hincapié, o la prensa inglesa se pasó?",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "A: FUE MALO · B: SE PASARON",
+     "sobre": "¿TÚ QUÉ DICES?"
+    },
+    "transicion": "barrido",
+    "inicio": 26.77,
+    "fin": 29.48
+   }
+  ]
+ },
+ {
+  "titulo": "Gonzalo Plata a Boca Juniors: Riquelme ya preguntó y Enner lo espera #Shorts",
+  "etiqueta": "MERCADO DE PASES · BOCA 2027",
+  "audio": "audio/89",
+  "club": "boca",
+  "franja": [
+   "BOCA JUNIORS · MERCADO 2027",
+   "ECUATORIANOS EN EL MUNDO",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Riquelme ya preguntó por un ecuatoriano campeón de América, y no es Enner.",
+    "foto": "img/2026-11-22/plata.jpg",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "RIQUELME|PREGUNTÓ|POR ÉL",
+     "sobre": "BOCA JUNIORS · MERCADO 2027",
+     "fecha": "10.12.2026",
+     "equipos": [
+      {
+       "escudo": "img/escudos/boca-2026.png"
+      },
+      {
+       "escudo": "img/escudos/flamengo.png"
+      }
+     ],
+     "pie": "UN ECUATORIANO EN LA MIRA"
+    },
+    "inicio": 1.42,
+    "fin": 5.66
+   },
+   {
+    "texto": "A Enner ya lo tienen, ahora quieren otro de los nuestros.",
+    "foto": "img/2026-11-22/enner-boca-cara.jpg",
     "movimiento": "zoom_out",
     "grafico": {
      "tipo": "titular",
-     "texto": "¿SÍ O NO?",
-     "sobre": "¿HINCAPIÉ LE GANA AL MADRID?"
+     "texto": "YA ESTÁ ENNER",
+     "sobre": "BOCA 2027"
     },
     "transicion": "glitch",
-    "inicio": 36.15,
-    "fin": 38.8
+    "inicio": 6.3,
+    "fin": 9.12
+   },
+   {
+    "texto": "Es un extremo de veintiséis años que salió de Independiente del Valle.",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/independiente-del-valle.png",
+     "sobre": "SU PRIMER CLUB",
+     "texto": "26 AÑOS · EXTREMO"
+    },
+    "transicion": "barrido",
+    "inicio": 9.39,
+    "fin": 12.65
+   },
+   {
+    "texto": "Pasó por Sporting, Valladolid y Qatar, antes de llegar a Brasil.",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SPORTING · VALLADOLID · AL SADD",
+     "sobre": "SU CAMINO"
+    },
+    "transicion": "rota",
+    "inicio": 12.77,
+    "fin": 16.0
+   },
+   {
+    "texto": "Es Gonzalo Plata, que con Flamengo ganó siete títulos, entre ellos la Libertadores.",
+    "foto": "img/2026-11-22/plata-flamengo.jpg",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "7",
+     "texto": "TÍTULOS DE GONZALO PLATA CON FLAMENGO"
+    },
+    "transicion": "flash",
+    "hinchada": true,
+    "tono": "celebracion",
+    "inicio": 16.36,
+    "fin": 20.84
+   },
+   {
+    "texto": "Pero tiene contrato hasta dos mil veintinueve, y todavía no hay oferta formal.",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "2029",
+     "texto": "CONTRATO CON FLAMENGO · SIN OFERTA FORMAL",
+     "animar": false
+    },
+    "transicion": "glitch",
+    "inicio": 21.26,
+    "fin": 25.21
+   },
+   {
+    "texto": "Síguenos para no perderte el mercado de los nuestros.",
+    "foto": "img/2026-11-22/enner-boca-cara.jpg",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "PLATA + ENNER",
+     "sobre": "¿DUPLA EN LA BOMBONERA?"
+    },
+    "transicion": "zoom",
+    "inicio": 25.54,
+    "fin": 27.97
+   },
+   {
+    "texto": "¿Riquelme se lo lleva para juntarlo con Enner, sí o no?",
+    "foto": "img/2026-11-22/plata.jpg",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SÍ · NO",
+     "sobre": "¿PLATA A BOCA?"
+    },
+    "transicion": "flash",
+    "inicio": 28.34,
+    "fin": 30.56
    }
+  ]
+ },
+ {
+  "titulo": "Inter de Quito sancionado 4 años por la FEF: el motivo detrás #Shorts",
+  "etiqueta": "FEF · COMISIÓN DISCIPLINARIA",
+  "audio": "audio/90",
+  "franja": [
+   "INTER DE QUITO · SEÑOR MONTÚFAR",
+   "SEGUNDA CATEGORÍA",
+   "RESOLUCIÓN DEL 09/12",
+   "@GUINEOCOMUNICACIONES"
   ],
-  "audio": "audio/86"
+  "escenas": [
+   {
+    "texto": "Un club de Quito se quedó cuatro años sin jugar, y no por perder en la cancha.",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "4 AÑOS|SIN|JUGAR",
+     "sobre": "FÚTBOL ECUATORIANO",
+     "fecha": "10.12.2026",
+     "pie": "Y NO FUE POR PERDER"
+    },
+    "inicio": 1.05,
+    "fin": 4.93
+   },
+   {
+    "texto": "Es el Inter de Quito, que compite como Señor Montúfar.",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "INTER DE QUITO",
+     "sobre": "SEGUNDA CATEGORÍA · SEÑOR MONTÚFAR"
+    },
+    "transicion": "barrido",
+    "inicio": 5.37,
+    "fin": 8.16
+   },
+   {
+    "texto": "La FEF lo dejó fuera de todas sus competencias.",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/fef.png",
+     "sobre": "COMISIÓN DISCIPLINARIA",
+     "texto": "FUERA DE TODO"
+    },
+    "transicion": "rota",
+    "inicio": 8.72,
+    "fin": 12.22
+   },
+   {
+    "texto": "Y su presidente y su vice quedan cuatro años lejos del fútbol.",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "4",
+     "texto": "AÑOS FUERA PARA PRESIDENTE Y VICEPRESIDENTE"
+    },
+    "transicion": "flash",
+    "inicio": 12.5,
+    "fin": 15.62
+   },
+   {
+    "texto": "El motivo, sus vínculos con Forbet, la casa de apuestas que lo auspiciaba.",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "APUESTAS",
+     "sobre": "EL MOTIVO"
+    },
+    "transicion": "glitch",
+    "tono": "urgente",
+    "inicio": 16.26,
+    "fin": 20.16
+   },
+   {
+    "texto": "Cada uno paga unos quince mil dólares, y pueden apelar en ocho días.",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "15.000",
+     "texto": "DÓLARES DE MULTA · CLUB, PRESIDENTE Y VICE"
+    },
+    "transicion": "rota",
+    "inicio": 20.31,
+    "fin": 23.83
+   },
+   {
+    "texto": "Síguenos para enterarte de casos como este.",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "cita",
+     "texto": "Interés económico directo o indirecto en actividades de apuestas",
+     "autor": "Código Disciplinario FEF · art. 11"
+    },
+    "transicion": "barrido",
+    "inicio": 24.15,
+    "fin": 26.44
+   },
+   {
+    "texto": "¿Cuatro años sin jugar es justo, o se quedaron cortos?",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "A: ES JUSTO · B: SE QUEDARON CORTOS",
+     "sobre": "¿TÚ QUÉ DICES?"
+    },
+    "transicion": "flash",
+    "inicio": 26.48,
+    "fin": 29.02
+   }
+  ]
  }
 ]
