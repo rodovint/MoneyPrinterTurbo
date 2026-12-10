@@ -10,7 +10,7 @@ import hashlib, json, os, sys, time
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 REF = os.path.join(AQUI, "voz", "mui-ref.wav")
-VERSION = "ec-v4"  # 07/12: voz 5 % más grave (pedido de Mui)
+VERSION = "ec-v5"  # 07/12: 5 % más grave · 09/12: referencia nueva (audio 86, acento de la costa sur) + claridad y volumen
 _VIEJA = "ec-v3"  # 01/12: menos "tonada argentina"; 04/12: ll/y sin "sh" (ver seseo())
 
 
@@ -203,6 +203,17 @@ def main(lote):
         except Exception as e:
             print("pitch_shift fallo, voz sin cambio:", e, flush=True)
         ta.save(dest, wav, m.sr)
+        # 09/12 (Mui): mas claridad y volumen: sin retumbe, presencia en 3 kHz, sin silbidos, nivel parejo
+        try:
+            import subprocess, shutil
+            tmp = dest + ".tmp.wav"
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", dest, "-af",
+                            "highpass=f=75,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=3,"
+                            "deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,"
+                            "loudnorm=I=-16:TP=-1.5:LRA=7", "-ar", str(m.sr), tmp], check=True)
+            shutil.move(tmp, dest)
+        except Exception as e:
+            print("postproceso de voz fallo, queda sin cambio:", e, flush=True)
         print(f"ok ({time.time() - t1:.0f} s, toma {k + 1}): {t}", flush=True)
 
 if __name__ == "__main__":

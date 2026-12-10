@@ -953,7 +953,7 @@ def voz_clonada(texto, base, lote):
     h = hashlib.sha1()
     h.update(texto.strip().encode("utf-8"))
     h.update(open(ref, "rb").read() if os.path.exists(ref) else b"")
-    h.update(b"ec-v4")  # igual que VERSION en voz_clon.py
+    h.update(b"ec-v5")  # igual que VERSION en voz_clon.py
     src = os.path.join(os.path.dirname(os.path.abspath(lote)), "audio", "clon", h.hexdigest()[:16] + ".wav")
     if not os.path.exists(src):
         return None

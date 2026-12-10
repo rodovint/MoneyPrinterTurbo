@@ -506,3 +506,7 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 - Las tareas programadas en la nube no pueden crear Releases (403): el mp4 corregido en la sesión se sube a lotes/borradores/AAAA-MM-DD/ con [skip ci] y Metricool lo toma por raw.githubusercontent.com.
 - Metricool (marca 7695435, America/Guayaquil): redes conectadas YouTube, Instagram y TikTok (Facebook NO). TikTok exige "title" en tiktokData.
 - (Mui 09/12, a media mañana) Cambió de idea: "dame los guiones y yo los grabo, y dejas los reels aquí y yo los subo". Las 3 publicaciones de Arsenal-Madrid con voz clonada en Metricool se pasaron a borrador (Mui las borra en la app). Cuando Mui graba, el agente genera con su audio y le entrega el mp4 en el chat; no programa en Metricool salvo que ella lo pida de nuevo.
+
+## Voz clonada ec-v5 (Mui, 09/12 — todos los agentes)
+- Referencia nueva `scripts/guineo/voz/mui-ref.wav`: 18 s limpios de su grabación del 09/12 (audio 86), con su acento de la costa sur (Machala). Si suena con otro acento, cambiar la referencia por una grabación suya reciente, nunca subir exaggeration.
+- Cada toma sale con más claridad y volumen: highpass 75 Hz, −2 dB en 250 Hz, +3 dB en 3,2 kHz, de-esser, compresor suave y loudnorm −16 LUFS; además sigue 5 % más grave.
