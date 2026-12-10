@@ -515,3 +515,7 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 - Mui: "A menos que yo te pida el código nada más, siempre sube los audios y genera los reels."
 - Cuando Mui manda sus audios, el agente los sube a lotes/audio/NN.m4a, pone el lote en lotes/actual.json (con "inicio"/"fin" sacados de sus pausas o del transcriptor), lo sube, espera el Release, revisa las hojas de contacto y entrega/programa. Solo si Mui pide "el código nada más" se vuelve a la entrega manual (JSON para pegar).
 - Si Mui sube archivos ella misma con "Add file → Upload", el commit no lleva [skip ci] y lanza una corrida con el lote viejo: recordarle usar el mensaje "[skip ci] audios" o dejar que los suba el agente.
+
+## Reglas del agente de noticias (Mui, 10/12)
+- MODO AUTOMÁTICO por regla normal: el agente genera los reels en GitHub (lotes/actual.json → Action → Release), revisa la hoja de contacto y entrega mp4 + textos SEO de las 3 redes. Solo si Mui pide "solo el JSON" entrega el JSON para pegar. (Reemplaza el "modo manual" del 25/11.)
+- Las instrucciones fijas del agente están en su tarea programada, y una corrida del agente no puede reescribir su propia tarea: si Mui cambia una regla en el chat del agente, el agente la anota aquí el mismo día (esta sección manda sobre la tarea programada) y Mui puede pedir en un chat normal que se actualice la tarea.
