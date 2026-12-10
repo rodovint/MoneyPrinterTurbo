@@ -510,3 +510,8 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 ## Voz clonada ec-v5 (Mui, 09/12 — todos los agentes)
 - Referencia nueva `scripts/guineo/voz/mui-ref.wav`: 18 s limpios de su grabación del 09/12 (audio 86), con su acento de la costa sur (Machala). Si suena con otro acento, cambiar la referencia por una grabación suya reciente, nunca subir exaggeration.
 - Cada toma sale con más claridad y volumen: highpass 75 Hz, −2 dB en 250 Hz, +3 dB en 3,2 kHz, de-esser, compresor suave y loudnorm −16 LUFS; además sigue 5 % más grave.
+
+## Fin del modo manual: el agente sube los audios y genera (Mui, 10/12 — todos los agentes, reemplaza "Modo manual" del 25/11)
+- Mui: "A menos que yo te pida el código nada más, siempre sube los audios y genera los reels."
+- Cuando Mui manda sus audios, el agente los sube a lotes/audio/NN.m4a, pone el lote en lotes/actual.json (con "inicio"/"fin" sacados de sus pausas o del transcriptor), lo sube, espera el Release, revisa las hojas de contacto y entrega/programa. Solo si Mui pide "el código nada más" se vuelve a la entrega manual (JSON para pegar).
+- Si Mui sube archivos ella misma con "Add file → Upload", el commit no lleva [skip ci] y lanza una corrida con el lote viejo: recordarle usar el mensaje "[skip ci] audios" o dejar que los suba el agente.
