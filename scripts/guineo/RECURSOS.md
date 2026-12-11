@@ -555,3 +555,6 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 
 ## Portada SIEMPRE (Mui, 11/12 — todos los agentes)
 - Todo reel de noticias lleva portada. NUNCA escribir `"portada": false` en lotes/actual.json (ni copiarlo de un JSON anterior): el generador convierte sola la escena 1 en portada. Solo se quita si Mui lo pide para ese reel.
+
+## Legionarios (Mui, 11/12)
+- Lista completa de ecuatorianos en el extranjero 2026-27 en scripts/guineo/LEGIONARIOS.md. Usarla para los reels de legionarios del fin de semana (confirmar club y partido en la web antes).
