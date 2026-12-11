@@ -10,138 +10,17 @@
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
-   {
-    "texto": "Barcelona ya tiene su primer candidato inscrito, y faltan dieciséis días para las urnas.",
-    "voz": "mui",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "PRIMER CANDIDATO INSCRITO",
-     "sobre": "BARCELONA SC · ELECCIONES"
-    },
-    "foto": "img/verduga/inscripcion.jpg",
-    "hinchada": true
-   },
-   {
-    "texto": "Rafael Verduga entregó su lista este jueves al Tribunal Electoral, en el Monumental.",
-    "voz": "mui",
-    "movimiento": "paneo_der",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "LISTA ENTREGADA",
-     "sobre": "JUEVES 10 DE DICIEMBRE"
-    },
-    "foto": "img/verduga/verduga.jpg",
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Lo acompañan Matías Oyola y el empresario Carlos Cueva.",
-    "voz": "mui",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "OYOLA · VERDUGA · CUEVA",
-     "sobre": "LA FÓRMULA"
-    },
-    "foto": "img/verduga/trio.jpg",
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Su bandera: convertir al club en Sociedad Anónima Deportiva.",
-    "voz": "mui",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "SU BANDERA: LA SAD",
-     "sobre": "PROPUESTA CENTRAL"
-    },
-    "foto": "img/verduga/titulo-vertical.jpg",
-    "transicion": "glitch"
-   },
-   {
-    "texto": "Y ya lanzó el primer dardo: dijo que la lista de Luis Noboa contribuyó a gran parte de la deuda.",
-    "voz": "mui",
-    "movimiento": "paneo_izq",
-    "grafico": {
-     "tipo": "cita",
-     "texto": "“CONTRIBUYÓ GRAN PARTE A ESA DEUDA”",
-     "autor": "RAFAEL VERDUGA, SOBRE LA LISTA DE NOBOA"
-    },
-    "foto": "img/verduga/verduga.jpg",
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Votan cuatro mil sesenta y ocho socios habilitados, el sábado veintiséis.",
-    "voz": "mui",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "4.068",
-     "texto": "SOCIOS HABILITADOS PARA VOTAR"
-    },
-    "foto": "img/verduga/hinchas.jpg",
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Las demás listas tienen hasta el lunes catorce, a las cinco de la tarde.",
-    "voz": "mui",
-    "movimiento": "quieto",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "14/12",
-     "texto": "CIERRE DE INSCRIPCIONES · 17:00"
-    },
-    "foto": "img/verduga/estadio.jpg",
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Juan Alfredo Cuentas todavía no confirma, y Felipe Caicedo no lo descarta.",
-    "voz": "mui",
-    "movimiento": "paneo_der",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "¿QUIÉN MÁS SE ANOTA?",
-     "sobre": "CUENTAS · CAICEDO"
-    },
-    "foto": "img/verduga/estadio.jpg",
-    "transicion": "glitch"
-   },
-   {
-    "texto": "Ese mismo sábado, Emelec vuelve a votar si se convierte en sociedad anónima.",
-    "voz": "mui",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/emelec.png",
-     "sobre": "TAMBIÉN EL 26/12",
-     "texto": "EMELEC DECIDE SI ES SAD"
-    },
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Para enterarte de cada paso de estas elecciones, sigue a Guineo Comunicaciones.",
-    "voz": "mui",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/barcelona.png",
-     "sobre": "ELECCIONES BSC",
-     "texto": "SÍGUENOS PARA MÁS"
-    },
-    "transicion": "barrido"
-   },
-   {
-    "texto": "¿Verduga tendrá rival en las urnas? Sí o no, en los comentarios.",
-    "voz": "mui",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "¿TENDRÁ RIVAL? SÍ O NO",
-     "sobre": "COMENTA"
-    },
-    "foto": "img/verduga/apreton.jpg",
-    "transicion": "barrido"
-   }
+   {"texto": "Barcelona ya tiene su primer candidato inscrito, y faltan dieciséis días para las urnas.", "voz": "mui", "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "PRIMER CANDIDATO INSCRITO", "sobre": "BARCELONA SC · ELECCIONES"}, "foto": "img/verduga/inscripcion.jpg", "hinchada": true},
+   {"texto": "Rafael Verduga entregó su lista este jueves al Tribunal Electoral, en el Monumental.", "voz": "mui", "movimiento": "paneo_der", "grafico": {"tipo": "titular", "texto": "LISTA ENTREGADA", "sobre": "JUEVES 10 DE DICIEMBRE"}, "foto": "img/verduga/verduga.jpg", "transicion": "barrido"},
+   {"texto": "Lo acompañan Matías Oyola y el empresario Carlos Cueva.", "voz": "mui", "movimiento": "zoom_out", "grafico": {"tipo": "titular", "texto": "OYOLA · VERDUGA · CUEVA", "sobre": "LA FÓRMULA"}, "foto": "img/verduga/trio.jpg", "transicion": "barrido"},
+   {"texto": "Su bandera: convertir al club en Sociedad Anónima Deportiva.", "voz": "mui", "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "SU BANDERA: LA SAD", "sobre": "PROPUESTA CENTRAL"}, "foto": "img/verduga/titulo-vertical.jpg", "transicion": "glitch"},
+   {"texto": "Y ya lanzó el primer dardo: dijo que la lista de Luis Noboa contribuyó a gran parte de la deuda.", "voz": "mui", "movimiento": "paneo_izq", "grafico": {"tipo": "cita", "texto": "“CONTRIBUYÓ GRAN PARTE A ESA DEUDA”", "autor": "RAFAEL VERDUGA, SOBRE LA LISTA DE NOBOA"}, "foto": "img/verduga/verduga.jpg", "transicion": "barrido"},
+   {"texto": "Votan cuatro mil sesenta y ocho socios habilitados, el sábado veintiséis.", "voz": "mui", "movimiento": "zoom_out", "grafico": {"tipo": "cifra", "valor": "4.068", "texto": "SOCIOS HABILITADOS PARA VOTAR"}, "foto": "img/verduga/hinchas.jpg", "transicion": "barrido"},
+   {"texto": "Las demás listas tienen hasta el lunes catorce, a las cinco de la tarde.", "voz": "mui", "movimiento": "quieto", "grafico": {"tipo": "cifra", "valor": "14/12", "texto": "CIERRE DE INSCRIPCIONES · 17:00"}, "foto": "img/verduga/estadio.jpg", "transicion": "barrido"},
+   {"texto": "Juan Alfredo Cuentas todavía no confirma, y Felipe Caicedo no lo descarta.", "voz": "mui", "movimiento": "paneo_der", "grafico": {"tipo": "titular", "texto": "¿QUIÉN MÁS SE ANOTA?", "sobre": "CUENTAS · CAICEDO"}, "foto": "img/verduga/estadio.jpg", "transicion": "glitch"},
+   {"texto": "Ese mismo sábado, Emelec vuelve a votar si se convierte en sociedad anónima.", "voz": "mui", "movimiento": "zoom_in", "grafico": {"tipo": "escudo", "escudo": "img/escudos/emelec.png", "sobre": "TAMBIÉN EL 26/12", "texto": "EMELEC DECIDE SI ES SAD"}, "transicion": "barrido"},
+   {"texto": "Para enterarte de cada paso de estas elecciones, sigue a Guineo Comunicaciones.", "voz": "mui", "movimiento": "zoom_out", "grafico": {"tipo": "escudo", "escudo": "img/escudos/barcelona.png", "sobre": "ELECCIONES BSC", "texto": "SÍGUENOS PARA MÁS"}, "transicion": "barrido"},
+   {"texto": "¿Verduga tendrá rival en las urnas? Sí o no, en los comentarios.", "voz": "mui", "movimiento": "zoom_in", "grafico": {"tipo": "titular", "texto": "¿TENDRÁ RIVAL? SÍ O NO", "sobre": "COMENTA"}, "foto": "img/verduga/apreton.jpg", "transicion": "barrido"}
   ]
  }
 ]
