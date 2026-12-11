@@ -558,3 +558,5 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 
 ## Legionarios (Mui, 11/12)
 - Lista completa de ecuatorianos en el extranjero 2026-27 en scripts/guineo/LEGIONARIOS.md. Usarla para los reels de legionarios del fin de semana (confirmar club y partido en la web antes).
+
+- lotes/img/el-oro-u13/ (equipo, equipo-2, copa, entrenador): fotos de FEDEORO (@fedeoro100) del bronce de la selección U13 de baloncesto de El Oro en el Nacional de Federaciones (Cuenca, 11/12/2026). Crédito "Foto: FEDEORO". Son menores: usarlas solo en notas de su logro, sin nombres de los chicos.
