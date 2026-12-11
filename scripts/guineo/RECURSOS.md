@@ -544,3 +544,9 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 - La carpeta conectada se guarda por conversación (límite de la app de Claude, no de nosotros): en cada chat nuevo hay que conectarla una vez. Por eso, si un agente tiene herramientas `mcp__remote-devices__*` y la laptop está prendida, primero revisa `get_device_info`: si `Downloads` NO está conectada, la pide UNA sola vez con `device_request_folder_access` (ruta `C:\Users\mfonf\Downloads`, motivo "bajar los clips del reel") en vez de pedirle a Mui que la agregue a mano.
 - Con la carpeta conectada, CUALQUIER agente usa el buzón `claude-descargas` (skill descargar-videos) para bajar, recortar y usar el clip con el estilo Guineo; no le pasa el trabajo a otro chat.
 - Si no hay herramientas de la laptop o está apagada, se lo dice a Mui al presentar los temas (no al final) y le ofrece: grabación de pantalla o prender la laptop.
+
+## Buzón de descargas: modos nuevos (11/12)
+- `descargador.bat` de la laptop ahora baja video en máx. 720p (antes bajaba 1080p o más: un video salió de 1,9 GB).
+- `baja URL` → versión 360p liviana para buscar el minuto exacto (hoja de contacto con ffmpeg).
+- `tramo 9:55-12:59 URL` → solo ese pedazo en 720p. Flujo para partidos largos: `baja` → ubicar segundos → `tramo` → recortar con el estilo Guineo. El chat solo acepta archivos de hasta 400 MB.
+- Búsquedas `ytsearch1:` traen cualquier cosa (trajeron "Netlife Player's Cup" y la final de 2025): mejor poner marcador y año exactos ("1 (4)", "2026") o pegar el enlace.
