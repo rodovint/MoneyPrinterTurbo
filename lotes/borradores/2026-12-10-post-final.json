@@ -4,6 +4,7 @@
   "etiqueta": "COPA ECUADOR · FINAL",
   "club": "idv",
   "portada": false,
+  "audio": "audio/91",
   "franja": [
    "FINAL COPA ECUADOR 2026",
    "ESTADIO ALEJANDRO SERRANO AGUILAR · CUENCA",
@@ -11,8 +12,6 @@
   ],
   "escenas": [
    {
-    "texto": "Aldair Quintana se equivocó en la final, y la noche todavía le guardaba algo.",
-    "voz": "mui",
     "grafico": {
      "tipo": "tv",
      "titulo": "EL ERROR DE QUINTANA",
@@ -87,11 +86,12 @@
       ],
       "minuto": "52'"
      }
-    }
+    },
+    "texto": "Aldair Quintana regaló un gol en la final, y la noche todavía le guardaba una sorpresa.",
+    "inicio": 0.75,
+    "fin": 5.27
    },
    {
-    "texto": "El Valle ganaba desde el arranque, con un cabezazo de Carlos González.",
-    "voz": "andrea",
     "grafico": {
      "tipo": "tv",
      "titulo": "ASÍ FUE EL 1-0",
@@ -182,11 +182,12 @@
       ]
      }
     },
-    "transicion": "glitch"
+    "transicion": "glitch",
+    "texto": "El Valle había golpeado temprano, con un cabezazo de Carlos González.",
+    "inicio": 6.3,
+    "fin": 9.64
    },
    {
-    "texto": "Al minuto cincuenta y dos, Mauro Díaz aprovechó el error y empató.",
-    "voz": "andrea",
     "movimiento": "zoom_out",
     "grafico": {
      "tipo": "marcador",
@@ -206,11 +207,12 @@
      ],
      "pie": "C. GONZÁLEZ · M. DÍAZ 52'"
     },
-    "transicion": "barrido"
+    "transicion": "barrido",
+    "texto": "Pero en el segundo tiempo, Quintana salió del área y Mauro Díaz lo castigó.",
+    "inicio": 9.91,
+    "fin": 13.34
    },
    {
-    "texto": "Noventa minutos después seguía uno a uno, y todo se fue a los penales.",
-    "voz": "andrea",
     "movimiento": "paneo_der",
     "grafico": {
      "tipo": "titular",
@@ -218,23 +220,24 @@
      "sobre": "1-1 EN LOS 90"
     },
     "transicion": "rota",
-    "suspenso": true
+    "texto": "Noventa minutos, uno a uno, y la Copa se fue a los penales.",
+    "inicio": 13.92,
+    "fin": 17.07
    },
    {
-    "texto": "Ahí apareció Quintana, que le atajó los penales a Palacios y a Londoño.",
-    "voz": "andrea",
     "movimiento": "zoom_in",
     "grafico": {
-     "tipo": "cifra",
-     "valor": "2",
-     "texto": "PENALES ATAJADOS POR ALDAIR QUINTANA"
+     "tipo": "titular",
+     "texto": "¡ATAJÓ QUINTANA!",
+     "sobre": "1.ER PENAL · PALACIOS"
     },
-    "transicion": "flash"
+    "transicion": "flash",
+    "hinchada": true,
+    "texto": "Palacios pateó primero, y Quintana se lo atajó.",
+    "inicio": 17.63,
+    "fin": 20.43
    },
    {
-    "texto": "Schunke metió el último, y el Valle se lleva el triplete del año.",
-    "dicho": "Shunke metió el último, y el Valle se lleva el triplete del año.",
-    "voz": "mui",
     "movimiento": "quieto",
     "grafico": {
      "tipo": "marcador",
@@ -252,34 +255,52 @@
        "goles": 3
       }
      ],
-     "pie": "PENALES 4-3 · IDV CAMPEÓN"
+     "pie": "PENALES · PATEA LONDOÑO"
+    },
+    "transicion": "glitch",
+    "suspenso": true,
+    "texto": "En el quinto, Schunke puso el cuatro a tres, y todo dependía de Londoño.",
+    "inicio": 20.88,
+    "fin": 25.22
+   },
+   {
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¡CAMPEÓN CON TRIPLETE!",
+     "sobre": "QUINTANA LE ATAJA A LONDOÑO · PENALES 4-3"
     },
     "transicion": "zoom",
     "destello": true,
     "hinchada": true,
-    "tono": "celebracion"
+    "tono": "celebracion",
+    "texto": "Quintana se lo volvió a atajar, y el Valle es campeón con triplete.",
+    "inicio": 25.9,
+    "fin": 29.49
    },
    {
-    "texto": "Síguenos para revivir noches como esta del fútbol ecuatoriano.",
-    "voz": "andrea",
     "movimiento": "subir",
     "grafico": {
      "tipo": "titular",
      "texto": "SUPERCOPA + LIGAPRO + COPA",
      "sobre": "TRIPLETE 2026"
     },
-    "transicion": "barrido"
+    "transicion": "barrido",
+    "texto": "Síguenos para revivir noches como esta del fútbol ecuatoriano.",
+    "inicio": 30.08,
+    "fin": 32.7
    },
    {
-    "texto": "¿Quintana fue el villano o el héroe de la final?",
-    "voz": "mui",
-    "movimiento": "zoom_in",
+    "movimiento": "zoom_out",
     "grafico": {
      "tipo": "titular",
      "texto": "A: VILLANO · B: HÉROE",
      "sobre": "¿QUINTANA?"
     },
-    "transicion": "flash"
+    "transicion": "flash",
+    "texto": "¿Quintana fue el villano o el héroe de la final?",
+    "inicio": 32.72,
+    "fin": 35.1
    }
   ]
  }

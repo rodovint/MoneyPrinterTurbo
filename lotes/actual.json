@@ -4,6 +4,7 @@
   "etiqueta": "COPA ECUADOR · FINAL",
   "club": "idv",
   "portada": false,
+  "audio": "audio/91",
   "franja": [
    "FINAL COPA ECUADOR 2026",
    "ESTADIO ALEJANDRO SERRANO AGUILAR · CUENCA",
@@ -11,8 +12,6 @@
   ],
   "escenas": [
    {
-    "texto": "Aldair Quintana se equivocó en la final, y la noche todavía le guardaba algo.",
-    "voz": "mui",
     "grafico": {
      "tipo": "tv",
      "titulo": "EL ERROR DE QUINTANA",
@@ -87,11 +86,12 @@
       ],
       "minuto": "52'"
      }
-    }
+    },
+    "texto": "Aldair Quintana regaló un gol en la final, y la noche todavía le guardaba una sorpresa.",
+    "inicio": 0.75,
+    "fin": 5.27
    },
    {
-    "texto": "El Valle ganaba desde el arranque, con un cabezazo de Carlos González.",
-    "voz": "andrea",
     "grafico": {
      "tipo": "tv",
      "titulo": "ASÍ FUE EL 1-0",
@@ -182,11 +182,12 @@
       ]
      }
     },
-    "transicion": "glitch"
+    "transicion": "glitch",
+    "texto": "El Valle había golpeado temprano, con un cabezazo de Carlos González.",
+    "inicio": 6.3,
+    "fin": 9.64
    },
    {
-    "texto": "Al minuto cincuenta y dos, Mauro Díaz aprovechó el error y empató.",
-    "voz": "andrea",
     "movimiento": "zoom_out",
     "grafico": {
      "tipo": "marcador",
@@ -206,11 +207,12 @@
      ],
      "pie": "C. GONZÁLEZ · M. DÍAZ 52'"
     },
-    "transicion": "barrido"
+    "transicion": "barrido",
+    "texto": "Pero en el segundo tiempo, Quintana salió del área y Mauro Díaz lo castigó.",
+    "inicio": 9.91,
+    "fin": 13.34
    },
    {
-    "texto": "Noventa minutos después seguía uno a uno, y todo se fue a los penales.",
-    "voz": "andrea",
     "movimiento": "paneo_der",
     "grafico": {
      "tipo": "titular",
@@ -218,23 +220,24 @@
      "sobre": "1-1 EN LOS 90"
     },
     "transicion": "rota",
-    "suspenso": true
+    "texto": "Noventa minutos, uno a uno, y la Copa se fue a los penales.",
+    "inicio": 13.92,
+    "fin": 17.07
    },
    {
-    "texto": "Ahí apareció Quintana, que le atajó los penales a Palacios y a Londoño.",
-    "voz": "andrea",
     "movimiento": "zoom_in",
     "grafico": {
-     "tipo": "cifra",
-     "valor": "2",
-     "texto": "PENALES ATAJADOS POR ALDAIR QUINTANA"
+     "tipo": "titular",
+     "texto": "¡ATAJÓ QUINTANA!",
+     "sobre": "1.ER PENAL · PALACIOS"
     },
-    "transicion": "flash"
+    "transicion": "flash",
+    "hinchada": true,
+    "texto": "Palacios pateó primero, y Quintana se lo atajó.",
+    "inicio": 17.63,
+    "fin": 20.43
    },
    {
-    "texto": "Schunke metió el último, y el Valle se lleva el triplete del año.",
-    "dicho": "Shunke metió el último, y el Valle se lleva el triplete del año.",
-    "voz": "mui",
     "movimiento": "quieto",
     "grafico": {
      "tipo": "marcador",
@@ -252,35 +255,197 @@
        "goles": 3
       }
      ],
-     "pie": "PENALES 4-3 · IDV CAMPEÓN"
+     "pie": "PENALES · PATEA LONDOÑO"
+    },
+    "transicion": "glitch",
+    "suspenso": true,
+    "texto": "En el quinto, Schunke puso el cuatro a tres, y todo dependía de Londoño.",
+    "inicio": 20.88,
+    "fin": 25.22
+   },
+   {
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¡CAMPEÓN CON TRIPLETE!",
+     "sobre": "QUINTANA LE ATAJA A LONDOÑO · PENALES 4-3"
     },
     "transicion": "zoom",
     "destello": true,
     "hinchada": true,
-    "tono": "celebracion"
+    "tono": "celebracion",
+    "texto": "Quintana se lo volvió a atajar, y el Valle es campeón con triplete.",
+    "inicio": 25.9,
+    "fin": 29.49
    },
    {
-    "texto": "Síguenos para revivir noches como esta del fútbol ecuatoriano.",
-    "voz": "andrea",
     "movimiento": "subir",
     "grafico": {
      "tipo": "titular",
      "texto": "SUPERCOPA + LIGAPRO + COPA",
      "sobre": "TRIPLETE 2026"
     },
-    "transicion": "barrido"
+    "transicion": "barrido",
+    "texto": "Síguenos para revivir noches como esta del fútbol ecuatoriano.",
+    "inicio": 30.08,
+    "fin": 32.7
    },
    {
-    "texto": "¿Quintana fue el villano o el héroe de la final?",
-    "voz": "mui",
-    "movimiento": "zoom_in",
+    "movimiento": "zoom_out",
     "grafico": {
      "tipo": "titular",
      "texto": "A: VILLANO · B: HÉROE",
      "sobre": "¿QUINTANA?"
     },
-    "transicion": "flash"
+    "transicion": "flash",
+    "texto": "¿Quintana fue el villano o el héroe de la final?",
+    "inicio": 32.72,
+    "fin": 35.1
    }
   ]
+ },
+ {
+  "titulo": "Rafael Verduga inscribe su lista: así van las elecciones de Barcelona SC #Shorts",
+  "etiqueta": "BARCELONA SC · ELECCIONES 2026",
+  "club": "barcelona",
+  "franja": [
+   "ELECCIONES BSC · SÁBADO 26 DE DICIEMBRE",
+   "INSCRIPCIÓN DE LISTAS HASTA EL 14/12",
+   "4.068 SOCIOS HABILITADOS",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Barcelona ya tiene su primer candidato inscrito, y faltan quince días para las urnas.",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "PRIMER CANDIDATO INSCRITO",
+     "sobre": "BARCELONA SC · ELECCIONES"
+    },
+    "foto": "img/verduga/inscripcion.jpg",
+    "hinchada": true,
+    "inicio": 0.89,
+    "fin": 5.08
+   },
+   {
+    "texto": "Rafael Verduga entregó su lista este jueves al Tribunal Electoral, en el Monumental.",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "LISTA ENTREGADA",
+     "sobre": "JUEVES 10 DE DICIEMBRE"
+    },
+    "foto": "img/verduga/verduga.jpg",
+    "transicion": "barrido",
+    "inicio": 5.39,
+    "fin": 9.67
+   },
+   {
+    "texto": "Lo acompañan Matías Oyola y el empresario orense Carlos Cueva.",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "OYOLA · VERDUGA · CUEVA",
+     "sobre": "CUEVA, EMPRESARIO ORENSE"
+    },
+    "foto": "img/verduga/trio.jpg",
+    "transicion": "barrido",
+    "inicio": 10.03,
+    "fin": 13.34
+   },
+   {
+    "texto": "Su bandera: convertir al club en Sociedad Anónima Deportiva.",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SU BANDERA: LA SAD",
+     "sobre": "PROPUESTA CENTRAL"
+    },
+    "foto": "img/verduga/titulo-vertical.jpg",
+    "transicion": "glitch",
+    "inicio": 13.74,
+    "fin": 16.85
+   },
+   {
+    "texto": "Y ya lanzó el primer dardo: dijo que la lista de Luis Noboa contribuyó a gran parte de la deuda.",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "cita",
+     "texto": "“CONTRIBUYÓ GRAN PARTE A ESA DEUDA”",
+     "autor": "RAFAEL VERDUGA, SOBRE LA LISTA DE NOBOA"
+    },
+    "foto": "img/verduga/verduga.jpg",
+    "transicion": "barrido",
+    "inicio": 17.0,
+    "fin": 21.79
+   },
+   {
+    "texto": "Votan cuatro mil sesenta y ocho socios habilitados, el sábado veintiséis.",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "4.068",
+     "texto": "SOCIOS HABILITADOS PARA VOTAR"
+    },
+    "foto": "img/verduga/hinchas.jpg",
+    "transicion": "barrido",
+    "inicio": 22.34,
+    "fin": 26.47
+   },
+   {
+    "texto": "Las demás listas tienen hasta el lunes catorce, a las cinco de la tarde.",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "14/12",
+     "texto": "CIERRE DE INSCRIPCIONES · 17:00"
+    },
+    "foto": "img/verduga/estadio.jpg",
+    "transicion": "barrido",
+    "inicio": 27.0,
+    "fin": 30.2
+   },
+   {
+    "texto": "Juan Alfredo Cuentas todavía no confirma, y Felipe Caicedo no lo descarta.",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿QUIÉN MÁS SE ANOTA?",
+     "sobre": "CUENTAS · CAICEDO"
+    },
+    "foto": "img/verduga/estadio.jpg",
+    "transicion": "glitch",
+    "inicio": 30.49,
+    "fin": 34.51
+   },
+   {
+    "texto": "Para enterarte de cada paso de estas elecciones, sigue a Guineo Comunicaciones.",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/Barcelonasc.png",
+     "sobre": "ELECCIONES BSC",
+     "texto": "SÍGUENOS PARA MÁS"
+    },
+    "transicion": "barrido",
+    "inicio": 35.25,
+    "fin": 38.77
+   },
+   {
+    "texto": "¿Verduga tendrá rival en las urnas?",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿TENDRÁ RIVAL? SÍ O NO",
+     "sobre": "COMENTA"
+    },
+    "foto": "img/verduga/apreton.jpg",
+    "transicion": "barrido",
+    "inicio": 39.09,
+    "fin": 40.95
+   }
+  ],
+  "audio": "audio/92"
  }
 ]

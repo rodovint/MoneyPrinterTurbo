@@ -524,3 +524,6 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 - No mencionar a un club rival (Barcelona SC ↔ Emelec, y rivalidades parecidas) en un reel cuyo tema no lo necesita. Ej.: en el reel de las elecciones de Barcelona SC se quitó la frase de la asamblea de Emelec.
 - Sí se pueden juntar cuando el tema es comparativo de verdad (rendimientos, tablas, varios equipos en la misma situación).
 - Si el otro club tiene su propia noticia (ej. Emelec y su votación de la SAD el 26/12), proponerla como reel aparte.
+
+## El Oro primero (Mui, 11/12 — todos los agentes)
+- Guineo es de Machala, El Oro: cuando un protagonista es orense (ej. Carlos Cueva, "empresario orense", en la lista de Verduga), se dice en la voz y se resalta en pantalla. Buscar y proponer también temas de El Oro (clubes, deportistas, dirigentes orenses).
