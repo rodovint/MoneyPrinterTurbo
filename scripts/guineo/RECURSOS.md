@@ -519,3 +519,8 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 ## Reglas del agente de noticias (Mui, 10/12)
 - MODO AUTOMÁTICO por regla normal: el agente genera los reels en GitHub (lotes/actual.json → Action → Release), revisa la hoja de contacto y entrega mp4 + textos SEO de las 3 redes. Solo si Mui pide "solo el JSON" entrega el JSON para pegar. (Reemplaza el "modo manual" del 25/11.)
 - Las instrucciones fijas del agente están en su tarea programada, y una corrida del agente no puede reescribir su propia tarea: si Mui cambia una regla en el chat del agente, el agente la anota aquí el mismo día (esta sección manda sobre la tarea programada) y Mui puede pedir en un chat normal que se actualice la tarea.
+
+## Rivales en el mismo reel (Mui, 11/12 — todos los agentes)
+- No mencionar a un club rival (Barcelona SC ↔ Emelec, y rivalidades parecidas) en un reel cuyo tema no lo necesita. Ej.: en el reel de las elecciones de Barcelona SC se quitó la frase de la asamblea de Emelec.
+- Sí se pueden juntar cuando el tema es comparativo de verdad (rendimientos, tablas, varios equipos en la misma situación).
+- Si el otro club tiene su propia noticia (ej. Emelec y su votación de la SAD el 26/12), proponerla como reel aparte.
