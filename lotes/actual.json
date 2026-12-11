@@ -1,231 +1,128 @@
 [
  {
-  "titulo": "Jefferson Intriago se va de Barcelona SC: ya sabe a qué puerta tocar #Shorts",
-  "etiqueta": "LIGAPRO · MERCADO 2027",
-  "club": "liga",
-  "audio": "audio/93",
+  "titulo": "Independiente del Valle ganó todo: ¿con quién juega la Supercopa Ecuador 2027? #Shorts",
+  "etiqueta": "SUPERCOPA ECUADOR 2027",
+  "club": "idv",
+  "portada": false,
   "franja": [
-   "MERCADO LIGAPRO 2027",
-   "CONTRATO HASTA EL 31/12",
+   "SUPERCOPA ECUADOR 2027 · RIVAL POR DEFINIR",
+   "IDV: LIGAPRO + COPA ECUADOR + SUPERCOPA",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "Jefferson Intriago no seguirá en Barcelona, y ya sabe a qué puerta tocar.",
-    "inicio": 0.8,
-    "fin": 4.7,
-    "foto_commons_categoria": "Jefferson Intriago",
+    "texto": "El Valle ganó todo en Ecuador, y ahora no tiene rival para la Supercopa.",
+    "voz": "mui",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "titular",
-     "texto": "SE VA LIBRE|¿Y AHORA?",
-     "sobre": "MERCADO LIGAPRO 2027"
-    }
+     "texto": "¿CONTRA QUIÉN?",
+     "sobre": "SUPERCOPA 2027"
+    },
+    "transicion": null
    },
    {
-    "texto": "Su contrato vence el treinta y uno de diciembre, y se va sin costo.",
-    "inicio": 5.0,
-    "fin": 9.0,
-    "movimiento": "paneo_izq",
-    "transicion": "barrido",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "31",
-     "texto": "DE DICIEMBRE · AGENTE LIBRE"
-    }
-   },
-   {
-    "texto": "En el año jugó treinta y dos partidos, sin goles y con dos asistencias.",
-    "inicio": 9.6,
-    "fin": 13.65,
-    "movimiento": "zoom_out",
-    "transicion": "glitch",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "32",
-     "texto": "PJ EN 2026 · 0 GOLES · 2 ASIST."
-    }
-   },
-   {
-    "texto": "Llega libre y con recorrido: en México jugó en Juárez y fue capitán del Mazatlán.",
-    "inicio": 13.85,
-    "fin": 18.4,
-    "foto_commons_categoria": "Jefferson Intriago",
-    "foto_n": 1,
+    "texto": "Los rayados levantaron la LigaPro, la Copa Ecuador y el título de supercampeón de este año.",
+    "voz": "mui",
     "movimiento": "paneo_der",
-    "transicion": "rota",
     "grafico": {
      "tipo": "titular",
-     "texto": "JUÁREZ · MAZATLÁN",
-     "sobre": "BRAZALETE EN MÉXICO"
-    }
+     "texto": "TRIPLETE HISTÓRICO",
+     "sobre": "LIGAPRO + COPA + SUPERCOPA"
+    },
+    "transicion": "barrido"
    },
    {
-    "texto": "Y el que lo quiere de vuelta es Liga de Quito, el club donde nació.",
-    "inicio": 19.1,
-    "fin": 23.85,
-    "movimiento": "quieto",
-    "transicion": "flash",
-    "destello": true,
-    "hinchada": true,
+    "texto": "Ese duelo mide al rey del campeonato con el ganador del torneo eliminatorio, y ambos trofeos tienen el mismo dueño.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
     "grafico": {
      "tipo": "escudo",
-     "escudo": "img/escudos/liga-de-quito.png",
-     "texto": "LOS ALBOS LO ESPERAN",
-     "sobre": "REGRESO A CASA"
-    }
+     "escudo": "img/escudos/independiente-del-valle.png",
+     "sobre": "LIGA Y COPA",
+     "texto": "UN SOLO DUEÑO"
+    },
+    "transicion": "barrido"
    },
    {
-    "texto": "Ahí debutó en dos mil catorce y fue campeón en dos mil dieciocho.",
-    "inicio": 24.0,
-    "fin": 27.25,
-    "movimiento": "subir",
-    "transicion": "zoom",
-    "tono": "recuerdo",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "2014 DEBUT · 2018 TÍTULO",
-     "sobre": "HECHO EN LA U"
-    }
-   },
-   {
-    "texto": "Síguenos para no perderte ningún fichaje de nuestro fútbol.",
-    "inicio": 27.4,
-    "fin": 30.05,
-    "movimiento": "zoom_out",
-    "transicion": "barrido",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "@GUINEOCOMUNICACIONES",
-     "sobre": "MERCADO ECUATORIANO"
-    }
-   },
-   {
-    "texto": "¿Intriago vuelve a la casa, sí o no?",
-    "inicio": 30.15,
-    "fin": 31.6,
-    "foto_commons_categoria": "Jefferson Intriago",
-    "movimiento": "zoom_in",
-    "transicion": "flash",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "SÍ · NO",
-     "sobre": "¿VUELVE A LIGA?"
-    }
-   }
-  ]
- },
- {
-  "titulo": "William Vargas vs Barcelona SC: el plazo que le puso al club ⏳ #Shorts",
-  "etiqueta": "BARCELONA SC · RECLAMO",
-  "club": "barcelona",
-  "audio": "audio/94",
-  "franja": [
-   "BARCELONA SC · RECLAMO SALARIAL",
-   "WILLIAN VARGAS · LATERAL",
-   "@GUINEOCOMUNICACIONES"
-  ],
-  "escenas": [
-   {
-    "texto": "William Vargas le puso un reloj a Barcelona, y el tiempo ya corre.",
-    "inicio": 0.8,
-    "fin": 4.4,
-    "foto_commons_categoria": "Willian Vargas",
-    "movimiento": "zoom_in",
-    "suspenso": true,
-    "grafico": {
-     "tipo": "titular",
-     "texto": "EL RELOJ|YA CORRE",
-     "sobre": "BARCELONA SC"
-    }
-   },
-   {
-    "texto": "El lateral presentó un reclamo formal por sueldos que no le han pagado.",
-    "inicio": 4.5,
-    "fin": 8.0,
-    "movimiento": "paneo_der",
-    "transicion": "glitch",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "INTIMACIÓN AL CLUB",
-     "sobre": "SALARIOS PENDIENTES"
-    }
-   },
-   {
-    "texto": "Le deben cuatro sueldos del dos mil veinticinco y dos de este año.",
-    "inicio": 8.2,
-    "fin": 12.0,
-    "movimiento": "zoom_out",
-    "transicion": "rota",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "6",
-     "texto": "MESES SIN COBRAR · 4 DE 2025 + 2 DE 2026"
-    }
-   },
-   {
-    "texto": "Y no es el primero: este año ya reclamaron Leonai Souza, Allen Obando y Kléber Pinargote.",
-    "inicio": 12.1,
-    "fin": 16.85,
-    "movimiento": "paneo_izq",
-    "transicion": "zoom",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "SOUZA · OBANDO · PINARGOTE",
-     "sobre": "OTROS RECLAMOS EN 2026"
-    }
-   },
-   {
-    "texto": "Y el presidente Miguel Montalvo habla de un pasivo de hasta cincuenta y tres millones.",
-    "inicio": 17.0,
-    "fin": 21.3,
+    "texto": "En la Federación respondieron que todavía no está definido.",
+    "voz": "mui",
     "movimiento": "quieto",
-    "transicion": "barrido",
     "grafico": {
      "tipo": "cita",
-     "texto": "Ronda entre los 52 y 53 millones de dólares",
-     "autor": "Miguel Montalvo, presidente de BSC (a El Universo)"
-    }
+     "texto": "“NO ESTÁ DEFINIDO AÚN”",
+     "autor": "FEF, CONSULTADA POR JOSÉ ALBERTO MOLESTINA"
+    },
+    "transicion": "glitch"
    },
    {
-    "texto": "Por eso Vargas le dio quince días al club: o le pagan, o podría irse libre.",
-    "inicio": 21.6,
-    "fin": 25.55,
+    "texto": "Un consejo decidirá quién ocupa ese cupo.",
+    "voz": "mui",
     "movimiento": "zoom_in",
-    "transicion": "flash",
-    "tono": "urgente",
-    "destello": true,
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "15",
-     "texto": "DÍAS DE PLAZO · O SALE LIBRE"
-    }
-   },
-   {
-    "texto": "Síguenos para seguir todo lo del Ídolo.",
-    "inicio": 25.8,
-    "fin": 27.85,
-    "movimiento": "subir",
-    "transicion": "glitch",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/Barcelonasc.png",
-     "texto": "@GUINEOCOMUNICACIONES",
-     "sobre": "TODO SOBRE EL CANARIO"
-    }
-   },
-   {
-    "texto": "¿Le paga Barcelona antes del reloj, sí o no?",
-    "inicio": 28.05,
-    "fin": 30.75,
-    "foto_commons_categoria": "Willian Vargas",
-    "movimiento": "zoom_out",
-    "transicion": "flash",
     "grafico": {
      "tipo": "titular",
-     "texto": "SÍ · NO",
-     "sobre": "¿PAGA A TIEMPO?"
-    }
+     "texto": "LO DECIDE UN CONSEJO",
+     "sobre": "FEDERACIÓN ECUATORIANA"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Por un lado está Macará, subcampeón de la liga.",
+    "voz": "mui",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/macara.png",
+     "sobre": "OPCIÓN 1",
+     "texto": "SUBCAMPEÓN LIGAPRO"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Por otro, los camaratas, que cayeron en la final por penales.",
+    "voz": "mui",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/universidad-catolica.png",
+     "sobre": "OPCIÓN 2",
+     "texto": "FINALISTA COPA ECUADOR"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "El formato del certamen apunta al finalista, pero la FEF aún no lo confirma.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SIN CONFIRMAR",
+     "sobre": "¿QUÉ DICE EL FORMATO?"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Para enterarte de cómo termina esta historia, sigue a Guineo Comunicaciones.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/independiente-del-valle.png",
+     "sobre": "SUPERCOPA 2027",
+     "texto": "SÍGUENOS PARA MÁS"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿A quién le toca: Macará o Católica?",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿MACARÁ O CATÓLICA?",
+     "sobre": "COMENTA"
+    },
+    "transicion": "barrido"
    }
   ]
  }
