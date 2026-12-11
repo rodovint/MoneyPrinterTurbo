@@ -1,0 +1,286 @@
+[
+ {
+  "titulo": "Independiente del Valle vs Universidad Católica: campeón por penales y triplete #Shorts",
+  "etiqueta": "COPA ECUADOR · FINAL",
+  "club": "idv",
+  "portada": false,
+  "franja": [
+   "FINAL COPA ECUADOR 2026",
+   "ESTADIO ALEJANDRO SERRANO AGUILAR · CUENCA",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Aldair Quintana se equivocó en la final, y la noche todavía le guardaba algo.",
+    "voz": "mui",
+    "grafico": {
+     "tipo": "tv",
+     "titulo": "EL ERROR DE QUINTANA",
+     "local": {
+      "nombre": "U. CATÓLICA",
+      "color": "#5BC2E7",
+      "color2": "#FFFFFF"
+     },
+     "rival": {
+      "nombre": "IND. DEL VALLE",
+      "color": "#1F6FC5"
+     },
+     "jugadores": [
+      {
+       "id": "MD",
+       "equipo": "local",
+       "x": 38,
+       "y": 40,
+       "nombre": "M. DÍAZ",
+       "destacado": true
+      },
+      {
+       "id": "AQ",
+       "equipo": "rival",
+       "x": 50,
+       "y": 4,
+       "arquero": true,
+       "nombre": "QUINTANA"
+      },
+      {
+       "id": "D",
+       "equipo": "rival",
+       "x": 60,
+       "y": 30
+      }
+     ],
+     "balon": "MD",
+     "pasos": [
+      {
+       "mover": {
+        "AQ": [
+         46,
+         24
+        ]
+       },
+       "balon": [
+        38,
+        40
+       ],
+       "texto": "QUINTANA SALE DEL ÁREA"
+      },
+      {
+       "balon": [
+        52,
+        -2
+       ],
+       "flecha": "tiro",
+       "gol": true,
+       "texto": "DÍAZ AL ARCO VACÍO"
+      }
+     ],
+     "marcador": {
+      "local": "UCA",
+      "rival": "IDV",
+      "antes": [
+       0,
+       1
+      ],
+      "despues": [
+       1,
+       1
+      ],
+      "minuto": "52'"
+     }
+    }
+   },
+   {
+    "texto": "El Valle ganaba desde el arranque, con un cabezazo de Carlos González.",
+    "voz": "andrea",
+    "grafico": {
+     "tipo": "tv",
+     "titulo": "ASÍ FUE EL 1-0",
+     "local": {
+      "nombre": "IND. DEL VALLE",
+      "color": "#1F6FC5",
+      "color2": "#111111"
+     },
+     "rival": {
+      "nombre": "U. CATÓLICA",
+      "color": "#5BC2E7"
+     },
+     "jugadores": [
+      {
+       "id": "AR",
+       "equipo": "local",
+       "x": 82,
+       "y": 30,
+       "nombre": "A. RODRÍGUEZ"
+      },
+      {
+       "id": "CG",
+       "equipo": "local",
+       "x": 50,
+       "y": 22,
+       "nombre": "C. GONZÁLEZ",
+       "destacado": true
+      },
+      {
+       "id": "D",
+       "equipo": "rival",
+       "x": 45,
+       "y": 14
+      },
+      {
+       "id": "JL",
+       "equipo": "rival",
+       "x": 50,
+       "y": 4,
+       "arquero": true
+      }
+     ],
+     "balon": "AR",
+     "pasos": [
+      {
+       "balon": [
+        88,
+        16
+       ],
+       "flecha": "conduccion",
+       "texto": "RODRÍGUEZ"
+      },
+      {
+       "mover": {
+        "CG": [
+         52,
+         10
+        ]
+       },
+       "balon": [
+        52,
+        10
+       ],
+       "flecha": "pase",
+       "curva": 0.3,
+       "texto": "CENTRO"
+      },
+      {
+       "balon": [
+        46,
+        -2
+       ],
+       "flecha": "tiro",
+       "gol": true,
+       "texto": "CABEZAZO DE GONZÁLEZ"
+      }
+     ],
+     "marcador": {
+      "local": "IDV",
+      "rival": "UCA",
+      "antes": [
+       0,
+       0
+      ],
+      "despues": [
+       1,
+       0
+      ]
+     }
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Al minuto cincuenta y dos, Mauro Díaz aprovechó el error y empató.",
+    "voz": "andrea",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "INDEPENDIENTE DEL VALLE",
+       "color": "#1F6FC5",
+       "escudo": "img/escudos/independiente-del-valle.png",
+       "goles": 1
+      },
+      {
+       "nombre": "U. CATÓLICA",
+       "color": "#003DA5",
+       "escudo": "img/escudos/universidad-catolica.png",
+       "goles": 1
+      }
+     ],
+     "pie": "C. GONZÁLEZ · M. DÍAZ 52'"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Noventa minutos después seguía uno a uno, y todo se fue a los penales.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "A PENALES",
+     "sobre": "1-1 EN LOS 90"
+    },
+    "transicion": "rota",
+    "suspenso": true
+   },
+   {
+    "texto": "Ahí apareció Quintana, que le atajó los penales a Palacios y a Londoño.",
+    "voz": "andrea",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "2",
+     "texto": "PENALES ATAJADOS POR ALDAIR QUINTANA"
+    },
+    "transicion": "flash"
+   },
+   {
+    "texto": "Schunke metió el último, y el Valle se lleva el triplete del año.",
+    "dicho": "Shunke metió el último, y el Valle se lleva el triplete del año.",
+    "voz": "mui",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "INDEPENDIENTE DEL VALLE",
+       "color": "#1F6FC5",
+       "escudo": "img/escudos/independiente-del-valle.png",
+       "goles": 4
+      },
+      {
+       "nombre": "U. CATÓLICA",
+       "color": "#003DA5",
+       "escudo": "img/escudos/universidad-catolica.png",
+       "goles": 3
+      }
+     ],
+     "pie": "PENALES 4-3 · IDV CAMPEÓN"
+    },
+    "transicion": "zoom",
+    "destello": true,
+    "hinchada": true,
+    "tono": "celebracion"
+   },
+   {
+    "texto": "Síguenos para revivir noches como esta del fútbol ecuatoriano.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SUPERCOPA + LIGAPRO + COPA",
+     "sobre": "TRIPLETE 2026"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Quintana fue el villano o el héroe de la final?",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "A: VILLANO · B: HÉROE",
+     "sobre": "¿QUINTANA?"
+    },
+    "transicion": "flash"
+   }
+  ]
+ }
+]
