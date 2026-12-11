@@ -550,3 +550,5 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 - `baja URL` → versión 360p liviana para buscar el minuto exacto (hoja de contacto con ffmpeg).
 - `tramo 9:55-12:59 URL` → solo ese pedazo en 720p. Flujo para partidos largos: `baja` → ubicar segundos → `tramo` → recortar con el estilo Guineo. El chat solo acepta archivos de hasta 400 MB.
 - Búsquedas `ytsearch1:` traen cualquier cosa (trajeron "Netlife Player's Cup" y la final de 2025): mejor poner marcador y año exactos ("1 (4)", "2026") o pegar el enlace.
+
+- lotes/img/capturas/molestina-supercopa.png: captura de X de José Alberto Molestina (FEF no define rival de IDV en Supercopa 2027), enviada por Mui 11/12. Crédito: "Captura de X · José Alberto Molestina".
