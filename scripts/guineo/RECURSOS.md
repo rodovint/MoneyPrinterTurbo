@@ -552,3 +552,6 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 - Búsquedas `ytsearch1:` traen cualquier cosa (trajeron "Netlife Player's Cup" y la final de 2025): mejor poner marcador y año exactos ("1 (4)", "2026") o pegar el enlace.
 
 - lotes/img/capturas/molestina-supercopa.png: captura de X de José Alberto Molestina (FEF no define rival de IDV en Supercopa 2027), enviada por Mui 11/12. Crédito: "Captura de X · José Alberto Molestina".
+
+## Portada SIEMPRE (Mui, 11/12 — todos los agentes)
+- Todo reel de noticias lleva portada. NUNCA escribir `"portada": false` en lotes/actual.json (ni copiarlo de un JSON anterior): el generador convierte sola la escena 1 en portada. Solo se quita si Mui lo pide para ese reel.
