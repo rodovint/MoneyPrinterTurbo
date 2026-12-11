@@ -527,3 +527,10 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 
 ## El Oro primero (Mui, 11/12 — todos los agentes)
 - Guineo es de Machala, El Oro: cuando un protagonista es orense (ej. Carlos Cueva, "empresario orense", en la lista de Verduga), se dice en la voz y se resalta en pantalla. Buscar y proponer también temas de El Oro (clubes, deportistas, dirigentes orenses).
+
+## Escritura sin repeticiones (Mui, 11/12 — todos los agentes, guiones, gráficos y SEO)
+- En un mismo reel NO repetir la misma palabra en frases seguidas (ej. "año… año", "final… final"). Cambiar por sinónimo o reescribir la frase.
+- Un nombre (jugador, club, técnico) no se repite frase tras frase: alternar con el apellido, el apodo, el cargo o un pronombre.
+- Clubes con apodos habituales, siempre alternados: Barcelona = el Ídolo, los toreros, el canario, el amarillo · Emelec = el Bombillo, los eléctricos · Liga de Quito = los albos, la U · Independiente del Valle = el Valle, los rayados · U. Católica = la Chatoleca, los camaratas · Aucas = el ídolo capitalino, los orientales · Deportivo Cuenca = el Expreso Austral, los morlacos · El Nacional = los puros criollos, el Bi · Orense = el Bananero, los orenses · Delfín = los cetáceos · Macará = la Celeste, el Ídolo de Ambato · Boca = el Xeneize · River = el Millonario · Real Madrid = el Merengue, los blancos · FC Barcelona = el Barça, los culés. Si no conoces un apodo seguro, usa "el club", "el equipo" o la ciudad; nunca inventes apodos.
+- No redundar: cada frase aporta un dato nuevo. Nada de repetir en la voz lo que ya dijo la frase anterior, ni que el título del gráfico copie palabra por palabra la frase hablada (el gráfico resume en 3–6 palabras distintas).
+- Antes de entregar o generar, el agente relee el guion completo buscando palabras repetidas en frases contiguas y las corrige.
