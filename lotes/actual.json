@@ -1,451 +1,232 @@
 [
  {
-  "titulo": "Independiente del Valle vs Universidad Católica: campeón por penales y triplete #Shorts",
-  "etiqueta": "COPA ECUADOR · FINAL",
-  "club": "idv",
-  "portada": false,
-  "audio": "audio/91",
+  "titulo": "Jefferson Intriago se va de Barcelona SC: ya sabe a qué puerta tocar #Shorts",
+  "etiqueta": "LIGAPRO · MERCADO 2027",
+  "club": "liga",
+  "audio": "audio/93",
   "franja": [
-   "FINAL COPA ECUADOR 2026",
-   "ESTADIO ALEJANDRO SERRANO AGUILAR · CUENCA",
+   "MERCADO LIGAPRO 2027",
+   "CONTRATO HASTA EL 31/12",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
+    "texto": "Jefferson Intriago no seguirá en Barcelona, y ya sabe a qué puerta tocar.",
+    "inicio": 0.8,
+    "fin": 4.7,
+    "foto_commons_categoria": "Jefferson Intriago",
+    "movimiento": "zoom_in",
     "grafico": {
-     "tipo": "tv",
-     "titulo": "EL ERROR DE QUINTANA",
-     "local": {
-      "nombre": "U. CATÓLICA",
-      "color": "#5BC2E7",
-      "color2": "#FFFFFF"
-     },
-     "rival": {
-      "nombre": "IND. DEL VALLE",
-      "color": "#1F6FC5"
-     },
-     "jugadores": [
-      {
-       "id": "MD",
-       "equipo": "local",
-       "x": 38,
-       "y": 40,
-       "nombre": "M. DÍAZ",
-       "destacado": true
-      },
-      {
-       "id": "AQ",
-       "equipo": "rival",
-       "x": 50,
-       "y": 4,
-       "arquero": true,
-       "nombre": "QUINTANA"
-      },
-      {
-       "id": "D",
-       "equipo": "rival",
-       "x": 60,
-       "y": 30
-      }
-     ],
-     "balon": "MD",
-     "pasos": [
-      {
-       "mover": {
-        "AQ": [
-         46,
-         24
-        ]
-       },
-       "balon": [
-        38,
-        40
-       ],
-       "texto": "QUINTANA SALE DEL ÁREA"
-      },
-      {
-       "balon": [
-        52,
-        -2
-       ],
-       "flecha": "tiro",
-       "gol": true,
-       "texto": "DÍAZ AL ARCO VACÍO"
-      }
-     ],
-     "marcador": {
-      "local": "UCA",
-      "rival": "IDV",
-      "antes": [
-       0,
-       1
-      ],
-      "despues": [
-       1,
-       1
-      ],
-      "minuto": "52'"
-     }
-    },
-    "texto": "Aldair Quintana regaló un gol en la final, y la noche todavía le guardaba una sorpresa.",
-    "inicio": 0.75,
-    "fin": 5.27
+     "tipo": "titular",
+     "texto": "SE VA LIBRE|¿Y AHORA?",
+     "sobre": "MERCADO LIGAPRO 2027"
+    }
    },
    {
-    "grafico": {
-     "tipo": "tv",
-     "titulo": "ASÍ FUE EL 1-0",
-     "local": {
-      "nombre": "IND. DEL VALLE",
-      "color": "#1F6FC5",
-      "color2": "#111111"
-     },
-     "rival": {
-      "nombre": "U. CATÓLICA",
-      "color": "#5BC2E7"
-     },
-     "jugadores": [
-      {
-       "id": "AR",
-       "equipo": "local",
-       "x": 82,
-       "y": 30,
-       "nombre": "A. RODRÍGUEZ"
-      },
-      {
-       "id": "CG",
-       "equipo": "local",
-       "x": 50,
-       "y": 22,
-       "nombre": "C. GONZÁLEZ",
-       "destacado": true
-      },
-      {
-       "id": "D",
-       "equipo": "rival",
-       "x": 45,
-       "y": 14
-      },
-      {
-       "id": "JL",
-       "equipo": "rival",
-       "x": 50,
-       "y": 4,
-       "arquero": true
-      }
-     ],
-     "balon": "AR",
-     "pasos": [
-      {
-       "balon": [
-        88,
-        16
-       ],
-       "flecha": "conduccion",
-       "texto": "RODRÍGUEZ"
-      },
-      {
-       "mover": {
-        "CG": [
-         52,
-         10
-        ]
-       },
-       "balon": [
-        52,
-        10
-       ],
-       "flecha": "pase",
-       "curva": 0.3,
-       "texto": "CENTRO"
-      },
-      {
-       "balon": [
-        46,
-        -2
-       ],
-       "flecha": "tiro",
-       "gol": true,
-       "texto": "CABEZAZO DE GONZÁLEZ"
-      }
-     ],
-     "marcador": {
-      "local": "IDV",
-      "rival": "UCA",
-      "antes": [
-       0,
-       0
-      ],
-      "despues": [
-       1,
-       0
-      ]
-     }
-    },
-    "transicion": "glitch",
-    "texto": "El Valle había golpeado temprano, con un cabezazo de Carlos González.",
-    "inicio": 6.3,
-    "fin": 9.64
-   },
-   {
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "marcador",
-     "equipos": [
-      {
-       "nombre": "INDEPENDIENTE DEL VALLE",
-       "color": "#1F6FC5",
-       "escudo": "img/escudos/independiente-del-valle.png",
-       "goles": 1
-      },
-      {
-       "nombre": "U. CATÓLICA",
-       "color": "#003DA5",
-       "escudo": "img/escudos/universidad-catolica.png",
-       "goles": 1
-      }
-     ],
-     "pie": "C. GONZÁLEZ · M. DÍAZ 52'"
-    },
+    "texto": "Su contrato vence el treinta y uno de diciembre, y se va sin costo.",
+    "inicio": 5.0,
+    "fin": 9.0,
+    "movimiento": "paneo_izq",
     "transicion": "barrido",
-    "texto": "Pero en el segundo tiempo, Quintana salió del área y Mauro Díaz lo castigó.",
-    "inicio": 9.91,
-    "fin": 13.34
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "31",
+     "texto": "DE DICIEMBRE · AGENTE LIBRE"
+    }
    },
    {
-    "movimiento": "paneo_der",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "A PENALES",
-     "sobre": "1-1 EN LOS 90"
-    },
-    "transicion": "rota",
-    "texto": "Noventa minutos, uno a uno, y la Copa se fue a los penales.",
-    "inicio": 13.92,
-    "fin": 17.07
-   },
-   {
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "¡ATAJÓ QUINTANA!",
-     "sobre": "1.ER PENAL · PALACIOS"
-    },
-    "transicion": "flash",
-    "hinchada": true,
-    "texto": "Palacios pateó primero, y Quintana se lo atajó.",
-    "inicio": 17.63,
-    "fin": 20.43
-   },
-   {
-    "movimiento": "quieto",
-    "grafico": {
-     "tipo": "marcador",
-     "equipos": [
-      {
-       "nombre": "INDEPENDIENTE DEL VALLE",
-       "color": "#1F6FC5",
-       "escudo": "img/escudos/independiente-del-valle.png",
-       "goles": 4
-      },
-      {
-       "nombre": "U. CATÓLICA",
-       "color": "#003DA5",
-       "escudo": "img/escudos/universidad-catolica.png",
-       "goles": 3
-      }
-     ],
-     "pie": "PENALES · PATEA LONDOÑO"
-    },
+    "texto": "En el año jugó treinta y dos partidos, sin goles y con dos asistencias.",
+    "inicio": 9.6,
+    "fin": 13.65,
+    "movimiento": "zoom_out",
     "transicion": "glitch",
-    "suspenso": true,
-    "texto": "En el quinto, Schunke puso el cuatro a tres, y todo dependía de Londoño.",
-    "inicio": 20.88,
-    "fin": 25.22
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "32",
+     "texto": "PJ EN 2026 · 0 GOLES · 2 ASIST."
+    }
    },
    {
-    "movimiento": "zoom_in",
+    "texto": "Llega libre y con recorrido: en México jugó en Juárez y fue capitán del Mazatlán.",
+    "inicio": 13.85,
+    "fin": 18.4,
+    "foto_commons_categoria": "Jefferson Intriago",
+    "foto_n": 1,
+    "movimiento": "paneo_der",
+    "transicion": "rota",
     "grafico": {
      "tipo": "titular",
-     "texto": "¡CAMPEÓN CON TRIPLETE!",
-     "sobre": "QUINTANA LE ATAJA A LONDOÑO · PENALES 4-3"
-    },
-    "transicion": "zoom",
+     "texto": "JUÁREZ · MAZATLÁN",
+     "sobre": "BRAZALETE EN MÉXICO"
+    }
+   },
+   {
+    "texto": "Y el que lo quiere de vuelta es Liga de Quito, el club donde nació.",
+    "inicio": 19.1,
+    "fin": 23.85,
+    "movimiento": "quieto",
+    "transicion": "flash",
     "destello": true,
     "hinchada": true,
-    "tono": "celebracion",
-    "texto": "Quintana se lo volvió a atajar, y el Valle es campeón con triplete.",
-    "inicio": 25.9,
-    "fin": 29.49
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/liga-de-quito.png",
+     "texto": "LOS ALBOS LO ESPERAN",
+     "sobre": "REGRESO A CASA"
+    }
    },
    {
+    "texto": "Ahí debutó en dos mil catorce y fue campeón en dos mil dieciocho.",
+    "inicio": 24.0,
+    "fin": 27.25,
     "movimiento": "subir",
+    "transicion": "zoom",
+    "tono": "recuerdo",
     "grafico": {
      "tipo": "titular",
-     "texto": "SUPERCOPA + LIGAPRO + COPA",
-     "sobre": "TRIPLETE 2026"
-    },
-    "transicion": "barrido",
-    "texto": "Síguenos para revivir noches como esta del fútbol ecuatoriano.",
-    "inicio": 30.08,
-    "fin": 32.7
+     "texto": "2014 DEBUT · 2018 TÍTULO",
+     "sobre": "HECHO EN LA U"
+    }
    },
    {
+    "texto": "Síguenos para no perderte ningún fichaje de nuestro fútbol.",
+    "inicio": 27.4,
+    "fin": 30.05,
     "movimiento": "zoom_out",
+    "transicion": "barrido",
     "grafico": {
      "tipo": "titular",
-     "texto": "A: VILLANO · B: HÉROE",
-     "sobre": "¿QUINTANA?"
-    },
+     "texto": "@GUINEOCOMUNICACIONES",
+     "sobre": "MERCADO ECUATORIANO"
+    }
+   },
+   {
+    "texto": "¿Intriago vuelve a la casa, sí o no?",
+    "inicio": 30.15,
+    "fin": 31.6,
+    "foto_commons_categoria": "Jefferson Intriago",
+    "movimiento": "zoom_in",
     "transicion": "flash",
-    "texto": "¿Quintana fue el villano o el héroe de la final?",
-    "inicio": 32.72,
-    "fin": 35.1
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SÍ · NO",
+     "sobre": "¿VUELVE A LIGA?"
+    }
    }
   ]
  },
  {
-  "titulo": "Rafael Verduga inscribe su lista: así van las elecciones de Barcelona SC #Shorts",
-  "etiqueta": "BARCELONA SC · ELECCIONES 2026",
+  "titulo": "William Vargas vs Barcelona SC: el plazo que le puso al club ⏳ #Shorts",
+  "etiqueta": "BARCELONA SC · RECLAMO",
   "club": "barcelona",
+  "audio": "audio/94",
   "franja": [
-   "ELECCIONES BSC · SÁBADO 26 DE DICIEMBRE",
-   "INSCRIPCIÓN DE LISTAS HASTA EL 14/12",
-   "4.068 SOCIOS HABILITADOS",
+   "BARCELONA SC · RECLAMO SALARIAL",
+   "WILLIAN VARGAS · LATERAL",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "Barcelona ya tiene su primer candidato inscrito, y faltan quince días para las urnas.",
+    "texto": "William Vargas le puso un reloj a Barcelona, y el tiempo ya corre.",
+    "inicio": 0.8,
+    "fin": 4.4,
+    "foto_commons_categoria": "Willian Vargas",
     "movimiento": "zoom_in",
+    "suspenso": true,
     "grafico": {
      "tipo": "titular",
-     "texto": "PRIMER CANDIDATO INSCRITO",
-     "sobre": "BARCELONA SC · ELECCIONES"
-    },
-    "foto": "img/verduga/inscripcion.jpg",
-    "hinchada": true,
-    "inicio": 0.89,
-    "fin": 5.08
+     "texto": "EL RELOJ|YA CORRE",
+     "sobre": "BARCELONA SC"
+    }
    },
    {
-    "texto": "Rafael Verduga entregó su lista este jueves al Tribunal Electoral, en el Monumental.",
+    "texto": "El lateral presentó un reclamo formal por sueldos que no le han pagado.",
+    "inicio": 4.5,
+    "fin": 8.0,
     "movimiento": "paneo_der",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "LISTA ENTREGADA",
-     "sobre": "JUEVES 10 DE DICIEMBRE"
-    },
-    "foto": "img/verduga/verduga.jpg",
-    "transicion": "barrido",
-    "inicio": 5.39,
-    "fin": 9.67
-   },
-   {
-    "texto": "Lo acompañan Matías Oyola y el empresario orense Carlos Cueva.",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "OYOLA · VERDUGA · CUEVA",
-     "sobre": "CUEVA, EMPRESARIO ORENSE"
-    },
-    "foto": "img/verduga/trio.jpg",
-    "transicion": "barrido",
-    "inicio": 10.03,
-    "fin": 13.34
-   },
-   {
-    "texto": "Su bandera: convertir al club en Sociedad Anónima Deportiva.",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "SU BANDERA: LA SAD",
-     "sobre": "PROPUESTA CENTRAL"
-    },
-    "foto": "img/verduga/titulo-vertical.jpg",
     "transicion": "glitch",
-    "inicio": 13.74,
-    "fin": 16.85
+    "grafico": {
+     "tipo": "titular",
+     "texto": "INTIMACIÓN AL CLUB",
+     "sobre": "SALARIOS PENDIENTES"
+    }
    },
    {
-    "texto": "Y ya lanzó el primer dardo: dijo que la lista de Luis Noboa contribuyó a gran parte de la deuda.",
+    "texto": "Le deben cuatro sueldos del dos mil veinticinco y dos de este año.",
+    "inicio": 8.2,
+    "fin": 12.0,
+    "movimiento": "zoom_out",
+    "transicion": "rota",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "6",
+     "texto": "MESES SIN COBRAR · 4 DE 2025 + 2 DE 2026"
+    }
+   },
+   {
+    "texto": "Y no es el primero: este año ya reclamaron Leonai Souza, Allen Obando y Kléber Pinargote.",
+    "inicio": 12.1,
+    "fin": 16.85,
     "movimiento": "paneo_izq",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SOUZA · OBANDO · PINARGOTE",
+     "sobre": "OTROS RECLAMOS EN 2026"
+    }
+   },
+   {
+    "texto": "Y el presidente Miguel Montalvo habla de un pasivo de hasta cincuenta y tres millones.",
+    "inicio": 17.0,
+    "fin": 21.3,
+    "movimiento": "quieto",
+    "transicion": "barrido",
     "grafico": {
      "tipo": "cita",
-     "texto": "“CONTRIBUYÓ GRAN PARTE A ESA DEUDA”",
-     "autor": "RAFAEL VERDUGA, SOBRE LA LISTA DE NOBOA"
-    },
-    "foto": "img/verduga/verduga.jpg",
-    "transicion": "barrido",
-    "inicio": 17.0,
-    "fin": 21.79
+     "texto": "Ronda entre los 52 y 53 millones de dólares",
+     "autor": "Miguel Montalvo, presidente de BSC (a El Universo)"
+    }
    },
    {
-    "texto": "Votan cuatro mil sesenta y ocho socios habilitados, el sábado veintiséis.",
-    "movimiento": "zoom_out",
+    "texto": "Por eso Vargas le dio quince días al club: o le pagan, o podría irse libre.",
+    "inicio": 21.6,
+    "fin": 25.55,
+    "movimiento": "zoom_in",
+    "transicion": "flash",
+    "tono": "urgente",
+    "destello": true,
     "grafico": {
      "tipo": "cifra",
-     "valor": "4.068",
-     "texto": "SOCIOS HABILITADOS PARA VOTAR"
-    },
-    "foto": "img/verduga/hinchas.jpg",
-    "transicion": "barrido",
-    "inicio": 22.34,
-    "fin": 26.47
+     "valor": "15",
+     "texto": "DÍAS DE PLAZO · O SALE LIBRE"
+    }
    },
    {
-    "texto": "Las demás listas tienen hasta el lunes catorce, a las cinco de la tarde.",
-    "movimiento": "quieto",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "14/12",
-     "texto": "CIERRE DE INSCRIPCIONES · 17:00"
-    },
-    "foto": "img/verduga/estadio.jpg",
-    "transicion": "barrido",
-    "inicio": 27.0,
-    "fin": 30.2
-   },
-   {
-    "texto": "Juan Alfredo Cuentas todavía no confirma, y Felipe Caicedo no lo descarta.",
-    "movimiento": "paneo_der",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "¿QUIÉN MÁS SE ANOTA?",
-     "sobre": "CUENTAS · CAICEDO"
-    },
-    "foto": "img/verduga/estadio.jpg",
+    "texto": "Síguenos para seguir todo lo del Ídolo.",
+    "inicio": 25.8,
+    "fin": 27.85,
+    "movimiento": "subir",
     "transicion": "glitch",
-    "inicio": 30.49,
-    "fin": 34.51
-   },
-   {
-    "texto": "Para enterarte de cada paso de estas elecciones, sigue a Guineo Comunicaciones.",
-    "movimiento": "zoom_out",
     "grafico": {
      "tipo": "escudo",
      "escudo": "img/escudos/Barcelonasc.png",
-     "sobre": "ELECCIONES BSC",
-     "texto": "SÍGUENOS PARA MÁS"
-    },
-    "transicion": "barrido",
-    "inicio": 35.25,
-    "fin": 38.77
+     "texto": "@GUINEOCOMUNICACIONES",
+     "sobre": "TODO SOBRE EL CANARIO"
+    }
    },
    {
-    "texto": "¿Verduga tendrá rival en las urnas?",
-    "movimiento": "zoom_in",
+    "texto": "¿Le paga Barcelona antes del reloj, sí o no?",
+    "inicio": 28.05,
+    "fin": 30.75,
+    "foto_commons_categoria": "Willian Vargas",
+    "movimiento": "zoom_out",
+    "transicion": "flash",
     "grafico": {
      "tipo": "titular",
-     "texto": "¿TENDRÁ RIVAL? SÍ O NO",
-     "sobre": "COMENTA"
-    },
-    "foto": "img/verduga/apreton.jpg",
-    "transicion": "barrido",
-    "inicio": 39.09,
-    "fin": 40.95
+     "texto": "SÍ · NO",
+     "sobre": "¿PAGA A TIEMPO?"
+    }
    }
-  ],
-  "audio": "audio/92"
+  ]
  }
 ]
