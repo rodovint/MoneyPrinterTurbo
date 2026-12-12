@@ -572,3 +572,6 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 ## Audios de Mui por número (12/12)
 - Los audios de Mui se numeran correlativos: el último fue 94; 95 legionarios, 96 river-central, 97 bolivar, 98 el-oro-u13, 99 alianza-lima. Al pasarle guiones, dar el número que tendrá cada audio.
 - Con audio grabado, las escenas NO llevan "voz": "mui" (eso activa la voz clonada); se cortan con "inicio"/"fin" o por pausas.
+
+## Previas con hora (Mui, 12/12)
+- Toda previa de partidos (legionarios, finales) lleva la hora de cada partido en hora de Ecuador en el gráfico ("SÁB 10:00") y en la franja. Si las fuentes no coinciden, usar la de un medio ecuatoriano (Extra, Expreso, El Universo) o la que cuadre con la hora oficial del país sede, y avisar a Mui de la duda; no quitar la hora.
