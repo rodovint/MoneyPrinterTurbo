@@ -35,6 +35,11 @@ jobs:
           # Mui 30/11: detector de caras para que los titulares nunca tapen al protagonista
           uv pip install -q "opencv-python-headless<5"
 
+      - name: Revisar el lote con las reglas de Mui (antes de gastar minutos en la voz)
+        # 12/12: los ERRORES (foto que no existe, Guineo Deportes, Xavi sin Chavi, fuente vetada...) frenan aqui;
+        # los AVISOS salen en el resumen de la corrida para que el agente los corrija la proxima vez.
+        run: python3 scripts/guineo/revisar_lote.py lotes/actual.json
+
       - name: Cache del modelo de voz clonada
         uses: actions/cache@v4
         with:

@@ -62,10 +62,13 @@ CAMPOS:
 - "grafico" (uno por escena):
   · {"tipo": "titular", "texto": "…", "sobre": "…"}
   · {"tipo": "cifra", "valor": "15", "texto": "GOLES EN LA TEMPORADA"}   (decimales con coma: "0,33")
-  · {"tipo": "marcador", "equipos": [{"nombre": "BARCELONA SC", "color": "#FFD100", "escudo": "img/escudos/barcelona.png", "goles": 1}, {"nombre": "U. CATÓLICA", "color": "#003DA5", "escudo": "img/escudos/catolica.png", "goles": 0}], "pie": "AUTOGOL 55'"}
+  · {"tipo": "marcador", "equipos": [{"nombre": "BARCELONA SC", "color": "#FFD100", "escudo": "img/escudos/Barcelonasc.png", "goles": 1}, {"nombre": "U. CATÓLICA", "color": "#003DA5", "escudo": "img/escudos/catolica.png", "goles": 0}], "pie": "AUTOGOL 55'"}
   · {"tipo": "partido", "equipos": [{…}, {…}], "hora": "HOY · 19:00", "pie": "ESTADIO …"}
   · {"tipo": "cita", "texto": "La frase textual", "autor": "Nombre, cargo"}
   · {"tipo": "escudo", "escudo": "img/escudos/emelec.png", "texto": "…", "sobre": "…"}
+  · (12/12) {"tipo": "estadisticas", "sobre": "ESTADÍSTICAS DEL PARTIDO", "local": {"nombre": "BOCA", "color": "#0B3D91", "escudo": "img/escudos/boca.png"}, "rival": {"nombre": "RIVER", "color": "#D71920", "color2": "#FFFFFF", "escudo": "img/escudos/river-plate.png"}, "filas": [["POSESIÓN", "58%", "42%"], ["REMATES", 14, 7], ["xG", "1,84", "0,61"]], "fuente": "API-Football"}  → barras local | rival (máx. 5 filas; un dato vacío no se pone, nunca como 0)
+  · (12/12) {"tipo": "tabla", "sobre": "LIGAPRO · FECHA 15", "destacar": "Orense", "filas": [[1, "Liga de Quito", 34, 15], [2, "Independiente del Valle", 32, 12], [4, "Orense", 28, 4]], "fuente": "API-Football"}  → pos, equipo, puntos, diferencia de gol (máx. 8 filas)
+  · (12/12) En la ÚLTIMA escena, si termina en pregunta: "opciones": ["SÍ", "NO"] (o ["A", "B"]) a nivel de escena → las opciones salen escritas en pantalla. El botón rojo "SÍGUENOS" sale solo en los últimos 3 s ("boton": false en el reel para quitarlo).
   · {"tipo": "tv"} o {"tipo": "retro"}: jugada animada con estadio lleno. Formato:
     {"tipo": "tv", "titulo": "ASÍ FUE EL 1-0",
      "local": {"nombre": "ORENSE", "color": "#1E8A4C"}, "rival": {"nombre": "EMELEC", "color": "#0B4EA2"},

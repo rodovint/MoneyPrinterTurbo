@@ -3,6 +3,20 @@
 Guía para cualquier chat o agente que arme lotes en `lotes/actual.json`.
 El generador es `scripts/guineo/generar.py` (lo corre la Action "Generar reels Guineo Comunicaciones").
 
+## ⚡ REGLAS VIGENTES EN UNA PÁGINA (12/12/2026) — leer esto primero
+Resumen de lo que manda HOY (cuando dos secciones de abajo chocan, gana la más nueva; las de abajo quedan como detalle e historia). Antes de generar, corre `python3 scripts/guineo/revisar_lote.py lotes/actual.json`: revisa sola casi todas estas reglas (también corre en la Action).
+- **Marca y tono:** "Guineo Comunicaciones" (nunca "Guineo Deportes"). Guineo es de Machala: lo orense se dice y se resalta. Sin rivales metidos sin motivo (Barcelona SC ↔ Emelec). Fuentes vetadas: Pocho Harb y Radio Centro.
+- **Duración:** noticias 30–40 s; Guineo Animación y Rebobina 40–45 s.
+- **Primer cuadro:** cara reconocible o acción + gancho de 3–5 palabras + la frase más fuerte, sin revelar el desenlace (se revela al 60–70 %). Portada automática SIEMPRE (nunca `"portada": false` salvo que Mui lo pida).
+- **Ritmo:** algo cambia cada 2–2,5 s; ningún recurso más de 2 veces ni dos seguidos (generar.py lo corrige solo). Cada corto: 1 dibujo, 1 animación propia, 1 momento de cine y SFX.
+- **Escritura:** frases de noticiero de 9–14 palabras con una coma de respiro y cierre con punto; nada repetido en frases seguidas (apodos de clubes); números en cifras; decimales con coma; nombres extranjeros difíciles escritos en pantalla, no narrados; Xavi → "dicho": "Chavi"; Tri con Andrea → "dicho": "la Trí".
+- **Cierre:** última frase o penúltima invita a seguir a Guineo según el tema (cambiar la frase cada vez, nunca a mitad, nunca prometer un tema); pregunta final CERRADA con `"opciones"` en pantalla; la última frase enlaza con la primera (bucle). El botón "SÍGUENOS" sale solo.
+- **Voz:** por defecto Mui graba (audios numerados; el siguiente es el 100). Con audio grabado NO se pone `"voz": "mui"`. Clon (ec-v5, 5 % más grave, acento costa sur) solo si Mui lo pide o no puede grabar, en tándem con Andrea para los datos.
+- **Imágenes:** foto real del protagonista (Commons o de Mui) en el gancho; dibujos de Cloudflare sin caras reales, anatomía revisada; caras nunca tapadas (`"foco"` en png y fotos de perfil); escudos de los dos equipos o de ninguno, del club y país correctos (Barcelona SC = `Barcelonasc.png`, ya automático); todo reel de partido con una alineación (si existe publicada).
+- **Clips:** el que Mui pide va sí o sí (máx. 3 s; capturas de pantalla hasta 6 s), estilo Guineo (ventana TV, flash, cámara lenta, zoom a la cara), con crédito, nunca al repo público. Previas con hora de Ecuador.
+- **Datos:** primero el conector API-Football (`futbol_*`) y la habilidad football-docs; gráficos nuevos `estadisticas` y `tabla` (ver abajo). Toda cifra con fuente.
+- **Entrega:** el agente sube audios y genera (salvo que Mui pida "solo el JSON"), revisa la hoja de contacto y entrega mp4 + textos SEO de YouTube (2 títulos), TikTok y Facebook→Instagram (1.ª línea: la página y por qué seguirla) en el MISMO mensaje. Metricool solo lo que Mui nombra.
+
 ## Reglas fijas (vienen del doc "Guineo Comunicaciones — Recursos y habilidades para videos")
 - **Marca**: siempre "Guineo Comunicaciones" (cabecera, cierre, voz y textos). Nunca "Guineo Deportes".
 - **Voz** (decidido por Mui el 15/11): la **voz clonada de Mui** para el gancho, la emoción, la pregunta y el cierre, y **Andrea** (Edge TTS es-EC-AndreaNeural) para los datos duros.
@@ -561,8 +575,6 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 
 - lotes/img/el-oro-u13/ (equipo, equipo-2, copa, entrenador): fotos de FEDEORO (@fedeoro100) del bronce de la selección U13 de baloncesto de El Oro en el Nacional de Federaciones (Cuenca, 11/12/2026). Crédito "Foto: FEDEORO". Son menores: usarlas solo en notas de su logro, sin nombres de los chicos.
 
-## Números en cifras (Mui, 12/12 — todos los agentes)
-- En guiones, subtítulos, gráficos y SEO todo número va en cifras (67, 2-1, 70-52, Sub-13), nunca en letras ("sesenta y siete", "dos a uno"): se lee más fácil. Mui los lee en voz alta igual.
 - Audios de Mui: numerados en orden (último usado: 99, 12/12). El siguiente es 100.
 
 ## Números en cifras (Mui, 12/12 — todos los agentes)
@@ -575,3 +587,13 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 
 ## Previas con hora (Mui, 12/12)
 - Toda previa de partidos (legionarios, finales) lleva la hora de cada partido en hora de Ecuador en el gráfico ("SÁB 10:00") y en la franja. Si las fuentes no coinciden, usar la de un medio ecuatoriano (Extra, Expreso, El Universo) o la que cuadre con la hora oficial del país sede, y avisar a Mui de la duda; no quitar la hora.
+
+## Mejoras del 12/12 (Mui: "mejora los reels usando todas las habilidades")
+- **Revisor automático `scripts/guineo/revisar_lote.py`** (habilidades karpathy-guidelines + ponytail: metas verificables, mínimo código): convierte las correcciones de Mui en chequeos. Corre en la Action ANTES de la voz clonada (si hay un ERROR —foto que no existe, "Guineo Deportes", Xavi sin Chavi, fuente vetada, crédito de relleno— frena ahí y no se pierden 49 min de Chatterbox) y lo corre cualquier agente antes de entregar. Los AVISOS (duración, números en letras, palabras repetidas en frases seguidas, invitación a mitad, pregunta abierta o sin opciones, emoji en gráficos, decimales con punto, escudos que faltan, partido sin hora, rivales juntos, clip sin crédito) se corrigen antes de generar o se dejan si son a propósito. Cada corrección NUEVA de Mui se agrega también como chequeo aquí, si se puede revisar en el JSON.
+- **Gráfico `estadisticas`** (habilidades football-docs + dataviz): barras partidas local | rival para posesión, remates, al arco, xG, atajadas, córners, pases buenos, faltas, tarjetas (máx. 5). Acepta `"filas"` o directamente `"api"` = response[] de `/fixtures/statistics` de API-Football (lo convierte solo). Reglas de football-docs: un dato `null` no es cero (esa fila no sale) y se respeta el formato ("58%", "1.84" → "1,84"). Reglas de dataviz: barras finas con punta redondeada y 2 px de aire, valores en tinta de texto (el mayor resaltado con el color del reel, salvo faltas/tarjetas), y si los colores de los dos equipos se parecen (ΔE OKLab < 15, ej. Liga blanco vs Emelec blanco) el rival pasa a su `"color2"` o a gris. Escudos de los dos o de ninguno. `"fuente"` sale abajo ("Datos: API-Football").
+- **Gráfico `tabla`**: tramo de la tabla (máx. 8 filas: posición, equipo con escudo, puntos, DG) con la fila de `"destacar"` en el color del reel. Acepta `"filas"` o `"api"` = un grupo de `standings[][]` de `/standings`. Escudos de todos o de ninguno.
+- **Pregunta cerrada en pantalla:** en la última escena, `"opciones": ["SÍ", "NO"]` dibuja dos píldoras con círculo de color (sin emojis). Van debajo del subtítulo (o arriba si la tarjeta bajó por la cara).
+- **Botón "SÍGUENOS"** (pendiente del 27/11): sale solo en los últimos 3 s del reel, arriba a la derecha, con rebote, latido y clic. `"boton": false` en el reel lo quita.
+- **Escudo de Barcelona SC automático:** si un equipo se llama "Barcelona"/"Barcelona SC" y no trae `"escudo"`, el generador usa `Barcelonasc.png` (regla del 06/12 ya no depende del agente). FC Barcelona sigue siendo `fc-barcelona`.
+- **Aviso de duración** del generador actualizado a 30–40 s (antes avisaba solo pasado 36 s).
+- PROMPT-JSON-REEL.md: corregido el ejemplo que usaba `barcelona.png` y agregados los gráficos nuevos.

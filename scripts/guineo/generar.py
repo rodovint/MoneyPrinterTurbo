@@ -137,6 +137,79 @@ def titular(d, lines, f, y, cx, fill=INK):
         y += f.size * 1.16
 
 
+# ---------- 12/12: graficos de datos (estadisticas y tabla) con la habilidad football-docs + dataviz ----------
+# API-Football: /fixtures/statistics da {type, value} por equipo; value puede ser int, "55%", "1.42" o null.
+# Regla de football-docs: null NO es cero (esa fila se omite) y se respeta el formato de cada dato.
+STATS_API = {"Ball Possession": "POSESIÓN", "Total Shots": "REMATES", "Shots on Goal": "AL ARCO",
+             "expected_goals": "xG", "Corner Kicks": "CÓRNERS", "Fouls": "FALTAS", "Yellow Cards": "AMARILLAS",
+             "Red Cards": "ROJAS", "Passes %": "PASES BUENOS", "Goalkeeper Saves": "ATAJADAS", "Offsides": "FUERAS DE JUEGO"}
+MENOS_ES_MEJOR = {"FALTAS", "AMARILLAS", "ROJAS", "FUERAS DE JUEGO"}  # ahi no se resalta al "ganador"
+STATS_ORDEN = ["POSESIÓN", "REMATES", "AL ARCO", "xG", "ATAJADAS", "CÓRNERS", "PASES BUENOS", "FALTAS", "AMARILLAS", "ROJAS"]
+
+
+def filas_desde_api(resp, max_filas=5):
+    """resp = response[] de /fixtures/statistics (2 equipos). Devuelve [[ETIQUETA, valor_local, valor_rival], ...]."""
+    if not resp or len(resp) != 2:
+        return []
+    a = {x["type"]: x.get("value") for x in resp[0].get("statistics", [])}
+    b = {x["type"]: x.get("value") for x in resp[1].get("statistics", [])}
+    filas = {}
+    for k, etq in STATS_API.items():
+        if a.get(k) is not None and b.get(k) is not None:
+            filas[etq] = [etq, a[k], b[k]]
+    return [filas[e] for e in STATS_ORDEN if e in filas][:max_filas]
+
+
+def num_stat(v):
+    if v is None:
+        return None
+    try:
+        return float(str(v).replace("%", "").replace(",", ".").strip())
+    except ValueError:
+        return None
+
+
+def txt_stat(v):
+    s = str(v).strip()
+    return re.sub(r"(\d)\.(\d)", r"\1,\2", s)  # decimales con coma (23/11)
+
+
+def _oklab(c):
+    def lin(u):
+        u /= 255
+        return u / 12.92 if u <= 0.04045 else ((u + 0.055) / 1.055) ** 2.4
+    r, g_, b = (lin(float(x)) for x in c)
+    l = (0.4122214708 * r + 0.5363325363 * g_ + 0.0514459929 * b) ** (1 / 3)
+    m = (0.2119034982 * r + 0.6806995451 * g_ + 0.1073969566 * b) ** (1 / 3)
+    s_ = (0.0883024619 * r + 0.2817188376 * g_ + 0.6299787005 * b) ** (1 / 3)
+    return (0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s_,
+            1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s_,
+            0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s_)
+
+
+def colores_distintos(c1, c2, alt2=None):
+    """dataviz: dos equipos con colores parecidos (dE OKLab x100 < 15) no se distinguen. El rival pasa a su
+    segundo color o, si tampoco alcanza, a gris claro."""
+    def dist(a, b):
+        return 100 * sum((x - y) ** 2 for x, y in zip(_oklab(a), _oklab(b))) ** 0.5
+    if dist(c1, c2) >= 15:
+        return c2
+    if alt2 is not None and dist(c1, alt2) >= 15:
+        return alt2
+    return (200, 200, 200) if dist(c1, (200, 200, 200)) >= 15 else (90, 90, 90)
+
+
+def _cab_equipos(im, d, a, b, y=110):
+    """Cabecera con los dos equipos: escudos de los dos o de ninguno (regla de Mui 17/11)."""
+    con = todos_con_escudo([a, b])
+    for e, x, anc in ((a, 70, "lm"), (b, W - 70, "rm")):
+        xn = x
+        if con and pegar_escudo(im, escudo_auto(e), x + (55 if anc == "lm" else -55), y, 110):
+            xn = x + (125 if anc == "lm" else -125)
+        f, l = fit(d, e.get("nombre", "").upper(), 330, 1, [64, 56, 48, 42], B)
+        d.text((xn, y), l[0] if l else "", font=f, fill=INK, anchor=anc, stroke_width=4, stroke_fill=BG)
+
+
 ANIMADOS = {"pizarra", "pixel", "retro", "tv"}
 
 
@@ -217,7 +290,14 @@ def bajar_escudo(destino):
 
 def escudo_auto(e):
     """Escudo de un equipo de partido/marcador: el que diga el JSON o, si falta, img/escudos/<slug del nombre>.png."""
-    return e.get("escudo") or ("img/escudos/" + slug(e.get("nombre", "")) + ".png" if e.get("nombre") else None)
+    if e.get("escudo"):
+        return e["escudo"]
+    if not e.get("nombre"):
+        return None
+    sl = slug(e["nombre"])
+    if sl in ("barcelona", "barcelona-sc", "barcelona-sporting-club"):  # Mui 06/12: barcelona.png salio mal
+        return "img/escudos/Barcelonasc.png"
+    return "img/escudos/" + sl + ".png"
 
 
 def todos_con_escudo(equipos):
@@ -436,6 +516,77 @@ def card(c):
                 d.text((x, ly), ln[0] if ln else "", font=fz, fill=INK, anchor="mm", stroke_width=4, stroke_fill=BG)
         if c.get("dt"):
             ctext(d, bot + 20, ["DT: " + str(c["dt"]).upper()], B(34), YC)
+    elif kind == "estadisticas":
+        # 12/12: barras partidas local | rival (dataviz: barra fina con punta redondeada, 2 px de aire entre los dos
+        # colores, valores escritos en tinta de texto y no en el color del equipo, colores de equipo distinguibles).
+        a, b = c.get("local", {}), c.get("rival", {})
+        filas = c.get("filas") or filas_desde_api(c.get("api"))
+        sobre = c.get("sobre", "ESTADÍSTICAS DEL PARTIDO")
+        kf = B(36)
+        kw = d.textlength(sobre, font=kf) + 50
+        d.rectangle([(W - kw) / 2, 0, (W + kw) / 2, 64], fill=Y)
+        d.text((W / 2, 32), sobre, font=kf, fill=YT, anchor="mm")
+        _cab_equipos(im, d, a, b, 150)
+        ca = rgb(a.get("color", "#F6C90E"))
+        cb = colores_distintos(ca, rgb(b.get("color", "#7DBA2F")), rgb(b["color2"]) if b.get("color2") else None)
+        filas = [f_ for f_ in filas if num_stat(f_[1]) is not None and num_stat(f_[2]) is not None][:5]
+        alto = (880 - 250) / max(1, len(filas))
+        for k, (etq, va, vb) in enumerate(filas):
+            y0 = 250 + k * alto
+            etq = str(etq) if str(etq) == "xG" else str(etq).upper()
+            d.text((W / 2, y0 + 24), etq, font=B(34), fill=INK, anchor="mm", stroke_width=3, stroke_fill=BG)
+            na, nb = num_stat(va), num_stat(vb)
+            tot = na + nb
+            frac = 0.5 if tot <= 0 else na / tot
+            x0, x1, yb = 200, W - 200, y0 + 78
+            xm = x0 + (x1 - x0) * frac
+            d.rounded_rectangle([x0, yb - 16, x1, yb + 16], 16, fill=(40, 46, 43))
+            if xm - 1 > x0:
+                d.rounded_rectangle([x0, yb - 16, xm - 1, yb + 16], 16, fill=ca)
+                d.rectangle([max(x0 + 16, xm - 17), yb - 16, xm - 1, yb + 16], fill=ca)
+            if xm + 1 < x1:
+                d.rounded_rectangle([xm + 1, yb - 16, x1, yb + 16], 16, fill=cb)
+                d.rectangle([xm + 1, yb - 16, min(x1 - 16, xm + 17), yb + 16], fill=cb)
+            gana_a, gana_b = (na > nb, nb > na) if etq not in MENOS_ES_MEJOR else (False, False)
+            d.text((x0 - 24, yb), txt_stat(va), font=A(70 if gana_a else 58), fill=YC if gana_a else INK, anchor="rm", stroke_width=3, stroke_fill=BG)
+            d.text((x1 + 24, yb), txt_stat(vb), font=A(70 if gana_b else 58), fill=YC if gana_b else INK, anchor="lm", stroke_width=3, stroke_fill=BG)
+        if c.get("fuente"):
+            d.text((W - 70, 880), "Datos: " + c["fuente"], font=B(24), fill=INK, anchor="rm", stroke_width=3, stroke_fill=BG)
+    elif kind == "tabla":
+        # 12/12: tramo de la tabla de posiciones; la fila del protagonista resaltada con el color del reel.
+        # filas: [[pos, "Equipo", pts, dg], ...] o "api": standings[][] de /standings (football-docs: arreglo anidado).
+        filas = c.get("filas") or [[x["rank"], x["team"]["name"], x["points"], x.get("goalsDiff")] for x in (c.get("api") or [])]
+        filas = filas[:8]
+        sobre = c.get("sobre", "TABLA DE POSICIONES")
+        kf = B(36)
+        kw = d.textlength(sobre, font=kf) + 50
+        d.rectangle([(W - kw) / 2, 0, (W + kw) / 2, 64], fill=Y)
+        d.text((W / 2, 32), sobre, font=kf, fill=YT, anchor="mm")
+        d.text((W - 230, 110), "PTS", font=B(30), fill=INK, anchor="mm")
+        d.text((W - 110, 110), "DG", font=B(30), fill=INK, anchor="mm")
+        con = all(escudo_img(escudo_auto({"nombre": str(f_[1])}), 70) is not None for f_ in filas) if c.get("escudos", True) else False
+        dest = slug(str(c.get("destacar", "")))
+        alto = min(92, (880 - 145) / max(1, len(filas)))
+        for k, f_ in enumerate(filas):
+            pos, nom, pts = f_[0], str(f_[1]), f_[2]
+            dg = f_[3] if len(f_) > 3 else None
+            y0 = 145 + k * alto
+            yc = y0 + alto / 2
+            marcado = dest and slug(nom) == dest
+            d.rounded_rectangle([60, y0 + 4, W - 60, y0 + alto - 4], 12, fill=Y if marcado else (24, 30, 27, 225))
+            tinta = YT if marcado else INK
+            d.text((110, yc), str(pos), font=A(52), fill=tinta, anchor="mm")
+            xn = 170
+            if con and pegar_escudo(im, escudo_auto({"nombre": nom}), 205, yc, 62):
+                xn = 255
+            f2, l2 = fit(d, nom.upper(), W - 330 - xn, 1, [50, 44, 38, 34], B)
+            d.text((xn, yc), l2[0] if l2 else "", font=f2, fill=tinta, anchor="lm")
+            d.text((W - 230, yc), str(pts), font=A(56), fill=tinta, anchor="mm")
+            if dg is not None:
+                dgs = str(dg) if str(dg).startswith(("+", "-")) or str(dg) == "0" else (f"+{dg}" if num_stat(dg) and num_stat(dg) > 0 else str(dg))
+                d.text((W - 110, yc), dgs, font=B(40), fill=tinta, anchor="mm")
+        if c.get("fuente"):
+            d.text((W - 70, 880), "Datos: " + c["fuente"], font=B(24), fill=INK, anchor="rm", stroke_width=3, stroke_fill=BG)
     elif kind == "cierre":
         marca_txt = c.get("marca", MARCA)
         logo = os.path.join(ROOT, "scripts/guineo/logo-guineo.png")
@@ -453,6 +604,53 @@ def card(c):
             titular(d, l, f, 510 - len(l) * f.size * 1.16 / 2, W // 2, YT)
     else:
         raise ValueError(f"tipo de escena desconocido: {kind}")
+    return im
+
+
+def opciones_layer(ops):
+    """12/12: la pregunta final cerrada con sus opciones escritas en pantalla (regla 07/12). Sin emojis (la
+    fuente no los tiene): un circulo de color dibujado + la palabra."""
+    im = Image.new("RGBA", (W, 130), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    cols = [(46, 125, 215), (215, 38, 61), (125, 186, 47), (246, 201, 14)]
+    ops = [str(o).upper() for o in ops][:3]
+    anch = (W - 120 - 30 * (len(ops) - 1)) / max(1, len(ops))
+    for k, o in enumerate(ops):
+        x0 = 60 + k * (anch + 30)
+        d.rounded_rectangle([x0, 10, x0 + anch, 120], 55, fill=(13, 20, 17, 230), outline=INK + (255,), width=4)
+        d.ellipse([x0 + 26, 39, x0 + 78, 91], fill=cols[k % 4] + (255,))
+        f, l = fit(d, o, anch - 120, 1, [58, 50, 44, 38], B)
+        d.text((x0 + 96 + (anch - 120) / 2, 65), l[0] if l else "", font=f, fill=INK, anchor="mm")
+    return im
+
+
+def boton_layer(t, t0, texto="SÍGUENOS"):
+    """12/12 (pendiente del 27/11): boton rojo animado en los ultimos ~3 s, arriba a la derecha (no tapa caras
+    ni el subtitulo): aparece con rebote, late y recibe un "clic" con la mano."""
+    if t < t0:
+        return None
+    k = t - t0
+    esc = ease(k / 0.35) * (1 + 0.12 * np.exp(-((k - 0.35) * 6) ** 2))
+    if k > 1.1:
+        esc *= 1 - 0.08 * np.exp(-((k - 1.25) * 14) ** 2)  # se hunde con el clic
+    im = Image.new("RGBA", (W, 200), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    f = A(54)
+    w_ = d.textlength(texto, font=f) + 70
+    h_ = 96
+    cx, cy = W - 60 - w_ / 2, 100
+    w2, h2 = w_ * esc / 2, h_ * esc / 2
+    if w2 > 4:
+        d.rounded_rectangle([cx - w2, cy - h2, cx + w2, cy + h2], int(h2), fill=(230, 33, 23, 255))
+        if esc > 0.6:
+            d.text((cx, cy), texto, font=A(int(54 * esc)), fill=(255, 255, 255), anchor="mm")
+    if k > 0.6:  # la mano llega y hace clic
+        mx = cx + 30 + 120 * max(0, 1 - (k - 0.6) / 0.5)
+        my = cy + 20 + 80 * max(0, 1 - (k - 0.6) / 0.5)
+        d.polygon([(mx, my), (mx + 18, my + 52), (mx + 28, my + 34), (mx + 50, my + 44)], fill=(255, 255, 255), outline=(13, 20, 17), width=3)
+        if 1.1 < k < 1.5:
+            r = 30 + 60 * (k - 1.1)
+            d.ellipse([mx - r, my - r, mx + r, my + r], outline=(255, 255, 255, int(255 * (1.5 - k) / 0.4)), width=5)
     return im
 
 
@@ -881,6 +1079,10 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     fuentes = (A(56), B(30), A(70))
     caps = trozos(esc["texto"], marcas, wav_dur)
     portada = portada_layer(g, color, cara) if g and g.get("tipo") == "portada" else None
+    ops = opciones_layer(esc["opciones"]) if esc.get("opciones") else None
+    # sin tarjeta abajo: opciones debajo del subtitulo; con la tarjeta bajada (cara arriba), arriba bajo la marca
+    ops_y = 1530 if cap_y == 1170 else 250
+    boton_t0 = max(0.0, dur - 3.0) if efectos.get("boton") else None
     capa = {}
     plano = np.full((H, W, 3), BG, np.uint8)
     for f in range(n):
@@ -921,6 +1123,12 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
                 cur = txt
         capa.setdefault(cur, caption_layer(cur))
         im.alpha_composite(capa[cur], (0, cap_y))
+        if ops is not None:
+            im.alpha_composite(ops, (0, ops_y))
+        if boton_t0 is not None:
+            bl = boton_layer(t, boton_t0)
+            if bl is not None:
+                im.alpha_composite(bl, (0, 20))
         if credito:
             im.alpha_composite(credito, (0, H - 90))
         if efectos.get("franja"):
@@ -1153,6 +1361,7 @@ def generar_reel(reel, idx, salida, clips, work, lote):
             "primera": i == 0,
             "franja": None if (esc.get("grafico") or {}).get("tipo") in ("cierre", "portada") else franja,
             "tono": esc.get("tono"),
+            "boton": i == n_esc - 1 and reel.get("boton", True),
         }
         real = render_escena(esc, dur, marcas, clip, reel["etiqueta"], dest, inicio, total, extra, rgb(reel.get("color", "#2E7D4F")), lote, gap, efectos)
         with wave.open(wav) as w:
@@ -1207,8 +1416,8 @@ def generar_reel(reel, idx, salida, clips, work, lote):
                         os.path.join(salida, f"portada-{idx:02d}.jpg")])
     except Exception as e:
         print(f"::warning::Sin hoja de contacto/portada para reel-{idx:02d}: {e}")
-    if inicio > 36:
-        print(f"::warning::reel-{idx:02d} dura {round(inicio, 1)} s (ideal 25-35 s)")
+    if not 29 <= inicio <= 46:
+        print(f"::warning::reel-{idx:02d} dura {round(inicio, 1)} s (noticias 30-40 s; animación/rebobina 40-45 s, Mui 07/12)")
     print(f"::notice::Listo reel-{idx:02d} ({reel.get('titulo', '')}): {round(inicio, 1)} s", flush=True)
     return True
 
