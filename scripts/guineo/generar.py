@@ -665,6 +665,17 @@ def marca(tag):
     return im
 
 
+def hora_layer(text):
+    """12/12 (Mui): hora del partido en grande junto al subtitulo, en la escena donde se menciona ("hora": "SÁB 12:30")."""
+    im = Image.new("RGBA", (W, 130), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    f = A(78)
+    w = d.textlength(text, font=f) + 70
+    d.rounded_rectangle([W / 2 - w / 2, 8, W / 2 + w / 2, 122], radius=24, fill=Y)
+    d.text((W / 2, 65), text, font=f, fill=YT, anchor="mm")
+    return im
+
+
 def caption_layer(text):
     im = Image.new("RGBA", (W, 300), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
@@ -1123,6 +1134,9 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
                 cur = txt
         capa.setdefault(cur, caption_layer(cur))
         im.alpha_composite(capa[cur], (0, cap_y))
+        if esc.get("hora"):
+            capa.setdefault("__hora", hora_layer(str(esc["hora"]).upper()))
+            im.alpha_composite(capa["__hora"], (0, cap_y - 120))
         if ops is not None:
             im.alpha_composite(ops, (0, ops_y))
         if boton_t0 is not None:
