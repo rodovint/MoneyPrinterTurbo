@@ -564,3 +564,11 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 ## Números en cifras (Mui, 12/12 — todos los agentes)
 - En guiones, subtítulos, gráficos y SEO todo número va en cifras (67, 2-1, 70-52, Sub-13), nunca en letras ("sesenta y siete", "dos a uno"): se lee más fácil. Mui los lee en voz alta igual.
 - Audios de Mui: numerados en orden (último usado: 99, 12/12). El siguiente es 100.
+
+## Números en cifras (Mui, 12/12 — todos los agentes)
+- En guiones, textos en pantalla, subtítulos y SEO, todo número va en cifras (1, 2, 67, 70-52, 3-0), nunca en letras (uno, dos, sesenta y siete). Se lee más fácil.
+- Si la voz clonada leyera mal una cifra, se usa el campo "dicho" con la palabra solo para la voz; el "texto" (lo que se ve) sigue en cifras.
+
+## Audios de Mui por número (12/12)
+- Los audios de Mui se numeran correlativos: el último fue 94; 95 legionarios, 96 river-central, 97 bolivar, 98 el-oro-u13, 99 alianza-lima. Al pasarle guiones, dar el número que tendrá cada audio.
+- Con audio grabado, las escenas NO llevan "voz": "mui" (eso activa la voz clonada); se cortan con "inicio"/"fin" o por pausas.
