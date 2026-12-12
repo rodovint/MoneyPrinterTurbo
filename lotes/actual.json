@@ -1,101 +1,102 @@
 [
  {
-  "titulo": "Bolívar de Xavier Arreaga y Billy Arce define el título de Bolivia en la última fecha #Shorts",
-  "etiqueta": "BOLIVIA · ÚLTIMA FECHA",
-  "club": "bolivar",
+  "titulo": "River vs Rosario Central: la final del fútbol argentino este sábado #Shorts",
+  "etiqueta": "FINAL TORNEO CLAUSURA 2026",
+  "club": "river",
   "franja": [
-   "BOLIVIA · DOMINGO 13 DE DICIEMBRE · 16:00",
-   "BOLÍVAR Y ALWAYS READY: 67 PUNTOS",
+   "FINAL CLAUSURA · SÁBADO 12 DE DICIEMBRE",
+   "ESTADIO ÚNICO DE LA PLATA",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "Bolívar y Always Ready llegan empatados en puntos a la última fecha en Bolivia.",
+    "texto": "Final en Argentina: River y Rosario Central se juegan el título este sábado en La Plata.",
     "voz": "mui",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "titular",
-     "texto": "TÍTULO EN LA ÚLTIMA FECHA",
-     "sobre": "BOLIVIA · DOMINGO 13"
+     "texto": "FINAL DEL CLAUSURA",
+     "sobre": "SÁBADO 12 · LA PLATA"
     },
-    "foto_commons_categoria": "Xavier Arreaga"
+    "foto_commons_categoria": "Estadio Ciudad de La Plata"
    },
    {
-    "texto": "Los dos suman sesenta y siete, pero la Academia manda por tener una victoria más.",
-    "voz": "mui",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "67",
-     "texto": "PUNTOS CADA UNO"
-    },
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Y ahí hay dos ecuatorianos: Xavier Arreaga y Billy Arce.",
+    "texto": "El Millonario llega encendido: le metió seis a Independiente en la semifinal.",
     "voz": "mui",
     "movimiento": "paneo_der",
     "grafico": {
-     "tipo": "titular",
-     "texto": "DOS TRICOLORES",
-     "sobre": "ARREAGA · ARCE"
+     "tipo": "cifra",
+     "valor": "6-1",
+     "texto": "RIVER A INDEPENDIENTE"
     },
     "transicion": "barrido",
-    "foto_commons_categoria": "Billy Arce"
+    "foto_commons_categoria": "River Plate"
    },
    {
-    "texto": "El extremo marcó en el dos a uno contra Aurora, el último triunfo celeste.",
+    "texto": "El Canalla frenó a Boca dos a cero, con goles de Di María y Pizarro.",
     "voz": "mui",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "titular",
-     "texto": "GOL DE ARCE",
-     "sobre": "2-1 A AURORA"
+     "texto": "CENTRAL 2-0 BOCA",
+     "sobre": "DI MARÍA · PIZARRO"
+    },
+    "transicion": "barrido",
+    "foto_commons_categoria": "Ángel Di María"
+   },
+   {
+    "texto": "Para los de Núñez hay más en juego: sin la copa, se quedan sin Libertadores.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/river-plate.png",
+     "sobre": "RIVER",
+     "texto": "SIN TÍTULO, SIN LIBERTADORES"
     },
     "transicion": "glitch"
    },
    {
-    "texto": "El domingo, los paceños visitan a San Antonio en Cochabamba.",
+    "texto": "Los rosarinos ya celebraron este año la Supercopa Internacional y van por más.",
     "voz": "mui",
     "movimiento": "paneo_izq",
     "grafico": {
      "tipo": "escudo",
-     "escudo": "img/escudos/bolivar.png",
-     "sobre": "BOLÍVAR",
-     "texto": "VISITA A SAN ANTONIO"
+     "escudo": "img/escudos/rosario-central.png",
+     "sobre": "ROSARIO CENTRAL",
+     "texto": "VAN POR SU SEGUNDO TÍTULO"
     },
     "transicion": "barrido"
    },
    {
-    "texto": "Su rival recibe a Real Potosí, y necesita ganar y esperar un tropiezo.",
+    "texto": "El campeón todavía tendrá otra final: el Trofeo de Campeones ante Belgrano.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "Y DESPUÉS, BELGRANO",
+     "sobre": "TROFEO DE CAMPEONES"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Sigue a Guineo Comunicaciones para no perderte definiciones como esta.",
     "voz": "mui",
     "movimiento": "zoom_out",
     "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/always-ready.png",
-     "sobre": "ALWAYS READY",
-     "texto": "NECESITA UN TROPIEZO"
-    },
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Para enterarte de quién se corona, sigue a Guineo Comunicaciones.",
-    "voz": "mui",
-    "movimiento": "zoom_in",
-    "grafico": {
      "tipo": "titular",
      "texto": "SÍGUENOS PARA MÁS",
-     "sobre": "LEGIONARIOS"
+     "sobre": "FÚTBOL DEL MUNDO"
     },
     "transicion": "barrido"
    },
    {
-    "texto": "¿Arreaga y Arce gritan campeón: sí o no?",
+    "texto": "¿Quién levanta la copa: River o Central?",
     "voz": "mui",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "titular",
-     "texto": "¿GRITAN CAMPEÓN? SÍ O NO",
+     "texto": "¿RIVER O CENTRAL?",
      "sobre": "COMENTA"
     },
     "transicion": "barrido"
@@ -103,87 +104,79 @@
   ]
  },
  {
-  "titulo": "Alianza Lima de Eryc Castillo y Jairo Vélez, a un paso del título en Perú #Shorts",
-  "etiqueta": "PERÚ · FINAL LIGA 1",
-  "club": "alianza-lima",
+  "titulo": "Caicedo, Hincapié, Pacho y Angulo: los ecuatorianos en Europa este fin de semana #Shorts",
+  "etiqueta": "LEGIONARIOS · FIN DE SEMANA",
+  "club": "chelsea",
   "franja": [
-   "FINAL LIGA 1 2026 · IDA: ALIANZA 1-0 UNIVERSITARIO",
-   "LA VUELTA EN MATUTE",
+   "ECUATORIANOS EN EUROPA · 12 Y 13 DE DICIEMBRE",
+   "PREMIER LEAGUE · LIGUE 1",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "Alianza Lima está a un paso del título en Perú, con dos ecuatorianos en el plantel.",
+    "texto": "Moisés Caicedo visita al Manchester City en el partido grande del sábado.",
     "voz": "mui",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "titular",
-     "texto": "A UN PASO DEL TÍTULO",
-     "sobre": "FINAL LIGA 1"
+     "texto": "CAICEDO VS. EL CITY",
+     "sobre": "PREMIER LEAGUE · SÁBADO"
     },
-    "foto_commons_categoria": "Eryc Castillo"
+    "foto_commons_categoria": "Moisés Caicedo"
    },
    {
-    "texto": "Los íntimos ganaron uno a cero a Universitario en la primera final.",
+    "texto": "El volante del Chelsea viene de marcar en el tres a cero contra Liverpool.",
     "voz": "mui",
     "movimiento": "paneo_der",
     "grafico": {
      "tipo": "titular",
-     "texto": "ALIANZA 1-0 UNIVERSITARIO",
-     "sobre": "FINAL DE IDA"
-    },
-    "transicion": "barrido"
-   },
-   {
-    "texto": "El gol llegó en la agonía, de Paolo Guerrero, en el Monumental.",
-    "voz": "mui",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "GOL DE GUERRERO",
-     "sobre": "EN LA AGONÍA"
+     "texto": "VIENE DE MARCAR",
+     "sobre": "3-0 AL LIVERPOOL"
     },
     "transicion": "barrido",
-    "foto_commons_categoria": "Paolo Guerrero"
+    "foto_commons_categoria": "Moisés Caicedo",
+    "foto_n": 1
    },
    {
-    "texto": "Los cremas además se quedaron con diez por la expulsión de Álex Valera.",
+    "texto": "Piero Hincapié y el Arsenal reciben al Bournemouth.",
     "voz": "mui",
     "movimiento": "zoom_out",
     "grafico": {
-     "tipo": "titular",
-     "texto": "ROJA A VALERA",
-     "sobre": "UNIVERSITARIO CON 10"
+     "tipo": "escudo",
+     "escudo": "img/escudos/arsenal.png",
+     "sobre": "PIERO HINCAPIÉ",
+     "texto": "ARSENAL VS. BOURNEMOUTH"
+    },
+    "transicion": "barrido",
+    "foto": "img/hincapie-arsenal.png"
+   },
+   {
+    "texto": "En Inglaterra también está Nilson Angulo: su Sunderland recibe al Nottingham Forest.",
+    "voz": "mui",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/sunderland.png",
+     "sobre": "NILSON ANGULO",
+     "texto": "SUNDERLAND VS. FOREST"
     },
     "transicion": "glitch"
    },
    {
-    "texto": "Eryc Castillo y Jairo Vélez ya fueron clave este año: marcaron en el título del Apertura.",
-    "voz": "mui",
-    "movimiento": "paneo_izq",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "CASTILLO Y VÉLEZ",
-     "sobre": "GOLES EN EL APERTURA"
-    },
-    "transicion": "barrido",
-    "foto_commons_categoria": "Eryc Castillo",
-    "foto_n": 1
-   },
-   {
-    "texto": "La vuelta será en Matute, con los de La Victoria en ventaja.",
+    "texto": "En Francia, Willian Pacho juega el derbi de la capital: PSG contra Paris FC.",
     "voz": "mui",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "escudo",
-     "escudo": "img/escudos/alianza-lima.png",
-     "sobre": "VUELTA EN MATUTE",
-     "texto": "ALIANZA EN VENTAJA"
+     "escudo": "img/escudos/psg.png",
+     "sobre": "WILLIAN PACHO",
+     "texto": "DERBI DE PARÍS"
     },
-    "transicion": "barrido"
+    "transicion": "barrido",
+    "foto_commons_categoria": "Willian Pacho"
    },
    {
-    "texto": "Sigue a Guineo Comunicaciones para vivir esta definición con los nuestros.",
+    "texto": "Para seguir a los nuestros en Europa cada fin de semana, sigue a Guineo Comunicaciones.",
     "voz": "mui",
     "movimiento": "zoom_out",
     "grafico": {
@@ -194,12 +187,12 @@
     "transicion": "barrido"
    },
    {
-    "texto": "¿Castillo y Vélez salen campeones: sí o no?",
+    "texto": "¿Quién brilla más: Caicedo, Hincapié o Pacho?",
     "voz": "mui",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "titular",
-     "texto": "¿SALEN CAMPEONES? SÍ O NO",
+     "texto": "¿CAICEDO, HINCAPIÉ O PACHO?",
      "sobre": "COMENTA"
     },
     "transicion": "barrido"
