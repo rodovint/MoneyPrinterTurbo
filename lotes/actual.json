@@ -3,46 +3,146 @@
   "titulo": "Independiente del Valle negocia con Diego Martínez para reemplazar a Joaquín Papa #Shorts",
   "etiqueta": "INDEPENDIENTE DEL VALLE · NUEVO DT",
   "club": "idv",
-  "franja": ["JOAQUÍN PAPA SE VA AL FLAMENGO", "INFORMA CÉSAR LUIS MERLO · STUDIOFÚTBOL", "@GUINEOCOMUNICACIONES"],
+  "franja": [
+   "JOAQUÍN PAPA SE VA AL FLAMENGO",
+   "INFORMA CÉSAR LUIS MERLO · STUDIOFÚTBOL",
+   "@GUINEOCOMUNICACIONES"
+  ],
   "escenas": [
-   {"texto": "Independiente del Valle ya busca técnico, y el elegido dirigió a Boca.", "voz": "mui",
-    "foto": "img/idv-martinez/martinez.jpg", "foco": [0.45, 0.42], "movimiento": "zoom_in",
-    "credito": "Foto: StudioFútbol",
-    "grafico": {"tipo": "portada", "texto": "EL VALLE|YA ELIGIÓ DT", "sobre": "INDEPENDIENTE DEL VALLE", "fecha": "12.12.2026", "pie": "EL CAMPEÓN BUSCA TÉCNICO"}},
-   {"texto": "Joaquín Papa firmó por 2 años con Flamengo, tras el triplete.", "voz": "andrea", "dicho": "Joaquín Papa firmó por dos años con Flamengo, tras el triplete.",
-    "movimiento": "paneo_der",
-    "grafico": {"tipo": "escudo", "escudo": "img/escudos/flamengo.png", "sobre": "JOAQUÍN PAPA", "texto": "SE VA A BRASIL"},
-    "transicion": "glitch"},
-   {"texto": "LigaPro, Supercopa y Copa Ecuador: los rayados se quedaron con todo.", "voz": "andrea",
-    "foto": "img/idv-martinez/trofeos.png", "movimiento": "subir",
-    "grafico": {"tipo": "titular", "texto": "TRIPLETE 2026", "sobre": "INDEPENDIENTE DEL VALLE"},
-    "transicion": "barrido", "tono": "celebracion"},
-   {"texto": "Para reemplazarlo, ya entrevistaron a un argentino que siempre les gustó.", "voz": "andrea",
-    "foto": "img/idv-martinez/banco.png", "movimiento": "zoom_out",
-    "grafico": {"tipo": "titular", "texto": "UN ARGENTINO EN LA MIRA", "sobre": "EL BANCO ESTÁ VACÍO"},
-    "transicion": "rota", "suspenso": true},
-   {"texto": "Es Diego Martínez, y ya negocian la parte económica.", "voz": "mui",
-    "foto": "img/idv-martinez/martinez.jpg", "foco": [0.45, 0.42], "movimiento": "paneo_izq",
-    "credito": "Foto: StudioFútbol",
-    "grafico": {"tipo": "titular", "texto": "DIEGO MARTÍNEZ", "sobre": "EL PRINCIPAL CANDIDATO"},
-    "transicion": "flash", "destello": true, "tono": "urgente"},
-   {"texto": "Ascendió con Tigre, y lo llevó a una final de la Copa de la Liga.", "voz": "andrea",
+   {
+    "texto": "Independiente del Valle ya busca técnico, y el elegido dirigió a Boca.",
+    "voz": "mui",
+    "foto": "img/idv-martinez/martinez-v.jpg",
+    "foco": [
+     0.465,
+     0.2
+    ],
     "movimiento": "zoom_in",
-    "grafico": {"tipo": "escudo", "escudo": "img/escudos/tigre.png", "sobre": "TIGRE 2021-2023", "texto": "ASCENSO Y FINAL EN 2022"},
-    "transicion": "barrido"},
-   {"texto": "Dirigió a Boca en 2024, y hace poco dejó Huracán.", "voz": "andrea", "dicho": "Dirigió a Boca en dos mil veinticuatro, y hace poco dejó Huracán.",
-    "movimiento": "quieto",
-    "grafico": {"tipo": "escudo", "escudo": "img/escudos/huracan.png", "sobre": "BOCA 2024 · HURACÁN 2026", "texto": "SALIÓ EL 26/11"},
-    "transicion": "zoom"},
-   {"texto": "Síguenos para no perderte los movimientos de nuestros clubes.", "voz": "mui",
-    "movimiento": "zoom_out",
-    "grafico": {"tipo": "escudo", "escudo": "img/escudos/independiente-del-valle.png", "sobre": "SÍGUENOS", "texto": "@GUINEOCOMUNICACIONES"},
-    "transicion": "glitch"},
-   {"texto": "¿Es Martínez el técnico ideal para el Valle, sí o no?", "voz": "mui",
-    "foto": "img/idv-martinez/martinez.jpg", "foco": [0.45, 0.42], "movimiento": "zoom_out",
     "credito": "Foto: StudioFútbol",
-    "grafico": {"tipo": "titular", "texto": "¿EL DT IDEAL?", "sobre": "INDEPENDIENTE DEL VALLE"},
-    "opciones": ["SÍ", "NO"], "transicion": "barrido"}
+    "grafico": {
+     "tipo": "portada",
+     "texto": "EL VALLE|YA ELIGIÓ DT",
+     "sobre": "INDEPENDIENTE DEL VALLE",
+     "fecha": "12.12.2026",
+     "pie": "EL CAMPEÓN BUSCA TÉCNICO"
+    }
+   },
+   {
+    "texto": "Joaquín Papa firmó por 2 años con Flamengo, tras el triplete.",
+    "voz": "andrea",
+    "dicho": "Joaquín Papa firmó por dos años con Flamengo, tras el triplete.",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/flamengo.png",
+     "sobre": "JOAQUÍN PAPA",
+     "texto": "SE VA A BRASIL"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "LigaPro, Supercopa y Copa Ecuador: los rayados se quedaron con todo.",
+    "voz": "andrea",
+    "foto": "img/idv-martinez/trofeos.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "TRIPLETE 2026",
+     "sobre": "INDEPENDIENTE DEL VALLE"
+    },
+    "transicion": "barrido",
+    "tono": "celebracion"
+   },
+   {
+    "texto": "Para reemplazarlo, ya entrevistaron a un argentino que siempre les gustó.",
+    "voz": "andrea",
+    "foto": "img/idv-martinez/banco.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "UN ARGENTINO EN LA MIRA",
+     "sobre": "EL BANCO ESTÁ VACÍO"
+    },
+    "transicion": "rota",
+    "suspenso": true
+   },
+   {
+    "texto": "Es Diego Martínez, y ya negocian la parte económica.",
+    "voz": "mui",
+    "foto": "img/idv-martinez/martinez-v.jpg",
+    "foco": [
+     0.465,
+     0.2
+    ],
+    "movimiento": "paneo_izq",
+    "credito": "Foto: StudioFútbol",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "DIEGO MARTÍNEZ",
+     "sobre": "EL PRINCIPAL CANDIDATO"
+    },
+    "transicion": "flash",
+    "destello": true,
+    "tono": "urgente"
+   },
+   {
+    "texto": "Ascendió con Tigre, y lo llevó a una final de la Copa de la Liga.",
+    "voz": "andrea",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/tigre.png",
+     "sobre": "TIGRE 2021-2023",
+     "texto": "ASCENSO Y FINAL EN 2022"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Dirigió a Boca en 2024, y hace poco dejó Huracán.",
+    "voz": "andrea",
+    "dicho": "Dirigió a Boca en dos mil veinticuatro, y hace poco dejó Huracán.",
+    "movimiento": "quieto",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/huracan.png",
+     "sobre": "BOCA 2024 · HURACÁN 2026",
+     "texto": "SALIÓ EL 26/11"
+    },
+    "transicion": "zoom"
+   },
+   {
+    "texto": "Síguenos para no perderte los movimientos de nuestros clubes.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/independiente-del-valle.png",
+     "sobre": "SÍGUENOS",
+     "texto": "@GUINEOCOMUNICACIONES"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "¿Es Martínez el técnico ideal para el Valle, sí o no?",
+    "voz": "mui",
+    "foto": "img/idv-martinez/martinez-v.jpg",
+    "foco": [
+     0.465,
+     0.2
+    ],
+    "movimiento": "zoom_out",
+    "credito": "Foto: StudioFútbol",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿EL DT IDEAL?",
+     "sobre": "INDEPENDIENTE DEL VALLE"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "transicion": "barrido"
+   }
   ]
  }
 ]
