@@ -1,109 +1,5 @@
 [
  {
-  "titulo": "River vs Rosario Central: la final del fútbol argentino este sábado #Shorts",
-  "etiqueta": "FINAL TORNEO CLAUSURA 2026",
-  "club": "river",
-  "franja": [
-   "FINAL CLAUSURA · SÁBADO 12 DE DICIEMBRE",
-   "ESTADIO ÚNICO DE LA PLATA",
-   "@GUINEOCOMUNICACIONES"
-  ],
-  "escenas": [
-   {
-    "texto": "Final en Argentina: River y Rosario Central se juegan el título este sábado en La Plata.",
-    "voz": "mui",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "FINAL DEL CLAUSURA",
-     "sobre": "SÁBADO 12 · LA PLATA"
-    },
-    "foto_commons_categoria": "Estadio Ciudad de La Plata"
-   },
-   {
-    "texto": "El Millonario llega encendido: le metió seis a Independiente en la semifinal.",
-    "voz": "mui",
-    "movimiento": "paneo_der",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "6-1",
-     "texto": "RIVER A INDEPENDIENTE"
-    },
-    "transicion": "barrido",
-    "foto_commons_categoria": "River Plate"
-   },
-   {
-    "texto": "El Canalla frenó a Boca dos a cero, con goles de Di María y Pizarro.",
-    "voz": "mui",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "CENTRAL 2-0 BOCA",
-     "sobre": "DI MARÍA · PIZARRO"
-    },
-    "transicion": "barrido",
-    "foto_commons_categoria": "Ángel Di María"
-   },
-   {
-    "texto": "Para los de Núñez hay más en juego: sin la copa, se quedan sin Libertadores.",
-    "voz": "mui",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/river-plate.png",
-     "sobre": "RIVER",
-     "texto": "SIN TÍTULO, SIN LIBERTADORES"
-    },
-    "transicion": "glitch"
-   },
-   {
-    "texto": "Los rosarinos ya celebraron este año la Supercopa Internacional y van por más.",
-    "voz": "mui",
-    "movimiento": "paneo_izq",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/rosario-central.png",
-     "sobre": "ROSARIO CENTRAL",
-     "texto": "VAN POR SU SEGUNDO TÍTULO"
-    },
-    "transicion": "barrido"
-   },
-   {
-    "texto": "El campeón todavía tendrá otra final: el Trofeo de Campeones ante Belgrano.",
-    "voz": "mui",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "Y DESPUÉS, BELGRANO",
-     "sobre": "TROFEO DE CAMPEONES"
-    },
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Sigue a Guineo Comunicaciones para no perderte definiciones como esta.",
-    "voz": "mui",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "SÍGUENOS PARA MÁS",
-     "sobre": "FÚTBOL DEL MUNDO"
-    },
-    "transicion": "barrido"
-   },
-   {
-    "texto": "¿Quién levanta la copa: River o Central?",
-    "voz": "mui",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "¿RIVER O CENTRAL?",
-     "sobre": "COMENTA"
-    },
-    "transicion": "barrido"
-   }
-  ]
- },
- {
   "titulo": "Caicedo, Hincapié, Pacho y Angulo: los ecuatorianos en Europa este fin de semana #Shorts",
   "etiqueta": "LEGIONARIOS · FIN DE SEMANA",
   "club": "chelsea",
@@ -125,7 +21,7 @@
     "foto_commons_categoria": "Moisés Caicedo"
    },
    {
-    "texto": "El volante del Chelsea viene de marcar en el tres a cero contra Liverpool.",
+    "texto": "El volante del Chelsea viene de marcar en el 3-0 contra Liverpool.",
     "voz": "mui",
     "movimiento": "paneo_der",
     "grafico": {
@@ -197,6 +93,423 @@
     },
     "transicion": "barrido"
    }
-  ]
+  ],
+  "audio": "audio/95"
+ },
+ {
+  "titulo": "River vs Rosario Central: la final del fútbol argentino este sábado #Shorts",
+  "etiqueta": "FINAL TORNEO CLAUSURA 2026",
+  "club": "river",
+  "franja": [
+   "FINAL CLAUSURA · SÁBADO 12 DE DICIEMBRE",
+   "ESTADIO ÚNICO DE LA PLATA",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Final en Argentina: River y Rosario Central se juegan el título este sábado en La Plata.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "FINAL DEL CLAUSURA",
+     "sobre": "SÁBADO 12 · LA PLATA"
+    },
+    "foto_commons_categoria": "Estadio Ciudad de La Plata"
+   },
+   {
+    "texto": "El Millonario llega encendido: le metió 6 a Independiente en la semifinal.",
+    "voz": "mui",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "6-1",
+     "texto": "RIVER A INDEPENDIENTE"
+    },
+    "transicion": "barrido",
+    "foto_commons_categoria": "River Plate"
+   },
+   {
+    "texto": "El Canalla frenó a Boca 2-0, con goles de Di María y Pizarro.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "CENTRAL 2-0 BOCA",
+     "sobre": "DI MARÍA · PIZARRO"
+    },
+    "transicion": "barrido",
+    "foto_commons_categoria": "Ángel Di María"
+   },
+   {
+    "texto": "Para los de Núñez hay más en juego: sin la copa, se quedan sin Libertadores.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/river-plate.png",
+     "sobre": "RIVER",
+     "texto": "SIN TÍTULO, SIN LIBERTADORES"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Los rosarinos ya celebraron este año la Supercopa Internacional y van por más.",
+    "voz": "mui",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/rosario-central.png",
+     "sobre": "ROSARIO CENTRAL",
+     "texto": "VAN POR SU SEGUNDO TÍTULO"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "El campeón todavía tendrá otra final: el Trofeo de Campeones ante Belgrano.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "Y DESPUÉS, BELGRANO",
+     "sobre": "TROFEO DE CAMPEONES"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Sigue a Guineo Comunicaciones para no perderte definiciones como esta.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SÍGUENOS PARA MÁS",
+     "sobre": "FÚTBOL DEL MUNDO"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Quién levanta la copa: River o Central?",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿RIVER O CENTRAL?",
+     "sobre": "COMENTA"
+    },
+    "transicion": "barrido"
+   }
+  ],
+  "audio": "audio/96"
+ },
+ {
+  "titulo": "Bolívar de Xavier Arreaga y Billy Arce define el título de Bolivia en la última fecha #Shorts",
+  "etiqueta": "BOLIVIA · ÚLTIMA FECHA",
+  "club": "bolivar",
+  "franja": [
+   "BOLIVIA · DOMINGO 13 DE DICIEMBRE · 16:00",
+   "BOLÍVAR Y ALWAYS READY: 67 PUNTOS",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Bolívar y Always Ready llegan empatados en puntos a la última fecha en Bolivia.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "TÍTULO EN LA ÚLTIMA FECHA",
+     "sobre": "BOLIVIA · DOMINGO 13"
+    },
+    "foto_commons_categoria": "Xavier Arreaga"
+   },
+   {
+    "texto": "Los dos suman 67, pero la Academia manda por tener una victoria más.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "67",
+     "texto": "PUNTOS CADA UNO"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Y ahí hay dos ecuatorianos: Xavier Arreaga y Billy Arce.",
+    "voz": "mui",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "DOS TRICOLORES",
+     "sobre": "ARREAGA · ARCE"
+    },
+    "transicion": "barrido",
+    "foto_commons_categoria": "Billy Arce"
+   },
+   {
+    "texto": "El extremo marcó en el 2-1 contra Aurora, el último triunfo celeste.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "GOL DE ARCE",
+     "sobre": "2-1 A AURORA"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "El domingo, los paceños visitan a San Antonio en Cochabamba.",
+    "voz": "mui",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/bolivar.png",
+     "sobre": "BOLÍVAR",
+     "texto": "VISITA A SAN ANTONIO"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Su rival recibe a Real Potosí, y necesita ganar y esperar un tropiezo.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/always-ready.png",
+     "sobre": "ALWAYS READY",
+     "texto": "NECESITA UN TROPIEZO"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Para enterarte de quién se corona, sigue a Guineo Comunicaciones.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SÍGUENOS PARA MÁS",
+     "sobre": "LEGIONARIOS"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Arreaga y Arce gritan campeón: sí o no?",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿GRITAN CAMPEÓN? SÍ O NO",
+     "sobre": "COMENTA"
+    },
+    "transicion": "barrido"
+   }
+  ],
+  "audio": "audio/97"
+ },
+ {
+  "titulo": "¡Bronce para El Oro! La selección Sub-13 de baloncesto, al podio nacional en Cuenca #Shorts",
+  "etiqueta": "BALONCESTO · EL ORO",
+  "club": "el-oro",
+  "franja": [
+   "EL ORO 70-52 TUNGURAHUA · TERCER LUGAR",
+   "NACIONAL DE FEDERACIONES PROVINCIALES · CUENCA",
+   "FOTOS: FEDEORO",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "¡Bronce para El Oro! La selección Sub-13 de baloncesto se subió al podio nacional en Cuenca.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¡BRONCE PARA EL ORO!",
+     "sobre": "BALONCESTO SUB-13"
+    },
+    "foto": "img/el-oro-u13/equipo.jpg",
+    "credito": "Foto: FEDEORO"
+   },
+   {
+    "texto": "En el partido por el tercer lugar, los orenses vencieron 70-52 a Tungurahua.",
+    "voz": "mui",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "70-52",
+     "texto": "EL ORO A TUNGURAHUA"
+    },
+    "transicion": "barrido",
+    "foto": "img/el-oro-u13/equipo-2.jpg",
+    "credito": "Foto: FEDEORO"
+   },
+   {
+    "texto": "Así se quedaron con la copa y las medallas del Campeonato Nacional de Federaciones Provinciales.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "COPA Y MEDALLAS",
+     "sobre": "TERCER LUGAR NACIONAL"
+    },
+    "transicion": "barrido",
+    "foto": "img/el-oro-u13/copa.jpg",
+    "credito": "Foto: FEDEORO"
+   },
+   {
+    "texto": "El equipo lo dirige Pablo Coronel Serrano, junto a Gonzalo Gorotiza, Cristhian Romero y Brandon Valles.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "PABLO CORONEL SERRANO",
+     "sobre": "DIRECTOR TÉCNICO"
+    },
+    "transicion": "barrido",
+    "foto": "img/el-oro-u13/entrenador.jpg",
+    "credito": "Foto: FEDEORO"
+   },
+   {
+    "texto": "La selección femenina de la provincia no llegó al podio, pero firmó una gran participación.",
+    "voz": "mui",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "GRAN PAPEL FEMENINO",
+     "sobre": "SELECCIÓN DE EL ORO"
+    },
+    "transicion": "glitch",
+    "foto": "img/el-oro-u13/equipo.jpg",
+    "credito": "Foto: FEDEORO"
+   },
+   {
+    "texto": "Para seguir apoyando al deporte de nuestra tierra, sigue a Guineo Comunicaciones.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SÍGUENOS PARA MÁS",
+     "sobre": "DEPORTE ORENSE"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Cómo felicitarías a los chicos?",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¡FELICÍTALOS!",
+     "sobre": "COMENTA"
+    },
+    "transicion": "barrido",
+    "foto": "img/el-oro-u13/copa.jpg",
+    "credito": "Foto: FEDEORO"
+   }
+  ],
+  "audio": "audio/98"
+ },
+ {
+  "titulo": "Alianza Lima de Eryc Castillo y Jairo Vélez, a un paso del título en Perú #Shorts",
+  "etiqueta": "PERÚ · FINAL LIGA 1",
+  "club": "alianza-lima",
+  "franja": [
+   "FINAL LIGA 1 2026 · IDA: ALIANZA 1-0 UNIVERSITARIO",
+   "LA VUELTA EN MATUTE",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Alianza Lima está a un paso del título en Perú, con dos ecuatorianos en el plantel.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "A UN PASO DEL TÍTULO",
+     "sobre": "FINAL LIGA 1"
+    },
+    "foto_commons_categoria": "Eryc Castillo"
+   },
+   {
+    "texto": "Los íntimos ganaron 1-0 a Universitario en la primera final.",
+    "voz": "mui",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "ALIANZA 1-0 UNIVERSITARIO",
+     "sobre": "FINAL DE IDA"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "El gol llegó en la agonía, de Paolo Guerrero, en el Monumental.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "GOL DE GUERRERO",
+     "sobre": "EN LA AGONÍA"
+    },
+    "transicion": "barrido",
+    "foto_commons_categoria": "Paolo Guerrero"
+   },
+   {
+    "texto": "Los cremas además se quedaron con diez por la expulsión de Álex Valera.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "ROJA A VALERA",
+     "sobre": "UNIVERSITARIO CON 10"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Eryc Castillo y Jairo Vélez ya fueron clave este año: marcaron en el título del Apertura.",
+    "voz": "mui",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "CASTILLO Y VÉLEZ",
+     "sobre": "GOLES EN EL APERTURA"
+    },
+    "transicion": "barrido",
+    "foto_commons_categoria": "Eryc Castillo",
+    "foto_n": 1
+   },
+   {
+    "texto": "La vuelta será en Matute, con los de La Victoria en ventaja.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/alianza-lima.png",
+     "sobre": "VUELTA EN MATUTE",
+     "texto": "ALIANZA EN VENTAJA"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Sigue a Guineo Comunicaciones para vivir esta definición con los nuestros.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SÍGUENOS PARA MÁS",
+     "sobre": "LEGIONARIOS"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Castillo y Vélez salen campeones: sí o no?",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿SALEN CAMPEONES? SÍ O NO",
+     "sobre": "COMENTA"
+    },
+    "transicion": "barrido"
+   }
+  ],
+  "audio": "audio/99"
  }
 ]

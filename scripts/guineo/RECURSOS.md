@@ -560,3 +560,7 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 - Lista completa de ecuatorianos en el extranjero 2026-27 en scripts/guineo/LEGIONARIOS.md. Usarla para los reels de legionarios del fin de semana (confirmar club y partido en la web antes).
 
 - lotes/img/el-oro-u13/ (equipo, equipo-2, copa, entrenador): fotos de FEDEORO (@fedeoro100) del bronce de la selección U13 de baloncesto de El Oro en el Nacional de Federaciones (Cuenca, 11/12/2026). Crédito "Foto: FEDEORO". Son menores: usarlas solo en notas de su logro, sin nombres de los chicos.
+
+## Números en cifras (Mui, 12/12 — todos los agentes)
+- En guiones, subtítulos, gráficos y SEO todo número va en cifras (67, 2-1, 70-52, Sub-13), nunca en letras ("sesenta y siete", "dos a uno"): se lee más fácil. Mui los lee en voz alta igual.
+- Audios de Mui: numerados en orden (último usado: 99, 12/12). El siguiente es 100.
