@@ -20,7 +20,7 @@ concurrency:
 jobs:
   generar:
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 90  # 13/12: +1 min por reel con la capa Remotion
     steps:
       - uses: actions/checkout@v4
 
@@ -34,6 +34,17 @@ jobs:
           uv sync --frozen
           # Mui 30/11: detector de caras para que los titulares nunca tapen al protagonista
           uv pip install -q "opencv-python-headless<5"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: scripts/guineo/remotion/package-lock.json
+
+      - name: Instalar Remotion (capa grafica de TODOS los reels, Mui 13/12)
+        # Si falla, generar.py hace el reel con los subtitulos de siempre y deja un aviso (nunca en silencio).
+        continue-on-error: true
+        run: cd scripts/guineo/remotion && npm ci --no-audit --no-fund && npx remotion browser ensure
 
       - name: Revisar el lote con las reglas de Mui (antes de gastar minutos en la voz)
         # 12/12: los ERRORES (foto que no existe, Guineo Deportes, Xavi sin Chavi, fuente vetada...) frenan aqui;

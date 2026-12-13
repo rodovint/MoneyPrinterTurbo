@@ -714,6 +714,56 @@ def trozos(text, marcas, dur):
     return out
 
 
+# ---- Capa grafica con Remotion (regla de Mui, 13/12: herramientas de Remotion en TODOS los reels) ----
+REMOTION_DIR = os.path.join(ROOT, "scripts/guineo/remotion")
+
+
+def remotion_activo():
+    """La capa Remotion se usa si esta instalada (npm ci en la Action) y nadie la apago con GUINEO_REMOTION=0."""
+    return os.environ.get("GUINEO_REMOTION", "1") != "0" and os.path.isdir(os.path.join(REMOTION_DIR, "node_modules", "@remotion"))
+
+
+def subs_remotion(text, marcas, dur, inicio, fin_escena, y, gancho, resaltar=()):
+    """Subtitulos palabra por palabra para Remotion: mismos grupos que trozos(), con el tiempo de cada palabra
+    (reales si la voz los trae; si no, repartidos por letras dentro de la frase)."""
+    words = text.split()
+    if not words:
+        return []
+    total = sum(len(w) + 1 for w in words)
+    if len(marcas) == len(words):
+        tiempos = list(marcas)
+    else:
+        tiempos = [dur * sum(len(w) + 1 for w in words[:i]) / total for i in range(len(words))]
+    clave = {r.lower() for r in resaltar}
+    grupos = trozos(text, marcas, dur)
+    out, k = [], 0
+    for g, (ini, txt) in enumerate(grupos):
+        n = len(txt.split())
+        pal = [{"w": w, "t": round(inicio + tiempos[k + j], 3),
+                "clave": bool(re.search(r"\d", w)) or re.sub(r"[^\wáéíóúñü]", "", w.lower()) in clave}
+               for j, w in enumerate(words[k:k + n])]
+        k += n
+        fin = inicio + grupos[g + 1][0] if g + 1 < len(grupos) else fin_escena
+        out.append({"ini": round(inicio + ini, 3), "fin": round(fin, 3), "y": y, "gancho": bool(gancho and g == 0), "palabras": pal})
+    return out
+
+
+def render_capa(props, carpeta):
+    """Dibuja la capa transparente con Remotion. Devuelve el patron de PNG o None si fallo (y avisa)."""
+    js = os.path.join(carpeta, "capa.json")
+    with open(js, "w", encoding="utf-8") as fh:
+        json.dump(props, fh, ensure_ascii=False)
+    t0 = time.time()
+    try:
+        subprocess.run(["node", os.path.join(REMOTION_DIR, "render.mjs"), js, os.path.join(carpeta, "capa")],
+                       cwd=REMOTION_DIR, check=True, timeout=1200)
+    except Exception as e:
+        print(f"::warning::La capa Remotion fallo ({e}); el reel sale con los subtitulos de siempre", flush=True)
+        return None
+    print(f"::notice::Capa Remotion: {props['frames']} cuadros en {round(time.time() - t0, 1)} s", flush=True)
+    return os.path.join(carpeta, "capa", "c-*.png")
+
+
 async def _voz(text, mp3, voice=None):
     voice = voice or VOICE
     try:
@@ -1023,7 +1073,8 @@ def fx():
 LOGO = os.path.join(ROOT, "scripts/guineo/logo-guineo.png")
 
 
-def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, color, lote, gap=GAP, efectos=None):
+def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, color, lote, gap=GAP, efectos=None, capa_rm=None):
+    """capa_rm: lista; si viene, los subtitulos, la hora, las opciones y el boton los dibuja Remotion (aqui solo se anotan)."""
     efectos = efectos or {}
     dur = wav_dur + gap + extra
     n = round(dur * FPS)
@@ -1094,6 +1145,15 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     # sin tarjeta abajo: opciones debajo del subtitulo; con la tarjeta bajada (cara arriba), arriba bajo la marca
     ops_y = 1530 if cap_y == 1170 else 250
     boton_t0 = max(0.0, dur - 3.0) if efectos.get("boton") else None
+    if capa_rm is not None:
+        fin_esc = inicio + n / FPS
+        capa_rm.append({
+            "subs": subs_remotion(esc["texto"], marcas, wav_dur, inicio, fin_esc, cap_y, efectos.get("primera"), esc.get("resaltar", ())),
+            "horas": [{"ini": round(inicio, 3), "fin": round(fin_esc, 3), "y": cap_y - 120, "texto": str(esc["hora"]).upper()}] if esc.get("hora") else [],
+            "opciones": [{"ini": round(inicio, 3), "fin": round(fin_esc, 3), "y": ops_y, "items": [str(o) for o in esc["opciones"]]}] if esc.get("opciones") else [],
+            "boton": {"t0": round(inicio + boton_t0, 3), "texto": "SÍGUENOS"} if boton_t0 is not None else None,
+        })
+        caps, ops, boton_t0 = [], None, None
     capa = {}
     plano = np.full((H, W, 3), BG, np.uint8)
     for f in range(n):
@@ -1128,13 +1188,14 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
         if numero:
             nl = F.numero_layer(str(numero), t, size=300 if len(str(numero)) <= 5 else 220)
             im.alpha_composite(nl, (0, 240 + baja + 60 + 210 - nl.height // 2 + int((1 - e) * 70)))
-        cur = caps[0][1]
-        for ini, txt in caps:
-            if t >= ini:
-                cur = txt
-        capa.setdefault(cur, caption_layer(cur))
-        im.alpha_composite(capa[cur], (0, cap_y))
-        if esc.get("hora"):
+        if caps:
+            cur = caps[0][1]
+            for ini, txt in caps:
+                if t >= ini:
+                    cur = txt
+            capa.setdefault(cur, caption_layer(cur))
+            im.alpha_composite(capa[cur], (0, cap_y))
+        if esc.get("hora") and capa_rm is None:
             capa.setdefault("__hora", hora_layer(str(esc["hora"]).upper()))
             im.alpha_composite(capa["__hora"], (0, cap_y - 120))
         if ops is not None:
@@ -1365,6 +1426,9 @@ def generar_reel(reel, idx, salida, clips, work, lote):
         franja.append("@GUINEOCOMUNICACIONES")  # handle siempre visible (Mui, 22/11)
     trans = ["barrido", "zoom", "glitch", "barrido", "flash", "zoom"]
     n_esc = len(vozes)
+    capa_rm = [] if (remotion_activo() and reel.get("remotion", True)) else None
+    if capa_rm is None and reel.get("remotion", True):
+        print(f"::warning::Reel {idx:02d}: Remotion no esta instalado, sale SIN la capa Remotion (avisar a Mui)", flush=True)
     for i, (esc, (wav, dur, marcas)) in enumerate(zip(reel["escenas"], vozes)):
         extra = 1.0 if i == n_esc - 1 else 0.0
         clip = orden[i % len(orden)] if orden else None
@@ -1377,7 +1441,7 @@ def generar_reel(reel, idx, salida, clips, work, lote):
             "tono": esc.get("tono"),
             "boton": i == n_esc - 1 and reel.get("boton", True),
         }
-        real = render_escena(esc, dur, marcas, clip, reel["etiqueta"], dest, inicio, total, extra, rgb(reel.get("color", "#2E7D4F")), lote, gap, efectos)
+        real = render_escena(esc, dur, marcas, clip, reel["etiqueta"], dest, inicio, total, extra, rgb(reel.get("color", "#2E7D4F")), lote, gap, efectos, capa_rm)
         with wave.open(wav) as w:
             sr = w.getframerate()
             a = np.frombuffer(w.readframes(w.getnframes()), np.int16)
@@ -1386,6 +1450,28 @@ def generar_reel(reel, idx, salida, clips, work, lote):
         partes.append(dest)
         cortes.append((inicio, esc))
         inicio += real
+    capa_png = None
+    if capa_rm is not None:
+        hx = lambda c: "#%02X%02X%02X" % tuple(c)
+        props = {"frames": round(inicio * FPS),
+                 "colores": {"acento": hx(Y), "acentoTexto": hx(YT), "acentoClaro": hx(YC), "ink": hx(INK), "oscuro": hx(BG)},
+                 "subs": [x for e in capa_rm for x in e["subs"]], "horas": [x for e in capa_rm for x in e["horas"]],
+                 "opciones": [x for e in capa_rm for x in e["opciones"]],
+                 "boton": next((e["boton"] for e in capa_rm if e["boton"]), None)}
+        os.makedirs(f"{pref}_rm", exist_ok=True)
+        capa_png = render_capa(props, f"{pref}_rm")
+        if capa_png is None:  # sin capa: se vuelven a dibujar las escenas con los subtitulos de siempre
+            ini2 = 0.0
+            for i, (esc, (wav, dur, marcas)) in enumerate(zip(reel["escenas"], vozes)):
+                extra = 1.0 if i == n_esc - 1 else 0.0
+                clip = orden[i % len(orden)] if orden else None
+                efectos = {
+                    "entrada": None if i == 0 else esc.get("transicion", "flash" if esc.get("destello") else trans[(i + idx) % len(trans)]),
+                    "salida": None if i == n_esc - 1 else "fade", "primera": i == 0,
+                    "franja": None if (esc.get("grafico") or {}).get("tipo") in ("cierre", "portada") else franja,
+                    "tono": esc.get("tono"), "boton": i == n_esc - 1 and reel.get("boton", True),
+                }
+                ini2 += render_escena(esc, dur, marcas, clip, reel["etiqueta"], partes[i], ini2, total, extra, rgb(reel.get("color", "#2E7D4F")), lote, gap, efectos)
     lista = f"{pref}.txt"
     with open(lista, "w") as fh:
         fh.writelines(f"file '{os.path.abspath(x)}'\n" for x in partes)
@@ -1421,9 +1507,19 @@ def generar_reel(reel, idx, salida, clips, work, lote):
         w.setframerate(SR)
         w.writeframes((mezcla * 32767).astype(np.int16).tobytes())
     out = os.path.join(salida, f"reel-{idx:02d}.mp4")
-    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lista, "-i", mix,
-                           "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
-                           "-shortest", "-movflags", "+faststart", out])
+    if capa_png:  # la capa Remotion va encima del reel ya armado (una sola recodificacion)
+        t0 = time.time()
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lista, "-i", mix,
+                               "-framerate", str(FPS), "-pattern_type", "glob", "-i", capa_png,
+                               "-filter_complex", "[0:v][2:v]overlay=0:0:eof_action=pass:format=auto,format=yuv420p[v]",
+                               "-map", "[v]", "-map", "1:a", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+                               "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
+                               "-shortest", "-movflags", "+faststart", out])
+        print(f"::notice::Montaje de la capa Remotion: {round(time.time() - t0, 1)} s", flush=True)
+    else:
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lista, "-i", mix,
+                               "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
+                               "-shortest", "-movflags", "+faststart", out])
     try:
         hoja_contacto(out, os.path.join(salida, f"contacto-{idx:02d}.jpg"))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.5", "-i", out, "-frames:v", "1", "-q:v", "2",

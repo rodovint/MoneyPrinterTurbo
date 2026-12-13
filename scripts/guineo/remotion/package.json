@@ -1,0 +1,18 @@
+{
+  "name": "guineo-remotion",
+  "private": true,
+  "description": "Capa grafica animada (Remotion) para los reels de Guineo Comunicaciones",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "capa": "node render.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.545",
+    "@remotion/fonts": "4.0.545",
+    "@remotion/renderer": "4.0.545",
+    "@remotion/cli": "4.0.545",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.545"
+  }
+}
