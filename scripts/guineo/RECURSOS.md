@@ -625,3 +625,9 @@ Repo: github.com/remotion-dev/remotion (videos con React). Mui: "usa herramienta
 - OJO ESCUDOS (Mui, 13/12/2026): lotes/img/escudos/universidad-catolica.png y catolica.png son de la U. CATÓLICA DE ECUADOR (U celeste). La Universidad Católica de CHILE (Cruzados) es otro club: su escudo debe llamarse u-catolica-chile.png. Nunca usar el de Ecuador para Chile ni al revés; revisar país antes de poner cualquier escudo.
 - Informe SAD: clip de la U. Católica de Chile = grabación de pantalla de Mui (TNT Sports, banderazo y formación en San Carlos de Apoquindo); Botafogo descenso = capturas de Mui (AS TV, Globo/@LSFUT, Santos 1-0 Botafogo). Material de TV: no va al repo público; solo con crédito en el video.
 - Escudos de la Primera División de CHILE (enviados por Mui, 13/12/2026) en lotes/img/escudos/ con sufijo "-chile" para no chocar con clubes homónimos (ej. everton-chile.png ≠ everton.png de Inglaterra): audax, cobresal, colocolo, coquimbo, deplaserena, deportes_concepcion, deportes_limache, everton, huachipato, nublense, ohiggins, palestino, udechile, udeconcepcion, unionlacalera (+ "-chile") y u-catolica-chile.png.
+
+## Pantallas tipo "diapositiva" en informes y videos largos (Mui, 13/12/2026)
+- Nada de que todo el texto "surfee" (paneo lateral) siempre: variar la animación de entrada en cada pantalla (caída desde arriba con rebote, golpe de zoom, aparición letra por letra, barrido/máscara, deslizamiento desde un lado, giro corto, desenfoque a nítido). Nunca el mismo efecto en 2 pantallas seguidas.
+- Enumeraciones (1, 2, 3 / uno, dos, tres): cada elemento aparece de a uno, sincronizado con la voz, cayendo desde arriba con sonido de caída/golpe.
+- Al inicio (gancho y contexto) usar más clips y fotos en movimiento y menos pantallas de solo texto.
+- Sigue valiendo: ninguna imagen igual más de 2,5 s y ningún elemento tapa a otro.
