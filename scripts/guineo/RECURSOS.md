@@ -15,6 +15,7 @@ Resumen de lo que manda HOY (cuando dos secciones de abajo chocan, gana la más 
 - **Imágenes:** foto real del protagonista (Commons o de Mui) en el gancho; dibujos de Cloudflare sin caras reales, anatomía revisada; caras nunca tapadas (`"foco"` en png y fotos de perfil); escudos de los dos equipos o de ninguno, del club y país correctos (Barcelona SC = `Barcelonasc.png`, ya automático); todo reel de partido con una alineación (si existe publicada).
 - **Clips:** el que Mui pide va sí o sí (máx. 3 s; capturas de pantalla hasta 6 s), estilo Guineo (ventana TV, flash, cámara lenta, zoom a la cara), con crédito, nunca al repo público. Previas con hora de Ecuador.
 - **Datos:** primero el conector API-Football (`futbol_*`) y la habilidad football-docs; gráficos nuevos `estadisticas` y `tabla` (ver abajo). Toda cifra con fuente.
+- **Remotion (Mui, 13/12):** herramientas de Remotion en TODOS los reels de Guineo (noticias, alertas, SRF, legionarios, Rebobina y Animación), no solo en Animación: capa gráfica animada encima del video de siempre (ver sección "Remotion en todos los reels").
 - **Entrega:** el agente sube audios y genera (salvo que Mui pida "solo el JSON"), revisa la hoja de contacto y entrega mp4 + textos SEO de YouTube (2 títulos), TikTok y Facebook→Instagram (1.ª línea: la página y por qué seguirla) en el MISMO mensaje. Metricool solo lo que Mui nombra.
 
 ## Reglas fijas (vienen del doc "Guineo Comunicaciones — Recursos y habilidades para videos")
@@ -597,3 +598,13 @@ Lo que Mui pidió sumar. Fuente: artículo de Finn en X (capturas de Mui, 09/12)
 - **Escudo de Barcelona SC automático:** si un equipo se llama "Barcelona"/"Barcelona SC" y no trae `"escudo"`, el generador usa `Barcelonasc.png` (regla del 06/12 ya no depende del agente). FC Barcelona sigue siendo `fc-barcelona`.
 - **Aviso de duración** del generador actualizado a 30–40 s (antes avisaba solo pasado 36 s).
 - PROMPT-JSON-REEL.md: corregido el ejemplo que usaba `barcelona.png` y agregados los gráficos nuevos.
+
+## Remotion en todos los reels (Mui, 13/12 — OBLIGATORIO en TODOS los agentes y conversaciones)
+Repo: github.com/remotion-dev/remotion (videos con React). Mui: "usa herramientas de Remotion en todos los reels de Guineo, no solo en la animación".
+- **Qué hace Remotion en cada reel (la capa gráfica):** subtítulos kinéticos palabra por palabra sincronizados con los tiempos de whisper (palabra clave en el color del club), gancho de los primeros 3 s con entrada animada (golpe, sacudón, letras que caen), marcadores tipo TV, gráficos `estadisticas` y `tabla` animados, reloj del partido, mapas o rutas, hora de las previas, placa final y botón "SÍGUENOS", transiciones entre escenas.
+- **Qué NO hace:** no reemplaza `generar.py` ni `animar.py` ni la plastilina, los clips, las fotos ni la voz. La capa sale con fondo transparente (ProRes 4444 o WebM con alfa) y ffmpeg la monta encima del video de siempre. Así no se rompe lo que ya funciona.
+- **Estilo:** el de siempre de Guineo (colores del club, escudos de los dos o de ninguno, números en cifras, caras nunca tapadas, sin emojis en gráficos). Todo gráfico sigue pasando por la habilidad arte-y-gifs.
+- **Medir:** comparar retención y "se quedaron para mirar" de los reels con capa Remotion contra los anteriores; si un recurso de Remotion baja la retención, se quita y se anota aquí.
+- **Licencia:** gratis para individuos y equipos de hasta 3 personas, incluso para uso comercial; con 4 o más personas se paga licencia de empresa (en Remotion 5.0 también cuentan freelancers y fundadores). Si Guineo llega a 4+, avisar a Mui antes de seguir.
+- **Costo de render:** necesita Node + Chromium en la Action; es más lento que ffmpeg. Renderizar solo la capa (no el video entero) y reutilizar plantillas.
+- **Estado (13/12):** pendiente construir el módulo compartido de plantillas Remotion. Mientras no exista, los agentes generan con `generar.py` como siempre y le avisan a Mui que el reel salió sin capa Remotion (nunca en silencio).
