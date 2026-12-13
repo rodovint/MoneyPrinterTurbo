@@ -1143,13 +1143,25 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     portada = portada_layer(g, color, cara) if g and g.get("tipo") == "portada" else None
     ops = opciones_layer(esc["opciones"]) if esc.get("opciones") else None
     # sin tarjeta abajo: opciones debajo del subtitulo; con la tarjeta bajada (cara arriba), arriba bajo la marca
-    ops_y = 1530 if cap_y == 1170 else 250
+    # 13/12 (Mui): nada se tapa entre si (textos, tarjetas, horas, opciones, botones); solo el fondo puede quedar debajo.
+    ops_y = 1530 if cap_y == 1170 else 275  # arriba: debajo de la marca y su etiqueta (terminan ~245)
+    hora_esc = esc.get("hora")
+    if hora_esc and g and g.get("tipo") == "partido" and g.get("hora"):
+        hora_esc = None  # la tarjeta ya trae la hora en grande: repetirla tapaba el pie (estadio y fecha)
+    hora_y = cap_y - 120
+    if hora_esc and c is not None:
+        fondo_tarjeta = 240 + baja + c.height + 10
+        if hora_y < fondo_tarjeta:  # la pildora caeria sobre la tarjeta: va debajo del subtitulo
+            hora_y = cap_y + 250 if cap_y + 250 + 130 <= 1690 else None
+            if hora_y is None:
+                print(f"::warning::Sin lugar para la hora '{hora_esc}' sin tapar la tarjeta; se omite (la tarjeta o el texto deben decirla)", flush=True)
+                hora_esc = None
     boton_t0 = max(0.0, dur - 3.0) if efectos.get("boton") else None
     if capa_rm is not None:
         fin_esc = inicio + n / FPS
         capa_rm.append({
             "subs": subs_remotion(esc["texto"], marcas, wav_dur, inicio, fin_esc, cap_y, efectos.get("primera"), esc.get("resaltar", ())),
-            "horas": [{"ini": round(inicio, 3), "fin": round(fin_esc, 3), "y": cap_y - 120, "texto": str(esc["hora"]).upper()}] if esc.get("hora") else [],
+            "horas": [{"ini": round(inicio, 3), "fin": round(fin_esc, 3), "y": hora_y, "texto": str(hora_esc).upper()}] if hora_esc else [],
             "opciones": [{"ini": round(inicio, 3), "fin": round(fin_esc, 3), "y": ops_y, "items": [str(o) for o in esc["opciones"]]}] if esc.get("opciones") else [],
             "boton": {"t0": round(inicio + boton_t0, 3), "texto": "SÍGUENOS"} if boton_t0 is not None else None,
         })
@@ -1195,9 +1207,9 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
                     cur = txt
             capa.setdefault(cur, caption_layer(cur))
             im.alpha_composite(capa[cur], (0, cap_y))
-        if esc.get("hora") and capa_rm is None:
-            capa.setdefault("__hora", hora_layer(str(esc["hora"]).upper()))
-            im.alpha_composite(capa["__hora"], (0, cap_y - 120))
+        if hora_esc and capa_rm is None:
+            capa.setdefault("__hora", hora_layer(str(hora_esc).upper()))
+            im.alpha_composite(capa["__hora"], (0, hora_y))
         if ops is not None:
             im.alpha_composite(ops, (0, ops_y))
         if boton_t0 is not None:
