@@ -1,0 +1,157 @@
+[
+ {
+  "titulo": "Ángel Mena se va de Orense: el balance de su paso por Machala #Shorts",
+  "etiqueta": "ORENSE SC · FIN DE CONTRATO",
+  "club": "orense",
+  "franja": [
+   "2 TEMPORADAS EN EL BANANERO",
+   "DATOS: FOTMOB · ESPN · STUDIOFÚTBOL · DIARIO CORREO",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Ángel Mena deja la capital bananera del mundo, y se despidió con una frase.",
+    "voz": "mui",
+    "foto": "img/2026-11-23/mena.jpg",
+    "foco": [
+     0.55,
+     0.36
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "MENA SE VA|DE MACHALA",
+     "sobre": "ORENSE SC",
+     "fecha": "13.12.2026",
+     "pie": "EL BALANCE DE 2 TEMPORADAS"
+    }
+   },
+   {
+    "texto": "Llegó libre del Pachuca, como el bombazo del mercado.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/pachuca.png",
+     "sobre": "ENERO 2025",
+     "texto": "LLEGÓ LIBRE DE MÉXICO"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Al empezar el torneo, un desgarro en el muslo derecho lo frenó.",
+    "voz": "andrea",
+    "foto": "img/mena-orense/lesion.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "DESGARRO EN EL ISQUIOTIBIAL",
+     "sobre": "MARZO 2025"
+    },
+    "transicion": "barrido",
+    "suspenso": true
+   },
+   {
+    "texto": "Se perdió 2 partidos, y sin él, Orense quedó fuera de la Sudamericana.",
+    "voz": "andrea",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "2",
+     "texto": "PARTIDOS AFUERA · VOLVIÓ EL 10/03"
+    },
+    "transicion": "rota",
+    "dicho": "Se perdió dos partidos, y sin él, Orense quedó fuera de la Sudamericana."
+   },
+   {
+    "texto": "Emelec lo quiso 2 veces, y el Bananero nunca lo soltó.",
+    "voz": "andrea",
+    "dicho": "Emelec lo quiso dos veces, y el Bananero nunca lo soltó.",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/emelec.png",
+     "sobre": "FEBRERO Y JUNIO 2026",
+     "texto": "ORENSE PEDÍA USD 150.000"
+    },
+    "transicion": "flash"
+   },
+   {
+    "texto": "En 2 temporadas sumó 56 partidos y 10 goles.",
+    "voz": "andrea",
+    "dicho": "En dos temporadas sumó cincuenta y seis partidos y diez goles.",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "10",
+     "texto": "GOLES EN 56 PARTIDOS"
+    },
+    "transicion": "barrido",
+    "hinchada": true
+   },
+   {
+    "texto": "Este año marcó 5, y vio una roja a los 5 minutos en el Capwell.",
+    "voz": "andrea",
+    "dicho": "Este año marcó cinco, y vio una roja a los cinco minutos en el Capwell.",
+    "foto": "img/2026-11-23/mena.jpg",
+    "foco": [
+     0.55,
+     0.36
+    ],
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "5 GOLES · 2 ASIST. · 1 ROJA",
+     "sobre": "SU 2026 EN LIGAPRO"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Se le acabó el contrato, y dijo: me voy con la cabeza en alto.",
+    "voz": "mui",
+    "foto": "img/mena-orense/despedida.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cita",
+     "texto": "Me voy con la cabeza en alto.",
+     "autor": "Ángel Mena, en Zapping"
+    },
+    "transicion": "flash",
+    "destello": true,
+    "tono": "recuerdo"
+   },
+   {
+    "texto": "Síguenos para no perderte nada del fútbol orense.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/orense.png",
+     "sobre": "SÍGUENOS",
+     "texto": "@GUINEOCOMUNICACIONES"
+    },
+    "transicion": "rota"
+   },
+   {
+    "texto": "¿Ángel Mena cumplió en Machala, sí o no?",
+    "voz": "mui",
+    "foto": "img/2026-11-23/mena.jpg",
+    "foco": [
+     0.55,
+     0.36
+    ],
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿CUMPLIÓ EN MACHALA?",
+     "sobre": "ÁNGEL MENA"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "transicion": "barrido"
+   }
+  ]
+ }
+]
