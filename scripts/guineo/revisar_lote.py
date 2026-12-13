@@ -107,6 +107,8 @@ def revisar_reel(r, n, base):
                     av.append(f"{donde}: no existe el escudo {esc_q}; sin los dos escudos la tarjeta sale sin ninguno (17/11)")
             if g.get("tipo") == "partido" and not g.get("hora"):
                 av.append(f"{donde}: tarjeta partido sin \"hora\"; en previas va la hora de Ecuador (12/12)")
+            if g.get("tipo") == "partido" and g.get("hora") and e.get("hora"):
+                av.append(f"{donde}: \"hora\" de escena + tarjeta partido con hora: sale repetida y tapa el pie de la tarjeta; deja solo la de la tarjeta (13/12)")
         for campo in ("foto", "video"):
             ruta = e.get(campo)
             if ruta and not os.path.exists(os.path.join(base, ruta)) and not ruta.startswith("privado/"):
