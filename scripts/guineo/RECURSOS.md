@@ -631,3 +631,4 @@ Repo: github.com/remotion-dev/remotion (videos con React). Mui: "usa herramienta
 - Enumeraciones (1, 2, 3 / uno, dos, tres): cada elemento aparece de a uno, sincronizado con la voz, cayendo desde arriba con sonido de caída/golpe.
 - Al inicio (gancho y contexto) usar más clips y fotos en movimiento y menos pantallas de solo texto.
 - Sigue valiendo: ninguna imagen igual más de 2,5 s y ningún elemento tapa a otro.
+- Música de informes especiales (Mui, 13/12/2026): eligió el estilo "Noticiero" (electrónica moderna 108 bpm, Mi menor), compuesta con código, sin derechos: scripts/guineo/informe-sad/musica_synth.py (build('noticiero', duración)); muestra en lotes/musica/noticiero-guineo.wav. Mezcla: 55 % en el arranque sin voz, 15 % bajo la narración, 40 % en las pantallas de capítulo.
