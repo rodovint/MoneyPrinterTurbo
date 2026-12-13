@@ -22,9 +22,10 @@ def chrome(im,concl=False):
     T(d,(300,64),'INFORME ESPECIAL · SAD',INT(30),YEL if concl else BLK)
     T(d,(W-50,64),'GUINEO COMUNICACIONES',INT(28),WH,'rm',st=3)
     return im
-LAST=[None]
+LAST=[None]; THEME=[None]
+def th(n): THEME[0]=None if n is None else '/home/claude/arte/'+n+'.png'
 def bg(col=DARK,col2=None,split=False):
-    im=Image.new('RGB',(W,H),col); LAST[0]=im.copy()
+    im=Image.open(THEME[0]).convert('RGB') if (col==DARK and not col2 and THEME[0]) else Image.new('RGB',(W,H),col); LAST[0]=im.copy()
     if col2:
         d=ImageDraw.Draw(im); d.polygon([(1250,0),(W,0),(W,H),(1050,H)] if not split else [(0,0),(700,0),(880,H),(0,H)],fill=col2)
     LAST[0]=im.copy(); return im
@@ -38,7 +39,7 @@ def gauge(im,cx,cy,r,val,nc=WH):
         c=tuple(int(RED[k]+(GRN[k]-RED[k])*i/59) for k in range(3)); d.arc([cx-r,cy-r,cx+r,cy+r],180+i*3,183.5+i*3,fill=c,width=44)
     a=math.radians(180+val*180); d.line([cx,cy,cx+math.cos(a)*(r-20),cy+math.sin(a)*(r-20)],fill=nc,width=14); d.ellipse([cx-22,cy-22,cx+22,cy+22],fill=nc)
     T(d,(cx-r,cy+46),'QUIEBRA',INT(28),RED); T(d,(cx+r,cy+46),'ÉXITO',INT(28),GRN)
-def title(txt,sub=None,col=GV,bgc=BLK):
+def title(txt,sub=None,col=GV,bgc=DARK):
     im=bg(bgc); d=ImageDraw.Draw(im); T(d,(W//2,470),txt,ANT(150),col)
     if sub: T(d,(W//2,620),sub,INT(48))
     return chrome(im)
@@ -160,14 +161,14 @@ def dentons():
     T(d,(320,700),'Fuente: dentons.com',INT(30),(90,90,90),'lm')
     return chrome(im)
 def concl(i):
-    im=Image.new('RGB',(W,H),YEL); d=ImageDraw.Draw(im); d.rectangle([0,230,W,600],fill=BLK)
+    im=Image.open('/home/claude/fondos2/rayos-amarillos.png').convert('RGB'); d=ImageDraw.Draw(im); d.rectangle([0,230,W,600],fill=BLK)
     T(d,(W//2,310),'CONCLUSIÓN',INT(50),YEL); T(d,(W//2,450),'UNA SAD NO SALVA NI HUNDE:',ANT(100),YEL); T(d,(W//2,690),'ACELERA LO QUE YA EXISTE',ANT(110),BLK)
     if i>0:
         for k,(t,c) in enumerate((('PROYECTO SERIO → DESPEGA',GRN),('DUEÑO AVENTURERO → SE ESTRELLA',RED))):
             d.rounded_rectangle([260+k*720,790,940+k*720,870],20,fill=BLK); T(d,(600+k*720,830),t,INT(32),c)
     return chrome(im,True)
 def siono():
-    im=Image.new('RGB',(W,H),YEL); d=ImageDraw.Draw(im); T(d,(W//2,260),'¿LE CONFIARÍAS TU EQUIPO A UN DUEÑO?',ANT(80),BLK)
+    im=Image.open('/home/claude/fondos2/rayos-amarillos.png').convert('RGB'); d=ImageDraw.Draw(im); T(d,(W//2,260),'¿LE CONFIARÍAS TU EQUIPO A UN DUEÑO?',ANT(80),BLK)
     for x,t,c in ((660,'SÍ',GRN),(1260,'NO',RED)): d.rounded_rectangle([x-220,420,x+220,720],40,fill=BLK); T(d,(x,570),t,ANT(180),c)
     return chrome(im,True)
 def cierre():
