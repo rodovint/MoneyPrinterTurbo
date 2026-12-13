@@ -613,3 +613,7 @@ Repo: github.com/remotion-dev/remotion (videos con React). Mui: "usa herramienta
 ## Hora repetida en la tarjeta de partido (13/12, reel IDV vs Barcelona)
 - Si la escena usa la tarjeta `"partido"` con `"hora"`, NO se pone además `"hora"` a nivel de escena: la píldora grande sale repetida y tapa el pie de la tarjeta (estadio y fecha). La hora grande de escena es para escenas SIN tarjeta de partido. revisar_lote.py lo avisa.
 - Tiempo real de la primera corrida con capa Remotion (reel de 40 s, 5 frases clonadas): corrida completa 19 min 53 s = preparar 2 min + Chatterbox 14 min 24 s + generar 3 min 6 s (de eso, capa Remotion 37 s + montaje 18 s) + instalar Remotion 7 s. Remotion suma ~1 min por reel en la Action.
+
+## Independiente del Valle NO es SAD (Mui, 13/12/2026)
+- Nunca presentar a IDV como ejemplo de Sociedad Anónima Deportiva ni de club-empresa en guiones, informes o SEO. Es un club con gestión privada, no una SAD.
+- Informe especial SAD: casos aprobados → éxitos: Brighton, Girona, Atlético de Madrid, Botafogo 2024, U. Católica de Chile (Cruzados SADP) + Golden State Warriors; fracasos: Botafogo 2026, Parma, Rangers, Bury, Málaga + Seattle SuperSonics. Formato 16:9 horizontal.
