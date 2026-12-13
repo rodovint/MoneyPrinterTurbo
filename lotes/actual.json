@@ -1,47 +1,84 @@
 [
  {
-  "titulo": "Independiente del Valle negocia con Diego Martínez para reemplazar a Joaquín Papa #Shorts",
-  "etiqueta": "INDEPENDIENTE DEL VALLE · NUEVO DT",
-  "club": "idv",
+  "titulo": "IDV vs Barcelona SC hoy 14:00: el Ídolo cierra el año con cambio en el arco #Shorts",
+  "etiqueta": "LIGAPRO 2026 · FECHA 10 DEL HEXAGONAL",
+  "club": "barcelona",
   "franja": [
-   "JOAQUÍN PAPA SE VA AL FLAMENGO",
-   "INFORMA CÉSAR LUIS MERLO · STUDIOFÚTBOL",
+   "HOY 14:00 · IDV VS BARCELONA SC",
+   "ESTADIO BANCO GUAYAQUIL · ZAPPING",
+   "BOLETERÍA SOLIDARIA POR LAS LLUVIAS",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "Independiente del Valle ya busca técnico, y el elegido dirigió a Boca.",
+    "texto": "Hoy a las 14:00, el Ídolo cierra el año en Sangolquí, con un cambio bajo los 3 palos.",
+    "dicho": "Hoy a las dos de la tarde, el Ídolo cierra el año en Sangolquí, con un cambio bajo los tres palos.",
     "voz": "mui",
-    "foto": "img/idv-martinez/martinez-v.jpg",
+    "foto": "img/idv-bsc-cierre/arquero.png",
     "foco": [
-     0.465,
-     0.2
+     0.5,
+     0.4
     ],
     "movimiento": "zoom_in",
-    "credito": "Foto: StudioFútbol",
     "grafico": {
      "tipo": "portada",
-     "texto": "EL VALLE|YA ELIGIÓ DT",
-     "sobre": "INDEPENDIENTE DEL VALLE",
-     "fecha": "12.12.2026",
-     "pie": "EL CAMPEÓN BUSCA TÉCNICO"
-    }
-   },
-   {
-    "texto": "Joaquín Papa firmó por 2 años con Flamengo, tras el triplete.",
-    "voz": "andrea",
-    "dicho": "Joaquín Papa firmó por dos años con Flamengo, tras el triplete.",
-    "movimiento": "paneo_der",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/flamengo.png",
-     "sobre": "JOAQUÍN PAPA",
-     "texto": "SE VA A BRASIL"
+     "texto": "EL ÍDOLO|CIERRA EL AÑO",
+     "sobre": "HOY 14:00 · SANGOLQUÍ",
+     "fecha": "13.12.2026",
+     "equipos": [
+      {
+       "escudo": "img/escudos/idv.png"
+      },
+      {
+       "escudo": "img/escudos/Barcelonasc.png"
+      }
+     ],
+     "pie": "CAMBIO BAJO LOS 3 PALOS"
     },
-    "transicion": "glitch"
+    "suspenso": true
    },
    {
-    "texto": "LigaPro, Supercopa y Copa Ecuador: los rayados se quedaron con todo.",
+    "texto": "Es la fecha 10, la última del hexagonal, en el estadio Banco Guayaquil.",
+    "dicho": "Es la fecha diez, la última del hexagonal, en el estadio Banco Guayaquil.",
+    "voz": "andrea",
+    "movimiento": "quieto",
+    "hora": "HOY 14:00",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "IDV",
+       "color": "#1F6FC5",
+       "escudo": "img/escudos/idv.png"
+      },
+      {
+       "nombre": "BARCELONA",
+       "color": "#FFD100",
+       "escudo": "img/escudos/Barcelonasc.png"
+      }
+     ],
+     "hora": "HOY · 14:00",
+     "pie": "ESTADIO BANCO GUAYAQUIL · FECHA 10"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Los toreros ya no alcanzan la Libertadores, pero tienen la Sudamericana 2027.",
+    "dicho": "Los toreros ya no alcanzan la Libertadores, pero tienen la Sudamericana dos mil veintisiete.",
+    "voz": "andrea",
+    "movimiento": "zoom_in",
+    "resaltar": [
+     "Sudamericana"
+    ],
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "56",
+     "texto": "PUNTOS · 6.º · SUDAMERICANA 2027"
+    },
+    "transicion": "zoom"
+   },
+   {
+    "texto": "Enfrente estará el campeón: los rayados ganaron LigaPro, Supercopa y Copa Ecuador.",
     "voz": "andrea",
     "foto": "img/idv-martinez/trofeos.png",
     "movimiento": "subir",
@@ -50,98 +87,82 @@
      "texto": "TRIPLETE 2026",
      "sobre": "INDEPENDIENTE DEL VALLE"
     },
-    "transicion": "barrido",
+    "transicion": "flash",
     "tono": "celebracion"
    },
    {
-    "texto": "Para reemplazarlo, ya entrevistaron a un argentino que siempre les gustó.",
+    "texto": "Y será la despedida de Joaquín Papa, que se va al Flamengo.",
     "voz": "andrea",
-    "foto": "img/idv-martinez/banco.png",
-    "movimiento": "zoom_out",
+    "movimiento": "paneo_der",
     "grafico": {
-     "tipo": "titular",
-     "texto": "UN ARGENTINO EN LA MIRA",
-     "sobre": "EL BANCO ESTÁ VACÍO"
+     "tipo": "escudo",
+     "escudo": "img/escudos/flamengo.png",
+     "sobre": "JOAQUÍN PAPA",
+     "texto": "SE DESPIDE"
     },
-    "transicion": "rota",
-    "suspenso": true
+    "transicion": "glitch"
    },
    {
-    "texto": "Es Diego Martínez, y ya negocian la parte económica.",
+    "texto": "José Contreras no estará: Trobbiani le dio el arco a José Luis Angulo.",
     "voz": "mui",
-    "foto": "img/idv-martinez/martinez-v.jpg",
-    "foco": [
-     0.465,
-     0.2
+    "foto": "img/idv-bsc-cierre/guantes.png",
+    "movimiento": "zoom_in",
+    "resaltar": [
+     "Angulo."
     ],
-    "movimiento": "paneo_izq",
-    "credito": "Foto: StudioFútbol",
     "grafico": {
      "tipo": "titular",
-     "texto": "DIEGO MARTÍNEZ",
-     "sobre": "EL PRINCIPAL CANDIDATO"
+     "texto": "JOSÉ LUIS ANGULO",
+     "sobre": "AL ARCO DEL ÍDOLO"
     },
     "transicion": "flash",
     "destello": true,
     "tono": "urgente"
    },
    {
-    "texto": "Ascendió con Tigre, y lo llevó a una final de la Copa de la Liga.",
-    "voz": "andrea",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/tigre.png",
-     "sobre": "TIGRE 2021-2023",
-     "texto": "ASCENSO Y FINAL EN 2022"
-    },
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Dirigió a Boca en 2024, y hace poco dejó Huracán.",
-    "voz": "andrea",
-    "dicho": "Dirigió a Boca en dos mil veinticuatro, y hace poco dejó Huracán.",
-    "movimiento": "quieto",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/huracan.png",
-     "sobre": "BOCA 2024 · HURACÁN 2026",
-     "texto": "SALIÓ EL 26/11"
-    },
-    "transicion": "zoom"
-   },
-   {
-    "texto": "Síguenos para no perderte los movimientos de nuestros clubes.",
+    "texto": "Y la boletería tendrá una campaña por los damnificados de las lluvias.",
     "voz": "mui",
+    "foto": "img/idv-bsc-cierre/solidaria.png",
     "movimiento": "zoom_out",
     "grafico": {
+     "tipo": "titular",
+     "texto": "BOLETERÍA SOLIDARIA",
+     "sobre": "POR LOS DAMNIFICADOS DE LAS LLUVIAS"
+    },
+    "transicion": "rota"
+   },
+   {
+    "texto": "Síguenos para enterarte de partidos como este.",
+    "voz": "mui",
+    "movimiento": "paneo_izq",
+    "grafico": {
      "tipo": "escudo",
-     "escudo": "img/escudos/independiente-del-valle.png",
+     "escudo": "img/escudos/Barcelonasc.png",
      "sobre": "SÍGUENOS",
      "texto": "@GUINEOCOMUNICACIONES"
     },
     "transicion": "glitch"
    },
    {
-    "texto": "¿Es Martínez el técnico ideal para el Valle, sí o no?",
+    "texto": "¿El Ídolo se despide del año con triunfo, sí o no?",
     "voz": "mui",
-    "foto": "img/idv-martinez/martinez-v.jpg",
+    "foto": "img/idv-bsc-cierre/arquero.png",
     "foco": [
-     0.465,
-     0.2
+     0.5,
+     0.4
     ],
     "movimiento": "zoom_out",
-    "credito": "Foto: StudioFútbol",
     "grafico": {
      "tipo": "titular",
-     "texto": "¿EL DT IDEAL?",
-     "sobre": "INDEPENDIENTE DEL VALLE"
+     "texto": "¿CIERRA CON TRIUNFO?",
+     "sobre": "BARCELONA SC"
     },
     "opciones": [
      "SÍ",
      "NO"
     ],
-    "transicion": "barrido"
+    "hinchada": true,
+    "transicion": "zoom"
    }
   ]
  }
