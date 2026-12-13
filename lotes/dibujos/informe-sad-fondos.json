@@ -1,0 +1,15 @@
+{
+  "modelo": "4b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic lighting, rich saturated colors. Wide horizontal background, calm composition with empty space in the center for text. No text, no letters, no numbers, no logos, no crests, no sponsors anywhere. No recognizable real people, no visible faces.",
+  "ancho": 1280,
+  "alto": 720,
+  "escenas": [
+    {"id": "ley", "seed": 201, "referencias": [0], "prompt": "Horizontal illustration: a judge's wooden gavel resting on a stack of legal documents next to a football, on a dark wooden desk, soft green desk lamp light."},
+    {"id": "dinero", "seed": 202, "referencias": [0], "prompt": "Horizontal illustration: stacks of dollar banknotes and a football on a boardroom table, dramatic low light, shadows."},
+    {"id": "asamblea", "seed": 203, "referencias": [0], "prompt": "Horizontal illustration: a members' assembly seen from behind, many people with raised hands voting in a large hall, backs only, no faces, warm light."},
+    {"id": "candado", "seed": 204, "referencias": [0], "prompt": "Horizontal illustration: the closed gate of an empty football stadium at night with a big open padlock and a loose chain hanging, moody blue light."},
+    {"id": "estadio-noche", "seed": 205, "referencias": [0], "prompt": "Horizontal illustration: an empty football stadium at night with floodlights on, half of the stands painted yellow and the other half blue, wide shot."},
+    {"id": "contrato", "seed": 206, "referencias": [0], "prompt": "Horizontal illustration: a hand signing a contract with a fountain pen, a football shirt folded beside it, no face, close-up, office light."}
+  ]
+}
