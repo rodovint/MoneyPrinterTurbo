@@ -638,3 +638,5 @@ Repo: github.com/remotion-dev/remotion (videos con React). Mui: "usa herramienta
 
 - (14/12) lotes/img/capturas/javier-ruiz-noboa.png y javier-ruiz-noboa-vertical.png: captura del post de X de Javier Ruiz (@Jrnochi, 14/12/2026 08:13, "¡NOBOA DECLINÓ SU CANDIDATURA!"), enviada por Mui. Solo el texto (la imagen de TV de Ecuavisa NO va al repo). Crédito: "Captura de X · Javier Ruiz (@Jrnochi)".
 - (14/12) Dibujos de Cloudflare reutilizables en lotes/img/reels-1412/: taxis (plantel en buzo amarillo bajando de taxis frente a un estadio andino), tension (hinchas rojo y amarillo de espaldas, con las manos en la cabeza), urna (urna con cinta amarilla en la explanada vacía), maleta (maleta y pizarra en el banco de un estadio en el valle, al atardecer).
+- (14/12, hoja de contacto) La fuente de los gráficos NO tiene la flecha "→" (sale como cuadro, igual que los emojis): en "texto"/"sobre"/"pie" usar "·" o palabras ("A", "Y DESPUÉS").
+- (14/12) Una escena con captura de pantalla (foto con texto, ej. un post de X) va SIN gráfico encima ("grafico": {"tipo": "ninguno"}): la tarjeta "cita" tapó el texto de la captura.
