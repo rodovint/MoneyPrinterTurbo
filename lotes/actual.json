@@ -1,340 +1,5 @@
 [
  {
-  "titulo": "Independiente del Valle vs Barcelona SC: lo que pasó antes del pitazo #Shorts",
-  "etiqueta": "LIGAPRO 2026 · FECHA 10 DEL HEXAGONAL",
-  "club": "barcelona",
-  "franja": [
-   "IDV VS BARCELONA SC · SANGOLQUÍ",
-   "DATOS: EL DIARIO · EL COMERCIO · METRO ECUADOR",
-   "@GUINEOCOMUNICACIONES"
-  ],
-  "escenas": [
-   {
-    "texto": "El Ídolo cerró el año en Sangolquí, pero lo más raro pasó antes del pitazo.",
-    "voz": "mui",
-    "foto": "img/reels-1412/taxis.png",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "portada",
-     "texto": "¿QUÉ PASÓ|ANTES DEL PITAZO?",
-     "sobre": "IDV VS BARCELONA SC",
-     "fecha": "13.12.2026",
-     "equipos": [
-      {
-       "escudo": "img/escudos/idv.png"
-      },
-      {
-       "escudo": "img/escudos/Barcelonasc.png"
-      }
-     ],
-     "pie": "EL ÚLTIMO PARTIDO DEL AÑO"
-    }
-   },
-   {
-    "texto": "Los jugadores llegaron bajándose de varios taxis amarillos.",
-    "voz": "andrea",
-    "movimiento": "paneo_der",
-    "resaltar": [
-     "taxis"
-    ],
-    "grafico": {
-     "tipo": "titular",
-     "texto": "EN TAXIS AMARILLOS",
-     "sobre": "LA LLEGADA DEL PLANTEL"
-    },
-    "transicion": "glitch"
-   },
-   {
-    "texto": "Circuló que el bus se retrasó, y el club no dio explicación.",
-    "voz": "andrea",
-    "movimiento": "subir",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "¿Y EL BUS?",
-     "sobre": "SIN EXPLICACIÓN OFICIAL"
-    },
-    "transicion": "barrido",
-    "suspenso": true
-   },
-   {
-    "texto": "Enfrente estaba el campeón, con LigaPro, Supercopa y Copa Ecuador.",
-    "voz": "andrea",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/idv.png",
-     "sobre": "EL RIVAL",
-     "texto": "TRIPLETE NACIONAL 2026"
-    },
-    "transicion": "rota"
-   },
-   {
-    "texto": "Al 50, Yordi Vernaza adelantó a los toreros.",
-    "dicho": "Al cincuenta, Yordi Vernaza adelantó a los toreros.",
-    "voz": "andrea",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "marcador",
-     "equipos": [
-      {
-       "nombre": "IDV",
-       "color": "#1F6FC5",
-       "escudo": "img/escudos/idv.png",
-       "goles": 0
-      },
-      {
-       "nombre": "BARCELONA",
-       "color": "#FFD100",
-       "escudo": "img/escudos/Barcelonasc.png",
-       "goles": 1
-      }
-     ],
-     "pie": "VERNAZA 50'"
-    },
-    "transicion": "flash",
-    "destello": true,
-    "hinchada": true
-   },
-   {
-    "texto": "Pero 5 minutos después, Reasco empató para el Valle.",
-    "dicho": "Pero cinco minutos después, Reasco empató para el Valle.",
-    "voz": "andrea",
-    "movimiento": "paneo_izq",
-    "grafico": {
-     "tipo": "marcador",
-     "equipos": [
-      {
-       "nombre": "IDV",
-       "color": "#1F6FC5",
-       "escudo": "img/escudos/idv.png",
-       "goles": 1
-      },
-      {
-       "nombre": "BARCELONA",
-       "color": "#FFD100",
-       "escudo": "img/escudos/Barcelonasc.png",
-       "goles": 1
-      }
-     ],
-     "pie": "REASCO 55' · ASIST. AARON RODRÍGUEZ"
-    },
-    "transicion": "glitch"
-   },
-   {
-    "texto": "El canario cerró con 57 puntos y boleto a la Sudamericana.",
-    "dicho": "El canario cerró con cincuenta y siete puntos y boleto a la Sudamericana.",
-    "voz": "andrea",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "57",
-     "texto": "PUNTOS · SUDAMERICANA 2027"
-    },
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Síguenos para saber todo del Ídolo, dentro y fuera de la cancha.",
-    "voz": "andrea",
-    "movimiento": "subir",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/Barcelonasc.png",
-     "sobre": "SÍGUENOS",
-     "texto": "@GUINEOCOMUNICACIONES"
-    },
-    "transicion": "zoom"
-   },
-   {
-    "texto": "¿Tú llegarías en taxi a un partido así, sí o no?",
-    "voz": "mui",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "¿LLEGARÍAS EN TAXI?",
-     "sobre": "BARCELONA SC"
-    },
-    "opciones": [
-     "SÍ",
-     "NO"
-    ],
-    "transicion": "flash"
-   }
-  ]
- },
- {
-  "titulo": "Liga de Quito sin Libertadores: lo que pasó en Ambato #Shorts",
-  "etiqueta": "LIGAPRO 2026 · FECHA 10 DEL HEXAGONAL",
-  "club": "aucas",
-  "franja": [
-   "EL ÚLTIMO CUPO A LA LIBERTADORES 2027",
-   "DATOS: METRO ECUADOR · EL UNIVERSO · EXTRA · DEPORVITO",
-   "@GUINEOCOMUNICACIONES"
-  ],
-  "escenas": [
-   {
-    "texto": "Liga hizo su parte en Quito, pero su destino se jugaba en Ambato.",
-    "voz": "mui",
-    "foto": "img/reels-1412/tension.png",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "portada",
-     "texto": "LIGA MIRABA|A AMBATO",
-     "sobre": "LIBERTADORES 2027",
-     "fecha": "13.12.2026",
-     "equipos": [
-      {
-       "escudo": "img/escudos/liga-de-quito.png"
-      },
-      {
-       "escudo": "img/escudos/aucas.png"
-      }
-     ],
-     "pie": "UN SOLO CUPO EN JUEGO"
-    }
-   },
-   {
-    "texto": "Los albos vencieron 2-1 a Católica, con doblete de Estrada.",
-    "dicho": "Los albos vencieron dos a uno a Católica, con doblete de Estrada.",
-    "voz": "andrea",
-    "movimiento": "paneo_der",
-    "grafico": {
-     "tipo": "marcador",
-     "equipos": [
-      {
-       "nombre": "LIGA",
-       "color": "#0033A0",
-       "escudo": "img/escudos/liga-de-quito.png",
-       "goles": 2
-      },
-      {
-       "nombre": "CATÓLICA",
-       "color": "#4FB3E8",
-       "escudo": "img/escudos/universidad-catolica.png",
-       "goles": 1
-      }
-     ],
-     "pie": "DOBLETE DE MICHAEL ESTRADA"
-    },
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Pero dependían de Papá Aucas, que llegaba con un punto más.",
-    "voz": "andrea",
-    "movimiento": "subir",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "1",
-     "texto": "PUNTO DE VENTAJA · 61 VS 60"
-    },
-    "transicion": "glitch",
-    "suspenso": true
-   },
-   {
-    "texto": "En el Bellavista, la Celeste ya era subcampeona.",
-    "voz": "andrea",
-    "foto_commons": "Estadio Bellavista.JPG",
-    "movimiento": "paneo_izq",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/macara.png",
-     "sobre": "MACARÁ",
-     "texto": "YA ERA SUBCAMPEÓN"
-    },
-    "transicion": "rota"
-   },
-   {
-    "texto": "Al 39, Preciado abrió el marcador de penal.",
-    "dicho": "Al treinta y nueve, Preciado abrió el marcador de penal.",
-    "voz": "andrea",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "PENAL DE PRECIADO",
-     "sobre": "MINUTO 39"
-    },
-    "transicion": "flash",
-    "destello": true
-   },
-   {
-    "texto": "Serpa marcó en la reposición, y Mena sentenció en el complemento.",
-    "voz": "andrea",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "marcador",
-     "equipos": [
-      {
-       "nombre": "MACARÁ",
-       "color": "#4FB3E8",
-       "escudo": "img/escudos/macara.png",
-       "goles": 0
-      },
-      {
-       "nombre": "AUCAS",
-       "color": "#E30613",
-       "escudo": "img/escudos/aucas.png",
-       "goles": 3
-      }
-     ],
-     "pie": "PRECIADO 39' · SERPA 45+2' · MENA 51'"
-    },
-    "transicion": "barrido",
-    "hinchada": true,
-    "tono": "celebracion"
-   },
-   {
-    "texto": "Los orientales terminaron con 64, uno más que la U.",
-    "dicho": "Los orientales terminaron con sesenta y cuatro, uno más que la U.",
-    "voz": "andrea",
-    "movimiento": "paneo_der",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "64",
-     "texto": "PUNTOS · LIGA SE QUEDÓ EN 63"
-    },
-    "transicion": "zoom"
-   },
-   {
-    "texto": "Vuelven a la Libertadores desde la segunda fase previa.",
-    "voz": "andrea",
-    "movimiento": "subir",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "AUCAS: 2.ª FASE PREVIA",
-     "sobre": "LIBERTADORES 2027"
-    },
-    "transicion": "glitch"
-   },
-   {
-    "texto": "Síguenos para no perderte cómo se define nuestro fútbol.",
-    "voz": "andrea",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/aucas.png",
-     "sobre": "SÍGUENOS",
-     "texto": "@GUINEOCOMUNICACIONES"
-    },
-    "transicion": "rota"
-   },
-   {
-    "texto": "¿Liga perdió la Libertadores en Quito, o en Ambato?",
-    "voz": "mui",
-    "foto": "img/reels-1412/tension.png",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "¿DÓNDE LA PERDIÓ LIGA?",
-     "sobre": "LIBERTADORES 2027"
-    },
-    "opciones": [
-     "QUITO",
-     "AMBATO"
-    ],
-    "transicion": "flash"
-   }
-  ]
- },
- {
   "titulo": "Luis Noboa se baja de las elecciones de Barcelona SC: la razón #Shorts",
   "etiqueta": "BARCELONA SC · ELECCIONES 2026",
   "club": "barcelona",
@@ -351,7 +16,7 @@
     "foto": "img/2026-12-07/luis-noboa.jpg",
     "foco": [
      0.57,
-     0.22
+     0.32
     ],
     "movimiento": "zoom_in",
     "grafico": {
@@ -393,9 +58,7 @@
     "credito": "Captura de X · Javier Ruiz (@Jrnochi)",
     "movimiento": "zoom_in",
     "grafico": {
-     "tipo": "cita",
-     "texto": "Yo no me voy a inscribir.",
-     "autor": "Luis Noboa, a Diario Extra"
+     "tipo": "ninguno"
     },
     "transicion": "flash",
     "destello": true
@@ -521,7 +184,7 @@
      "tipo": "escudo",
      "escudo": "img/escudos/internacional.png",
      "sobre": "4 · MIGUEL ÁNGEL RAMÍREZ",
-     "texto": "SUDAMERICANA 2019 → INTERNACIONAL"
+     "texto": "SUDAMERICANA 2019 · INTERNACIONAL"
     },
     "transicion": "glitch"
    },
@@ -534,7 +197,7 @@
      "tipo": "escudo",
      "escudo": "img/escudos/leon.png",
      "sobre": "3 · RENATO PAIVA",
-     "texto": "LIGAPRO 2021 → LEÓN"
+     "texto": "LIGAPRO 2021 · LEÓN"
     },
     "transicion": "rota"
    },
@@ -547,7 +210,7 @@
      "tipo": "escudo",
      "escudo": "img/escudos/cruzazul.png",
      "sobre": "2 · MARTÍN ANSELMI",
-     "texto": "SUDAMERICANA 2022 → CRUZ AZUL → PORTO"
+     "texto": "SUDAMERICANA 2022 · CRUZ AZUL · PORTO"
     },
     "transicion": "barrido"
    },
@@ -572,7 +235,7 @@
      "tipo": "escudo",
      "escudo": "img/escudos/flamengo.png",
      "sobre": "1 · JOAQUÍN PAPA",
-     "texto": "TRIPLETE → FLAMENGO HASTA 2028"
+     "texto": "TRIPLETE · FLAMENGO HASTA 2028"
     },
     "transicion": "flash",
     "destello": true,
