@@ -1,150 +1,615 @@
 [
  {
-  "titulo": "Ángel Mena se va de Orense: el balance de su paso por Machala #Shorts",
-  "etiqueta": "ORENSE SC · FIN DE CONTRATO",
-  "club": "orense",
+  "titulo": "Independiente del Valle vs Barcelona SC: lo que pasó antes del pitazo #Shorts",
+  "etiqueta": "LIGAPRO 2026 · FECHA 10 DEL HEXAGONAL",
+  "club": "barcelona",
   "franja": [
-   "2 TEMPORADAS EN EL BANANERO",
-   "DATOS: FOTMOB · ESPN · STUDIOFÚTBOL · DIARIO CORREO",
+   "IDV VS BARCELONA SC · SANGOLQUÍ",
+   "DATOS: EL DIARIO · EL COMERCIO · METRO ECUADOR",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "Ángel Mena deja la capital bananera del mundo, y se despidió con una frase.",
+    "texto": "El Ídolo cerró el año en Sangolquí, pero lo más raro pasó antes del pitazo.",
     "voz": "mui",
-    "foto": "img/2026-11-23/mena.jpg",
-    "foco": [
-     0.55,
-     0.36
-    ],
+    "foto": "img/reels-1412/taxis.png",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "portada",
-     "texto": "MENA SE VA|DE MACHALA",
-     "sobre": "ORENSE SC",
+     "texto": "¿QUÉ PASÓ|ANTES DEL PITAZO?",
+     "sobre": "IDV VS BARCELONA SC",
      "fecha": "13.12.2026",
-     "pie": "EL BALANCE DE 2 TEMPORADAS"
+     "equipos": [
+      {
+       "escudo": "img/escudos/idv.png"
+      },
+      {
+       "escudo": "img/escudos/Barcelonasc.png"
+      }
+     ],
+     "pie": "EL ÚLTIMO PARTIDO DEL AÑO"
     }
    },
    {
-    "texto": "Llegó libre del Pachuca, como el bombazo del mercado.",
+    "texto": "Los jugadores llegaron bajándose de varios taxis amarillos.",
     "voz": "andrea",
     "movimiento": "paneo_der",
+    "resaltar": [
+     "taxis"
+    ],
     "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/pachuca.png",
-     "sobre": "ENERO 2025",
-     "texto": "LLEGÓ LIBRE DE MÉXICO"
+     "tipo": "titular",
+     "texto": "EN TAXIS AMARILLOS",
+     "sobre": "LA LLEGADA DEL PLANTEL"
     },
     "transicion": "glitch"
    },
    {
-    "texto": "Al empezar el torneo, un desgarro en el muslo derecho lo frenó.",
+    "texto": "Circuló que el bus se retrasó, y el club no dio explicación.",
     "voz": "andrea",
-    "foto": "img/mena-orense/lesion.png",
     "movimiento": "subir",
     "grafico": {
      "tipo": "titular",
-     "texto": "DESGARRO EN EL ISQUIOTIBIAL",
-     "sobre": "MARZO 2025"
+     "texto": "¿Y EL BUS?",
+     "sobre": "SIN EXPLICACIÓN OFICIAL"
     },
     "transicion": "barrido",
     "suspenso": true
    },
    {
-    "texto": "Se perdió 2 partidos, y sin él, Orense quedó fuera de la Sudamericana.",
+    "texto": "Enfrente estaba el campeón, con LigaPro, Supercopa y Copa Ecuador.",
     "voz": "andrea",
     "movimiento": "zoom_out",
     "grafico": {
-     "tipo": "cifra",
-     "valor": "2",
-     "texto": "PARTIDOS AFUERA · VOLVIÓ EL 10/03"
-    },
-    "transicion": "rota",
-    "dicho": "Se perdió dos partidos, y sin él, Orense quedó fuera de la Sudamericana."
-   },
-   {
-    "texto": "Emelec lo quiso 2 veces, y el Bananero nunca lo soltó.",
-    "voz": "andrea",
-    "dicho": "Emelec lo quiso dos veces, y el Bananero nunca lo soltó.",
-    "movimiento": "paneo_izq",
-    "grafico": {
      "tipo": "escudo",
-     "escudo": "img/escudos/emelec.png",
-     "sobre": "FEBRERO Y JUNIO 2026",
-     "texto": "ORENSE PEDÍA USD 150.000"
+     "escudo": "img/escudos/idv.png",
+     "sobre": "EL RIVAL",
+     "texto": "TRIPLETE NACIONAL 2026"
     },
-    "transicion": "flash"
+    "transicion": "rota"
    },
    {
-    "texto": "En 2 temporadas sumó 56 partidos y 10 goles.",
+    "texto": "Al 50, Yordi Vernaza adelantó a los toreros.",
+    "dicho": "Al cincuenta, Yordi Vernaza adelantó a los toreros.",
     "voz": "andrea",
-    "dicho": "En dos temporadas sumó cincuenta y seis partidos y diez goles.",
     "movimiento": "zoom_in",
     "grafico": {
-     "tipo": "cifra",
-     "valor": "10",
-     "texto": "GOLES EN 56 PARTIDOS"
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "IDV",
+       "color": "#1F6FC5",
+       "escudo": "img/escudos/idv.png",
+       "goles": 0
+      },
+      {
+       "nombre": "BARCELONA",
+       "color": "#FFD100",
+       "escudo": "img/escudos/Barcelonasc.png",
+       "goles": 1
+      }
+     ],
+     "pie": "VERNAZA 50'"
     },
-    "transicion": "barrido",
+    "transicion": "flash",
+    "destello": true,
     "hinchada": true
    },
    {
-    "texto": "Este año marcó 5, y vio una roja a los 5 minutos en el Capwell.",
+    "texto": "Pero 5 minutos después, Reasco empató para el Valle.",
+    "dicho": "Pero cinco minutos después, Reasco empató para el Valle.",
     "voz": "andrea",
-    "dicho": "Este año marcó cinco, y vio una roja a los cinco minutos en el Capwell.",
-    "foto": "img/2026-11-23/mena.jpg",
-    "foco": [
-     0.55,
-     0.36
-    ],
-    "movimiento": "paneo_der",
+    "movimiento": "paneo_izq",
     "grafico": {
-     "tipo": "titular",
-     "texto": "5 GOLES · 2 ASIST. · 1 ROJA",
-     "sobre": "SU 2026 EN LIGAPRO"
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "IDV",
+       "color": "#1F6FC5",
+       "escudo": "img/escudos/idv.png",
+       "goles": 1
+      },
+      {
+       "nombre": "BARCELONA",
+       "color": "#FFD100",
+       "escudo": "img/escudos/Barcelonasc.png",
+       "goles": 1
+      }
+     ],
+     "pie": "REASCO 55' · ASIST. AARON RODRÍGUEZ"
     },
     "transicion": "glitch"
    },
    {
-    "texto": "Se le acabó el contrato, y dijo: me voy con la cabeza en alto.",
-    "voz": "mui",
-    "foto": "img/mena-orense/despedida.png",
-    "movimiento": "zoom_in",
+    "texto": "El canario cerró con 57 puntos y boleto a la Sudamericana.",
+    "dicho": "El canario cerró con cincuenta y siete puntos y boleto a la Sudamericana.",
+    "voz": "andrea",
+    "movimiento": "zoom_out",
     "grafico": {
-     "tipo": "cita",
-     "texto": "Me voy con la cabeza en alto.",
-     "autor": "Ángel Mena, en Zapping"
+     "tipo": "cifra",
+     "valor": "57",
+     "texto": "PUNTOS · SUDAMERICANA 2027"
     },
-    "transicion": "flash",
-    "destello": true,
-    "tono": "recuerdo"
+    "transicion": "barrido"
    },
    {
-    "texto": "Síguenos para no perderte nada del fútbol orense.",
+    "texto": "Síguenos para saber todo del Ídolo, dentro y fuera de la cancha.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/Barcelonasc.png",
+     "sobre": "SÍGUENOS",
+     "texto": "@GUINEOCOMUNICACIONES"
+    },
+    "transicion": "zoom"
+   },
+   {
+    "texto": "¿Tú llegarías en taxi a un partido así, sí o no?",
     "voz": "mui",
     "movimiento": "zoom_out",
     "grafico": {
+     "tipo": "titular",
+     "texto": "¿LLEGARÍAS EN TAXI?",
+     "sobre": "BARCELONA SC"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "transicion": "flash"
+   }
+  ]
+ },
+ {
+  "titulo": "Liga de Quito sin Libertadores: lo que pasó en Ambato #Shorts",
+  "etiqueta": "LIGAPRO 2026 · FECHA 10 DEL HEXAGONAL",
+  "club": "aucas",
+  "franja": [
+   "EL ÚLTIMO CUPO A LA LIBERTADORES 2027",
+   "DATOS: METRO ECUADOR · EL UNIVERSO · EXTRA · DEPORVITO",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Liga hizo su parte en Quito, pero su destino se jugaba en Ambato.",
+    "voz": "mui",
+    "foto": "img/reels-1412/tension.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "LIGA MIRABA|A AMBATO",
+     "sobre": "LIBERTADORES 2027",
+     "fecha": "13.12.2026",
+     "equipos": [
+      {
+       "escudo": "img/escudos/liga-de-quito.png"
+      },
+      {
+       "escudo": "img/escudos/aucas.png"
+      }
+     ],
+     "pie": "UN SOLO CUPO EN JUEGO"
+    }
+   },
+   {
+    "texto": "Los albos vencieron 2-1 a Católica, con doblete de Estrada.",
+    "dicho": "Los albos vencieron dos a uno a Católica, con doblete de Estrada.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "LIGA",
+       "color": "#0033A0",
+       "escudo": "img/escudos/liga-de-quito.png",
+       "goles": 2
+      },
+      {
+       "nombre": "CATÓLICA",
+       "color": "#4FB3E8",
+       "escudo": "img/escudos/universidad-catolica.png",
+       "goles": 1
+      }
+     ],
+     "pie": "DOBLETE DE MICHAEL ESTRADA"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Pero dependían de Papá Aucas, que llegaba con un punto más.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "1",
+     "texto": "PUNTO DE VENTAJA · 61 VS 60"
+    },
+    "transicion": "glitch",
+    "suspenso": true
+   },
+   {
+    "texto": "En el Bellavista, la Celeste ya era subcampeona.",
+    "voz": "andrea",
+    "foto_commons": "Estadio Bellavista.JPG",
+    "movimiento": "paneo_izq",
+    "grafico": {
      "tipo": "escudo",
-     "escudo": "img/escudos/orense.png",
+     "escudo": "img/escudos/macara.png",
+     "sobre": "MACARÁ",
+     "texto": "YA ERA SUBCAMPEÓN"
+    },
+    "transicion": "rota"
+   },
+   {
+    "texto": "Al 39, Preciado abrió el marcador de penal.",
+    "dicho": "Al treinta y nueve, Preciado abrió el marcador de penal.",
+    "voz": "andrea",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "PENAL DE PRECIADO",
+     "sobre": "MINUTO 39"
+    },
+    "transicion": "flash",
+    "destello": true
+   },
+   {
+    "texto": "Serpa marcó en la reposición, y Mena sentenció en el complemento.",
+    "voz": "andrea",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "MACARÁ",
+       "color": "#4FB3E8",
+       "escudo": "img/escudos/macara.png",
+       "goles": 0
+      },
+      {
+       "nombre": "AUCAS",
+       "color": "#E30613",
+       "escudo": "img/escudos/aucas.png",
+       "goles": 3
+      }
+     ],
+     "pie": "PRECIADO 39' · SERPA 45+2' · MENA 51'"
+    },
+    "transicion": "barrido",
+    "hinchada": true,
+    "tono": "celebracion"
+   },
+   {
+    "texto": "Los orientales terminaron con 64, uno más que la U.",
+    "dicho": "Los orientales terminaron con sesenta y cuatro, uno más que la U.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "64",
+     "texto": "PUNTOS · LIGA SE QUEDÓ EN 63"
+    },
+    "transicion": "zoom"
+   },
+   {
+    "texto": "Vuelven a la Libertadores desde la segunda fase previa.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "AUCAS: 2.ª FASE PREVIA",
+     "sobre": "LIBERTADORES 2027"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Síguenos para no perderte cómo se define nuestro fútbol.",
+    "voz": "andrea",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/aucas.png",
      "sobre": "SÍGUENOS",
      "texto": "@GUINEOCOMUNICACIONES"
     },
     "transicion": "rota"
    },
    {
-    "texto": "¿Ángel Mena cumplió en Machala, sí o no?",
+    "texto": "¿Liga perdió la Libertadores en Quito, o en Ambato?",
     "voz": "mui",
-    "foto": "img/2026-11-23/mena.jpg",
-    "foco": [
-     0.55,
-     0.36
-    ],
+    "foto": "img/reels-1412/tension.png",
     "movimiento": "zoom_out",
     "grafico": {
      "tipo": "titular",
-     "texto": "¿CUMPLIÓ EN MACHALA?",
-     "sobre": "ÁNGEL MENA"
+     "texto": "¿DÓNDE LA PERDIÓ LIGA?",
+     "sobre": "LIBERTADORES 2027"
+    },
+    "opciones": [
+     "QUITO",
+     "AMBATO"
+    ],
+    "transicion": "flash"
+   }
+  ]
+ },
+ {
+  "titulo": "Luis Noboa se baja de las elecciones de Barcelona SC: la razón #Shorts",
+  "etiqueta": "BARCELONA SC · ELECCIONES 2026",
+  "club": "barcelona",
+  "franja": [
+   "INSCRIPCIÓN DE LISTAS: HOY HASTA LAS 17:00",
+   "DATOS: DIARIO EXTRA · PRIMICIAS · EL FUTBOLERO",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Hoy a las 17:00 se cierra la puerta en Barcelona, y un candidato ya se bajó.",
+    "dicho": "Hoy a las cinco de la tarde se cierra la puerta en Barcelona, y un candidato ya se bajó.",
+    "voz": "mui",
+    "foto": "img/2026-12-07/luis-noboa.jpg",
+    "foco": [
+     0.57,
+     0.22
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "UN CANDIDATO|SE BAJÓ",
+     "sobre": "ELECCIONES BARCELONA SC",
+     "fecha": "14.12.2026",
+     "pie": "LISTAS: HOY HASTA LAS 17:00"
+    }
+   },
+   {
+    "texto": "Cada lista necesitaba 204 firmas de socios habilitados.",
+    "dicho": "Cada lista necesitaba doscientas cuatro firmas de socios habilitados.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "204",
+     "texto": "FIRMAS · EL 5% DE 4.068 SOCIOS"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Y una copia de cédula por cada respaldo, según contó Luis Noboa.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "UNA CÉDULA POR FIRMA",
+     "sobre": "EL REQUISITO QUE LO FRENÓ"
+    },
+    "transicion": "glitch",
+    "suspenso": true
+   },
+   {
+    "texto": "Ese pedido lo complicó, y anunció que no se va a inscribir.",
+    "voz": "mui",
+    "foto": "img/capturas/javier-ruiz-noboa-vertical.png",
+    "credito": "Captura de X · Javier Ruiz (@Jrnochi)",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cita",
+     "texto": "Yo no me voy a inscribir.",
+     "autor": "Luis Noboa, a Diario Extra"
+    },
+    "transicion": "flash",
+    "destello": true
+   },
+   {
+    "texto": "Pero promete encabezar la defensa del club contra la venta.",
+    "voz": "andrea",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "«EL LÍDER DE LA NO VENTA»",
+     "sobre": "LUIS NOBOA"
+    },
+    "transicion": "rota"
+   },
+   {
+    "texto": "Así, Rafael Verduga es la única lista inscrita hasta esta mañana.",
+    "voz": "andrea",
+    "foto": "img/verduga/verduga.jpg",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "LISTA ÚNICA",
+     "sobre": "HASTA ESTA MAÑANA"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Su propuesta: convertir al Ídolo en sociedad anónima deportiva.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "PROPONE LA SAD",
+     "sobre": "RAFAEL VERDUGA"
+    },
+    "transicion": "zoom"
+   },
+   {
+    "texto": "La asamblea es el sábado 26, con quórum de la mitad más uno.",
+    "dicho": "La asamblea es el sábado veintiséis, con quórum de la mitad más uno.",
+    "voz": "andrea",
+    "foto": "img/reels-1412/urna.png",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "2.035",
+     "texto": "SOCIOS PARA EL QUÓRUM · 26/12"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Si te importa el futuro del canario, síguenos.",
+    "voz": "andrea",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/Barcelonasc.png",
+     "sobre": "SÍGUENOS",
+     "texto": "@GUINEOCOMUNICACIONES"
+    },
+    "transicion": "flash"
+   },
+   {
+    "texto": "¿Barcelona debe votar con una sola lista, sí o no?",
+    "voz": "mui",
+    "foto": "img/reels-1412/urna.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿UNA SOLA LISTA?",
+     "sobre": "ELECCIONES 26/12"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "transicion": "barrido"
+   }
+  ]
+ },
+ {
+  "titulo": "Independiente del Valle: el top de técnicos que exportó al mundo #Shorts",
+  "etiqueta": "TOP 5 · INDEPENDIENTE DEL VALLE",
+  "club": "idv",
+  "franja": [
+   "TOP 5 · LOS DT QUE SALIERON DEL VALLE",
+   "DATOS: TELEAMAZONAS · VISTAZO · PRIMICIAS · EXPRESO",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Al Valle se le va otro técnico, y esta vez se lo lleva un gigante.",
+    "voz": "mui",
+    "foto": "img/reels-1412/maleta.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "SE VA|OTRO TÉCNICO",
+     "sobre": "INDEPENDIENTE DEL VALLE",
+     "fecha": "14.12.2026",
+     "pie": "TOP 5 DE LOS QUE SALIERON"
+    }
+   },
+   {
+    "texto": "En el 5, Pablo Repetto, finalista de la Libertadores con los rayados.",
+    "dicho": "En el cinco, Pablo Repetto, finalista de la Libertadores con los rayados.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "5 · PABLO REPETTO",
+     "sobre": "FINAL DE LIBERTADORES 2016"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "En el 4, Miguel Ángel Ramírez, campeón de la Sudamericana, que voló al Inter.",
+    "dicho": "En el cuatro, Miguel Ángel Ramírez, campeón de la Sudamericana, que voló al Inter.",
+    "voz": "andrea",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/internacional.png",
+     "sobre": "4 · MIGUEL ÁNGEL RAMÍREZ",
+     "texto": "SUDAMERICANA 2019 → INTERNACIONAL"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "En el 3, Renato Paiva, ganador de la LigaPro, que saltó al León.",
+    "dicho": "En el tres, Renato Paiva, ganador de la LigaPro, que saltó al León.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/leon.png",
+     "sobre": "3 · RENATO PAIVA",
+     "texto": "LIGAPRO 2021 → LEÓN"
+    },
+    "transicion": "rota"
+   },
+   {
+    "texto": "En el 2, Martín Anselmi, que pasó por Cruz Azul y llegó al Porto.",
+    "dicho": "En el dos, Martín Anselmi, que pasó por Cruz Azul y llegó al Porto.",
+    "voz": "andrea",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/cruzazul.png",
+     "sobre": "2 · MARTÍN ANSELMI",
+     "texto": "SUDAMERICANA 2022 → CRUZ AZUL → PORTO"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Y el número 1 lo ganó todo este año.",
+    "dicho": "Y el número uno lo ganó todo este año.",
+    "voz": "andrea",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "1 · ¿QUIÉN ES?",
+     "sobre": "EL MÁS RECIENTE"
+    },
+    "transicion": "glitch",
+    "suspenso": true
+   },
+   {
+    "texto": "Joaquín Papa ganó Supercopa, LigaPro y Copa Ecuador, y ahora va al Flamengo.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/flamengo.png",
+     "sobre": "1 · JOAQUÍN PAPA",
+     "texto": "TRIPLETE → FLAMENGO HASTA 2028"
+    },
+    "transicion": "flash",
+    "destello": true,
+    "tono": "celebracion"
+   },
+   {
+    "texto": "El detalle: en la Libertadores, al uruguayo lo eliminó ese mismo club.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "LO ELIMINÓ EN CUARTOS",
+     "sobre": "LIBERTADORES 2026"
+    },
+    "transicion": "rota"
+   },
+   {
+    "texto": "Sigue a Guineo Comunicaciones para más historias como estas.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/idv.png",
+     "sobre": "SÍGUENOS",
+     "texto": "@GUINEOCOMUNICACIONES"
+    },
+    "transicion": "zoom"
+   },
+   {
+    "texto": "¿El gigante de Brasil acertó con Papa, sí o no?",
+    "voz": "mui",
+    "foto": "img/reels-1412/maleta.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿ACERTÓ EL FLAMENGO?",
+     "sobre": "JOAQUÍN PAPA"
     },
     "opciones": [
      "SÍ",
