@@ -644,3 +644,6 @@ Repo: github.com/remotion-dev/remotion (videos con React). Mui: "usa herramienta
 ## Transcribir clips de terceros (Mui, 15/12/2026)
 - Desde el chat no se puede bajar el modelo de transcripción y no se permite subir el audio (ni cifrado) al repo público. Si no hay laptop conectada para el buzón ("texto URL"), pedirle a Mui de entrada capturas de la TRANSCRIPCIÓN de YouTube del video original (como hizo con Benedetto en Clank!): con eso y los cortes de cámara se ubica el tramo exacto.
 - Las voces (clon de Mui + Andrea) se generan en la Action Cinecode con un JSON sin material de terceros (lotes/voces/<id>.json) y el reel se arma en la sesión con generar.py (lote en lotes/privado-<id>.json, excluido de git).
+
+- **Franco Posse es URUGUAYO** (Mui, 15/12/2026): algunos medios (Primicias, El Universo, futbolecuador) lo ponen como argentino; en guiones y SEO va siempre "uruguayo".
+- Dibujos reutilizables en lotes/img/reels-1512/: posse-gol (delantero de celeste festejando de espaldas), posse-sobre (sobre con dinero y contrato), eryc-festejo (delantero de rayas azules y blancas de rodillas), eryc-penal (ojo: el balón está en el círculo central, no sirve como penal), granda-microfono (dirigente de espaldas ante micrófonos), granda-sillas (6 sillas y 2 balones, "último cupo").
