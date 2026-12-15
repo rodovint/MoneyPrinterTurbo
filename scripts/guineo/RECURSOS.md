@@ -640,3 +640,7 @@ Repo: github.com/remotion-dev/remotion (videos con React). Mui: "usa herramienta
 - (14/12) Dibujos de Cloudflare reutilizables en lotes/img/reels-1412/: taxis (plantel en buzo amarillo bajando de taxis frente a un estadio andino), tension (hinchas rojo y amarillo de espaldas, con las manos en la cabeza), urna (urna con cinta amarilla en la explanada vacía), maleta (maleta y pizarra en el banco de un estadio en el valle, al atardecer).
 - (14/12, hoja de contacto) La fuente de los gráficos NO tiene la flecha "→" (sale como cuadro, igual que los emojis): en "texto"/"sobre"/"pie" usar "·" o palabras ("A", "Y DESPUÉS").
 - (14/12) Una escena con captura de pantalla (foto con texto, ej. un post de X) va SIN gráfico encima ("grafico": {"tipo": "ninguno"}): la tarjeta "cita" tapó el texto de la captura.
+
+## Transcribir clips de terceros (Mui, 15/12/2026)
+- Desde el chat no se puede bajar el modelo de transcripción y no se permite subir el audio (ni cifrado) al repo público. Si no hay laptop conectada para el buzón ("texto URL"), pedirle a Mui de entrada capturas de la TRANSCRIPCIÓN de YouTube del video original (como hizo con Benedetto en Clank!): con eso y los cortes de cámara se ubica el tramo exacto.
+- Las voces (clon de Mui + Andrea) se generan en la Action Cinecode con un JSON sin material de terceros (lotes/voces/<id>.json) y el reel se arma en la sesión con generar.py (lote en lotes/privado-<id>.json, excluido de git).
