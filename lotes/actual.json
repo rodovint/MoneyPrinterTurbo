@@ -1,284 +1,469 @@
 [
  {
-  "titulo": "Luis Noboa se baja de las elecciones de Barcelona SC: la razón #Shorts",
-  "etiqueta": "BARCELONA SC · ELECCIONES 2026",
-  "club": "barcelona",
+  "titulo": "Franco Posse y Macará: el goleador que sacude el mercado de la LigaPro #Shorts",
+  "etiqueta": "LIGAPRO · MERCADO DE PASES",
+  "club": "macara",
   "franja": [
-   "INSCRIPCIÓN DE LISTAS: HOY HASTA LAS 17:00",
-   "DATOS: DIARIO EXTRA · PRIMICIAS · EL FUTBOLERO",
+   "MERCADO DE PASES 2027",
+   "DATOS: PRIMICIAS · EL UNIVERSO · EXTRA · EL COMERCIO",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "Hoy a las 17:00 se cierra la puerta en Barcelona, y un candidato ya se bajó.",
-    "dicho": "Hoy a las cinco de la tarde se cierra la puerta en Barcelona, y un candidato ya se bajó.",
+    "texto": "Macará ya pagó por su goleador, pero él tiene otros planes.",
     "voz": "mui",
-    "foto": "img/2026-12-07/luis-noboa.jpg",
-    "foco": [
-     0.57,
-     0.32
-    ],
+    "foto": "img/reels-1512/posse-gol.png",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "portada",
-     "texto": "UN CANDIDATO|SE BAJÓ",
-     "sobre": "ELECCIONES BARCELONA SC",
-     "fecha": "14.12.2026",
-     "pie": "LISTAS: HOY HASTA LAS 17:00"
-    }
+     "texto": "YA PAGARON|¿Y AHORA?",
+     "sobre": "FRANCO POSSE",
+     "fecha": "15.12.2026",
+     "pie": "EL LÍO DEL GOLEADOR"
+    },
+    "foco": [
+     0.5,
+     0.16
+    ]
    },
    {
-    "texto": "Cada lista necesitaba 204 firmas de socios habilitados.",
-    "dicho": "Cada lista necesitaba doscientas cuatro firmas de socios habilitados.",
+    "texto": "Franco Posse marcó 18 veces, más que nadie en la LigaPro 2026.",
+    "dicho": "Franco Posse marcó dieciocho veces, más que nadie en la Liga Pro de este año.",
     "voz": "andrea",
     "movimiento": "paneo_der",
     "grafico": {
      "tipo": "cifra",
-     "valor": "204",
-     "texto": "FIRMAS · EL 5% DE 4.068 SOCIOS"
+     "valor": "18",
+     "texto": "GOLES EN LA LIGAPRO"
     },
     "transicion": "barrido"
    },
    {
-    "texto": "Y una copia de cédula por cada respaldo, según contó Luis Noboa.",
+    "texto": "Con él, la Celeste fue segunda y se metió en la Libertadores.",
     "voz": "andrea",
     "movimiento": "subir",
     "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/macara.png",
+     "sobre": "SUBCAMPEÓN 2026",
+     "texto": "LIBERTADORES 2027 · FASE DE GRUPOS"
+    },
+    "transicion": "zoom"
+   },
+   {
+    "texto": "El club ejerció la opción de compra y le transfirió la plata.",
+    "voz": "andrea",
+    "foto": "img/reels-1512/posse-sobre.png",
+    "movimiento": "paneo_izq",
+    "grafico": {
      "tipo": "titular",
-     "texto": "UNA CÉDULA POR FIRMA",
-     "sobre": "EL REQUISITO QUE LO FRENÓ"
+     "texto": "PAGO A SU CUENTA",
+     "sobre": "OPCIÓN DE COMPRA"
     },
     "transicion": "glitch",
     "suspenso": true
    },
    {
-    "texto": "Ese pedido lo complicó, y anunció que no se va a inscribir.",
+    "texto": "El delantero dijo que no, y anunció que devolverá todo el dinero.",
     "voz": "mui",
-    "foto": "img/capturas/javier-ruiz-noboa-vertical.png",
-    "credito": "Captura de X · Javier Ruiz (@Jrnochi)",
+    "foto": "img/reels-1512/posse-sobre.png",
     "movimiento": "zoom_in",
     "grafico": {
-     "tipo": "ninguno"
+     "tipo": "titular",
+     "texto": "LA RECHAZÓ",
+     "sobre": "FRANCO POSSE"
     },
     "transicion": "flash",
     "destello": true
    },
    {
-    "texto": "Pero promete encabezar la defensa del club contra la venta.",
+    "texto": "Alega que nunca acordaron sueldo, primas ni duración del contrato.",
     "voz": "andrea",
-    "movimiento": "paneo_izq",
+    "foto": "img/fondos/pizarra.png",
+    "movimiento": "bajar",
     "grafico": {
      "tipo": "titular",
-     "texto": "«EL LÍDER DE LA NO VENTA»",
-     "sobre": "LUIS NOBOA"
+     "texto": "SIN ACUERDO DE SUELDO NI PLAZO",
+     "sobre": "LA VERSIÓN DEL JUGADOR"
     },
     "transicion": "rota"
    },
    {
-    "texto": "Así, Rafael Verduga es la única lista inscrita hasta esta mañana.",
+    "texto": "La dirigencia responde que el rechazo no anula la compra.",
     "voz": "andrea",
-    "foto": "img/verduga/verduga.jpg",
     "movimiento": "zoom_out",
     "grafico": {
      "tipo": "titular",
-     "texto": "LISTA ÚNICA",
-     "sobre": "HASTA ESTA MAÑANA"
+     "texto": "MANTIENE LA COMPRA",
+     "sobre": "LA VERSIÓN DE MACARÁ"
     },
-    "transicion": "barrido"
+    "transicion": "barrido",
+    "foto_commons": "Estadio Bellavista.JPG"
    },
    {
-    "texto": "Su propuesta: convertir al Ídolo en sociedad anónima deportiva.",
+    "texto": "Su idea es quedar libre desde el 1 de enero.",
+    "dicho": "Su idea es quedar libre desde el primero de enero.",
     "voz": "andrea",
-    "movimiento": "subir",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "PROPONE LA SAD",
-     "sobre": "RAFAEL VERDUGA"
-    },
-    "transicion": "zoom"
-   },
-   {
-    "texto": "La asamblea es el sábado 26, con quórum de la mitad más uno.",
-    "dicho": "La asamblea es el sábado veintiséis, con quórum de la mitad más uno.",
-    "voz": "andrea",
-    "foto": "img/reels-1412/urna.png",
     "movimiento": "paneo_der",
     "grafico": {
-     "tipo": "cifra",
-     "valor": "2.035",
-     "texto": "SOCIOS PARA EL QUÓRUM · 26/12"
+     "tipo": "titular",
+     "texto": "LIBRE EL 1 DE ENERO",
+     "sobre": "LO QUE BUSCA POSSE"
     },
     "transicion": "glitch"
    },
    {
-    "texto": "Si te importa el futuro del canario, síguenos.",
+    "texto": "Síguenos si quieres enterarte de cómo se mueve el mercado.",
     "voz": "andrea",
-    "movimiento": "zoom_in",
+    "movimiento": "subir",
     "grafico": {
      "tipo": "escudo",
-     "escudo": "img/escudos/Barcelonasc.png",
+     "escudo": "img/escudos/LigaPro .png",
      "sobre": "SÍGUENOS",
      "texto": "@GUINEOCOMUNICACIONES"
     },
-    "transicion": "flash"
+    "transicion": "zoom"
    },
    {
-    "texto": "¿Barcelona debe votar con una sola lista, sí o no?",
+    "texto": "¿Quién tiene la razón, Macará o Posse?",
     "voz": "mui",
-    "foto": "img/reels-1412/urna.png",
+    "foto": "img/reels-1512/posse-gol.png",
     "movimiento": "zoom_out",
     "grafico": {
      "tipo": "titular",
-     "texto": "¿UNA SOLA LISTA?",
-     "sobre": "ELECCIONES 26/12"
+     "texto": "¿QUIÉN TIENE LA RAZÓN?",
+     "sobre": "MERCADO 2027"
     },
-    "opciones": [
-     "SÍ",
-     "NO"
+    "transicion": "flash",
+    "foco": [
+     0.5,
+     0.16
     ],
-    "transicion": "barrido"
+    "opciones": [
+     "MACARÁ",
+     "POSSE"
+    ]
    }
   ]
  },
  {
-  "titulo": "Independiente del Valle: el top de técnicos que exportó al mundo #Shorts",
-  "etiqueta": "TOP 5 · INDEPENDIENTE DEL VALLE",
-  "club": "idv",
+  "titulo": "Eryc Castillo en Alianza Lima: el ecuatoriano que cortó 30 años de espera #Shorts",
+  "etiqueta": "ECUATORIANOS EN EL MUNDO · PERÚ",
+  "paleta": {
+   "fondo": "#12296B",
+   "texto": "#FFFFFF"
+  },
   "franja": [
-   "TOP 5 · LOS DT QUE SALIERON DEL VALLE",
-   "DATOS: TELEAMAZONAS · VISTAZO · PRIMICIAS · EXPRESO",
+   "LIGA 1 DE PERÚ · FINAL 2026",
+   "DATOS: PRIMICIAS · EXTRA · EL COMERCIO DE PERÚ · ECUAGOL",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "Al Valle se le va otro técnico, y esta vez se lo lleva un gigante.",
+    "texto": "Alianza Lima llevaba 30 años esperando esto, y llegó un ecuatoriano.",
+    "dicho": "Alianza Lima llevaba treinta años esperando esto, y llegó un ecuatoriano.",
     "voz": "mui",
-    "foto": "img/reels-1412/maleta.png",
+    "foto": "img/reels-1512/eryc-festejo.png",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "portada",
-     "texto": "SE VA|OTRO TÉCNICO",
-     "sobre": "INDEPENDIENTE DEL VALLE",
-     "fecha": "14.12.2026",
-     "pie": "TOP 5 DE LOS QUE SALIERON"
-    }
+     "texto": "30 AÑOS|DE ESPERA",
+     "sobre": "ERYC CASTILLO",
+     "fecha": "15.12.2026",
+     "pie": "UN ECUATORIANO EN LIMA"
+    },
+    "foco": [
+     0.5,
+     0.42
+    ]
    },
    {
-    "texto": "En el 5, Pablo Repetto, finalista de la Libertadores con los rayados.",
-    "dicho": "En el cinco, Pablo Repetto, finalista de la Libertadores con los rayados.",
+    "texto": "Eryc Castillo se jugaba el título contra Universitario.",
+    "dicho": "Éric Castillo se jugaba el título contra Universitario.",
     "voz": "andrea",
+    "foto": "img/reels-1512/eryc-penal.png",
     "movimiento": "paneo_der",
     "grafico": {
      "tipo": "titular",
-     "texto": "5 · PABLO REPETTO",
-     "sobre": "FINAL DE LIBERTADORES 2016"
+     "texto": "ALIANZA LIMA · UNIVERSITARIO",
+     "sobre": "FINAL DE LA LIGA 1 · 13/12/2026"
     },
     "transicion": "barrido"
    },
    {
-    "texto": "En el 4, Miguel Ángel Ramírez, campeón de la Sudamericana, que voló al Inter.",
-    "dicho": "En el cuatro, Miguel Ángel Ramírez, campeón de la Sudamericana, que voló al Inter.",
+    "texto": "Ganaron la ida 1-0, pero cayeron en la vuelta por igual marcador.",
+    "dicho": "Ganaron la ida uno a cero, pero cayeron en la vuelta por igual marcador.",
     "voz": "andrea",
-    "movimiento": "zoom_out",
+    "movimiento": "subir",
     "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/internacional.png",
-     "sobre": "4 · MIGUEL ÁNGEL RAMÍREZ",
-     "texto": "SUDAMERICANA 2019 · INTERNACIONAL"
+     "tipo": "cifra",
+     "valor": "1-1",
+     "texto": "MARCADOR GLOBAL"
     },
     "transicion": "glitch"
    },
    {
-    "texto": "En el 3, Renato Paiva, ganador de la LigaPro, que saltó al León.",
-    "dicho": "En el tres, Renato Paiva, ganador de la LigaPro, que saltó al León.",
+    "texto": "Todo se fue a los penales, y el delantero pateó el suyo.",
     "voz": "andrea",
-    "movimiento": "subir",
+    "foto": "img/fondos/red-arco.png",
+    "movimiento": "zoom_in",
     "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/leon.png",
-     "sobre": "3 · RENATO PAIVA",
-     "texto": "LIGAPRO 2021 · LEÓN"
+     "tipo": "titular",
+     "texto": "¿LO METIÓ?",
+     "sobre": "TANDA DE PENALES"
+    },
+    "transicion": "zoom",
+    "suspenso": true
+   },
+   {
+    "texto": "Castillo no falló, y los blanquiazules son campeones del Perú.",
+    "voz": "mui",
+    "foto": "img/reels-1512/eryc-festejo.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "PENALES 6-5",
+     "sobre": "ALIANZA LIMA CAMPEÓN"
+    },
+    "transicion": "flash",
+    "destello": true,
+    "tono": "celebracion",
+    "foco": [
+     0.5,
+     0.42
+    ]
+   },
+   {
+    "texto": "Además, cerró el torneo como máximo goleador, con 23 tantos.",
+    "dicho": "Además, cerró el torneo como máximo goleador, con veintitrés tantos.",
+    "voz": "andrea",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "23",
+     "texto": "GOLES · GOLEADOR DE LA LIGA 1"
     },
     "transicion": "rota"
    },
    {
-    "texto": "En el 2, Martín Anselmi, que pasó por Cruz Azul y llegó al Porto.",
-    "dicho": "En el dos, Martín Anselmi, que pasó por Cruz Azul y llegó al Porto.",
+    "texto": "El último del club en lograrlo fue Waldir Sáenz, en 1996.",
+    "dicho": "El último del club en lograrlo fue Waldir Sáenz, en mil novecientos noventa y seis.",
     "voz": "andrea",
-    "movimiento": "paneo_izq",
+    "foto": "img/fondos/bokeh-estadio.png",
+    "movimiento": "bajar",
     "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/cruzazul.png",
-     "sobre": "2 · MARTÍN ANSELMI",
-     "texto": "SUDAMERICANA 2022 · CRUZ AZUL · PORTO"
+     "tipo": "titular",
+     "texto": "WALDIR SÁENZ · 1996",
+     "sobre": "EL GOLEADOR ANTERIOR DE ALIANZA"
     },
     "transicion": "barrido"
    },
    {
-    "texto": "Y el número 1 lo ganó todo este año.",
-    "dicho": "Y el número uno lo ganó todo este año.",
+    "texto": "Su última convocatoria a la Selección fue en 2019.",
+    "dicho": "Su última convocatoria a la Selección fue en dos mil diecinueve.",
     "voz": "andrea",
     "movimiento": "zoom_in",
     "grafico": {
-     "tipo": "titular",
-     "texto": "1 · ¿QUIÉN ES?",
-     "sobre": "EL MÁS RECIENTE"
-    },
-    "transicion": "glitch",
-    "suspenso": true
-   },
-   {
-    "texto": "Joaquín Papa ganó Supercopa, LigaPro y Copa Ecuador, y ahora va al Flamengo.",
-    "voz": "mui",
-    "movimiento": "zoom_out",
-    "grafico": {
      "tipo": "escudo",
-     "escudo": "img/escudos/flamengo.png",
-     "sobre": "1 · JOAQUÍN PAPA",
-     "texto": "TRIPLETE · FLAMENGO HASTA 2028"
+     "escudo": "img/escudos/fef.png",
+     "sobre": "ÚLTIMA CONVOCATORIA",
+     "texto": "2019"
     },
-    "transicion": "flash",
-    "destello": true,
-    "tono": "celebracion"
+    "transicion": "glitch"
    },
    {
-    "texto": "El detalle: en la Libertadores, al uruguayo lo eliminó ese mismo club.",
+    "texto": "Sigue a Guineo Comunicaciones para ver brillar a los nuestros afuera.",
     "voz": "andrea",
+    "foto": "img/fondos/flujo-verde.png",
     "movimiento": "paneo_der",
     "grafico": {
      "tipo": "titular",
-     "texto": "LO ELIMINÓ EN CUARTOS",
-     "sobre": "LIBERTADORES 2026"
+     "texto": "@GUINEOCOMUNICACIONES",
+     "sobre": "SÍGUENOS"
     },
-    "transicion": "rota"
+    "transicion": "zoom"
    },
    {
-    "texto": "Sigue a Guineo Comunicaciones para más historias como estas.",
+    "texto": "¿Merece volver a la Tri, sí o no?",
+    "voz": "mui",
+    "foto": "img/reels-1512/eryc-festejo.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿A LA TRI?",
+     "sobre": "ERYC CASTILLO"
+    },
+    "transicion": "flash",
+    "foco": [
+     0.5,
+     0.42
+    ],
+    "opciones": [
+     "SÍ",
+     "NO"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Barcelona SC y la frase del presidente de Libertad que encendió la LigaPro #Shorts",
+  "etiqueta": "LIGAPRO 2026 · POLÉMICA",
+  "club": "libertad",
+  "franja": [
+   "HEXAGONAL DE LA LIGAPRO 2026",
+   "DATOS: EL UNIVERSO · METRO ECUADOR · STUDIO FÚTBOL",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "El presidente de Libertad habló de Barcelona, y encendió la polémica.",
+    "voz": "mui",
+    "foto": "img/reels-1512/granda-microfono.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "LO DIJO|SIN VUELTAS",
+     "sobre": "PRESIDENTE DE LIBERTAD FC",
+     "fecha": "15.12.2026",
+     "pie": "POLÉMICA EN LA LIGAPRO"
+    },
+    "foco": [
+     0.5,
+     0.36
+    ]
+   },
+   {
+    "texto": "Marlon Granda repasaba el año del equipo lojano en una entrevista.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/libertad.png",
+     "sobre": "MARLON GRANDA",
+     "texto": "PRESIDENTE DE LIBERTAD FC"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Su meta era entrar otra vez entre los 6 mejores de la LigaPro.",
+    "dicho": "Su meta era entrar otra vez entre los seis mejores de la Liga Pro.",
+    "voz": "andrea",
+    "foto": "img/reels-1512/granda-sillas.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SOLO 6 CUPOS",
+     "sobre": "HEXAGONAL POR EL TÍTULO"
+    },
+    "transicion": "zoom"
+   },
+   {
+    "texto": "No alcanzó: quedó séptimo, con 41 puntos.",
+    "dicho": "No alcanzó: quedó séptimo, con cuarenta y un puntos.",
     "voz": "andrea",
     "movimiento": "subir",
     "grafico": {
+     "tipo": "cifra",
+     "valor": "41",
+     "texto": "PUNTOS · SÉPTIMO LUGAR"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "El último boleto fue para los toreros, que sumaron 44.",
+    "dicho": "El último boleto fue para los toreros, que sumaron cuarenta y cuatro.",
+    "voz": "andrea",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "LIBERTAD",
+       "color": "#7A1F2B",
+       "escudo": "img/escudos/libertad.png",
+       "goles": 41
+      },
+      {
+       "nombre": "BARCELONA SC",
+       "color": "#FFD100",
+       "escudo": "img/escudos/Barcelonasc.png",
+       "goles": 44
+      }
+     ],
+     "pie": "PUNTOS TRAS 30 FECHAS"
+    },
+    "transicion": "rota",
+    "suspenso": true
+   },
+   {
+    "texto": "Y ahí Granda soltó la frase: «siempre es un equipo favorecido».",
+    "dicho": "Y ahí Granda soltó la frase, siempre es un equipo favorecido.",
+    "voz": "mui",
+    "foto": "img/reels-1512/granda-microfono.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "cita",
+     "texto": "Siempre es un equipo favorecido",
+     "autor": "Marlon Granda, sobre Barcelona SC"
+    },
+    "transicion": "flash",
+    "destello": true,
+    "foco": [
+     0.5,
+     0.36
+    ]
+   },
+   {
+    "texto": "El dato que alimenta el debate: 9 goles amarillos desde el minuto 90.",
+    "dicho": "El dato que alimenta el debate: nueve goles amarillos desde el minuto noventa.",
+    "voz": "andrea",
+    "movimiento": "bajar",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "9",
+     "texto": "GOLES DESDE EL 90' · STUDIO FÚTBOL"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "Pero un tanto agónico también puede ser pura insistencia.",
+    "voz": "andrea",
+    "foto": "img/fondos/pizarra.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿FAVOR O INSISTENCIA?",
+     "sobre": "LAS 2 MIRADAS"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "Síguenos para más polémicas de nuestro campeonato.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "grafico": {
      "tipo": "escudo",
-     "escudo": "img/escudos/idv.png",
+     "escudo": "img/escudos/LigaPro .png",
      "sobre": "SÍGUENOS",
      "texto": "@GUINEOCOMUNICACIONES"
     },
     "transicion": "zoom"
    },
    {
-    "texto": "¿El gigante de Brasil acertó con Papa, sí o no?",
+    "texto": "¿Al Ídolo lo favorecen, sí o no?",
     "voz": "mui",
-    "foto": "img/reels-1412/maleta.png",
+    "foto": "img/reels-1512/granda-sillas.png",
     "movimiento": "zoom_out",
     "grafico": {
      "tipo": "titular",
-     "texto": "¿ACERTÓ EL FLAMENGO?",
-     "sobre": "JOAQUÍN PAPA"
+     "texto": "¿LO FAVORECEN?",
+     "sobre": "BARCELONA SC"
     },
+    "transicion": "flash",
     "opciones": [
      "SÍ",
      "NO"
-    ],
-    "transicion": "barrido"
+    ]
    }
   ]
  }
