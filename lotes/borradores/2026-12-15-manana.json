@@ -10,7 +10,7 @@
   ],
   "escenas": [
    {
-    "texto": "Macará ya pagó por su goleador, pero él tiene otros planes.",
+    "texto": "Macará puso el dinero por su goleador, pero él tiene otros planes.",
     "voz": "mui",
     "foto": "img/reels-1512/posse-gol.png",
     "movimiento": "zoom_in",
@@ -23,7 +23,7 @@
     },
     "foco": [
      0.5,
-     0.16
+     0.31
     ]
    },
    {
@@ -125,7 +125,7 @@
     "transicion": "zoom"
    },
    {
-    "texto": "¿Quién tiene la razón, Macará o Posse?",
+    "texto": "¿Le das la razón a Macará o a Posse?",
     "voz": "mui",
     "foto": "img/reels-1512/posse-gol.png",
     "movimiento": "zoom_out",
@@ -185,7 +185,7 @@
     "movimiento": "paneo_der",
     "grafico": {
      "tipo": "titular",
-     "texto": "ALIANZA LIMA · UNIVERSITARIO",
+     "texto": "ALIANZA LIMA VS UNIVERSITARIO",
      "sobre": "FINAL DE LA LIGA 1 · 13/12/2026"
     },
     "transicion": "barrido"
@@ -253,7 +253,7 @@
     "movimiento": "bajar",
     "grafico": {
      "tipo": "titular",
-     "texto": "WALDIR SÁENZ · 1996",
+     "texto": "WALDIR SÁENZ EN 1996",
      "sobre": "EL GOLEADOR ANTERIOR DE ALIANZA"
     },
     "transicion": "barrido"
@@ -286,7 +286,7 @@
    {
     "texto": "¿Merece volver a la Tri, sí o no?",
     "voz": "mui",
-    "foto": "img/reels-1512/eryc-festejo.png",
+    "foto": "img/reels-1512/eryc-penal.png",
     "movimiento": "subir",
     "grafico": {
      "tipo": "titular",
@@ -294,10 +294,6 @@
      "sobre": "ERYC CASTILLO"
     },
     "transicion": "flash",
-    "foco": [
-     0.5,
-     0.42
-    ],
     "opciones": [
      "SÍ",
      "NO"
@@ -329,7 +325,7 @@
     },
     "foco": [
      0.5,
-     0.36
+     0.42
     ]
    },
    {
@@ -361,6 +357,7 @@
     "texto": "No alcanzó: quedó séptimo, con 41 puntos.",
     "dicho": "No alcanzó: quedó séptimo, con cuarenta y un puntos.",
     "voz": "andrea",
+    "foto": "img/fondos/bokeh-estadio.png",
     "movimiento": "subir",
     "grafico": {
      "tipo": "cifra",
@@ -385,7 +382,7 @@
       },
       {
        "nombre": "BARCELONA SC",
-       "color": "#FFD100",
+       "color": "#1A1A1A",
        "escudo": "img/escudos/Barcelonasc.png",
        "goles": 44
       }
