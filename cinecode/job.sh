@@ -1,17 +1,13 @@
 #!/bin/bash
-# 15/12: voces del reel Benedetto en Clank! (clon de Mui + Andrea). El clip de terceros se arma en la sesion de Claude.
+# 15/12: transcribir el audio de Mui del reel Pipa en Clank!
 set -e
-mkdir -p cinecode/out/voces
-uv venv -q --python 3.11 /tmp/cb
-uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81" faster-whisper
-/tmp/cb/bin/python scripts/guineo/voz_clon.py lotes/voces/bene-clank.json 2>&1 | grep -v Sampling
-/tmp/cb/bin/python - <<'PY'
-import json,shutil,sys
-sys.path.insert(0,'scripts/guineo')
-import voz_clon
-for i,e in enumerate(json.load(open('lotes/voces/bene-clank.json'))[0]['escenas']):
-    shutil.copy(voz_clon.ruta('lotes/voces/bene-clank.json',e['texto']),f'cinecode/out/voces/mui{i+1}.wav')
+mkdir -p cinecode/out/mui
+uv run python - <<'PY'
+import json
+from faster_whisper import WhisperModel
+m=WhisperModel("small",compute_type="int8")
+segs,_=m.transcribe("lotes/audio/pipa-clank.m4a",language="es",word_timestamps=True)
+segs=list(segs)
+json.dump([{"w":w.word,"s":round(w.start,2),"e":round(w.end,2)} for s in segs for w in s.words],open("cinecode/out/mui/palabras.json","w"),ensure_ascii=False)
+print("\n".join(f'{s.start:6.2f}-{s.end:6.2f} {s.text}' for s in segs))
 PY
-uv run edge-tts --voice es-EC-AndreaNeural --rate=+10% --text "Benedetto llegó a Barcelona en enero de 2026 y se fue con 10 goles en 39 partidos." --write-media cinecode/out/voces/andrea1.mp3
-uv run edge-tts --voice es-EC-AndreaNeural --rate=+10% --text "En noviembre denunció que gente de afuera armaba el equipo, y Trobbiani respondió que el único que lo arma es él." --write-media cinecode/out/voces/andrea2.mp3
-ls -la cinecode/out/voces
