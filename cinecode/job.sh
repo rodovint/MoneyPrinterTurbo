@@ -1,13 +1,21 @@
 #!/bin/bash
-# 15/12: transcribir el audio de Mui del reel Pipa en Clank!
+# 15/12: voces del reel Enner-Emelec (clon de Mui + Andrea con tiempos de palabra). La captura de terceros se arma en la sesion de Claude.
 set -e
-mkdir -p cinecode/out/mui
+L=lotes/voces/enner-emelec.json
+mkdir -p cinecode/out/voces
+uv venv -q --python 3.11 /tmp/cb
+uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81" faster-whisper
+/tmp/cb/bin/python scripts/guineo/voz_clon.py $L 2>&1 | grep -v Sampling
+cp -r lotes/voces/audio/clon cinecode/out/voces/clon
 uv run python - <<'PY'
-import json
-from faster_whisper import WhisperModel
-m=WhisperModel("small",compute_type="int8")
-segs,_=m.transcribe("lotes/audio/pipa-clank.m4a",language="es",word_timestamps=True)
-segs=list(segs)
-json.dump([{"w":w.word,"s":round(w.start,2),"e":round(w.end,2)} for s in segs for w in s.words],open("cinecode/out/mui/palabras.json","w"),ensure_ascii=False)
-print("\n".join(f'{s.start:6.2f}-{s.end:6.2f} {s.text}' for s in segs))
+import json,sys
+sys.path.insert(0,'scripts/guineo')
+import generar
+d={}
+for i,e in enumerate(json.load(open('lotes/voces/enner-emelec.json'))[0]['escenas']):
+    if e['voz']=='andrea':
+        w,dur,m=generar.voz(e.get('dicho',e['texto']),f'cinecode/out/voces/andrea{i}',generar.VOCES['andrea'])
+        d[e.get('dicho',e['texto'])]={'wav':f'andrea{i}.wav','dur':dur,'marcas':m}
+json.dump(d,open('cinecode/out/voces/andrea.json','w'),ensure_ascii=False)
 PY
+ls -R cinecode/out/voces
