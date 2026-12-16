@@ -1,0 +1,558 @@
+[
+ {
+  "titulo": "Willian Pacho y el PSG vs Mamelodi Sundowns: lo que hizo en la final #Shorts",
+  "etiqueta": "INTERCONTINENTAL · FINAL",
+  "paleta": {
+   "fondo": "#004170",
+   "texto": "#FFFFFF"
+  },
+  "franja": [
+   "PSG vs MAMELODI SUNDOWNS",
+   "FINAL EN QATAR",
+   "DATOS: EL UNIVERSO · TELEAMAZONAS",
+   "ECUATORIANOS POR EL MUNDO"
+  ],
+  "escenas": [
+   {
+    "texto": "Willian Pacho se jugaba otro título mundial, y casi no falló un pase.",
+    "voz": "mui",
+    "foto_commons": "Paris Saint-Germain - Manchester City FC, 22 January 2025 (952) (Willian Pacho).jpg",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "PACHO|OTRA FINAL|MUNDIAL",
+     "sobre": "ECUATORIANOS POR EL MUNDO",
+     "fecha": "16.12.2026",
+     "pie": "¿Y CÓMO LE FUE?"
+    },
+    "foco": [
+     0.63,
+     0.17
+    ]
+   },
+   {
+    "texto": "Luis Enrique lo mandó de titular, al lado de Marquinhos.",
+    "voz": "andrea",
+    "foto_commons": "Parc des Princes - PSG vs Nice.jpg",
+    "movimiento": "paneo_der",
+    "transicion": "barrido",
+    "grafico": {
+     "tipo": "alineacion",
+     "equipo": "PSG",
+     "color": "#004170",
+     "escudo": "img/escudos/psg.png",
+     "sobre": "ALINEACIÓN",
+     "lineas": [
+      [
+       "Safonov"
+      ],
+      [
+       "Hakimi",
+       "Marquinhos",
+       "Pacho",
+       "N. Mendes"
+      ],
+      [
+       "Zaïre-Emery",
+       "Vitinha",
+       "J. Neves"
+      ],
+      [
+       "Dembélé",
+       "F. Torres",
+       "Mayulu"
+      ]
+     ],
+     "dt": "Luis Enrique"
+    }
+   },
+   {
+    "texto": "Al 44, Nuno Mendes metió el pase al área y Ferran Torres abrió la cuenta.",
+    "voz": "andrea",
+    "dicho": "Al cuarenta y cuatro, Nuno Mendes metió el pase al área y Ferran Torres abrió la cuenta.",
+    "transicion": "flash",
+    "hinchada": true,
+    "grafico": {
+     "tipo": "tv",
+     "titulo": "ASÍ LLEGÓ EL 1-0",
+     "local": {
+      "nombre": "PSG",
+      "color": "#004170",
+      "color2": "#DA291C"
+     },
+     "rival": {
+      "nombre": "SUNDOWNS",
+      "color": "#E5B800"
+     },
+     "jugadores": [
+      {
+       "id": "25",
+       "equipo": "local",
+       "x": 14,
+       "y": 48,
+       "nombre": "N. MENDES"
+      },
+      {
+       "id": "24",
+       "equipo": "local",
+       "x": 30,
+       "y": 52,
+       "nombre": "MAYULU"
+      },
+      {
+       "id": "7",
+       "equipo": "local",
+       "x": 52,
+       "y": 36,
+       "nombre": "F. TORRES",
+       "destacado": true
+      },
+      {
+       "id": "4",
+       "equipo": "rival",
+       "x": 44,
+       "y": 26
+      },
+      {
+       "id": "5",
+       "equipo": "rival",
+       "x": 60,
+       "y": 26
+      },
+      {
+       "id": "2",
+       "equipo": "rival",
+       "x": 24,
+       "y": 34
+      },
+      {
+       "id": "1",
+       "equipo": "rival",
+       "x": 50,
+       "y": 4,
+       "arquero": true
+      }
+     ],
+     "balon": "25",
+     "pasos": [
+      {
+       "balon": [
+        30,
+        52
+       ],
+       "flecha": "pase",
+       "texto": "COMBINAN"
+      },
+      {
+       "mover": {
+        "25": [
+         16,
+         26
+        ]
+       },
+       "balon": [
+        16,
+        26
+       ],
+       "flecha": "pase",
+       "texto": "MENDES"
+      },
+      {
+       "mover": {
+        "7": [
+         51,
+         16
+        ]
+       },
+       "balon": [
+        51,
+        16
+       ],
+       "flecha": "pase",
+       "texto": "PASE AL ÁREA"
+      },
+      {
+       "balon": [
+        46,
+        -2
+       ],
+       "flecha": "tiro",
+       "gol": true,
+       "texto": "FERRAN TORRES"
+      }
+     ],
+     "marcador": {
+      "local": "PSG",
+      "rival": "SUN",
+      "antes": [
+       0,
+       0
+      ],
+      "despues": [
+       1,
+       0
+      ],
+      "minuto": "44'"
+     }
+    }
+   },
+   {
+    "texto": "Atrás, el ecuatoriano completó 45 de 47 entregas.",
+    "voz": "andrea",
+    "dicho": "Atrás, el ecuatoriano completó cuarenta y cinco de cuarenta y siete entregas.",
+    "foto_commons": "FC Salzburg gegen Paris Saint-Germain UEFA Champions League 48.jpg",
+    "movimiento": "subir",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "96%",
+     "texto": "DE PASES BUENOS"
+    },
+    "foco": [
+     0.35,
+     0.3
+    ]
+   },
+   {
+    "texto": "Y al 87, un suplente puso el segundo.",
+    "voz": "andrea",
+    "dicho": "Y al ochenta y siete, un suplente puso el segundo.",
+    "movimiento": "quieto",
+    "transicion": "rota",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "PSG",
+       "color": "#004170",
+       "escudo": "img/escudos/psg.png",
+       "goles": 2
+      },
+      {
+       "nombre": "SUNDOWNS",
+       "color": "#8A6D00",
+       "escudo": "img/escudos/mamelodi-sundowns.png",
+       "goles": 0
+      }
+     ],
+     "pie": "TORRES 44' · NDJANTOU 87'"
+    }
+   },
+   {
+    "texto": "El zaguero de Quinindé ya es bicampeón de la Intercontinental.",
+    "voz": "mui",
+    "foto": "img/reels-1612/pacho-trofeo.png",
+    "movimiento": "zoom_out",
+    "transicion": "glitch",
+    "destello": true,
+    "tono": "celebracion",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "resaltar": [
+     "bicampeón"
+    ]
+   },
+   {
+    "texto": "Síguenos para enterarte de cada copa que levanta un compatriota.",
+    "voz": "andrea",
+    "foto_commons": "FC Salzburg gegen Paris Saint-Germain UEFA Champions League 50.jpg",
+    "movimiento": "paneo_izq",
+    "transicion": "barrido",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "foco": [
+     0.52,
+     0.3
+    ]
+   },
+   {
+    "texto": "¿Pacho es el ecuatoriano más ganador de la historia, sí o no?",
+    "voz": "mui",
+    "foto": "img/reels-1612/pacho-trofeo.png",
+    "movimiento": "bajar",
+    "transicion": "flash",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Deyverson se despide de Liga de Quito: la frase que dejó dudas #Shorts",
+  "etiqueta": "LIGA DE QUITO · MERCADO",
+  "club": "liga",
+  "franja": [
+   "MERCADO DE PASES 2027",
+   "LIGA DE QUITO",
+   "FUENTES: EL UNIVERSO · PRIMICIAS · EL FUTBOLERO"
+  ],
+  "escenas": [
+   {
+    "texto": "Deyverson se va de Liga, y su despedida dejó más preguntas que abrazos.",
+    "voz": "mui",
+    "dicho": "Deiverson se va de Liga, y su despedida dejó más preguntas que abrazos.",
+    "foto_commons": "Deyverson-Palmeiras-Mundial-2021.jpg",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "DEYVERSON|SE DESPIDIÓ|DE LIGA",
+     "sobre": "LIGAPRO · MERCADO",
+     "fecha": "16.12.2026",
+     "pie": "¿A QUIÉN LE HABLÓ?"
+    },
+    "foco": [
+     0.58,
+     0.29
+    ]
+   },
+   {
+    "texto": "El brasileño llegó en enero, con contrato por un año.",
+    "voz": "andrea",
+    "foto": "img/reels-1612/deyverson-adios.png",
+    "movimiento": "subir",
+    "transicion": "barrido",
+    "grafico": {
+     "tipo": "ninguno"
+    }
+   },
+   {
+    "texto": "Marcó 8 goles: 6 en la LigaPro y 2 en la Libertadores.",
+    "voz": "andrea",
+    "dicho": "Marcó ocho goles: seis en la Liga Pro y dos en la Libertadores.",
+    "foto_commons": "Estadio de LDU Tribuna E.jpg",
+    "movimiento": "paneo_der",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "8",
+     "texto": "GOLES EN 2026"
+    }
+   },
+   {
+    "texto": "En octubre vio la roja ante Barcelona, y después pidió disculpas.",
+    "voz": "andrea",
+    "movimiento": "quieto",
+    "transicion": "rota",
+    "tono": "urgente",
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "OCTUBRE 2026",
+     "texto": "EXPULSADO EN CASA BLANCA"
+    }
+   },
+   {
+    "texto": "En su adiós por Instagram etiquetó solo a 2 compañeros: Allala y Pretell.",
+    "voz": "andrea",
+    "dicho": "En su adiós por Instagram etiquetó solo a dos compañeros: Alala y Pretel.",
+    "foto": "img/reels-1612/deyverson-celular.png",
+    "movimiento": "zoom_out",
+    "transicion": "glitch",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "resaltar": [
+     "allala",
+     "pretell."
+    ]
+   },
+   {
+    "texto": "Y escribió que se lleva pocas amistades, pero verdaderas y sinceras.",
+    "voz": "mui",
+    "foto_commons": "Deyverson-Palmeiras-Mundial-2021.jpg",
+    "movimiento": "paneo_izq",
+    "transicion": "flash",
+    "destello": true,
+    "grafico": {
+     "tipo": "cita",
+     "texto": "DE AQUÍ ME LLEVO POCAS AMISTADES",
+     "autor": "DEYVERSON, EN INSTAGRAM"
+    },
+    "foco": [
+     0.58,
+     0.22
+    ]
+   },
+   {
+    "texto": "A los hinchas, en cambio, les dio las gracias con respeto.",
+    "voz": "andrea",
+    "foto_commons": "Estadio de LDU Tribuna E.jpg",
+    "movimiento": "bajar",
+    "transicion": "barrido",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/liga-de-quito.png",
+     "sobre": "SU OTRO MENSAJE",
+     "texto": "GRATITUD Y GRANDES RECUERDOS"
+    }
+   },
+   {
+    "texto": "Sigue a Guineo Comunicaciones si te gusta el fútbol sin filtro.",
+    "voz": "andrea",
+    "foto": "img/reels-1612/deyverson-adios.png",
+    "movimiento": "zoom_in",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "ninguno"
+    }
+   },
+   {
+    "texto": "¿Los albos debieron renovarle al delantero, sí o no?",
+    "voz": "mui",
+    "foto_commons": "Deyverson-2022.png",
+    "movimiento": "subir",
+    "transicion": "glitch",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "foco": [
+     0.5,
+     0.42
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Emelec 2027: Alfredo Arias y Ayrton Preciado suenan para volver #Shorts",
+  "etiqueta": "EMELEC · MERCADO 2027",
+  "club": "emelec",
+  "franja": [
+   "MERCADO DE PASES 2027",
+   "SIN CONFIRMACIÓN OFICIAL DEL CLUB",
+   "FUENTES: VISTAZO · EL COMERCIO · STUDIO FÚTBOL"
+  ],
+  "escenas": [
+   {
+    "texto": "Emelec se quedó sin técnico, y el que más suena ya fue campeón ahí.",
+    "voz": "mui",
+    "foto_commons": "Alfredo Arias 2017.jpg",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "EMELEC|¿VUELVEN LOS|CAMPEONES?",
+     "sobre": "LIGAPRO · MERCADO",
+     "fecha": "16.12.2026",
+     "pie": "EL PLAN PARA 2027"
+    }
+   },
+   {
+    "texto": "Ezequiel Medrán se fue tras 10 partidos, con 4 victorias.",
+    "voz": "andrea",
+    "dicho": "Ezequiel Medrán se fue tras diez partidos, con cuatro victorias.",
+    "foto": "img/reels-1612/emelec-banca.png",
+    "movimiento": "subir",
+    "transicion": "barrido",
+    "grafico": {
+     "tipo": "duo",
+     "a": "10",
+     "a_texto": "PARTIDOS",
+     "b": "4",
+     "b_texto": "VICTORIAS",
+     "pie": "MEDRÁN EN EMELEC"
+    }
+   },
+   {
+    "texto": "El apuntado es Alfredo Arias, uruguayo, que bordó la estrella 14 en 2017.",
+    "voz": "andrea",
+    "dicho": "El apuntado es Alfredo Arias, uruguayo, que bordó la estrella catorce en dos mil diecisiete.",
+    "foto_commons": "EMELEC GANA SU ESTRELLA NÚMERO 14 (38237079025).jpg",
+    "movimiento": "paneo_der",
+    "transicion": "flash",
+    "hinchada": true,
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "resaltar": [
+     "arias,"
+    ]
+   },
+   {
+    "texto": "Las charlas van muy avanzadas, según Studio Fútbol, pero el club no confirma.",
+    "voz": "andrea",
+    "foto_commons": "Emelec 0 River 1 (9).jpg",
+    "movimiento": "zoom_out",
+    "transicion": "rota",
+    "suspenso": true,
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "ALFREDO ARIAS",
+     "texto": "NEGOCIACIÓN AVANZADA"
+    }
+   },
+   {
+    "texto": "Y no vendría solo: Ayrton Preciado ya se despidió de Aucas.",
+    "voz": "andrea",
+    "dicho": "Y no vendría solo: Airton Preciado ya se despidió de Aucas.",
+    "foto_commons": "EMELEC GANA SU ESTRELLAS NÚMERO 14 (39087774772) (cropped).jpg",
+    "movimiento": "paneo_izq",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "resaltar": [
+     "preciado"
+    ]
+   },
+   {
+    "texto": "Este año les hizo 2 goles a los eléctricos, en el propio Capwell.",
+    "voz": "andrea",
+    "dicho": "Este año les hizo dos goles a los eléctricos, en el propio Capwell.",
+    "foto": "img/reels-1612/preciado-gol.png",
+    "movimiento": "bajar",
+    "transicion": "glitch",
+    "grafico": {
+     "tipo": "ninguno"
+    }
+   },
+   {
+    "texto": "Al delantero le faltaría una sola firma para volver al Bombillo.",
+    "voz": "mui",
+    "foto": "img/emelec-contrato.png",
+    "movimiento": "zoom_in",
+    "transicion": "flash",
+    "destello": true,
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "AYRTON PRECIADO",
+     "texto": "A UNA FIRMA"
+    }
+   },
+   {
+    "texto": "Sigue a Guineo Comunicaciones para vivir el mercado con nosotros.",
+    "voz": "andrea",
+    "foto": "img/reels-1612/emelec-banca.png",
+    "movimiento": "paneo_der",
+    "transicion": "barrido",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/emelec.png",
+     "sobre": "MERCADO 2027",
+     "texto": "LOS ELÉCTRICOS SE ARMAN"
+    }
+   },
+   {
+    "texto": "¿Con Arias y Preciado pelean el título, sí o no?",
+    "voz": "mui",
+    "foto_commons": "Alfredo Arias 2017.jpg",
+    "movimiento": "subir",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ]
+   }
+  ]
+ }
+]
