@@ -71,7 +71,7 @@ const Portada: React.FC<{ foto: string; dur: number }> = ({ foto, dur }) => {
   }
   return (
     <AbsoluteFill style={{ backgroundColor: K, overflow: "hidden" }}>
-      <AbsoluteFill style={{ transform: `translate(${lv.x}px, ${lv.y}px) scale(${z}) rotate(${lv.rotate}deg)`, transformOrigin: "75% 45%" }}>
+      <AbsoluteFill style={{ transform: `translate(${lv.x}px, ${lv.y + 300}px) scale(${z * 1.2}) rotate(${lv.rotate}deg)`, transformOrigin: "75% 30%" }}>
         <Img src={staticFile(foto)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "75% 38%" }} />
       </AbsoluteFill>
       <AbsoluteFill style={{ transform: `translateY(${mix(salida, 0, -900)}px)` }}>
@@ -126,11 +126,11 @@ const Ficha: React.FC<{ ini: number; num: string; texto: string; x: number }> = 
   const golpe = f >= ini + 9 ? 1 - settle(f, ini + 9, 4) : 0; // aplaste corto al tocar
   if (f < ini) return null;
   return (
-    <div style={{ position: "absolute", left: x, top: 1030, height: 96, display: "flex", alignItems: "center", gap: 14,
+    <div style={{ position: "absolute", left: x, top: 1010, height: 120, display: "flex", alignItems: "center", gap: 14,
       padding: "0 26px", borderRadius: 18, background: ROJO, boxShadow: "0 10px 30px rgba(0,0,0,.35)",
       transform: `translateY(${mix(p, -700, 0)}px) scale(${1 + 0.05 * golpe}, ${1 - 0.08 * golpe})`, transformOrigin: "50% 100%" }}>
-      <span style={{ fontFamily: "BigS", fontSize: 78, color: BLANCO }}>{num}</span>
-      <span style={{ fontFamily: "GMono", fontSize: 30, color: BLANCO }}>{texto}</span>
+      <span style={{ fontFamily: "BigS", fontSize: 100, color: BLANCO }}>{num}</span>
+      <span style={{ fontFamily: "BigS", fontSize: 54, color: BLANCO, letterSpacing: 1 }}>{texto}</span>
     </div>
   );
 };
@@ -163,8 +163,8 @@ const Cifra: React.FC<{ foto: string; dur: number }> = ({ foto, dur }) => {
       <div style={{ position: "absolute", left: 0, top: 880, width: W, display: "flex", justifyContent: "center" }}>
         <Letras texto="GOLES EN 2026" ini={18} paso={1.5} size={72} color={BLANCO} font="BigS" espacio={2} />
       </div>
-      <Ficha ini={34} num="6" texto="LIGAPRO" x={130} />
-      <Ficha ini={76} num="2" texto="LIBERTADORES" x={500} />
+      <Ficha ini={34} num="6" texto="LIGAPRO" x={90} />
+      <Ficha ini={76} num="2" texto="LIBERTADORES" x={450} />
     </AbsoluteFill>
   );
 };
