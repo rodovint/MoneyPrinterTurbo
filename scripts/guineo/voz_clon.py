@@ -151,6 +151,20 @@ def revisar_toma(wav, sr, texto):
         return 0.0, 1.0, ""
 
 
+def fijar_voz(m, lora_sd=None, ref=REF):
+    """Deja lista la voz de Mui una sola vez. Con el LoRA entrenado (17/12) se suma al T3 y la huella de voz
+    pasa a ser la media de todas sus grabaciones (igual que en el entrenamiento)."""
+    import torch
+    m.prepare_conditionals(ref, exaggeration=0.5)
+    if lora_sd:
+        sys.path.insert(0, os.path.join(AQUI, "voz_entreno"))
+        import lora
+        lora.aplicar(m.t3.tfmr, lora_sd)
+        if "_voz_media" in lora_sd:
+            m.conds.t3.speaker_emb = lora_sd["_voz_media"].float()[None].to(m.device)
+    m.voz_fija = True
+
+
 def una_frase(m, t, dest, tomas_max=6, ref=REF):
     """Genera la frase t con la voz de Mui (la mejor de hasta tomas_max tomas) y la deja pulida en dest.
     Devuelve el número de la toma elegida (desde 0)."""
@@ -165,7 +179,7 @@ def una_frase(m, t, dest, tomas_max=6, ref=REF):
     tomas = []
     for k in range(tomas_max):
         torch.manual_seed(1000 + k)
-        w = recortar_cola(m.generate(habla, language_id="es", audio_prompt_path=ref,
+        w = recortar_cola(m.generate(habla, language_id="es", audio_prompt_path=None if getattr(m, "voz_fija", False) else ref,
                                      # 28/11 (2), Mui: "parece adormitado, mas viveza, mejor diccion, no tanto acento espanol":
                                      # exag 0.7 = energia; cfg 0.6 = se pega mas a su voz y acento ecuatoriano y articula mejor
                                      # 01/12 (Mui: "por momentos parece tonada argentina"): la exageracion 0.7 le daba un vaiven

@@ -62,7 +62,7 @@ def main(datos, salida, fin, pasos_max=None, previo=None):
     t0 = time.time()
     mejor = validar()
     print(f"pérdida de control al inicio: {mejor:.4f} ({time.time() - t0:.0f} s)", flush=True)
-    torch.save(lora.estado(t3.tfmr), salida)
+    torch.save({**lora.estado(t3.tfmr), "_voz_media": voz_media}, salida)
     paso, epoca, hist = 0, 0, []
     t3.train()
     while True:
@@ -85,13 +85,13 @@ def main(datos, salida, fin, pasos_max=None, previo=None):
                     v = validar()
                     print(f"  control: {v:.4f} (mejor {mejor:.4f})", flush=True)
                     if v < mejor:
-                        mejor = v; torch.save(lora.estado(t3.tfmr), salida)
+                        mejor = v; torch.save({**lora.estado(t3.tfmr), "_voz_media": voz_media}, salida)
                 apurado = time.time() + 120 + (time.time() - t0) / paso * 1.2 > fin
                 if (pasos_max and paso >= pasos_max) or apurado:
                     v = validar()
                     print(f"fin: paso {paso}, control {v:.4f} (mejor {mejor:.4f}), {(time.time() - t0) / 60:.0f} min", flush=True)
                     if v < mejor:
-                        torch.save(lora.estado(t3.tfmr), salida)
+                        torch.save({**lora.estado(t3.tfmr), "_voz_media": voz_media}, salida)
                     return
         epoca += 1
 

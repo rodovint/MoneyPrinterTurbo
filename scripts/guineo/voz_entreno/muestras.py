@@ -34,7 +34,7 @@ def main(datos, lora_pt, salida, n=None):
     for version in ("antes", "despues"):
         if version == "despues":
             m.t3.tfmr.load_state_dict(t3_original)
-            lora.aplicar(m.t3.tfmr, torch.load(lora_pt))
+            voz_clon.fijar_voz(m, torch.load(lora_pt))
         os.makedirs(f"{salida}/{version}", exist_ok=True)
         for i, t in enumerate(frases, 1):
             t1 = time.time()
