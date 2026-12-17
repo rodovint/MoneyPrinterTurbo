@@ -8,6 +8,7 @@ on:
       - "lotes/actual.json"
       - "lotes/audio/**"
       - "scripts/guineo/**"
+      - "!scripts/guineo/voz_entreno/**"  # 17/12: entrenar la voz no debe regenerar los reels
       - ".github/workflows/generar-reels.yml"
 
 permissions:
