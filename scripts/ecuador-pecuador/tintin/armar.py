@@ -102,11 +102,13 @@ for f in range(6):
         else: grupos.append(cur)
     for g, gr in enumerate(grupos):
         fin = grupos[g + 1][0]["t"] if g + 1 < len(grupos) else min(frases[f][1] + 0.3, (frases[f + 1][0] if f < 5 else K["end"]))
-        subs.append({"ini": round(gr[0]["t"] - 0.05, 3), "fin": round(fin - 0.02, 3), "y": 1440, "gancho": f == 0 and g == 0,
+        ini_s = gr[0]["t"] - 0.05
+        y = 1170 if K["c1"] - 0.2 <= ini_s < K["c3"] - 0.1 else 1440  # mientras el duende aparece (C1–C2) el texto va arriba de él
+        subs.append({"ini": round(ini_s, 3), "fin": round(fin - 0.02, 3), "y": y, "gancho": f == 0 and g == 0,
                      "palabras": [{"w": x["w"].replace("…", ""), "t": x["t"], "clave": norm(x["w"]) in ("pecuador", "tin", "sombrerito", "vueltas", "reirse")} for x in gr]})
 capa = {"frames": int(round(TOT * 30)),
         "colores": {"acento": "#F2B705", "acentoTexto": "#0A0A0A", "acentoClaro": "#FFD23F", "ink": "#FFF3D6", "oscuro": "#1E1638"},
-        "subs": subs, "horas": [], "opciones": [{"ini": round(frases[4][0] + 0.2, 3), "fin": round(K["selloFin"] - 0.1, 3), "y": 1250, "items": ["SÍ", "NO"]}],
+        "subs": subs, "horas": [], "opciones": [{"ini": round(frases[4][0] + 0.2, 3), "fin": round(K["selloFin"] - 0.1, 3), "y": 760, "items": ["SÍ", "NO"]}],
         "boton": {"t0": round(K["end"] + 0.4, 3), "texto": "SÍGUENOS"}}
 json.dump(capa, open(os.path.join(out, "capa.json"), "w"), ensure_ascii=False, indent=1)
 print("capa:", len(subs), "subtítulos,", capa["frames"], "cuadros")

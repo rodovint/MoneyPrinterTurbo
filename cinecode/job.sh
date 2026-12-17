@@ -1,6 +1,6 @@
 #!/bin/bash
 # 17/12: Ecuador Pecuador · El Tin Tin — voz clonada de Mui (6 frases), tiempos por palabra, línea de tiempo y capa Remotion.
-# 3ª corrida: la frase 4 va en 2 partes ("reírse" salía "leírse") y se borran node_modules antes de guardar (la rama de salida los rechazaba).
+# 4ª corrida: la voz ya está guardada en lotes/voces/audio/clon (no se regenera); se rehace la capa Remotion con subtítulos que no tapan al duende y SÍ/NO más arriba.
 set -e
 O=cinecode/out/tintin; mkdir -p $O
 guardar() { rm -rf scripts/guineo/remotion/node_modules scripts/guineo/remotion/bundle; mkdir -p $O/clon; cp lotes/voces/audio/clon/*.wav $O/clon/ 2>/dev/null || true; ls -la $O $O/arma 2>/dev/null || true; }

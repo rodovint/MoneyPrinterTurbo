@@ -141,7 +141,7 @@ const [SELLO, sx] = mkCanvas(640, 640);
 })();
 function sello(t, cx, cy, size) { // t = segundos desde que cae
   if (t < 0) return;
-  const k = t < 0.28 ? eIn(t / 0.28) : 1, s = t < 0.28 ? lerp(3.2, 1, k) : 1 + Math.sin(Math.min(t - 0.28, 0.5) * 30) * 0.04 * (1 - clamp((t - 0.28) / 0.5));
+  const k = t < 0.28 ? eIn(t / 0.28) : 1, s = t < 0.28 ? lerp(2.2, 1, k) : 1 + Math.sin(Math.min(t - 0.28, 0.5) * 30) * 0.04 * (1 - clamp((t - 0.28) / 0.5));
   X.save(); X.translate(cx, cy); X.rotate(-0.05 + Math.sin(t * 2) * 0.02); X.scale(s, s); X.globalAlpha = clamp(t / 0.12);
   X.shadowColor = 'rgba(0,0,0,.45)'; X.shadowBlur = 30; X.shadowOffsetY = 14;
   X.drawImage(SELLO, -size / 2, -size / 2, size, size); X.restore();
@@ -258,8 +258,8 @@ S(K.c1, K.c2, (tl, d, tg) => {
 });
 // C2 · pasos elásticos hasta el letrero, swish, la flecha apunta al árbol burlón
 S(K.c2, K.c3, (tl, d, tg) => {
-  const pan = ease(tl / d) * 160;
-  X.save(); X.translate(-pan, 0);
+  const pan = ease(tl / d) * 160, zm = 1 + 0.1 * ease(tl / d); // acercamiento lento (sin dejar bordes vacíos)
+  X.save(); X.translate(560, 1300); X.scale(zm, zm); X.translate(-560 - pan * 0.25, -1300);
   paisaje(X, 900 + pan, 1000);
   camino(X, 1000, 900, { vx: -200 });
   casita(X, 160, 1020, 0.45);
@@ -287,7 +287,7 @@ S(K.c3, K.d1, (tl, d, tg) => {
   X.restore();
   // signos de pregunta que orbitan
   for (let k = 0; k < 3; k++) { const a = tg * 3 + k * 2.1; X.save(); X.translate(540 + Math.cos(a) * 250, 640 + Math.sin(a) * 70); X.rotate(Math.sin(a) * 0.3); bigText(X, ['?'], 0, 0, 120, { fill: '#fff3a8' }); X.restore(); }
-  duende(X, 880, 1780, 0.7, { step: tg * 4, grin: 1, arms: 1, laugh: tg, flip: true });
+  duende(X, 960, 1800, 0.6, { step: tg * 4, grin: 1, arms: 1, laugh: tg, flip: true });
   X.restore();
   return { warm: 0.2, purple: 0.9 };
 });
@@ -306,7 +306,7 @@ S(K.d1, K.d2, (tl, d, tg) => {
   if (depth < 0) walker();
   mango(X, 540, 1560, 0.85, { sway: Math.sin(tg * 3) * 2, face: 1 + Math.sin(tg * 6) * 0.3, eye: Math.cos(ang), blink: (tg % 2) < 0.08 });
   if (depth >= 0) walker();
-  duende(X, 820, 1720, 0.55, { step: tg * 3, grin: 1, arms: 1, laugh: tg, flip: true });
+  duende(X, 950, 1820, 0.5, { step: tg * 3, grin: 1, arms: 1, laugh: tg, flip: true });
   X.restore();
   const n = Math.min(3, 1 + Math.floor(ease(tl / d) * vueltas + 0.25));
   return { warm: 0.1, purple: 1, vuelta: n, vueltaT: tg };
@@ -335,7 +335,7 @@ S(K.d3, K.e1, (tl, d, tg) => {
   mango(X, 200, 1480, 0.55, { sway: Math.sin(tg * 2) });
   caminante(X, 420, 1720, 1.0, { phase: tg * 14, walk: 0.15, look: 'laugh', inside: true, phone: false, headTilt: Math.sin(tg * 18) * 0.06 });
   const gone = d * 0.45;
-  if (tl < gone) duende(X, 830, 1760, 0.8, { step: tg * 2, grin: 0.2 - tl, arms: -1, flip: true, hatTilt: -0.2 });
+  if (tl < gone) duende(X, 900, 1870, 0.7, { step: tg * 2, grin: 0.2 - tl, arms: -1, flip: true, hatTilt: -0.2 });
   puf(X, 830, 1600, 1.4, (tl - gone + 0.05) / 0.6);
   for (let k = 0; k < 5; k++) { const q = clamp((tl - gone) / 0.8); if (q > 0 && q < 1) chispa(X, 830 + Math.cos(k * 1.3) * q * 260, 1550 - q * 300 - k * 30, 20 * (1 - q), q * 5); }
   // "¡JA, JA!" del caminante
