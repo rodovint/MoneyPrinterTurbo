@@ -134,12 +134,15 @@ const Ficha: React.FC<{ ini: number; num: string; texto: string; x: number }> = 
   const p = at(f, ini, 20, expo(7));
   const golpe = f >= ini + 9 ? 1 - settle(f, ini + 9, 4) : 0; // aplaste corto al tocar
   if (f < ini) return null;
+  // carril propio debajo de "GOLES EN 2026": la ficha cae dentro de el y nunca pasa por encima del texto ni de la cifra
   return (
-    <div style={{ position: "absolute", left: x, top: 1010, height: 120, display: "flex", alignItems: "center", gap: 14,
-      padding: "0 26px", borderRadius: 18, background: ROJO, boxShadow: "0 10px 30px rgba(0,0,0,.35)",
-      transform: `translateY(${mix(p, -700, 0)}px) scale(${1 + 0.05 * golpe}, ${1 - 0.08 * golpe})`, transformOrigin: "50% 100%" }}>
-      <span style={{ fontFamily: "BigS", fontSize: 100, color: BLANCO }}>{num}</span>
-      <span style={{ fontFamily: "BigS", fontSize: 54, color: BLANCO, letterSpacing: 1 }}>{texto}</span>
+    <div style={{ position: "absolute", left: x - 20, top: 975, height: 190, width: 640, overflow: "hidden" }}>
+      <div style={{ position: "absolute", left: 20, top: 35, height: 120, display: "flex", alignItems: "center", gap: 14,
+        padding: "0 26px", borderRadius: 18, background: ROJO, boxShadow: "0 10px 30px rgba(0,0,0,.35)",
+        transform: `translateY(${mix(p, -190, 0)}px) scale(${1 + 0.05 * golpe}, ${1 - 0.08 * golpe})`, transformOrigin: "50% 100%" }}>
+        <span style={{ fontFamily: "BigS", fontSize: 100, color: BLANCO }}>{num}</span>
+        <span style={{ fontFamily: "BigS", fontSize: 54, color: BLANCO, letterSpacing: 1 }}>{texto}</span>
+      </div>
     </div>
   );
 };
