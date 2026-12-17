@@ -1,0 +1,32 @@
+name: Guardar el relato de El Profe en la rama
+
+# Mui 17/12: copia en esta rama los mp3 que grabo "Relato de El Profe con la voz de Mui",
+# para bajarlos con git (el almacen de artefactos no se puede leer desde el agente).
+on:
+  push:
+    branches: [claude/relato-elprofe]
+    paths: [".github/traer-relato.json"]
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  guardar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - id: run
+        run: echo "id=$(jq -r .run_id .github/traer-relato.json)" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: relato-elprofe
+          run-id: ${{ steps.run.outputs.id }}
+          github-token: ${{ github.token }}
+          path: scripts/guineo/relato/audio
+      - run: |
+          ls -la scripts/guineo/relato/audio
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/guineo/relato/audio && git commit -q -m "Relato de El Profe: mp3 con la voz de Mui" && git push
