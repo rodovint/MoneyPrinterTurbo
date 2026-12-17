@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { loadFont } from "@remotion/fonts";
+import { CapaCinetic, CifraRM, PortadaRM } from "./Cinetic";
 
 // Capa grafica de Guineo Comunicaciones hecha con Remotion (regla de Mui, 13/12).
 // Va con fondo transparente encima del video que arma generar.py. Plantillas:
@@ -24,6 +25,8 @@ export type CapaProps = {
   horas: Hora[];
   opciones: Opciones[];
   boton: { t0: number; texto: string } | null;
+  portadas?: PortadaRM[]; // 17/12: portada animada con Cinetic (se ve completa desde el fotograma 0)
+  cifras?: CifraRM[]; // 17/12: cifra que cae, anillo, brillo y fichas de la enumeracion
 };
 
 const COL_OPC = ["#2E7DD7", "#D7263D", "#7DBA2F", "#F6C90E"];
@@ -223,6 +226,8 @@ const Boton: React.FC<{ t0: number; texto: string }> = ({ t0, texto }) => {
 
 export const Capa: React.FC<CapaProps> = (p) => (
   <AbsoluteFill style={{ backgroundColor: "transparent" }}>
+    {/* primero portada y cifras: los subtitulos, la hora, las opciones y el boton van siempre encima */}
+    <CapaCinetic portadas={p.portadas} cifras={p.cifras} c={p.colores} />
     {p.subs.map((s, i) => (
       <Subtitulo key={`s${i}`} s={s} c={p.colores} />
     ))}

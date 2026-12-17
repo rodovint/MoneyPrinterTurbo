@@ -62,6 +62,7 @@ CAMPOS:
 - "grafico" (uno por escena):
   · {"tipo": "titular", "texto": "…", "sobre": "…"}
   · {"tipo": "cifra", "valor": "15", "texto": "GOLES EN LA TEMPORADA"}   (decimales con coma: "0,33")
+  · (17/12) cifra con desglose: {"tipo": "cifra", "valor": "8", "texto": "GOLES EN 2026", "fichas": [{"num": "6", "texto": "LigaPro"}, {"num": "2", "texto": "Libertadores"}]}  → las fichas (hasta 3) caen de a una desde arriba cuando la voz las nombra, con sonido de caída. El texto de la escena debe decir esos números en cifras ("6 en la LigaPro y 2 en la Libertadores"). Texto de la cifra corto (1 línea) para que entren.
   · {"tipo": "marcador", "equipos": [{"nombre": "BARCELONA SC", "color": "#FFD100", "escudo": "img/escudos/Barcelonasc.png", "goles": 1}, {"nombre": "U. CATÓLICA", "color": "#003DA5", "escudo": "img/escudos/catolica.png", "goles": 0}], "pie": "AUTOGOL 55'"}
   · {"tipo": "partido", "equipos": [{…}, {…}], "hora": "HOY · 19:00", "pie": "ESTADIO …"}
   · {"tipo": "cita", "texto": "La frase textual", "autor": "Nombre, cargo"}

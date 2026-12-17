@@ -4,7 +4,7 @@ Cada escena lleva una oracion narrada y un grafico de la noticia. Los clips de
 Pixabay solo se usan de fondo, oscurecidos, y se filtran por etiquetas para que
 sean de futbol. Uso: python scripts/guineo/generar.py lotes/actual.json salida
 """
-import asyncio, json, os, random, re, shutil, subprocess, sys, tempfile, time, traceback, urllib.error, urllib.parse, urllib.request, wave
+import asyncio, json, math, os, random, re, shutil, subprocess, sys, tempfile, time, traceback, urllib.error, urllib.parse, urllib.request, wave
 
 import edge_tts
 import numpy as np
@@ -341,7 +341,20 @@ GMONO = lambda n: ImageFont.truetype(os.path.join(_FG, "GeistMono-Bold.ttf"), n)
 SERI = lambda n: ImageFont.truetype(os.path.join(_FG, "InstrumentSerif-Italic.ttf"), n)
 
 
-def portada_layer(c, color, cara=False):
+def portada_colores(c):
+    """Colores de la portada (los mismos para PIL y para Remotion): bloque, franja y sus tintas."""
+    K = (14, 15, 13)
+    GA, GV = (246, 201, 14), (125, 186, 47)
+    A1, tinta = tuple(Y), tuple(YT)
+    if A1 in (GA, GV):
+        A2, tinta2 = (GV if A1 == GA else GA), K
+        tinta = K
+    else:
+        A2, tinta2 = tuple(YT), tuple(Y)
+    return A1, tinta, A2, tinta2
+
+
+def portada_layer(c, color, cara=False, solo_escudos=False):
     """Portada "Trópico Tipográfico" (estilo aprobado por Mui, 29/11; hecho con arte-y-gifs):
     bloque de color arriba con el titular enorme, la foto/video respira al medio, franja inferior con el dato.
     c = {"tipo": "portada", "texto": "CLÁSICO|DEL ASTILLERO", "sobre": "GUINEO · NOTICIAS", "fecha": "29.11.2026",
@@ -356,6 +369,9 @@ def portada_layer(c, color, cara=False):
     else:  # club: franja de abajo con su segundo color y letras en su color principal
         A2, tinta2 = tuple(YT), tuple(Y)
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    if solo_escudos:  # 17/12: bloque, trama, titular y franja los anima Remotion (Cinetic); aqui solo escudos y "vs"
+        _portada_escudos(im, d, c, cara)
+        return im
     d.polygon([(0, 0), (W, 0), (W, 600), (0, 760)], fill=A1 + (255,))
     for y in range(560, 900, 26):  # semitono que se disuelve sobre la imagen
         for x in range(0, W, 26):
@@ -375,6 +391,14 @@ def portada_layer(c, color, cara=False):
         while d.textlength(l, font=BIGS(sz)) > W - 120 and sz > 60:
             sz -= 6
         d.text((60, y), l, font=BIGS(sz), fill=tinta); y += int(sz * 1.02)
+    _portada_escudos(im, d, c, cara)
+    if c.get("pie"):
+        d.text((70, H - 260), c["pie"], font=BIGS(84), fill=tinta2)
+    d.text((70, H - 120), "@GUINEOCOMUNICACIONES", font=GMONO(32), fill=tinta2)
+    return im
+
+
+def _portada_escudos(im, d, c, cara):
     eq = c.get("equipos") or []
     tam, ye = (170, 1330) if cara else (280, 1000)  # 30/11: con cara, los escudos bajan a las esquinas y no la tapan
     escs = [escudo_img(e.get("escudo") or escudo_auto(e), tam) for e in eq[:2]] if len(eq) == 2 else []
@@ -382,11 +406,58 @@ def portada_layer(c, color, cara=False):
         for e_, cx in zip(escs, ((150, W - 150) if cara else (270, W - 270))):
             im.alpha_composite(e_, (cx - e_.width // 2, ye - e_.height // 2))
         if not cara:
-            d.text((W / 2, 1000), "vs", font=SERI(150), fill=(248, 246, 238), anchor="mm", stroke_width=3, stroke_fill=K)
-    if c.get("pie"):
-        d.text((70, H - 260), c["pie"], font=BIGS(84), fill=tinta2)
-    d.text((70, H - 120), "@GUINEOCOMUNICACIONES", font=GMONO(32), fill=tinta2)
-    return im
+            d.text((W / 2, 1000), "vs", font=SERI(150), fill=(248, 246, 238), anchor="mm", stroke_width=3, stroke_fill=(14, 15, 13))
+
+
+def portada_remotion(c, ini, fin):
+    """Datos de la portada para la capa Remotion: lineas con su tamano (medidos con la misma fuente que la version PIL)."""
+    A1, tinta, A2, tinta2 = portada_colores(c)
+    hx = lambda c_: "#%02X%02X%02X" % tuple(c_)
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    lineas = []
+    for k, l in enumerate(str(c.get("texto", "")).upper().split("|")[:3]):
+        sz = 230 if k == 0 else 120
+        while d.textlength(l, font=BIGS(sz)) > W - 120 and sz > 60:
+            sz -= 6
+        lineas.append({"t": l, "size": sz})
+    return {"ini": round(ini, 3), "fin": round(fin, 3), "sobre": (c.get("sobre") or "GUINEO · NOTICIAS").upper(),
+            "fecha": c.get("fecha") or "", "lineas": lineas, "pie": c.get("pie") or "",
+            "bloque": hx(A1), "tinta": hx(tinta), "franja": hx(A2), "tinta2": hx(tinta2)}
+
+
+def cifra_remotion(c, ini, fin, oy, contar, texto_voz, marcas, wav_dur, lane_max):
+    """17/12 (Cinetic): la cifra cae y aterriza con un golpe, un anillo de luz y un brillo; el texto sube letra por letra.
+    "fichas" opcional = desglose de la cifra ([{"num": "6", "texto": "LigaPro"}, ...], hasta 3): caen de a una desde
+    arriba en su propio carril, debajo del texto, cuando la voz las nombra (regla de Mui de las enumeraciones)."""
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    f, l = fit(d, c["valor"], 920, 1, [430, 380, 320, 280, 240])
+    f2, l2 = fit(d, c["texto"], 880, 3, [72, 64, 56, 50], B)
+    a2, de2 = f2.getmetrics()
+    ty0 = 650 - (len(l2) - 1) * 28
+    texto_fin = oy + ty0 + int((a2 + de2) * 1.1) * len(l2)
+    out = {"ini": round(ini, 3), "fin": round(fin, 3), "y": oy, "valor": str(c["valor"]), "size": f.size,
+           "texto": l2, "textoSize": f2.size, "textoY": oy + ty0, "contar": bool(contar), "fichas": [], "fichasY": 0}
+    fichas = [x for x in (c.get("fichas") or []) if isinstance(x, dict) and x.get("num") is not None][:3]
+    if fichas:
+        y_carril = texto_fin + 12
+        if y_carril + 132 > lane_max:
+            print(f"::warning::Las fichas de la cifra '{c['valor']}' no entran sin tapar el subtitulo; se omiten", flush=True)
+            return out
+        pal = [re.sub(r"[^\wáéíóúñü]", "", w.lower()) for w in texto_voz.split()]
+        tiempos = list(marcas) if len(marcas) == len(pal) else [wav_dur * sum(len(w) + 1 for w in pal[:i]) / max(1, sum(len(w) + 1 for w in pal)) for i in range(len(pal))]
+        usados = -1
+        for k, fi in enumerate(fichas):
+            t = None
+            clave = [re.sub(r"[^\wáéíóúñü]", "", w.lower()) for w in (str(fi["num"]) + " " + str(fi.get("texto", ""))).split()]
+            for j in range(usados + 1, len(pal)):
+                if pal[j] and pal[j] in clave:
+                    t, usados = tiempos[j], j
+                    break
+            if t is None:
+                t = wav_dur * (k + 1) / (len(fichas) + 1)
+            out["fichas"].append({"num": str(fi["num"]), "texto": str(fi.get("texto", "")).upper(), "t": round(ini + max(0.5, t - 0.15), 3)})
+        out["fichasY"] = y_carril
+    return out
 
 
 def card(c):
@@ -982,28 +1053,33 @@ MOVIMIENTOS = {"zoom_in", "zoom_out", "paneo_izq", "paneo_der", "subir", "bajar"
 
 
 def foto_cuadro(foto, t, dur, mov="zoom_in"):
-    """Encuadre con movimiento lento (efecto Ken Burns) de una foto o dibujo."""
+    """Encuadre con movimiento de una foto o dibujo. Mui 17/12 (Cinetic, github.com/Leonxlnx/cinetic): el zoom va en
+    escala logaritmica (se siente parejo de principio a fin), los paneos llegan y salen suaves y siempre queda una
+    deriva lenta de camara en mano, asi la imagen nunca se ve congelada. El recorte nunca sale de la foto (sin bordes)."""
     p = min(1.0, t / max(dur, .1))
-    p = p * p * (3 - 2 * p)
+    s_ = p * p * (3 - 2 * p)
     w, h = foto.size
     if mov == "zoom_out":
-        z = 1.08 - 0.08 * p
+        z = 1.10 * (1.0 / 1.10) ** p
     elif mov in ("paneo_izq", "paneo_der", "subir", "bajar"):
-        z = 1.06
+        z = 1.06 * (1.09 / 1.06) ** p  # el paneo tambien empuja un poco
     elif mov == "quieto":
-        z = 1.0
+        z = 1.0 * (1.025 / 1.0) ** p  # "quieto" = casi quieto: un empuje minimo
     else:
-        z = 1.0 + 0.08 * p
+        z = 1.0 * (1.10 / 1.0) ** p
     cw, ch = w / z, h / z
     x, y = (w - cw) / 2, (h - ch) / 2
     if mov == "paneo_der":
-        x = (w - cw) * p
+        x = (w - cw) * s_
     elif mov == "paneo_izq":
-        x = (w - cw) * (1 - p)
+        x = (w - cw) * (1 - s_)
     elif mov == "subir":
-        y = (h - ch) * (1 - p)
+        y = (h - ch) * (1 - s_)
     elif mov == "bajar":
-        y = (h - ch) * p
+        y = (h - ch) * s_
+    # deriva de camara en mano (dos senos lentos, pocos pixeles), recortada para no salir de la foto
+    x = min(max(x + 5 * math.sin(t * 0.9 + 0.7) + 3 * math.sin(t * 2.3), 0), w - cw)
+    y = min(max(y + 4 * math.sin(t * 0.7 + 2.1) + 2 * math.sin(t * 1.9 + 0.4), 0), h - ch)
     return foto.resize((W, H), Image.BILINEAR, box=(x, y, x + cw, y + ch))
 
 
@@ -1125,14 +1201,20 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     numero = g.get("valor") if g and g.get("tipo") == "cifra" and esc.get("animar", True) else None
     if numero and (efectos.get("primera") or re.fullmatch(r"(19|20)\d\d", str(numero).strip())):
         numero = None  # el gancho se ve completo desde el fotograma 0 y los años no "cuentan"
-    c, ch = card({**g, "valor": ""} if numero else g), marca(tag)
+    # 17/12 (Cinetic): con la capa Remotion, la portada y la cifra se animan alla; aqui solo el fondo (y los escudos)
+    cifra_rm = capa_rm is not None and bool(g) and g.get("tipo") == "cifra"
+    portada_rm = capa_rm is not None and bool(g) and g.get("tipo") == "portada"
+    contar = bool(numero)
+    if cifra_rm:
+        numero = None
+    c, ch = (None if cifra_rm else card({**g, "valor": ""} if numero else g)), marca(tag)
     F = fx() if (efectos.get("entrada") or efectos.get("franja") or efectos.get("tono") or numero) else None
     logo = Image.open(LOGO).convert("RGBA") if efectos.get("franja") and os.path.exists(LOGO) else None
     n_tr = 7
-    limpio = c is None and not animado  # sin grafico: la imagen se ve con brillo completo
+    limpio = c is None and not animado and not cifra_rm  # sin grafico: la imagen se ve con brillo completo
     luz_foto, luz_video = (0.92, 0.9) if limpio else (0.45, 0.5)
     # Con cara y tarjeta: la tarjeta baja 320 px, el subtitulo baja a 1440 y la franja de arriba se ve con luz.
-    baja = 320 if (cara and c is not None and not animado) else 0
+    baja = 320 if (cara and (c is not None or cifra_rm) and not animado) else 0
     cap_y = 1440 if baja else 1170
     luz_mapa = None
     if baja:
@@ -1140,7 +1222,7 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
         luz_mapa = np.where(yy < 0.36, 0.95, np.clip(0.95 - (yy - 0.36) * 6, luz_foto, 0.95)).astype(np.float32)
     fuentes = (A(56), B(30), A(70))
     caps = trozos(esc["texto"], marcas, wav_dur)
-    portada = portada_layer(g, color, cara) if g and g.get("tipo") == "portada" else None
+    portada = portada_layer(g, color, cara, solo_escudos=portada_rm) if g and g.get("tipo") == "portada" else None
     ops = opciones_layer(esc["opciones"]) if esc.get("opciones") else None
     # sin tarjeta abajo: opciones debajo del subtitulo; con la tarjeta bajada (cara arriba), arriba bajo la marca
     # 13/12 (Mui): nada se tapa entre si (textos, tarjetas, horas, opciones, botones); solo el fondo puede quedar debajo.
@@ -1149,8 +1231,8 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     if hora_esc and g and g.get("tipo") == "partido" and g.get("hora"):
         hora_esc = None  # la tarjeta ya trae la hora en grande: repetirla tapaba el pie (estadio y fecha)
     hora_y = cap_y - 120
-    if hora_esc and c is not None:
-        fondo_tarjeta = 240 + baja + c.height + 10
+    if hora_esc and (c is not None or cifra_rm):
+        fondo_tarjeta = 240 + baja + (c.height if c is not None else 900) + 10
         if hora_y < fondo_tarjeta:  # la pildora caeria sobre la tarjeta: va debajo del subtitulo
             hora_y = cap_y + 250 if cap_y + 250 + 130 <= 1690 else None
             if hora_y is None:
@@ -1164,6 +1246,9 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
             "horas": [{"ini": round(inicio, 3), "fin": round(fin_esc, 3), "y": hora_y, "texto": str(hora_esc).upper()}] if hora_esc else [],
             "opciones": [{"ini": round(inicio, 3), "fin": round(fin_esc, 3), "y": ops_y, "items": [str(o) for o in esc["opciones"]]}] if esc.get("opciones") else [],
             "boton": {"t0": round(inicio + boton_t0, 3), "texto": "SÍGUENOS"} if boton_t0 is not None else None,
+            "portadas": [portada_remotion(g, inicio, fin_esc)] if portada_rm else [],
+            "cifras": [cifra_remotion(g, inicio, fin_esc, 240 + baja, contar and not efectos.get("primera"), esc["texto"],
+                                      marcas, wav_dur, (hora_y if hora_esc and hora_y and hora_y > 240 + baja else cap_y) - 12)] if cifra_rm else [],
         })
         caps, ops, boton_t0 = [], None, None
     capa = {}
@@ -1469,7 +1554,9 @@ def generar_reel(reel, idx, salida, clips, work, lote):
                  "colores": {"acento": hx(Y), "acentoTexto": hx(YT), "acentoClaro": hx(YC), "ink": hx(INK), "oscuro": hx(BG)},
                  "subs": [x for e in capa_rm for x in e["subs"]], "horas": [x for e in capa_rm for x in e["horas"]],
                  "opciones": [x for e in capa_rm for x in e["opciones"]],
-                 "boton": next((e["boton"] for e in capa_rm if e["boton"]), None)}
+                 "boton": next((e["boton"] for e in capa_rm if e["boton"]), None),
+                 "portadas": [x for e in capa_rm for x in e.get("portadas", [])],
+                 "cifras": [x for e in capa_rm for x in e.get("cifras", [])]}
         os.makedirs(f"{pref}_rm", exist_ok=True)
         capa_png = render_capa(props, f"{pref}_rm")
         if capa_png is None:  # sin capa: se vuelven a dibujar las escenas con los subtitulos de siempre
@@ -1499,6 +1586,11 @@ def generar_reel(reel, idx, salida, clips, work, lote):
         env[-fin:] = np.linspace(1, 0, fin)
         env[:int(0.3 * SR)] = np.linspace(0, 1, int(0.3 * SR))
         fx += mus * env * float(reel.get("volumen_musica", 0.15))
+    if capa_png:  # 17/12: cada ficha de una enumeracion cae con su sonido (regla de Mui), sintetizado aqui
+        for cf in props.get("cifras", []):
+            for fi in cf.get("fichas", []):
+                pegar(fx, whoosh(dur=0.28, seed=int(fi["t"] * 100)), fi["t"] - 0.05, 0.10)
+                pegar(fx, golpe(dur=0.35), fi["t"] + 0.22, 0.35)
     for k, (t0, esc) in enumerate(cortes):
         if k:
             pegar(fx, whoosh(seed=k), t0 - 0.22, 0.12)
