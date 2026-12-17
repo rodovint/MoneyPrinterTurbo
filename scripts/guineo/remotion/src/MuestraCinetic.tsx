@@ -50,7 +50,7 @@ const Portada: React.FC<{ foto: string; dur: number }> = ({ foto, dur }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   // foto: zoom parejo en escala logaritmica (1 -> 1.14) mas deriva lenta: nunca queda quieta
-  const z = logScale(1.0, 1.14, f / dur);
+  const z = logScale(1.0, 1.26, f / dur);
   const lv = live(f, { fps, drift: 6, push: 0, roll: 0.15, seed: 3 });
   const bloque = at(f, 0, 24, expo(6)); // bloque de color baja desde arriba
   const banda = at(f, 10, 24, expo(6)); // franja de abajo sube
@@ -91,7 +91,14 @@ const Portada: React.FC<{ foto: string; dur: number }> = ({ foto, dur }) => {
             16.12.2026
           </div>
           <div style={{ position: "absolute", left: 60, top: 150 }}>
-            <Letras texto="DEYVERSON" ini={6} paso={2} size={230} color={ROJO} font="BigS" />
+            <div style={{ position: "relative" }}>
+              <Letras texto="DEYVERSON" ini={6} paso={2} size={230} color={ROJO} font="BigS" />
+              {/* segundo golpe a mitad de la portada: un brillo cruza el nombre */}
+              <div style={{ position: "absolute", inset: 0, overflow: "hidden", mixBlendMode: "screen", pointerEvents: "none" }}>
+                <div style={{ position: "absolute", top: -40, bottom: -40, width: 180, left: mix(at(f, 52, 26, ease.inOut), -260, 1100),
+                  background: "linear-gradient(100deg, transparent, rgba(255,210,215,.95), transparent)", transform: "skewX(-18deg)" }} />
+              </div>
+            </div>
             <Barrido ini={24}><div style={{ fontFamily: "BigS", fontSize: 120, lineHeight: "122px", color: ROJO }}>SE DESPIDIÓ</div></Barrido>
             <Barrido ini={31}><div style={{ fontFamily: "BigS", fontSize: 120, lineHeight: "122px", color: ROJO }}>DE LIGA</div></Barrido>
           </div>
@@ -110,6 +117,8 @@ const Portada: React.FC<{ foto: string; dur: number }> = ({ foto, dur }) => {
             );
           })}
         </div>
+        <div style={{ position: "absolute", left: 70, top: H - 168, height: 8, borderRadius: 4, background: BLANCO,
+          width: mix(at(f, 64, 22, expo(6)), 0, 720) }} />
         <div style={{ position: "absolute", left: 70, top: H - 120, fontFamily: "GMono", fontSize: 32, color: BLANCO,
           opacity: at(f, 40, 14, ease.linear) }}>
           @GUINEOCOMUNICACIONES
@@ -139,7 +148,8 @@ const Cifra: React.FC<{ foto: string; dur: number }> = ({ foto, dur }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   // paneo a la derecha con curva de viaje (sale y llega en reposo) mas deriva
-  const pan = mix(at(f, 0, dur, ease.expoInOut), 0, -120);
+  const pan = mix(at(f, 0, dur, ease.expoInOut), 0, -240);
+  const empuje = logScale(1, 1.1, at(f, 90, dur - 90, ease.inOut));
   const lv = live(f, { fps, drift: 4, push: 0, seed: 5 });
   const z = logScale(1.12, 1.2, f / dur);
   const cae = at(f, 4, 22, expo(7)); // el 8 cae y aterriza firme
@@ -155,7 +165,11 @@ const Cifra: React.FC<{ foto: string; dur: number }> = ({ foto, dur }) => {
         <div style={{ position: "absolute", left: W / 2 - 230, top: 260, width: 460, height: 460, borderRadius: "50%",
           border: `${mix(onda, 18, 0)}px solid rgba(255,255,255,${mix(onda, 0.7, 0)})`, transform: `scale(${mix(onda, 0.3, 1.5)})`,
           opacity: f >= 14 ? 1 : 0 }} />
-        <div style={{ transform: `translateY(${mix(cae, -900, 0)}px) ${respira.transform}` }}>
+        <div style={{ transform: `translateY(${mix(cae, -900, 0)}px) ${respira.transform} scale(${empuje})`, position: "relative" }}>
+          <div style={{ position: "absolute", inset: 0, overflow: "hidden", mixBlendMode: "screen", zIndex: 2 }}>
+            <div style={{ position: "absolute", top: 0, bottom: 0, width: 120, left: mix(at(f, 102, 22, ease.inOut), -200, 400),
+              background: "linear-gradient(100deg, transparent, rgba(255,255,255,.9), transparent)", transform: "skewX(-18deg)" }} />
+          </div>
           <div style={{ fontFamily: "BigS", fontSize: 430, lineHeight: "430px", color: BLANCO, textShadow: "0 12px 40px rgba(0,0,0,.45)",
             transform: `scale(${1 + 0.06 * aplaste}, ${1 - 0.12 * aplaste})`, transformOrigin: "50% 100%" }}>8</div>
         </div>
