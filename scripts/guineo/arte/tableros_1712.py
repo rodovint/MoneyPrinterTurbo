@@ -22,6 +22,14 @@ def base(col):
     return im, d
 
 
+def guardar(im, col, nombre):
+    """Encoge el tablero para que ningún zoom lo lleve contra la etiqueta de la marca ni los bordes."""
+    t = im.crop((0, 280, W, 1118)).resize((950, 737), Image.LANCZOS)
+    ImageDraw.Draw(im).rectangle([0, 0, W, 1118], fill=col)
+    im.paste(t, (65, 365))
+    im.save(f"{R}/lotes/img/reels-1712/{nombre}.png")
+
+
 def centro(d, cx, cy, t, f, fill, ancho):
     s = f[1]
     while d.textlength(t, font=f[0](s)) > ancho:
@@ -52,7 +60,7 @@ def cajas(nombre, col, titulo, filas, tam):
             cx = 50 + paso * (i + .5); alto_c = y + alto - 18 - top
             escudo(im, e, cx, top + alto_c * .42, tam)
             centro(d, cx, top + alto_c * .87, n, (BIG, 50), K, paso - 24)
-    im.save(f"{R}/lotes/img/reels-1712/{nombre}.png")
+    guardar(im, col, nombre)
 
 
 def lista(nombre, col, titulo, rot, items):
@@ -65,7 +73,7 @@ def lista(nombre, col, titulo, rot, items):
         y = 480 + k * alto
         d.rectangle([50, y, W - 50, y + alto - 12], fill=C)
         centro(d, W / 2, y + (alto - 12) / 2, t, (BIG, min(96, int(alto * .72))), K, 920)
-    im.save(f"{R}/lotes/img/reels-1712/{nombre}.png")
+    guardar(im, col, nombre)
 
 
 cajas("bombos", AM, "SUDAMERICANA: LOS BOMBOS", [
