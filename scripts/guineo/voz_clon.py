@@ -151,6 +151,55 @@ def revisar_toma(wav, sr, texto):
         return 0.0, 1.0, ""
 
 
+def una_frase(m, t, dest, tomas_max=6, ref=REF):
+    """Genera la frase t con la voz de Mui (la mejor de hasta tomas_max tomas) y la deja pulida en dest.
+    Devuelve el número de la toma elegida (desde 0)."""
+    import torch
+    import torchaudio as ta
+    # Mui (16/11): sin tono arriba al cerrar las afirmaciones y sin ruidos raros.
+    # Las exclamaciones se leen como afirmacion; se hacen 3 tomas y queda la mejor.
+    habla = t.replace("¡", "").replace("!", ".").replace("..", ".").strip()
+    habla = seseo(habla)
+    # 17/11: hasta 6 tomas; se para antes si una ya cierra con el tono hacia abajo y sin fallas.
+    pregunta = habla.endswith("?")
+    tomas = []
+    for k in range(tomas_max):
+        torch.manual_seed(1000 + k)
+        w = recortar_cola(m.generate(habla, language_id="es", audio_prompt_path=ref,
+                                     # 28/11 (2), Mui: "parece adormitado, mas viveza, mejor diccion, no tanto acento espanol":
+                                     # exag 0.7 = energia; cfg 0.6 = se pega mas a su voz y acento ecuatoriano y articula mejor
+                                     # 01/12 (Mui: "por momentos parece tonada argentina"): la exageracion 0.7 le daba un vaiven
+                                     # cantado; 0.5 la deja mas plana y ecuatoriana, cfg 0.75 se pega mas a SU acento
+                                     # y temperatura 0.6 evita los quiebres de entonacion raros.
+                                     exaggeration=0.5, cfg_weight=0.75, temperature=0.6), m.sr, habla)
+        p, info = puntaje(w, m.sr, habla)
+        c_, sim, oido = revisar_toma(w, m.sr, t)
+        p += c_
+        print(f"  toma {k + 1}: {info}, parecido {sim:.2f} [{oido}] -> {p:.2f}", flush=True)
+        tomas.append((p, k, w))
+        if k >= 2 and min(x[0] for x in tomas) < (1.2 if pregunta else 0.6):
+            break
+    p, k, wav = min(tomas, key=lambda x: x[0])
+    os.makedirs(os.path.dirname(dest) or ".", exist_ok=True)
+    try:  # 07/12 (Mui): voz clonada 5 % mas grave en todos los reels (-0,89 semitonos, misma duracion)
+        wav = ta.functional.pitch_shift(wav, m.sr, n_steps=-0.89)
+    except Exception as e:
+        print("pitch_shift fallo, voz sin cambio:", e, flush=True)
+    ta.save(dest, wav, m.sr)
+    # 09/12 (Mui): mas claridad y volumen: sin retumbe, presencia en 3 kHz, sin silbidos, nivel parejo
+    try:
+        import subprocess, shutil
+        tmp = dest + ".tmp.wav"
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", dest, "-af",
+                        "highpass=f=75,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=3,"
+                        "deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,"
+                        "loudnorm=I=-16:TP=-1.5:LRA=7", "-ar", str(m.sr), tmp], check=True)
+        shutil.move(tmp, dest)
+    except Exception as e:
+        print("postproceso de voz fallo, queda sin cambio:", e, flush=True)
+    return k
+
+
 def main(lote):
     reels = json.load(open(lote, encoding="utf-8"))
     pendientes = []
@@ -169,51 +218,10 @@ def main(lote):
     t0 = time.time()
     m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
     print(f"Modelo cargado en {time.time() - t0:.0f} s", flush=True)
-    import torch
     for t in pendientes:
         t1 = time.time()
-        # Mui (16/11): sin tono arriba al cerrar las afirmaciones y sin ruidos raros.
-        # Las exclamaciones se leen como afirmacion; se hacen 3 tomas y queda la mejor.
-        habla = t.replace("¡", "").replace("!", ".").replace("..", ".").strip()
-        habla = seseo(habla)
-        # 17/11: hasta 6 tomas; se para antes si una ya cierra con el tono hacia abajo y sin fallas.
-        pregunta = habla.endswith("?")
-        tomas = []
-        for k in range(6):
-            torch.manual_seed(1000 + k)
-            w = recortar_cola(m.generate(habla, language_id="es", audio_prompt_path=REF,
-                                         # 28/11 (2), Mui: "parece adormitado, mas viveza, mejor diccion, no tanto acento espanol":
-                                         # exag 0.7 = energia; cfg 0.6 = se pega mas a su voz y acento ecuatoriano y articula mejor
-                                         # 01/12 (Mui: "por momentos parece tonada argentina"): la exageracion 0.7 le daba un vaiven
-                                         # cantado; 0.5 la deja mas plana y ecuatoriana, cfg 0.75 se pega mas a SU acento
-                                         # y temperatura 0.6 evita los quiebres de entonacion raros.
-                                         exaggeration=0.5, cfg_weight=0.75, temperature=0.6), m.sr, habla)
-            p, info = puntaje(w, m.sr, habla)
-            c_, sim, oido = revisar_toma(w, m.sr, t)
-            p += c_
-            print(f"  toma {k + 1}: {info}, parecido {sim:.2f} [{oido}] -> {p:.2f}", flush=True)
-            tomas.append((p, k, w))
-            if k >= 2 and min(x[0] for x in tomas) < (1.2 if pregunta else 0.6):
-                break
-        p, k, wav = min(tomas, key=lambda x: x[0])
         dest = ruta(lote, t)
-        os.makedirs(os.path.dirname(dest), exist_ok=True)
-        try:  # 07/12 (Mui): voz clonada 5 % mas grave en todos los reels (-0,89 semitonos, misma duracion)
-            wav = ta.functional.pitch_shift(wav, m.sr, n_steps=-0.89)
-        except Exception as e:
-            print("pitch_shift fallo, voz sin cambio:", e, flush=True)
-        ta.save(dest, wav, m.sr)
-        # 09/12 (Mui): mas claridad y volumen: sin retumbe, presencia en 3 kHz, sin silbidos, nivel parejo
-        try:
-            import subprocess, shutil
-            tmp = dest + ".tmp.wav"
-            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", dest, "-af",
-                            "highpass=f=75,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=3,"
-                            "deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,"
-                            "loudnorm=I=-16:TP=-1.5:LRA=7", "-ar", str(m.sr), tmp], check=True)
-            shutil.move(tmp, dest)
-        except Exception as e:
-            print("postproceso de voz fallo, queda sin cambio:", e, flush=True)
+        k = una_frase(m, t, dest)
         print(f"ok ({time.time() - t1:.0f} s, toma {k + 1}): {t}", flush=True)
 
 if __name__ == "__main__":

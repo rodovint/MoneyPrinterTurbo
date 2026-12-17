@@ -1,0 +1,53 @@
+name: Entrenar voz de Mui
+
+# 17/12 (Mui): "entrenemos mejor a Chatterbox para que mi voz sea clonada de forma más natural".
+# Se lanza al cambiar scripts/guineo/voz_entreno/orden.txt. Deja muestras de antes y después en la rama voz-entreno-out
+# y el LoRA cifrado (mui-lora.enc, clave derivada del secreto HF_TOKEN; el repo es público).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/guineo/voz_entreno/orden.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: entrenar-voz
+  cancel-in-progress: false
+
+jobs:
+  entrenar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Cache de modelos (Chatterbox y whisper)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-chatterbox-whisper-turbo-v1
+      - name: Cache de frases preparadas
+        uses: actions/cache@v4
+        with:
+          path: .voz-datos-*
+          key: voz-datos-${{ hashFiles('scripts/guineo/voz_entreno/preparar.py') }}-${{ hashFiles('scripts/guineo/voz_entreno/orden.txt') }}
+          restore-keys: voz-datos-${{ hashFiles('scripts/guineo/voz_entreno/preparar.py') }}-
+      - name: Entrenar
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: bash scripts/guineo/voz_entreno/correr.sh 2>&1 | tee voz-log.txt
+      - name: Guardar resultados en la rama voz-entreno-out
+        if: always()
+        run: |
+          mkdir -p /tmp/res && cp -r voz-out/. /tmp/res/ 2>/dev/null || true; cp voz-log.txt /tmp/res/ || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan voz-entreno-out
+          git rm -rfq --cached . >/dev/null
+          git --work-tree=/tmp/res add -A
+          git commit -qm "voz entrenada $(date -u +%FT%TZ)"
+          git push -f origin voz-entreno-out
