@@ -151,10 +151,10 @@ const Cifra: React.FC<{ foto: string; dur: number }> = ({ foto, dur }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   // paneo a la derecha con curva de viaje (sale y llega en reposo) mas deriva
-  const pan = mix(at(f, 0, dur, ease.expoInOut), 0, -240);
+  const pan = mix(at(f, 0, dur, ease.expoInOut), 0, -130); // con z >= 1.3 sobra margen: nunca asoma el borde negro
   const empuje = logScale(1, 1.1, at(f, 90, dur - 90, ease.inOut));
   const lv = live(f, { fps, drift: 4, push: 0, seed: 5 });
-  const z = logScale(1.12, 1.2, f / dur);
+  const z = logScale(1.3, 1.4, f / dur);
   const cae = at(f, 4, 22, expo(7)); // el 8 cae y aterriza firme
   const aplaste = f >= 14 ? 1 - settle(f, 14, 5) : 0;
   const onda = at(f, 14, 26, ease.out); // anillo de luz al tocar
