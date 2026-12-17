@@ -1,0 +1,53 @@
+name: Prueba Cinetic en reels (rama de prueba)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/cinetic-reels]
+    paths:
+      - "lotes/prueba-cinetic.json"
+      - "scripts/guineo/**"
+      - ".github/workflows/prueba-cinetic-reels.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prueba-cinetic-reels
+  cancel-in-progress: true
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Instalar dependencias
+        run: |
+          uv sync --frozen
+          uv pip install -q "opencv-python-headless<5"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: scripts/guineo/remotion/package-lock.json
+      - name: Instalar Remotion
+        run: cd scripts/guineo/remotion && npm ci --no-audit --no-fund && npx remotion browser ensure
+      - name: Revisar el lote
+        run: python3 scripts/guineo/revisar_lote.py lotes/prueba-cinetic.json
+      - name: Generar reels de prueba
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: uv run python scripts/guineo/generar.py lotes/prueba-cinetic.json salida 2>&1 | tee salida-log.txt
+      - name: Guardar en la rama de prueba
+        run: |
+          mkdir -p muestras/cinetic-reels
+          cp salida/*.mp4 salida/contacto-*.jpg muestras/cinetic-reels/ || true
+          grep -E "::warning::|::notice::|Error|Traceback" salida-log.txt > muestras/cinetic-reels/log.txt || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add muestras/cinetic-reels
+          git commit -m "Prueba Cinetic: reels generados [skip ci]" && git push
