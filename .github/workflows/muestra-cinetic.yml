@@ -1,0 +1,55 @@
+name: Muestra de Cinetic en un reel
+
+# Mui 17/12: muestra del antes y despues del reel de Deyverson con las curvas de Cinetic.
+# Solo corre en su propia rama (o a mano); no toca main ni los reels.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/cinetic-muestra]
+    paths:
+      - "scripts/guineo/remotion/**"
+      - ".github/workflows/muestra-cinetic.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  muestra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Remotion
+        run: cd scripts/guineo/remotion && npm ci --no-audit --no-fund && npx remotion browser ensure
+      - name: Fotos de Commons
+        run: python3 scripts/guineo/remotion/bajar_fotos_muestra.py
+      - name: Reel original
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download reels-20261217-0251-337 -p reel-01.mp4 -O original.mp4 -R ${{ github.repository }}
+      - name: Renderizar la muestra
+        run: cd scripts/guineo/remotion && node render_muestra.mjs ../../../muestra_sin_audio.mp4
+      - name: Armar antes y despues
+        run: |
+          F=scripts/guineo/fonts/BigShoulders-Bold.ttf
+          mkdir -p salida_muestra
+          ffmpeg -loglevel error -y -i original.mp4 -filter_complex \
+            "[0:v]trim=0:4,setpts=PTS-STARTPTS[v1];[0:v]trim=7.7:12.2333,setpts=PTS-STARTPTS[v2];[0:a]atrim=0:4,asetpts=PTS-STARTPTS[a1];[0:a]atrim=7.7:12.2333,asetpts=PTS-STARTPTS[a2];[v1][a1][v2][a2]concat=n=2:v=1:a=1[v][a]" \
+            -map "[v]" -map "[a]" -c:v libx264 -crf 20 -pix_fmt yuv420p -c:a aac salida_muestra/antes.mp4
+          ffmpeg -loglevel error -y -i muestra_sin_audio.mp4 -i salida_muestra/antes.mp4 -map 0:v -map 1:a -c:v libx264 -crf 20 -pix_fmt yuv420p -c:a aac -shortest salida_muestra/despues.mp4
+          ffmpeg -loglevel error -y -i salida_muestra/antes.mp4 -i salida_muestra/despues.mp4 -filter_complex \
+            "[0:v]scale=540:960,pad=540:1040:0:80:color=0x0E0F0D,drawtext=fontfile=$F:text='ANTES':fontsize=52:fontcolor=white:x=(w-tw)/2:y=16[l];[1:v]scale=540:960,pad=540:1040:0:80:color=0x0E0F0D,drawtext=fontfile=$F:text='DESPUES':fontsize=52:fontcolor=0xF6C90E:x=(w-tw)/2:y=16[r];[l][r]hstack=2[v]" \
+            -map "[v]" -map 1:a -c:v libx264 -crf 21 -pix_fmt yuv420p -c:a aac salida_muestra/antes_y_despues.mp4
+          ls -la salida_muestra
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: muestra-cinetic
+          path: salida_muestra/*
+          if-no-files-found: warn
+          retention-days: 14
