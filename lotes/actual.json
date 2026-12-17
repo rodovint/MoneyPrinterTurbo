@@ -1,127 +1,250 @@
 [
  {
-  "titulo": "Sorteo Copa Sudamericana y Libertadores 2027: lo que espera a Barcelona y Liga #Shorts",
-  "etiqueta": "SORTEO CONMEBOL · HOY",
+  "titulo": "Ecuador al Mundial 2030: el detalle que esconden los 8 cupos #Shorts",
+  "etiqueta": "MUNDIAL 2030 · CUPOS",
+  "club": "ecuador",
   "franja": [
-   "SORTEO HOY 10:00, HORA DE ECUADOR",
-   "LIBERTADORES Y SUDAMERICANA 2027",
-   "FUENTES: VISTAZO · EXTRA"
+   "MUNDIAL 2030",
+   "CUPOS DE SUDAMÉRICA",
+   "FUENTES: VISTAZO · ESPN · LA NACIÓN"
   ],
   "escenas": [
    {
-    "texto": "Hay 6 clubes ecuatorianos esperando el sorteo, y a uno le puede tocar un gigante.",
+    "texto": "Sudamérica puede llevar 8 selecciones al Mundial, pero a la Tri no le regalan nada.",
     "voz": "mui",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "portada",
-     "texto": "SORTEO|¿QUIÉN LES|TOCA HOY?",
-     "sobre": "LIBERTADORES · SUDAMERICANA",
+     "texto": "MUNDIAL 2030|¿MÁS FÁCIL|PARA LA TRI?",
+     "sobre": "ELIMINATORIAS",
      "fecha": "17.12.2026",
-     "pie": "HOY · 10:00"
+     "pie": "OJO CON LOS CUPOS"
     },
-    "dicho": "Hay seis clubes ecuatorianos esperando el sorteo, y a uno le puede tocar un gigante.",
-    "foto": "img/reels-1712/sorteo-mano.png"
+    "dicho": "Sudamérica puede llevar ocho selecciones al Mundial, pero a la Tri no le regalan nada.",
+    "foto_commons": "Moises Caicedo Ecuador v Germany 25 June 2026-051 (cropped).jpg"
    },
    {
-    "texto": "Liga y Barcelona están en el mismo bombo, así que no se cruzan.",
+    "texto": "Argentina, Uruguay y Paraguay ya están adentro, porque serán sede.",
     "voz": "andrea",
     "movimiento": "quieto",
     "transicion": "barrido",
     "grafico": {
      "tipo": "ninguno"
     },
-    "foto": "img/reels-1712/bombos.png"
+    "foto": "img/reels-1712/sedes.png"
    },
    {
-    "texto": "Su rival saldrá de casa: Libertad o Guayaquil City, a ida y vuelta.",
-    "voz": "andrea",
-    "movimiento": "paneo_der",
-    "transicion": "zoom",
-    "grafico": {
-     "tipo": "titular",
-     "sobre": "COPA SUDAMERICANA",
-     "texto": "EL GANADOR VA A GRUPOS"
-    },
-    "foto_commons": "Estadio Monumental Isidro Romero Carbo.jpg"
-   },
-   {
-    "texto": "La Católica arranca en la fase 1 de la Libertadores, y cierra como local.",
+    "texto": "Los otros 7 países tendrán que pelear, y ahí estamos nosotros.",
     "voz": "andrea",
     "movimiento": "quieto",
     "transicion": "rota",
     "grafico": {
      "tipo": "ninguno"
     },
-    "foto": "img/reels-1712/catolica.png",
-    "dicho": "La Católica arranca en la fase uno de la Libertadores, y cierra como local."
+    "foto": "img/reels-1712/siete.png",
+    "dicho": "Los otros siete países tendrán que pelear, y ahí estamos nosotros."
    },
    {
-    "texto": "Y a Aucas le puede caer Santos, el club donde brilló Pelé.",
-    "voz": "mui",
+    "texto": "Para 2026 la región repartió 6 boletos directos en la cancha.",
+    "voz": "andrea",
     "movimiento": "subir",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "6",
+     "texto": "CUPOS DIRECTOS EN 2026"
+    },
+    "foto_commons": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
+    "dicho": "Para dos mil veintiséis la región repartió seis boletos directos en la cancha."
+   },
+   {
+    "texto": "Ahora la eliminatoria dará solo 3, según lo que informó la Conmebol.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
     "transicion": "flash",
     "grafico": {
-     "tipo": "partido",
-     "equipos": [
-      {
-       "nombre": "AUCAS",
-       "color": "#D71920",
-       "escudo": "img/escudos/aucas.png"
-      },
-      {
-       "nombre": "SANTOS",
-       "color": "#1A1A1A",
-       "escudo": "img/escudos/santos.png"
-      }
-     ],
-     "hora": "¿SE CRUZAN?",
-     "pie": "LIBERTADORES · FASE 2"
+     "tipo": "cifra",
+     "valor": "3",
+     "texto": "CUPOS DIRECTOS PARA 2030"
     },
-    "foto": "img/reels-1712/sorteo-hinchas.png",
+    "foto": "img/reels-1712/puerta-mundial.png",
     "destello": true,
-    "hinchada": true
+    "dicho": "Ahora la eliminatoria dará solo tres, según lo que informó la Conmebol."
    },
    {
-    "texto": "En ese bolillero también aparecen Atlético Nacional y el Paranaense.",
+    "texto": "Otros 2 irán al repechaje, contra equipos de otros continentes.",
     "voz": "andrea",
-    "movimiento": "quieto",
+    "movimiento": "paneo_der",
     "transicion": "glitch",
     "grafico": {
-     "tipo": "ninguno"
+     "tipo": "duo",
+     "a": "3",
+     "a_texto": "DIRECTOS",
+     "b": "2",
+     "b_texto": "REPECHAJE",
+     "pie": "PARA 7 SELECCIONES"
     },
-    "foto": "img/reels-1712/aucas.png"
+    "foto": "img/reels-1712/puerta-mundial.png",
+    "dicho": "Otros dos irán al repechaje, contra equipos de otros continentes."
    },
    {
-    "texto": "Todo se define a las 10 de la mañana, en Paraguay.",
+    "texto": "Ese es el camino que le espera a Marcelo Gallardo.",
     "voz": "andrea",
-    "movimiento": "zoom_out",
+    "movimiento": "bajar",
     "transicion": "barrido",
     "grafico": {
      "tipo": "ninguno"
     },
-    "foto": "img/reels-1712/sorteo-mano.png",
-    "hora": "HOY 10:00",
-    "dicho": "Todo se define a las diez de la mañana, en Paraguay."
+    "foto": "img/reels-1712/tri-cordillera.png",
+    "suspenso": true
    },
    {
-    "texto": "Síguenos para vivir las copas con los equipos de casa.",
+    "texto": "Sigue a Guineo Comunicaciones si la amarilla también te quita el sueño.",
     "voz": "andrea",
     "movimiento": "paneo_izq",
     "transicion": "zoom",
     "grafico": {
      "tipo": "ninguno"
     },
-    "foto_commons": "Estadio de LDU Tribuna E.jpg"
+    "foto_commons": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-43 (cropped).jpg"
    },
    {
-    "texto": "¿Aucas puede tumbar a un gigante, sí o no?",
+    "texto": "¿Ecuador se mete entre esos 3 directos, sí o no?",
     "voz": "mui",
-    "movimiento": "bajar",
+    "movimiento": "subir",
     "transicion": "flash",
     "grafico": {
      "tipo": "ninguno"
     },
-    "foto": "img/reels-1712/sorteo-hinchas.png",
+    "foto": "img/reels-1712/tri-cordillera.png",
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "dicho": "¿Ecuador se mete entre esos tres directos, sí o no?"
+   }
+  ]
+ },
+ {
+  "titulo": "Michael Morales vs Carlos Prates: el invicto de Pasaje en UFC 336 #Shorts",
+  "etiqueta": "ORGULLO DE EL ORO · UFC",
+  "franja": [
+   "MICHAEL MORALES · PASAJE, EL ORO",
+   "UFC 336 · TORONTO",
+   "FUENTES: UFC · EL UNIVERSO · EL COMERCIO"
+  ],
+  "escenas": [
+   {
+    "texto": "Un orense de Pasaje está a una sola pelea de hacer historia.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "DE PASAJE|A LA CIMA|DE LA UFC",
+     "sobre": "ORGULLO DE EL ORO",
+     "fecha": "17.12.2026",
+     "pie": "¿LO LOGRARÁ?"
+    },
+    "foto_commons": "Michael Morales. QUITO, 27 DE MAYO DEL 2025 (cropped).jpg"
+   },
+   {
+    "texto": "Michael Morales creció entre judokas, porque sus padres practicaban ese deporte.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "transicion": "barrido",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "foto": "img/reels-1712/morales-judo.png",
+    "dicho": "Maicol Morales creció entre yudocas, porque sus padres practicaban ese deporte."
+   },
+   {
+    "texto": "Hoy tiene 27 años, y nadie le ha podido ganar.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "duo",
+     "a": "19",
+     "a_texto": "VICTORIAS",
+     "b": "0",
+     "b_texto": "DERROTAS",
+     "pie": "RÉCORD PROFESIONAL"
+    },
+    "foto": "img/reels-1712/morales-jaula.png",
+    "dicho": "Hoy tiene veintisiete años, y nadie le ha podido ganar."
+   },
+   {
+    "texto": "De esos triunfos, 14 llegaron por nocaut.",
+    "voz": "andrea",
+    "movimiento": "quieto",
+    "transicion": "glitch",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "14",
+     "texto": "POR NOCAUT"
+    },
+    "foto_commons": "Michael Morales. QUITO, 27 DE MAYO DEL 2025 (cropped).jpg",
+    "dicho": "De esos triunfos, catorce llegaron por nocaut."
+   },
+   {
+    "texto": "Al último rival, Sean Brady, lo despachó en el primer asalto.",
+    "voz": "andrea",
+    "movimiento": "paneo_izq",
+    "transicion": "rota",
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "UFC 322 · NOVIEMBRE 2025",
+     "texto": "NOCAUT EN 3:27"
+    },
+    "foto": "img/reels-1712/morales-jaula.png",
+    "dicho": "Al último rival, Shon Breidi, lo despachó en el primer asalto."
+   },
+   {
+    "texto": "Ahora va por el cinturón interino, ante el brasileño Carlos Prates.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "transicion": "flash",
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "TÍTULO INTERINO WÉLTER",
+     "texto": "MORALES VS CARLOS PRATES"
+    },
+    "foto": "img/reels-1712/morales-cinturon.png",
+    "destello": true,
+    "tono": "urgente"
+   },
+   {
+    "texto": "Será el sábado 30 de enero, en Toronto.",
+    "voz": "andrea",
+    "movimiento": "bajar",
+    "transicion": "barrido",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "foto": "img/reels-1712/morales-cinturon.png",
+    "hora": "SÁB 30 ENE",
+    "dicho": "Será el sábado treinta de enero, en Toronto."
+   },
+   {
+    "texto": "Sigue a Guineo Comunicaciones, que lo orense se cuenta desde aquí.",
+    "voz": "andrea",
+    "movimiento": "zoom_in",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "foto": "img/reels-1712/morales-jaula.png"
+   },
+   {
+    "texto": "¿El cinturón se viene para El Oro, sí o no?",
+    "voz": "mui",
+    "movimiento": "subir",
+    "transicion": "flash",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "foto_commons": "Michael Morales. QUITO, 27 DE MAYO DEL 2025 (cropped).jpg",
     "opciones": [
      "SÍ",
      "NO"
