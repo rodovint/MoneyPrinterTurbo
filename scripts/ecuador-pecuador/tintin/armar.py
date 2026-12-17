@@ -103,7 +103,7 @@ for f in range(6):
     for g, gr in enumerate(grupos):
         fin = grupos[g + 1][0]["t"] if g + 1 < len(grupos) else min(frases[f][1] + 0.3, (frases[f + 1][0] if f < 5 else K["end"]))
         ini_s = gr[0]["t"] - 0.05
-        y = 1170 if K["c1"] - 0.2 <= ini_s < K["c3"] - 0.1 else 1440  # mientras el duende aparece (C1–C2) el texto va arriba de él
+        y = 470 if K["c1"] - 0.2 <= ini_s < K["c3"] - 0.1 else 1440  # mientras el duende aparece (C1–C2) el texto va arriba, en el cielo, sin tapar su sombrero ni el letrero
         subs.append({"ini": round(ini_s, 3), "fin": round(fin - 0.02, 3), "y": y, "gancho": f == 0 and g == 0,
                      "palabras": [{"w": x["w"].replace("…", ""), "t": x["t"], "clave": norm(x["w"]) in ("pecuador", "tin", "sombrerito", "vueltas", "reirse")} for x in gr]})
 capa = {"frames": int(round(TOT * 30)),
