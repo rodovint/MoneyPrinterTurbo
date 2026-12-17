@@ -1,138 +1,130 @@
 [
  {
-  "titulo": "Deyverson se despide de Liga de Quito: la frase que dejó dudas #Shorts",
-  "etiqueta": "LIGA DE QUITO · MERCADO",
-  "club": "liga",
+  "titulo": "Sorteo Copa Sudamericana y Libertadores 2027: lo que espera a Barcelona y Liga #Shorts",
+  "etiqueta": "SORTEO CONMEBOL · HOY",
   "franja": [
-   "MERCADO DE PASES 2027",
-   "LIGA DE QUITO",
-   "FUENTES: EL UNIVERSO · PRIMICIAS · EL FUTBOLERO"
+   "SORTEO HOY 10:00, HORA DE ECUADOR",
+   "LIBERTADORES Y SUDAMERICANA 2027",
+   "FUENTES: VISTAZO · EXTRA"
   ],
   "escenas": [
    {
-    "texto": "Deyverson se va de Liga, y su despedida dejó más preguntas que abrazos.",
+    "texto": "Hay 6 clubes ecuatorianos esperando el sorteo, y a uno le puede tocar un gigante.",
     "voz": "mui",
-    "dicho": "Deiverson se va de Liga, y su despedida dejó más preguntas que abrazos.",
-    "foto_commons": "Deyverson-Palmeiras-Mundial-2021.jpg",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "portada",
-     "texto": "DEYVERSON|SE DESPIDIÓ|DE LIGA",
-     "sobre": "LIGAPRO · MERCADO",
-     "fecha": "16.12.2026",
-     "pie": "¿A QUIÉN LE HABLÓ?"
+     "texto": "SORTEO|¿QUIÉN LES|TOCA HOY?",
+     "sobre": "LIBERTADORES · SUDAMERICANA",
+     "fecha": "17.12.2026",
+     "pie": "HOY · 10:00"
     },
-    "foco": [
-     0.75,
-     0.38
-    ]
+    "dicho": "Hay seis clubes ecuatorianos esperando el sorteo, y a uno le puede tocar un gigante.",
+    "foto": "img/reels-1712/sorteo-mano.png"
    },
    {
-    "texto": "El brasileño llegó en enero, con contrato por un año.",
+    "texto": "Liga y Barcelona están en el mismo bombo, así que no se cruzan.",
     "voz": "andrea",
-    "foto": "img/reels-1612/deyverson-adios.png",
-    "movimiento": "subir",
+    "movimiento": "quieto",
     "transicion": "barrido",
     "grafico": {
      "tipo": "ninguno"
-    }
+    },
+    "foto": "img/reels-1712/bombos.png"
    },
    {
-    "texto": "Marcó 8 goles: 6 en la LigaPro y 2 en la Libertadores.",
+    "texto": "Su rival saldrá de casa: Libertad o Guayaquil City, a ida y vuelta.",
     "voz": "andrea",
-    "dicho": "Marcó ocho goles: seis en la Liga Pro y dos en la Libertadores.",
-    "foto_commons": "Estadio de LDU Tribuna E.jpg",
     "movimiento": "paneo_der",
     "transicion": "zoom",
     "grafico": {
-     "tipo": "cifra",
-     "valor": "8",
-     "texto": "GOLES EN 2026"
-    }
+     "tipo": "titular",
+     "sobre": "COPA SUDAMERICANA",
+     "texto": "EL GANADOR VA A GRUPOS"
+    },
+    "foto_commons": "Estadio Monumental Isidro Romero Carbo.jpg"
    },
    {
-    "texto": "En octubre vio la roja ante Barcelona, y después pidió disculpas.",
+    "texto": "La Católica arranca en la fase 1 de la Libertadores, y cierra como local.",
     "voz": "andrea",
     "movimiento": "quieto",
     "transicion": "rota",
-    "tono": "urgente",
     "grafico": {
-     "tipo": "titular",
-     "sobre": "OCTUBRE 2026",
-     "texto": "EXPULSADO EN CASA BLANCA"
-    }
+     "tipo": "ninguno"
+    },
+    "foto": "img/reels-1712/catolica.png",
+    "dicho": "La Católica arranca en la fase uno de la Libertadores, y cierra como local."
    },
    {
-    "texto": "En su adiós por Instagram etiquetó solo a 2 compañeros: Allala y Pretell.",
+    "texto": "Y a Aucas le puede caer Santos, el club donde brilló Pelé.",
+    "voz": "mui",
+    "movimiento": "subir",
+    "transicion": "flash",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "AUCAS",
+       "color": "#D71920",
+       "escudo": "img/escudos/aucas.png"
+      },
+      {
+       "nombre": "SANTOS",
+       "color": "#1A1A1A",
+       "escudo": "img/escudos/santos.png"
+      }
+     ],
+     "hora": "¿SE CRUZAN?",
+     "pie": "LIBERTADORES · FASE 2"
+    },
+    "foto": "img/reels-1712/sorteo-hinchas.png",
+    "destello": true,
+    "hinchada": true
+   },
+   {
+    "texto": "En ese bolillero también aparecen Atlético Nacional y el Paranaense.",
     "voz": "andrea",
-    "dicho": "En su adiós por Instagram etiquetó solo a dos compañeros: Alala y Pretel.",
-    "foto": "img/reels-1612/deyverson-celular.png",
-    "movimiento": "zoom_out",
+    "movimiento": "quieto",
     "transicion": "glitch",
     "grafico": {
      "tipo": "ninguno"
     },
-    "resaltar": [
-     "allala",
-     "pretell."
-    ]
+    "foto": "img/reels-1712/aucas.png"
    },
    {
-    "texto": "Y escribió que se lleva pocas amistades, pero verdaderas y sinceras.",
-    "voz": "mui",
-    "foto_commons": "Deyverson-Palmeiras-Mundial-2021.jpg",
-    "movimiento": "paneo_izq",
-    "transicion": "flash",
-    "destello": true,
-    "grafico": {
-     "tipo": "cita",
-     "texto": "DE AQUÍ ME LLEVO POCAS AMISTADES",
-     "autor": "DEYVERSON, EN INSTAGRAM"
-    },
-    "foco": [
-     0.72,
-     0.22
-    ]
-   },
-   {
-    "texto": "A los hinchas, en cambio, les dio las gracias con respeto.",
+    "texto": "Todo se define a las 10 de la mañana, en Paraguay.",
     "voz": "andrea",
-    "foto_commons": "Estadio de LDU Tribuna E.jpg",
-    "movimiento": "bajar",
+    "movimiento": "zoom_out",
     "transicion": "barrido",
     "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/liga-de-quito.png",
-     "sobre": "SU OTRO MENSAJE",
-     "texto": "GRATITUD Y GRANDES RECUERDOS"
-    }
+     "tipo": "ninguno"
+    },
+    "foto": "img/reels-1712/sorteo-mano.png",
+    "hora": "HOY 10:00",
+    "dicho": "Todo se define a las diez de la mañana, en Paraguay."
    },
    {
-    "texto": "Sigue a Guineo Comunicaciones si te gusta el fútbol sin filtro.",
+    "texto": "Síguenos para vivir las copas con los equipos de casa.",
     "voz": "andrea",
-    "foto": "img/reels-1612/deyverson-adios.png",
-    "movimiento": "zoom_in",
+    "movimiento": "paneo_izq",
     "transicion": "zoom",
     "grafico": {
      "tipo": "ninguno"
-    }
+    },
+    "foto_commons": "Estadio de LDU Tribuna E.jpg"
    },
    {
-    "texto": "¿Los albos debieron renovarle al delantero, sí o no?",
+    "texto": "¿Aucas puede tumbar a un gigante, sí o no?",
     "voz": "mui",
-    "foto_commons": "Deyverson-2022.png",
-    "movimiento": "subir",
-    "transicion": "glitch",
+    "movimiento": "bajar",
+    "transicion": "flash",
     "grafico": {
      "tipo": "ninguno"
     },
+    "foto": "img/reels-1712/sorteo-hinchas.png",
     "opciones": [
      "SÍ",
      "NO"
-    ],
-    "foco": [
-     0.5,
-     0.42
     ]
    }
   ]
