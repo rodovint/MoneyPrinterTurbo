@@ -1,11 +1,14 @@
 #!/bin/bash
-# 17/12: voces Ecuador Pecuador · El Tin Tin (clon de Mui; Andrea de respaldo) + tiempos por palabra
+# 17/12: Ecuador Pecuador · El Tin Tin — voz clonada de Mui (6 frases), tiempos por palabra, línea de tiempo y capa Remotion.
+# 2ª corrida: la 1ª pasó los 30 min; ahora todo sale con salida sin búfer y se guarda aunque algo falle.
 set -e
-mkdir -p cinecode/out/tintin
+O=cinecode/out/tintin; mkdir -p $O
+guardar() { mkdir -p $O/clon; cp lotes/voces/audio/clon/*.wav $O/clon/ 2>/dev/null || true; ls -la $O $O/arma 2>/dev/null || true; }
+trap guardar EXIT
 uv venv -q --python 3.11 /tmp/cb
 uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81" faster-whisper
-/tmp/cb/bin/python scripts/guineo/voz_clon.py lotes/voces/tintin.json 2>&1 | grep -E "^ok|ERROR|toma|whisper" | tail -40
-/tmp/cb/bin/python - <<'PY'
+/tmp/cb/bin/python -u scripts/guineo/voz_clon.py lotes/voces/tintin.json 2>&1 | grep --line-buffered -E "^ok|ERROR|toma|Frases|Modelo|Traceback|Error"
+/tmp/cb/bin/python -u - <<'PY'
 import json,shutil,sys
 sys.path.insert(0,'scripts/guineo')
 import voz_clon
@@ -17,15 +20,16 @@ for i,e in enumerate(json.load(open('lotes/voces/tintin.json'))[0]['escenas']):
     shutil.copy(voz_clon.ruta('lotes/voces/tintin.json',e.get('dicho') or e['texto']),dst)
     segs,_=wm.transcribe(dst,language="es",word_timestamps=True)
     pal=[{"w":w.word.strip(),"s":round(w.start,3),"e":round(w.end,3)} for s in segs for w in s.words]
-    print("whisper",i+1,"|"," ".join(p["w"] for p in pal))
+    print("whisper",i+1,"|"," ".join(p["w"] for p in pal),flush=True)
     res.append(pal)
 json.dump(res,open('cinecode/out/tintin/palabras.json','w'),ensure_ascii=False)
 PY
-A=( "Archivo de Pecuador, leyendas peculiares que en Ecuador todos juran que pasaron."
-"Dicen que si vas caminando distraído, y te topas con un sombrerito en el suelo, ojo con seguir de largo."
-"Es el Tin Tin, un duende juguetón al que le encanta hacerte dar vueltas en el mismo lugar, solo para ver tu cara de confusión."
-"La tradición dice que, para despistarlo, hay que voltearse algo o cambiar el paso, y reírse antes de que te gane el susto."
-"¿Te han contado esta historia en tu familia?"
-"Esto fue Ecuador Pecuador." )
-for i in "${!A[@]}"; do uv run edge-tts --voice es-EC-AndreaNeural --text "${A[$i]}" --write-media cinecode/out/tintin/andrea$((i+1)).mp3; done
-ls -la cinecode/out/tintin
+# línea de tiempo (planos, voz con la cadena de redes y capa.json)
+/tmp/cb/bin/python -I scripts/ecuador-pecuador/tintin/armar.py $PWD/$O $PWD/$O/arma
+# capa Remotion (subtítulos karaoke, opciones SÍ/NO y botón); si falla, la voz igual queda guardada
+set +e
+( cd scripts/guineo/remotion && npm ci --no-audit --no-fund && npx remotion browser ensure \
+  && node render.mjs $GITHUB_WORKSPACE/$O/arma/capa.json /tmp/capa ) \
+  && ffmpeg -v error -y -framerate 30 -pattern_type glob -i '/tmp/capa/c-*.png' -c:v libvpx-vp9 -pix_fmt yuva420p \
+       -b:v 0 -crf 26 -row-mt 1 -deadline good -cpu-used 4 $O/arma/capa.webm \
+  && echo "capa Remotion ok" || echo "AVISO: la capa Remotion falló"

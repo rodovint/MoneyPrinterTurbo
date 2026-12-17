@@ -16,7 +16,7 @@ concurrency:
 jobs:
   assets:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90  # 17/12: la voz clonada (Chatterbox en CPU) de 6 frases + capa Remotion no entra en 30 min
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
@@ -30,6 +30,7 @@ jobs:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: bash cinecode/job.sh 2>&1 | tee cinecode-log.txt
       - name: Guardar resultados en la rama cinecode-out
+        if: always()  # 17/12: guarda lo que haya aunque la tarea falle o se pase del tiempo
         run: |
           mkdir -p /tmp/res && cp -r cinecode/out/. /tmp/res/ 2>/dev/null; cp cinecode-log.txt /tmp/res/
           git config user.name "github-actions[bot]"
