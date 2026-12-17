@@ -1,127 +1,300 @@
 [
  {
-  "titulo": "Ecuador al Mundial 2030: el detalle que esconden los 8 cupos #Shorts",
-  "etiqueta": "MUNDIAL 2030 · CUPOS",
-  "club": "ecuador",
+  "titulo": "Libertadores 2027: rivales de Aucas y Universidad Católica tras el sorteo #Shorts",
+  "etiqueta": "LIBERTADORES 2027 · SORTEO",
   "franja": [
-   "MUNDIAL 2030",
-   "CUPOS DE SUDAMÉRICA",
-   "FUENTES: VISTAZO · ESPN · LA NACIÓN"
+   "COPA LIBERTADORES 2027",
+   "ASÍ JUEGAN LOS ECUATORIANOS",
+   "FUENTES: STUDIO FÚTBOL · PRIMICIAS · 365SCORES"
   ],
   "escenas": [
    {
-    "texto": "Sudamérica puede llevar 8 selecciones al Mundial, pero a la Tri no le regalan nada.",
+    "texto": "El sorteo de la Libertadores les guarda una sorpresa a 2 equipos de Quito.",
     "voz": "mui",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "portada",
-     "texto": "MUNDIAL 2030|¿MÁS FÁCIL|PARA LA TRI?",
-     "sobre": "ELIMINATORIAS",
+     "texto": "LIBERTADORES|AUCAS Y CATÓLICA|YA TIENEN RIVAL",
+     "sobre": "SORTEO 2027",
      "fecha": "17.12.2026",
-     "pie": "OJO CON LOS CUPOS"
+     "pie": "¿Y LA SORPRESA?"
     },
-    "dicho": "Sudamérica puede llevar ocho selecciones al Mundial, pero a la Tri no le regalan nada.",
-    "foto_commons": "Moises Caicedo Ecuador v Germany 25 June 2026-051 (cropped).jpg"
+    "dicho": "El sorteo de la Libertadores les guarda una sorpresa a dos equipos de Quito.",
+    "foto": "img/reels-1712/duelo-aucas-catolica.png"
    },
    {
-    "texto": "Argentina, Uruguay y Paraguay ya están adentro, porque serán sede.",
+    "texto": "La Católica debuta en febrero contra Recoleta, de Paraguay, y cierra en casa.",
     "voz": "andrea",
     "movimiento": "quieto",
     "transicion": "barrido",
     "grafico": {
      "tipo": "ninguno"
     },
-    "foto": "img/reels-1712/sedes.png"
+    "foto": "img/reels-1712/lib-catolica.png"
    },
    {
-    "texto": "Los otros 7 países tendrán que pelear, y ahí estamos nosotros.",
+    "texto": "Si pasa, la espera Libertad, otro club guaraní.",
+    "voz": "andrea",
+    "movimiento": "quieto",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "foto": "img/reels-1712/lib-catolica-f2.png"
+   },
+   {
+    "texto": "Aucas recibe primero a Montevideo City Torque, y define la llave en Uruguay.",
     "voz": "andrea",
     "movimiento": "quieto",
     "transicion": "rota",
     "grafico": {
      "tipo": "ninguno"
     },
-    "foto": "img/reels-1712/siete.png",
-    "dicho": "Los otros siete países tendrán que pelear, y ahí estamos nosotros."
+    "foto": "img/reels-1712/lib-aucas.png"
    },
    {
-    "texto": "Para 2026 la región repartió 6 boletos directos en la cancha.",
-    "voz": "andrea",
-    "movimiento": "subir",
-    "transicion": "zoom",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "6",
-     "texto": "CUPOS DIRECTOS EN 2026"
-    },
-    "foto_commons": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
-    "dicho": "Para dos mil veintiséis la región repartió seis boletos directos en la cancha."
-   },
-   {
-    "texto": "Ahora la eliminatoria dará solo 3, la mitad que antes.",
+    "texto": "Si los 2 ganan sus series, se enfrentan entre ellos por un lugar en los grupos.",
     "voz": "mui",
     "movimiento": "zoom_out",
     "transicion": "flash",
     "grafico": {
-     "tipo": "cifra",
-     "valor": "3",
-     "texto": "CUPOS DIRECTOS, SEGÚN CONMEBOL"
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "AUCAS",
+       "color": "#D71920",
+       "escudo": "img/escudos/aucas.png"
+      },
+      {
+       "nombre": "U. CATÓLICA",
+       "color": "#1C6FB5",
+       "escudo": "img/escudos/universidad-catolica.png"
+      }
+     ],
+     "hora": "FASE 3",
+     "pie": "SI LOS 2 AVANZAN"
     },
-    "foto": "img/reels-1712/puerta-mundial.png",
+    "foto": "img/reels-1712/duelo-aucas-catolica.png",
     "destello": true,
-    "dicho": "Ahora la eliminatoria dará solo tres, la mitad que antes."
+    "hinchada": true,
+    "dicho": "Si los dos ganan sus series, se enfrentan entre ellos por un lugar en los grupos."
    },
    {
-    "texto": "Otros 2 irán al repechaje, contra equipos de otros continentes.",
+    "texto": "El que pierda esa serie baja a la Sudamericana.",
     "voz": "andrea",
     "movimiento": "paneo_der",
     "transicion": "glitch",
     "grafico": {
-     "tipo": "duo",
-     "a": "3",
-     "a_texto": "DIRECTOS",
-     "b": "2",
-     "b_texto": "REPECHAJE",
-     "pie": "PARA 7 SELECCIONES"
+     "tipo": "titular",
+     "sobre": "PERDEDOR DE LA FASE 3",
+     "texto": "A LA SUDAMERICANA"
     },
-    "foto": "img/reels-1712/puerta-mundial.png",
-    "dicho": "Otros dos irán al repechaje, contra equipos de otros continentes."
+    "foto": "img/reels-1412/tension.png"
    },
    {
-    "texto": "Ese es el camino que le espera a Marcelo Gallardo.",
+    "texto": "Independiente del Valle y Macará ya están en grupos, y esperan su sorteo en marzo.",
     "voz": "andrea",
-    "movimiento": "bajar",
+    "movimiento": "quieto",
     "transicion": "barrido",
     "grafico": {
      "tipo": "ninguno"
     },
-    "foto": "img/reels-1712/tri-cordillera.png",
-    "suspenso": true
+    "foto": "img/reels-1712/lib-grupos.png"
    },
    {
-    "texto": "Sigue a Guineo Comunicaciones si la amarilla también te quita el sueño.",
+    "texto": "Son 8 grupos desde abril, y una final única el 27 de noviembre.",
     "voz": "andrea",
-    "movimiento": "paneo_izq",
+    "movimiento": "quieto",
     "transicion": "zoom",
     "grafico": {
      "tipo": "ninguno"
     },
-    "foto_commons": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-43 (cropped).jpg"
+    "foto": "img/reels-1712/lib-calendario.png",
+    "dicho": "Son ocho grupos desde abril, y una final única el veintisiete de noviembre."
    },
    {
-    "texto": "¿Ecuador se mete entre esos 3 directos, sí o no?",
+    "texto": "Sigue a Guineo Comunicaciones y vive la copa con los nuestros.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "transicion": "rota",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "foto_commons": "General del Estadio de Aucas.jpg"
+   },
+   {
+    "texto": "¿Quién llega más lejos, Aucas o la Católica?",
+    "voz": "mui",
+    "movimiento": "bajar",
+    "transicion": "flash",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "foto": "img/reels-1712/duelo-aucas-catolica.png",
+    "opciones": [
+     "AUCAS",
+     "CATÓLICA"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Sudamericana 2027: Barcelona vs Guayaquil City y Liga vs Libertad #Shorts",
+  "etiqueta": "SUDAMERICANA 2027 · SORTEO",
+  "franja": [
+   "COPA SUDAMERICANA 2027",
+   "ASÍ JUEGAN LOS ECUATORIANOS",
+   "FUENTES: PRIMICIAS · EL CRACK · EL GRÁFICO"
+  ],
+  "escenas": [
+   {
+    "texto": "En la Sudamericana, un equipo de Guayaquil va a dejar afuera al otro.",
+    "voz": "mui",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "SUDAMERICANA|DUELO DE|GUAYAQUILEÑOS",
+     "sobre": "SORTEO 2027",
+     "fecha": "17.12.2026",
+     "pie": "SOLO 1 SIGUE"
+    },
+    "foto": "img/palmeiras-estudiantes-palo.png"
+   },
+   {
+    "texto": "Barcelona visita primero a Guayaquil City, y cierra en el Monumental.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "transicion": "barrido",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "GUAYAQUIL CITY",
+       "color": "#2E7DB8",
+       "escudo": "img/escudos/guayaquil-city.png"
+      },
+      {
+       "nombre": "BARCELONA SC",
+       "color": "#1A1A1A",
+       "escudo": "img/escudos/Barcelonasc.png"
+      }
+     ],
+     "hora": "IDA Y VUELTA",
+     "pie": "IDA: CHUCHO BENÍTEZ · VUELTA: MONUMENTAL"
+    },
+    "foto": "img/reels-1712/duelo-bsc-city.png"
+   },
+   {
+    "texto": "Liga también empieza afuera: viaja a Loja para medirse con Libertad.",
+    "voz": "andrea",
+    "movimiento": "subir",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "LIBERTAD",
+       "color": "#1A1A1A",
+       "escudo": "img/escudos/libertad.png"
+      },
+      {
+       "nombre": "LIGA DE QUITO",
+       "color": "#C8102E",
+       "escudo": "img/escudos/liga-de-quito.png"
+      }
+     ],
+     "hora": "IDA Y VUELTA",
+     "pie": "IDA: REINA DEL CISNE · VUELTA: CASA BLANCA"
+    },
+    "foto": "img/idv-bsc-cierre/arquero.png"
+   },
+   {
+    "texto": "Todo se juega en la primera quincena de marzo.",
+    "voz": "andrea",
+    "movimiento": "quieto",
+    "transicion": "rota",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "foto": "img/reels-1712/sud-fechas.png"
+   },
+   {
+    "texto": "Antes esta ronda se definía en un solo partido, y ahora serán 2.",
+    "voz": "mui",
+    "movimiento": "zoom_out",
+    "transicion": "flash",
+    "grafico": {
+     "tipo": "duo",
+     "a": "1",
+     "a_texto": "PARTIDO ANTES",
+     "b": "2",
+     "b_texto": "PARTIDOS EN 2027",
+     "pie": "CAMBIO DE FORMATO"
+    },
+    "foto": "img/reels-1712/duelo-bsc-city.png",
+    "destello": true,
+    "dicho": "Antes esta ronda se definía en un solo partido, y ahora serán dos."
+   },
+   {
+    "texto": "Los ganadores entran a la fase de grupos, que arranca en abril.",
+    "voz": "andrea",
+    "movimiento": "bajar",
+    "transicion": "glitch",
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "PREMIO",
+     "texto": "2 CUPOS A GRUPOS"
+    },
+    "foto": "img/espana-estadio.png"
+   },
+   {
+    "texto": "La final será el 20 de noviembre, con Santa Cruz, Bolivia, como sede prevista.",
+    "voz": "andrea",
+    "movimiento": "zoom_in",
+    "transicion": "barrido",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "foto": "img/espana-estadio.png",
+    "hora": "20 DE NOVIEMBRE",
+    "dicho": "La final será el veinte de noviembre, con Santa Cruz, Bolivia, como sede prevista."
+   },
+   {
+    "texto": "Y el campeón se gana un puesto en la Libertadores 2028.",
+    "voz": "andrea",
+    "movimiento": "quieto",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "2028",
+     "texto": "CUPO A LA LIBERTADORES"
+    },
+    "foto": "img/enner-boca-trofeo.png",
+    "dicho": "Y el campeón se gana un puesto en la Libertadores dos mil veintiocho."
+   },
+   {
+    "texto": "Síguenos para no perderte ninguna noche copera.",
+    "voz": "andrea",
+    "movimiento": "paneo_izq",
+    "transicion": "rota",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "foto_commons": "Estadio Monumental Isidro Romero Carbo.jpg"
+   },
+   {
+    "texto": "¿Barcelona elimina a Guayaquil City, sí o no?",
     "voz": "mui",
     "movimiento": "subir",
     "transicion": "flash",
     "grafico": {
      "tipo": "ninguno"
     },
-    "foto": "img/reels-1712/tri-cordillera.png",
+    "foto": "img/reels-1712/duelo-bsc-city.png",
     "opciones": [
      "SÍ",
      "NO"
-    ],
-    "dicho": "¿Ecuador se mete entre esos tres directos, sí o no?"
+    ]
    }
   ]
  }
