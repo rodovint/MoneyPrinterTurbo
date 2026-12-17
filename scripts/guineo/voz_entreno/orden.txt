@@ -2,6 +2,6 @@
 # modo=prueba: 4 grabaciones, 30 pasos y 2 frases (comprueba que todo corre, ~45 min)
 # modo=completo: todas sus grabaciones, entrena hasta ~5 h y genera las 8 frases de antes y después
 # seguir=si: continúa desde el LoRA guardado en la rama voz-entreno-out
-modo=prueba
+modo=completo
 seguir=no
-corrida=1
+corrida=2
