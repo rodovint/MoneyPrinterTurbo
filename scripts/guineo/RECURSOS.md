@@ -657,3 +657,8 @@ Repo: github.com/remotion-dev/remotion (videos con React). Mui: "usa herramienta
 - Titular de hasta 5 palabras por pantalla, palabra clave en caja amarilla; escenario y escena cambian en cada frase; contadores, etiquetas que caen con golpe, flash en cada corte.
 - Los tiempos dentro de `p` (tags, podios) son RELATIVOS al inicio de la escena.
 - Voz: Mui clonada (gancho, "al toque", pregunta cerrada y cierre) + Andrea (datos). Música Noticiero baja + SFX. Duración 40–45 s. Nada se tapa; nunca fondo liso gris o negro.
+
+### Corrección Mui (16/12/2026): Guineo Animación sin mascota
+- La sección se llama **Guineo Animación** y así se queda (nada de "Al toque" como nombre). No se usa mascota (ni el guineo con camiseta).
+- Mui pide más profundidad: movimientos de cámara con parallax/3D, luces y sombras, colorimetría cuidada y dibujos más detallados.
+- Muestras de estilo en `scripts/guineo/animacion/estilos/` (three.js `3d.html?m=noche|miniatura`, canvas `2d.html?m=ilustracion|papel`; `clip.py url salida.mp4 seg` renderiza a 1080x1920, ~1,6 s por cuadro en 3D). Las páginas cargan three desde `node_modules` (npm i three@0.170.0) y se sirven con `python3 -m http.server 8765`.
