@@ -53,15 +53,17 @@ function rays(c){if(PAPER)return;c.save();c.globalCompositeOperation='lighter';f
 function paperize(src,depth){const [o,c]=layer();c.shadowColor='rgba(60,30,20,.45)';c.shadowBlur=18+depth*6;c.shadowOffsetX=8+depth*3;c.shadowOffsetY=12+depth*4;c.drawImage(src,0,0);
  c.shadowColor='transparent';c.shadowBlur=0;c.shadowOffsetX=c.shadowOffsetY=0;c.globalCompositeOperation='source-atop';const id=c.createImageData(W,H);for(let i=0;i<id.data.length;i+=4){const n=R()*40;id.data[i]=id.data[i+1]=id.data[i+2]=128+n-20;id.data[i+3]=26}const [t,tc]=layer();tc.putImageData(id,0,0);c.drawImage(t,0,0);return o}
 function blur(src,px){const [o,c]=layer();c.filter=`blur(${px}px)`;c.drawImage(src,0,0);return o}
+let BAKED=null;const DEP=[0.05,0.15,0.35,0.5,0.6,0.85,1.2];
+function bake(){const L=[sky,skyline,stadium,groundL,crowdMid,urna,crowdFront].map(f=>{const [l,c]=layer();rs=11+f.name.length*97;f(c);return l});
+ BAKED=L.map((l,i)=>{let img=l;if(PAPER){img=paperize(l,(i>0&&i!==3)?i:0);if(i===1)img=blur(img,3)}else{if(i===1)img=blur(l,2);if(i===6)img=blur(l,3)}return img})}
+let T=0;
 function draw(){
- const L=[sky,skyline,stadium,groundL,crowdMid,urna,crowdFront].map(f=>{const [l,c]=layer();rs=11+f.name.length*97;f(c);return l});
+ if(!BAKED)bake();const e=T/10,ez=e*e*(3-2*e);
  X.clearRect(0,0,W,H);
- L.forEach((l,i)=>{let img=l;
-  if(PAPER){if(i>0&&i!==3)img=paperize(l,i);else img=paperize(l,0); if(i===1)img=blur(img,3)}
-  else{ if(i===1)img=blur(l,2); if(i===6)img=blur(l,3)} // atmospheric depth, foreground DOF
-  X.drawImage(img,0,0);
+ BAKED.forEach((img,i)=>{const d=DEP[i],sc=1.08+ez*0.12*d,dx=(ez-.5)*-90*d,dy=Math.sin(T*.6+i)*3*d+ (i===6?ez*-40:0);
+  X.save();X.translate(W/2+dx,H*.62+dy);X.scale(sc,sc);X.translate(-W/2,-H*.62);X.drawImage(img,0,0);X.restore();
   if(!PAPER&&i===1){X.fillStyle='rgba(255,140,90,.18)';X.fillRect(0,0,W,HZ+60)} // haze
-  if(i===2)rays(X)});
+  if(i===2){X.save();X.translate(W/2,H*.6);X.rotate(Math.sin(T*.4)*.02);X.translate(-W/2,-H*.6);rays(X);X.restore()}});
  // grade
  if(!PAPER){X.globalCompositeOperation='soft-light';const g=X.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1a4a7a');g.addColorStop(.6,'#ff9a50');g.addColorStop(1,'#1a2a4a');X.fillStyle=g;X.fillRect(0,0,W,H);X.globalCompositeOperation='source-over'}
  const v=X.createRadialGradient(W/2,H*.55,H*.25,W/2,H*.55,H*.75);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,PAPER?'rgba(70,40,30,.35)':'rgba(0,0,0,.55)');X.fillStyle=v;X.fillRect(0,0,W,H);
@@ -70,6 +72,7 @@ function draw(){
  X.fillStyle='#0b0b0b';X.fillRect(56,66,(PAPER?370:370),60);X.fillStyle='#7ed321';X.fillRect(60,70,362,52);X.fillStyle='#0b0b0b';X.font='34px Anton';X.fillText('GUINEO ANIMACIÓN',78,110);
  X.font='92px Anton';X.fillStyle='#ffd200';const w=X.measureText('4.037').width;X.fillRect(60,160,w+28,100);X.fillStyle='#111';X.fillText('4.037',74,245);
  X.fillStyle='rgba(0,0,0,.5)';X.fillText('SOCIOS',60+w+50,251);X.fillText('DECIDEN AL ÍDOLO',60,355);X.fillStyle='#fff';X.fillText('SOCIOS',60+w+50,245);X.fillText('DECIDEN AL ÍDOLO',60,349);
- window.ready=true}
-document.fonts.load('40px Anton').then(draw);
+ }
+window.frame=t=>{T=t;rs=999+Math.floor(t*30);draw();return true};
+document.fonts.load('40px Anton').then(()=>{draw();window.ready=true});
 </script></body></html>
