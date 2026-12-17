@@ -168,7 +168,7 @@ const Cifra: React.FC<{ foto: string; dur: number }> = ({ foto, dur }) => {
         <div style={{ transform: `translateY(${mix(cae, -900, 0)}px) ${respira.transform} scale(${empuje})`, position: "relative" }}>
           {/* brillo solo sobre la cifra (texto recortado), no sobre el estadio */}
           <div style={{ position: "absolute", inset: 0, zIndex: 2, fontFamily: "BigS", fontSize: 430, lineHeight: "430px", color: "transparent",
-            backgroundImage: "linear-gradient(100deg, transparent 40%, rgba(255,240,200,.95) 50%, transparent 60%)", backgroundSize: "300% 100%",
+            backgroundImage: "linear-gradient(100deg, transparent 40%, rgba(246,201,14,.95) 50%, transparent 60%)", backgroundSize: "300% 100%",
             backgroundPosition: `${mix(at(f, 102, 22, ease.inOut), 100, 0)}% 0`, WebkitBackgroundClip: "text", backgroundClip: "text",
             transform: `scale(${1 + 0.06 * aplaste}, ${1 - 0.12 * aplaste})`, transformOrigin: "50% 100%" }}>8</div>
           <div style={{ fontFamily: "BigS", fontSize: 430, lineHeight: "430px", color: BLANCO, textShadow: "0 12px 40px rgba(0,0,0,.45)",
