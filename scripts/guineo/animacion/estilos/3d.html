@@ -6,7 +6,7 @@
 .h b{background:#ffd200;color:#111;padding:0 14px;font-weight:normal}
 </style>
 <script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
-</head><body><div id="ui"><div class="tag">GUINEO ANIMACIÓN</div><div class="h"><b>4.037</b> SOCIOS<br>DECIDEN AL ÍDOLO</div></div>
+</head><body><script src="ui.js"></script>
 <script type="module">
 import * as THREE from 'three';
 import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
@@ -72,6 +72,17 @@ const pm=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.8,side:THREE.
 for(let i=0;i<34;i++){const p=new THREE.Mesh(new THREE.PlaneGeometry(1.4,1),pm);p.position.set((R()-.5)*4,1.6+R()*2.2,(R()-.5)*4);p.rotation.set(R()*3,R()*3,R()*3);hero.add(p)}
 const papers=[];for(let i=0;i<14;i++){const p=new THREE.Mesh(new THREE.PlaneGeometry(1.4,1),pm);p.castShadow=true;p.userData={x:(R()-.5)*8,z:(R()-.5)*8,o:R()*10,sp:.6+R()*.6};hero.add(p);papers.push(p)}
 s.add(hero);
+const lect=[];[-6.5,6.5].forEach((x,i)=>{const g=new THREE.Group();
+ const desk=new THREE.Mesh(new THREE.BoxGeometry(3.2,3.4,1.6),new THREE.MeshStandardMaterial({color:0x1a1a1a,roughness:.4}));desk.position.y=1.7;desk.castShadow=desk.receiveShadow=true;g.add(desk);
+ const fr=new THREE.Mesh(new THREE.BoxGeometry(3,1,.1),new THREE.MeshStandardMaterial({color:0xffc800,emissive:0xffa000,emissiveIntensity:day?.1:.6}));fr.position.set(0,2.4,.82);g.add(fr);
+ const skin=new THREE.MeshStandardMaterial({color:i?0xc68a5e:0xb87a50,roughness:.6});
+ const body=new THREE.Mesh(new THREE.CapsuleGeometry(1.05,1.6,8,20),new THREE.MeshStandardMaterial({color:i?0x2b3a55:0x1c1c1c,roughness:.5}));body.position.set(0,3.6,-1.2);body.castShadow=true;g.add(body);
+ const head=new THREE.Mesh(new THREE.SphereGeometry(.85,32,24),skin);head.position.set(0,5.6,-1.2);head.castShadow=true;g.add(head);
+ const eyeM=new THREE.MeshStandardMaterial({color:0x111111,roughness:.2});[-.3,.3].forEach(ex=>{const e=new THREE.Mesh(new THREE.SphereGeometry(.16,16,12),eyeM);e.position.set(ex,5.7,-.42);g.add(e)});
+ const hair=new THREE.Mesh(new THREE.SphereGeometry(.88,32,16,0,Math.PI*2,0,Math.PI/2.2),new THREE.MeshStandardMaterial({color:0x1b1410,roughness:.8}));hair.position.set(0,5.68,-1.25);g.add(hair);
+ g.position.set(x,0,-15);s.add(g);
+ const L=new THREE.SpotLight(0xfff0d0,0,40,Math.PI/10,.5,1.2);L.position.set(x,18,-6);L.target=g;L.castShadow=true;s.add(L);lect.push(L)});
+
 if(!day){for(let i=0;i<7;i++){const x=-48+i*16,z=-(B+4+15*2.1)-3;const pn=new THREE.Mesh(new THREE.BoxGeometry(7,2.2,.6),new THREE.MeshStandardMaterial({color:0xffffff,emissive:0xfff1cc,emissiveIntensity:7}));pn.position.set(x,27,z+ (Math.abs(x)/60)**2*10);pn.lookAt(0,0,0);s.add(pn);
  const bm=new THREE.Mesh(new THREE.CylinderGeometry(1.5,9,40,20,1,true),new THREE.MeshBasicMaterial({color:0xfff0c8,transparent:true,opacity:.045,depthWrite:false,blending:THREE.AdditiveBlending,side:THREE.DoubleSide}));
  bm.position.set(x*.8,12,pn.position.z*.75);bm.lookAt(pn.position);bm.rotateX(Math.PI/2);s.add(bm)}}
@@ -87,10 +98,25 @@ else{cam=new THREE.PerspectiveCamera(40,W/H,.5,1200)}
 const comp=new EffectComposer(r);comp.addPass(new RenderPass(s,cam));
 if(!day)comp.addPass(new UnrealBloomPass(new THREE.Vector2(W/2,H/2),.45,.5,.92));
 comp.addPass(new OutputPass());
-window.frame=(t)=>{ // t seconds 0..5
- papers.forEach(p=>{const u=((t*p.userData.sp+p.userData.o)%4)/4;p.position.set(p.userData.x*(1-u*.7),18-u*12,p.userData.z*(1-u*.7));p.rotation.set(t*2+p.userData.o,t*1.3,p.userData.o)});
- if(!day){const e=t/10;const ang=-.5+e*.3,rad=40-e*8;cam.position.set(Math.sin(ang)*rad,4+e*2,Math.cos(ang)*rad);cam.lookAt(0,9,0)}
- else{const a=Math.PI/4+t*.035,rr=226;cam.position.set(Math.sin(a)*rr,150,Math.cos(a)*rr);cam.lookAt(0,4,0);cam.zoom=2.2+t*.07;cam.updateProjectionMatrix()}
- comp.render();return true};
-window.ready=true;window.frame(+(Q.get('t')||2.5));
+const V=(x,y,z)=>new THREE.Vector3(x,y,z),lerp=(a,b,u)=>a.clone().lerp(b,u),sm=u=>{u=Math.max(0,Math.min(1,u));return u*u*(3-2*u)};
+const SHOT=[ // [posA,posB,lookA,lookB]
+ [V(0,30,100),V(0,22,82),V(0,4,0),V(0,6,0)],
+ null,
+ [V(-22,4,32),V(-12,5.5,26),V(0,9,0),V(0,8,0)],
+ [V(-30,48,40),V(-18,40,30),V(40,8,-35),V(45,10,-40)],
+ [V(40,3,28),V(46,4,32),V(92,40,70),V(92,44,70)],
+ [V(4,3.5,20),V(2,4.5,15),V(0,4.5,0),V(0,5,0)],
+ [V(-3,5,8),V(-5,5.2,3),V(-6.5,4.2,-15),V(-6.5,4.4,-15)],
+ [V(-1,5.5,10),V(2,5.5,6),V(-2,4.2,-15),V(3,4.2,-15)],
+ [V(0,40,120),V(0,58,112),V(0,8,0),V(0,10,0)],
+ [V(0,6,40),V(0,26,30),V(0,10,0),V(0,40,-60)]];
+const MZ=[[V(0,10,-60),3.0,3.3],[V(0,0,0),1.4,1.6],[V(0,3,0),3.4,3.9],[V(40,10,-30),2.6,2.9],[V(92,30,70),2.4,2.7],[V(0,4,0),4.4,5],[V(-6.5,3,-15),4.4,4.8],[V(0,3,-15),3.8,4.2],[V(0,0,0),1.6,1.8],[V(0,0,0),2.2,1.3]];
+window.frame=(t)=>{const S=UI.scene(t),u=sm(S.lt/S.d);
+ papers.forEach(p=>{const q=((t*p.userData.sp+p.userData.o)%4)/4;p.position.set(p.userData.x*(1-q*.7),18-q*12,p.userData.z*(1-q*.7));p.rotation.set(t*2+p.userData.o,t*1.3,p.userData.o)});
+ lect[0].intensity=day?0:(S.i>=6&&S.i<=7?900:0);lect[1].intensity=day?0:(S.i===7?900*Math.min(1,S.lt/.4):0);
+ if(!day){if(S.i===1){const a=-.8+S.lt*.12;cam.position.set(Math.sin(a)*150,95,Math.cos(a)*150);cam.lookAt(0,0,0)}
+  else{const h=SHOT[S.i];cam.position.copy(lerp(h[0],h[1],u));cam.lookAt(lerp(h[2],h[3],u))}}
+ else{const m=MZ[S.i],a=Math.PI/4+S.i*.35+u*.12,rr=230;cam.position.set(m[0].x+Math.sin(a)*rr,m[0].y+150,m[0].z+Math.cos(a)*rr);cam.lookAt(m[0]);cam.zoom=m[1]+(m[2]-m[1])*u;cam.updateProjectionMatrix()}
+ UI.render(t);comp.render();return true};
+UI.init(day?'mini':'cine').then(()=>{window.frame(+(Q.get('t')||2.5));window.ready=true});
 </script></body></html>
