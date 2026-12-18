@@ -4,18 +4,25 @@ set -euo pipefail
 INICIO=$(date +%s)
 D=scripts/guineo/voz_entreno
 MODO=$(grep -oP '^modo=\K\w+' $D/orden.txt); SEGUIR=$(grep -oP '^seguir=\K\w+' $D/orden.txt)
-if [ "$MODO" = completo ]; then LIMITE=340; MAXA=""; PASOS=$(grep -oP '^pasos=\K\d+' $D/orden.txt || echo 0); NFR=0; else LIMITE=55; MAXA=4; PASOS=30; NFR=2; fi
+if [ "$MODO" = referencia ]; then LIMITE=340; MAXA=""; PASOS=0; NFR=0
+elif [ "$MODO" = completo ]; then LIMITE=340; MAXA=""; PASOS=$(grep -oP '^pasos=\K\d+' $D/orden.txt || echo 0); NFR=0; else LIMITE=55; MAXA=4; PASOS=30; NFR=2; fi
 # ajustes del LoRA (orden.txt): r=, lr=, capas=atencion|todas, guardar=200,400
 export VOZ_R=$(grep -oP '^r=\K\d+' $D/orden.txt || echo 16) VOZ_LR=$(grep -oP '^lr=\K[0-9.e-]+' $D/orden.txt || echo 1e-4)
 export VOZ_GUARDAR=$(grep -oP '^guardar=\K[0-9,]+' $D/orden.txt || echo "")
 grep -q '^capas=atencion' $D/orden.txt && export VOZ_OBJETIVOS=q_proj,k_proj,v_proj,o_proj || true
 OUT=voz-out; mkdir -p $OUT/muestras
-DATOS=.voz-datos-$MODO
+DATOS=.voz-datos-$MODO; [ "$MODO" = referencia ] && DATOS=.voz-datos-completo
 uv venv -q --python 3.11 /tmp/cb
 uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81" faster-whisper num2words
 PY=/tmp/cb/bin/python
 $PY $D/preparar.py $DATOS $MAXA 2>&1 | grep -v Sampling
 cp $DATOS/informe-datos.txt $OUT/
+# plan B (18/12): sin entrenar, probar los mejores trozos de su voz como referencia del clon
+if [ "$MODO" = referencia ]; then
+  NREF=$(grep -oP '^candidatas=\K\d+' $D/orden.txt || echo 6)
+  $PY $D/referencias.py $DATOS $OUT/referencias $NREF 2>&1 | grep -v Sampling
+  echo "listo en $(( ($(date +%s) - INICIO) / 60 )) min"; exit 0
+fi
 # clave para guardar el LoRA cifrado (el repo es público: la voz entrenada nunca queda a la vista)
 CLAVE=""; [ -n "${HF_TOKEN:-}" ] && CLAVE=$(printf '%s' "${HF_TOKEN}voz-mui" | sha256sum | cut -c1-64)
 export CLAVE

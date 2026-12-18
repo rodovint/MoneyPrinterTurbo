@@ -1,14 +1,17 @@
 # Cambiar este archivo (y hacer push a main) lanza la Action "Entrenar voz de Mui".
 # modo=prueba: 4 grabaciones, 30 pasos y 2 frases (comprueba que todo corre, ~45 min)
 # modo=completo: todas sus grabaciones; entrena hasta "pasos" (0 = hasta ~4 h) y genera las 8 frases antes/después
+# modo=referencia: no entrena; prueba como referencia del clon los "candidatas" trozos más claros de su voz (8-12 s)
 # seguir=si: continúa desde el LoRA guardado en la rama voz-entreno-out
 # r, lr, capas (atencion|todas) y guardar (pasos con copia extra para comparar en las muestras)
-# Ronda 1 (17/12: r=16, lr=1e-4, todas): hablaba ~25 % más rápido y se entendía peor (0,77 vs 0,88). Ronda 2: más suave.
-modo=completo
+# Ronda 1 (17/12: r=16, lr=1e-4, todas): hablaba ~25 % más rápido y se entendía peor (0,77 vs 0,88).
+# Ronda 2 (18/12: r=8, lr=5e-5, atención): igual de peor (0,77-0,78 vs 0,88). Plan B: elegir mejor referencia.
+modo=referencia
+candidatas=6
 seguir=no
 pasos=450
 r=8
 lr=5e-5
 capas=atencion
 guardar=200,450
-corrida=3
+corrida=4
