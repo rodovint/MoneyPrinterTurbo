@@ -22,7 +22,7 @@ TEXTOS = [
 VOZ_REDES = ("highpass=f=90,lowpass=f=11000,afftdn=nf=-28:tn=1,agate=threshold=0.025:ratio=2.5:attack=3:release=90,"
              "equalizer=f=250:t=q:w=1.2:g=-3,equalizer=f=3200:t=q:w=1.0:g=3,equalizer=f=7500:t=q:w=1.5:g=-2,"
              "acompressor=threshold=-22dB:ratio=4:attack=4:release=70:makeup=6,loudnorm=I=-15:TP=-1.5:LRA=5")
-ANTES = [0.3, 0.35, 1.15, 0.3, 0.4, 0.45, 0.4, 0.35, 0.4]  # 1,15 s antes de la 3: "¡CHÚPALO!" sale escrito en ese silencio
+ANTES = [0.35, 0.45, 1.3, 0.45, 0.6, 0.65, 0.55, 0.5, 0.6]  # 1,15 s antes de la 3: "¡CHÚPALO!" sale escrito en ese silencio
 
 
 def norm(w):
@@ -81,9 +81,9 @@ K = {
     "marcelo": T(4, "marcelo", alt=1.5) - 0.1, "p4": F(5) - 0.12, "speed": T(5, "ishowspeed", alt=1.2) - 0.1,
     "p5": F(6) - 0.12, "pasado": T(6, "cosa", alt=2.5) - 0.1, "p6": F(7) - 0.12, "cholito": T(7, "cholito", alt=1.0) - 0.1,
     "casa": T(7, "casa", alt=3.0) - 0.15, "p7": F(8) - 0.12, "millon": T(8, "millón", alt=2.0) - 0.4, "p8": F(9) - 0.12,
-    "pregunta": T(9, "¿jorgito", alt=1.4) - 0.1, "end": fin_voz + 0.5,
+    "pregunta": T(9, "¿jorgito", alt=1.4) - 0.1, "end": fin_voz + 0.6,
 }
-TOT = round(K["end"] + 3.0, 2)
+TOT = round(K["end"] + 3.5, 2)
 K = {k: round(v, 3) for k, v in K.items()}
 planos = [("P1", 0.0, K["p2"]), ("P2", K["p2"], K["p3"]), ("P3", K["p3"], K["p4"]), ("P4", K["p4"], K["p5"]),
           ("P5", K["p5"], K["p6"]), ("P6", K["p6"], K["p7"]), ("P7", K["p7"], K["p8"]), ("P8", K["p8"], TOT)]
