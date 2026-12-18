@@ -6,5 +6,6 @@
 - **Grito de gol: UNO solo, largo y contenido**, así: "GOOOOOOOOOOOOOOLLLLLLLLLLLL!!!!!!!!" (corrección 18/12 04:47): una O muy larga y después la L también sostenida, sin cortar. El equipo que marcó (local o visitante) va después, en frase aparte. Nunca "gol, gol, gol" ni "goool" repetido.
 - Después del grito, si fue un buen gol, el narrador dice con admiración y tono alto "¡qué golazo!" y le pasa la palabra al comentarista **sin nombrarlo** (los comentaristas rotan en el juego), por ejemplo "¿Cómo lo viste?"; el comentarista entra igualando ese tono y da su punto de vista táctico o estratégico.
 - El comentarista habla de táctica y estrategia (espacios, marcas, jugadas preparadas, cambios), no repite lo que narra el narrador.
+- **Voz del comentarista elegida (18/12 04:47): su voz afinada.** Cada frase pasa por afinar_voz.py después de la cadena del relato: tono llevado a ~217 Hz por frase y silencios largos recortados. Frases de 8 a 15 palabras; emoción 0.5 en comentarios normales.
 - Su voz clonada nunca se sube sin cifrar al repo (es público): duo_demo.py la cifra con clave_publica.pem.
 - Pendiente: copiar estas reglas a scripts/guineo/RECURSOS.md en main cuando Mui lo apruebe.
