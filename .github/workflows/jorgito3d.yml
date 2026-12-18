@@ -69,6 +69,15 @@ jobs:
           mkdir -p /tmp/res/jorgito3d
           ffmpeg -v error -y -framerate 24 -i /tmp/cuadros/f%05d.png -c:v libx264 -preset slow -crf 15 -pix_fmt yuv420p /tmp/res/jorgito3d/video3d.mp4
           ffmpeg -v error -y -i /tmp/res/jorgito3d/video3d.mp4 -vf "fps=1/3,scale=180:320,tile=8x2" -frames:v 1 /tmp/res/jorgito3d/hoja3d.jpg || true
+          C=scripts/ecuador-pecuador/jorgito3d/capa3d.json
+          if [ -f $C ]; then
+            ( cd scripts/guineo/remotion && npm ci --no-audit --no-fund >/dev/null && npx remotion browser ensure >/dev/null \
+              && node render.mjs $GITHUB_WORKSPACE/$C /tmp/capa ) \
+              && ffmpeg -v error -y -framerate 30 -pattern_type glob -i '/tmp/capa/c-*.png' -c:v libvpx-vp9 -pix_fmt yuva420p \
+                   -b:v 0 -crf 26 -row-mt 1 -deadline good -cpu-used 4 /tmp/res/jorgito3d/capa.webm \
+              && echo "capa Remotion ok" || echo "AVISO: la capa Remotion falló"
+            rm -rf scripts/guineo/remotion/node_modules scripts/guineo/remotion/bundle
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan cinecode-out
