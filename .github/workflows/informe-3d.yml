@@ -1,0 +1,38 @@
+name: Apertura 3D de informe especial (three.js)
+
+# 18/12 (Mui: three.js para escenas 3D en los informes). Se lanza a mano; deja el mp4 como artefacto (no publica nada).
+on:
+  workflow_dispatch:
+    inputs:
+      props:
+        description: "JSON de la apertura (ver scripts/guineo/remotion/ejemplos/)"
+        default: "scripts/guineo/remotion/ejemplos/apertura-sad.json"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      PROPS: ${{ inputs.props }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: scripts/guineo/remotion/package-lock.json
+      - name: Instalar Remotion
+        run: cd scripts/guineo/remotion && npm ci --no-audit --no-fund && npx remotion browser ensure
+      - name: Renderizar
+        run: |
+          mkdir -p salida
+          for p in $PROPS; do
+            n=$(basename "$p" .json)
+            node scripts/guineo/remotion/render3d.mjs "$p" "salida/$n.mp4"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aperturas-3d
+          path: salida/*
+          retention-days: 14

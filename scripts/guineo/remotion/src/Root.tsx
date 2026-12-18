@@ -2,6 +2,7 @@ import React from "react";
 import { Composition } from "remotion";
 import { Capa, CapaProps, EJEMPLO } from "./Capa";
 import { CapaStickers, StickerRM } from "./Stickers";
+import { EJEMPLO_3D, Escena3D, Escena3DProps } from "./Escena3D";
 
 // 18/12: un sticker solo, 400 x 400 y transparente, para sacarlo como GIF (gif.mjs --sticker) en los colores del club.
 type StickerProps = { nombre: StickerRM["nombre"]; acento: string; claro: string };
@@ -32,6 +33,16 @@ export const Root: React.FC = () => (
     durationInFrames={60}
     defaultProps={{ nombre: "alerta", acento: "#F6C90E", claro: "#FFE680" } as StickerProps}
     calculateMetadata={({ props }: { props: StickerProps }) => ({ durationInFrames: props.nombre === "confeti" ? 45 : props.nombre === "check" || props.nombre === "equis" ? 50 : 60 })}
+  />
+  <Composition
+    id="Informe3D"
+    component={Escena3D}
+    width={1920}
+    height={1080}
+    fps={25}
+    durationInFrames={150}
+    defaultProps={EJEMPLO_3D}
+    calculateMetadata={({ props }: { props: Escena3DProps }) => ({ durationInFrames: Math.round((props.segundos ?? 6) * 25) })}
   />
   </>
 );
