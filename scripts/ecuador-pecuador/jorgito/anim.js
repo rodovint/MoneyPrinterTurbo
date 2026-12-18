@@ -199,10 +199,10 @@ S(K.g1, K.g2, (tl, d, tg) => {
     X.beginPath(); X.moveTo(-40, 0); X.lineTo(40, 0); X.lineTo(360, 1900); X.lineTo(-360, 1900); X.closePath(); X.fillStyle = lin(X, [0, 0], [0, 1900], [[0, 'rgba(255,240,190,.55)'], [1, 'rgba(255,240,190,0)']]); X.fill(); X.restore(); }
   // piso de set
   X.fillStyle = '#2a2040'; X.fillRect(0, 1500, W, H); X.strokeStyle = 'rgba(255,255,255,.15)'; X.lineWidth = 3; for (let k = -10; k < 20; k++) { X.beginPath(); X.moveTo(540, 1500); X.lineTo(540 + k * 160, H); X.stroke(); }
-  jorgito(X, 700, 1760, 0.8, { phase: tg * 2, walk: 0, look: 'cam', mouth: 'grin', armR: -2.7 + Math.sin(tg * 10) * 0.3, armR2: -0.3 });
+  jorgito(X, 810, 1760, 0.8, { phase: tg * 2, walk: 0, look: 'cam', mouth: 'grin', armR: -2.7 + Math.sin(tg * 10) * 0.3, armR2: -0.3 });
   // claqueta que se cierra
   const cl = ease((tl - 0.35) / 0.15);
-  X.save(); X.translate(330, 720); X.rotate(-0.12 + Math.sin(tg * 2) * 0.03); X.scale(1.05, 1.05);
+  X.save(); X.translate(300, 640); X.rotate(-0.12 + Math.sin(tg * 2) * 0.03); X.scale(0.95, 0.95);
   rr(X, -280, 0, 560, 360, 16); ink(X, '#1e1e24', 9);
   X.fillStyle = '#fff'; X.font = '60px Anton'; X.textAlign = 'center'; X.fillText('CHOLITO', 0, 110); X.fillText('FOREVER', 0, 190);
   X.font = '82px Anton'; X.fillStyle = '#ffd23f'; X.fillText('2026', 0, 310);
