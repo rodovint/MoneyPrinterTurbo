@@ -103,6 +103,8 @@ Revisa que el JSON sea válido: comillas dobles, sin comas al final, sin comenta
   - **lluvia**: true/false para una sola escena (ej. un vestuario bajo techo).
 - **subtitulos**: [inicio, fin, "texto"] con el texto CORRECTO de cada frase (aunque yo me haya trabado al leer). Se muestran solos en trozos de 3–5 palabras; en los últimos 3 s aparece el botón "SUSCRÍBETE".
 - **cierre**: placa final con el escudo de Guineo y la invitación a suscribirse (única invitación del video). No cambies el texto.
+- **pulido** (opcional, true/false): pasa el dibujo por Remotion: color de cine, viñeta, grano, luz y golpe de cámara en cada cambio de escena. Los textos no se tocan (van encima de todo).
+- **fx** (opcional, solo con pulido): efectos animados en los golpes de la historia: `[{"t": 12.4, "tipo": "chispas", "x": 540, "y": 900}]`. Tipos: polvo, chispas, anillo, destello, rayos (con "dur"), confeti_ecuador, confeti_guineo, confeti_uruguay (con "modo": "normal"). "t" en segundos del audio original; "escala" y "opacidad" opcionales.
 
 ### Reglas fijas
 - Nada de "síguenos" dentro del video; solo en la placa final.

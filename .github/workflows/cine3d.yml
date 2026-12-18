@@ -1,0 +1,92 @@
+name: Guineo Animación Cine 3D
+
+# 18/12: arma un corto Cine 3D de Guineo Animación (scripts/guineo/animacion/<historia>/) con pulido de Remotion y
+# efectos Lottie. El dibujo 3D se reparte en 8 máquinas (en una sola no entra en 90 min) y después una máquina monta
+# textos, pulido y audio a -14 LUFS. Deja <historia>-pulido.mp4, la versión -celular y hoja.jpg en cinecode-out/<salida>.
+on:
+  workflow_dispatch:
+    inputs:
+      historia:
+        description: "Carpeta de la historia dentro de scripts/guineo/animacion (ej. final-1930)"
+        required: true
+      audio:
+        description: "Mezcla de audio desde la raíz del repo (ej. lotes/audio/final-1930-mezcla.m4a)"
+        required: true
+      salida:
+        description: "Carpeta de salida en la rama cinecode-out"
+        default: animacion-fx
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cinecode
+  cancel-in-progress: false
+
+env:
+  HISTORIA: ${{ inputs.historia }}
+  AUDIO: ${{ inputs.audio }}
+  SALIDA: ${{ inputs.salida }}
+  TRAMOS: 8
+
+jobs:
+  fondo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        tramo: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dibujar el fondo 3D (una de 8 partes)
+        run: |
+          python3 -m venv /tmp/pw && /tmp/pw/bin/pip install -q playwright
+          /tmp/pw/bin/python -I -u scripts/guineo/animacion/cine3d.py $HISTORIA --audio $PWD/$AUDIO --salida /tmp/x.mp4 \
+            --trabajadores 3 --trabajo /tmp/cine3d --tramo ${{ matrix.tramo }}/$TRAMOS
+          rm -rf /tmp/cine3d/web /tmp/cine3d/ui
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fondo-${{ matrix.tramo }}
+          path: /tmp/cine3d
+          retention-days: 2
+
+  armar:
+    needs: fondo
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fondo-*
+          path: /tmp/cine3d
+          merge-multiple: true
+      - name: Textos, pulido de Remotion, efectos Lottie y audio
+        run: |
+          set -o pipefail
+          O=cinecode/out/$SALIDA; mkdir -p $O
+          git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out && rm -rf $O/* || true
+          python3 -m venv /tmp/pw && /tmp/pw/bin/pip install -q playwright
+          ( cd scripts/guineo/remotion && npm ci --no-audit --no-fund && npx remotion browser ensure )
+          ls /tmp/cine3d/fondo | wc -l
+          REMOTION_GL=swangle /tmp/pw/bin/python -I -u scripts/guineo/animacion/cine3d.py $HISTORIA --audio $PWD/$AUDIO \
+            --salida $PWD/$O/$HISTORIA-pulido.mp4 --trabajadores 3 --trabajo /tmp/cine3d 2>&1 | tee cinecode-log.txt
+      - name: Guardar resultados en la rama cinecode-out
+        if: always()
+        run: |
+          O=cinecode/out/$SALIDA
+          rm -rf scripts/guineo/remotion/node_modules
+          cp /tmp/cine3d/props.json $O/ 2>/dev/null || true
+          [ -f $O/$HISTORIA-pulido.mp4 ] && ffmpeg -v error -y -i $O/$HISTORIA-pulido.mp4 -vf "fps=1/3.5,scale=270:480,tile=7x2" -frames:v 1 $O/hoja.jpg || true
+          mkdir -p /tmp/res && cp -r cinecode/out/. /tmp/res/ 2>/dev/null; cp cinecode-log.txt /tmp/res/ 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan cinecode-out
+          git rm -rfq . >/dev/null
+          cp -r /tmp/res/. .
+          git add -A
+          git commit -qm "cinecode assets $(date -u +%FT%TZ)"
+          git push -f origin cinecode-out

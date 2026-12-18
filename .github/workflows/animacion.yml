@@ -72,8 +72,16 @@ jobs:
           for id in ${{ steps.ids.outputs.auto }}; do
             /tmp/cb/bin/python scripts/guineo/voz_clon.py "lotes/_corto-$id.json" 2>&1 | grep -v "Sampling" || true
           done
+      - name: Remotion para el pulido (solo cortos con pulido activado)
+        run: |
+          for id in ${{ steps.ids.outputs.ids }}; do
+            if grep -Eq '"pulido": *true' "scripts/guineo/animacion/$id/corto.json"; then
+              cd scripts/guineo/remotion && npm ci --no-audit --no-fund && npx remotion browser ensure && exit 0
+            fi
+          done
       - name: Renderizar
         env:
+          REMOTION_GL: swangle
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p out
