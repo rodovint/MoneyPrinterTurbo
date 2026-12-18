@@ -1,0 +1,1 @@
+Versiones al día de las skills de Mui (18/12/2026). Las skills viven en su cuenta de Claude: para que cambien hay que subir este SKILL.md en la sección de skills de Claude (reemplazando la versión anterior).
