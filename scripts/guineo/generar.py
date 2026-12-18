@@ -475,33 +475,6 @@ def titular_layout(c):
 ESTILOS_TITULAR = ["palabra", "linea", "caida", "mascara"]
 
 
-def titular_remotion(c, ini, fin, oy, n, estatico):
-    """18/12: el titular entra animado en la capa Remotion; el estilo de entrada rota escena a escena (n)."""
-    _, kw, f, l, y0 = titular_layout(c)
-    return {"ini": round(ini, 3), "fin": round(fin, 3), "y": oy, "sobre": c["sobre"], "sobreW": round(kw), "lineas": l,
-            "size": f.size, "y0": round(y0, 1), "estilo": ESTILOS_TITULAR[n % len(ESTILOS_TITULAR)], "estatico": bool(estatico)}
-
-
-def huecos_titular(c, oy):
-    """Espacios libres a los costados de cada linea del titular (x0, x1, arriba, abajo, lado), en el reel."""
-    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
-    _, _, f, l, y0 = titular_layout(c)
-    alto = f.size * 1.16
-    out = []
-    for i, t in enumerate(l):
-        w = d.textlength(t, font=f)
-        top = oy + y0 + i * alto
-        out.append((W / 2 + w / 2 + 18, W - 40, top, top + alto, "der"))
-        out.append((40, W / 2 - w / 2 - 18, top, top + alto, "izq"))
-    return out
-
-
-def fondo_titular(c):
-    """Donde termina de verdad el texto del titular (coordenadas de la tarjeta)."""
-    _, _, f, l, y0 = titular_layout(c)
-    return int(y0 + len(l) * f.size * 1.16)
-
-
 def nombre_equipo(d, nombre, maxw, sizes):
     """Nombre de un equipo en su franja: en 1 linea si entra; si no, en 2 (antes se cortaba: 'INDEPENDIENTE DEL' sin VALLE)."""
     f, l = fit(d, nombre, maxw, 1, sizes)
@@ -515,6 +488,66 @@ def lineas_equipo(d, l, f, x, cy, anchor):
     paso = f.size * 1.05
     for k, t in enumerate(l):
         d.text((x, cy + (k - (len(l) - 1) / 2) * paso), t, font=f, fill=INK, anchor=anchor)
+
+
+TEXTOS_RM = ("titular", "escudo", "cita")  # 18/12: tarjetas de texto que anima Remotion (490, 73 y 47 escenas)
+
+
+def texto_layout(c):
+    """Medidas comunes (las mismas que card()) de las tarjetas de texto: etiqueta, lineas, tamano, y0 y centro."""
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    if c["tipo"] == "titular":
+        kf, kw, f, l, y0 = titular_layout(c)
+        return {"sobre": c["sobre"], "sobreW": round(kw), "sobreY": 110, "f": f, "l": l, "y0": y0, "cx": W // 2}
+    if c["tipo"] == "escudo":
+        f, l = fit(d, c["texto"], 900, 2, [130, 112, 96, 84])
+        sobre = c.get("sobre") or ""
+        kw = d.textlength(sobre, font=B(40)) + 56 if sobre else 0
+        return {"sobre": sobre, "sobreW": round(kw), "sobreY": 470, "f": f, "l": l, "y0": 570, "cx": W // 2}
+    for sz in [180, 160, 140, 120, 105, 92, 80]:  # cita: igual que card()
+        f, l = fit(d, c["texto"], 860, 4, [sz])
+        if len(l) * sz * 1.16 <= 450:
+            break
+    return {"sobre": "", "sobreW": 0, "sobreY": 0, "f": f, "l": l, "y0": 130 + (450 - len(l) * f.size * 1.16) / 2, "cx": W // 2 + 15}
+
+
+def texto_remotion(c, ini, fin, oy, n, estatico):
+    """Titular, escudo y cita animados en Remotion (mismo componente; el estilo de entrada rota escena a escena)."""
+    t = texto_layout(c)
+    out = {"ini": round(ini, 3), "fin": round(fin, 3), "y": oy, "sobre": t["sobre"], "sobreW": t["sobreW"], "sobreY": t["sobreY"],
+           "lineas": t["l"], "size": t["f"].size, "y0": round(t["y0"], 1), "cx": t["cx"],
+           "estilo": ESTILOS_TITULAR[n % len(ESTILOS_TITULAR)], "estatico": bool(estatico)}
+    if c["tipo"] == "escudo":
+        out["escudo"] = escudo_uri(c["escudo"], 380)
+        if out["escudo"]:
+            out["escudo"]["cy"] = 250
+    if c["tipo"] == "cita":
+        d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+        f2, l2 = fit(d, c["autor"], 860, 2, [48, 42], B)
+        a, de = f2.getmetrics()
+        out["barra"] = True
+        out["autor"] = {"lineas": l2, "size": f2.size, "paso": int((a + de) * 1.12), "alto": a + de, "top": 610}
+    return out
+
+
+def huecos_texto(c, oy):
+    """Espacios libres a los costados de cada linea (x0, x1, arriba, abajo, lado), en el reel."""
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    t = texto_layout(c)
+    f, alto, out = t["f"], t["f"].size * 1.16, []
+    for i, x in enumerate(t["l"]):
+        w = d.textlength(x, font=f)
+        top = oy + t["y0"] + i * alto
+        out.append((t["cx"] + w / 2 + 18, W - 40, top, top + alto, "der"))
+        if c["tipo"] != "cita":  # a la izquierda de la cita esta la barra
+            out.append((40, t["cx"] - w / 2 - 18, top, top + alto, "izq"))
+    return out
+
+
+def fondo_texto(c):
+    t = texto_layout(c)
+    fin = int(t["y0"] + len(t["l"]) * t["f"].size * 1.16)
+    return max(fin, 720) if c["tipo"] == "cita" else fin
 
 
 PLACAS_RM = ("marcador", "partido")  # 18/12: tarjetas de equipos que tambien anima Remotion (104 y 82 escenas)
@@ -1370,7 +1403,7 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     cifra_rm = capa_rm is not None and bool(g) and g.get("tipo") == "cifra"
     portada_rm = capa_rm is not None and bool(g) and g.get("tipo") == "portada"
     # 18/12: el titular (la tarjeta mas usada) tambien lo anima Remotion; aqui solo se mide
-    titular_rm = capa_rm is not None and bool(g) and g.get("tipo") == "titular"
+    titular_rm = capa_rm is not None and bool(g) and g.get("tipo") in TEXTOS_RM and (g.get("tipo") != "escudo" or escudo_img(g.get("escudo"), 380) is not None)
     # 18/12: marcador y partido (las siguientes mas usadas) tambien entran animados en Remotion
     placa_rm = capa_rm is not None and bool(g) and g.get("tipo") in PLACAS_RM
     medido_rm = titular_rm or placa_rm  # tarjetas que dibuja Remotion pero que aqui se miden
@@ -1379,7 +1412,7 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
         numero = None
     c, ch = (None if (cifra_rm or medido_rm) else card({**g, "valor": ""} if numero else g)), marca(tag)
     # hasta donde llega de verdad el grafico (para la hora y los stickers): el texto del titular o lo dibujado de la tarjeta
-    alto_graf = fondo_titular(g) if titular_rm else fondo_placa(g) if placa_rm else ((c.getbbox() or (0, 0, 0, c.height))[3] if c is not None else (900 if cifra_rm else 0))
+    alto_graf = fondo_texto(g) if titular_rm else fondo_placa(g) if placa_rm else ((c.getbbox() or (0, 0, 0, c.height))[3] if c is not None else (900 if cifra_rm else 0))
     F = fx() if (efectos.get("entrada") or efectos.get("franja") or efectos.get("tono") or numero) else None
     logo = Image.open(LOGO).convert("RGBA") if efectos.get("franja") and os.path.exists(LOGO) else None
     n_tr = 7
@@ -1415,7 +1448,7 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
         fin_esc = inicio + n / FPS
         stickers = sticker_remotion(esc.get("sticker"), inicio, fin_esc, cap_y, 240 + baja + alto_graf if alto_graf else None,
                                     animado, cifra_rm, portada_rm, efectos.get("primera"), hora_esc and hora_y, hora_esc,
-                                    huecos_titular(g, 240 + baja) if titular_rm else ())
+                                    huecos_texto(g, 240 + baja) if titular_rm else ())
         capa_rm.append({
             "subs": subs_remotion(esc["texto"], marcas, wav_dur, inicio, fin_esc, cap_y, efectos.get("primera"), esc.get("resaltar", ())),
             "horas": [{"ini": round(inicio, 3), "fin": round(fin_esc, 3), "y": hora_y, "texto": str(hora_esc).upper()}] if hora_esc else [],
@@ -1425,7 +1458,7 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
             "cifras": [cifra_remotion(g, inicio, fin_esc, 240 + baja, contar and not efectos.get("primera"), esc["texto"],
                                       marcas, wav_dur, (hora_y if hora_esc and hora_y and hora_y > 240 + baja else cap_y) - 12)] if cifra_rm else [],
             "stickers": stickers,
-            "titulares": [titular_remotion(g, inicio, fin_esc, 240 + baja, len(capa_rm), efectos.get("primera"))] if titular_rm else [],
+            "titulares": [texto_remotion(g, inicio, fin_esc, 240 + baja, len(capa_rm), efectos.get("primera"))] if titular_rm else [],
             "placas": [placa_remotion(g, inicio, fin_esc, 240 + baja, efectos.get("primera"))] if placa_rm else [],
         })
         caps, ops, boton_t0 = [], None, None

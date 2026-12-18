@@ -1,7 +1,7 @@
 """Muestra rapida de la libreria de graficos animados de Guineo (capa Remotion), sin voz ni reel completo.
 
 18/12 (Mui: "que los agentes de Guineo usen los graficos mejorados en los videos"). Arma la capa con las mismas
-funciones de generar.py (titular_remotion, placa_remotion, sticker_remotion) para tarjetas de ejemplo y escribe
+funciones de generar.py (texto_remotion, placa_remotion, sticker_remotion) para tarjetas de ejemplo y escribe
 el JSON que dibuja render.mjs. La corre .github/workflows/muestras-graficos.yml y deja el mp4 en la rama
 claude/pruebas-graficos. Uso: python scripts/guineo/muestra_graficos.py salida/capa.json
 """
@@ -31,7 +31,8 @@ TARJETAS = [
     {"tipo": "marcador", "pie": "MBAPPÉ 2' · DIOMANDÉ 4'", "equipos": [
         {"nombre": "ARSENAL", "color": "#EF0107", "escudo": "img/escudos/arsenal.png", "goles": 0},
         {"nombre": "REAL MADRID", "color": "#00529F", "escudo": "img/escudos/real-madrid.png", "goles": 2}]},
-    {"tipo": "titular", "sobre": "LIGAPRO", "texto": "EL CAMPEÓN SE DEFINE EN QUITO"},
+    {"tipo": "escudo", "escudo": "img/escudos/independiente-del-valle.png", "sobre": "LIGAPRO", "texto": "EL CAMPEÓN SE DEFINE EN QUITO"},
+    {"tipo": "cita", "texto": "VAMOS A PELEAR HASTA EL FINAL", "autor": "— Alan Franco, en la presentación", "sticker": "flecha"},
     {"tipo": "partido", "hora": "IDA Y VUELTA", "pie": "IDA: CHUCHO BENÍTEZ · VUELTA: MONUMENTAL", "equipos": [
         {"nombre": "GUAYAQUIL CITY", "color": "#2E7DB8", "escudo": "img/escudos/guayaquil-city.png"},
         {"nombre": "BARCELONA SC", "color": "#1A1A1A", "escudo": "img/escudos/Barcelonasc.png"}]},
@@ -43,9 +44,9 @@ def main(dest):
     tit, pla, sti = [], [], []
     for n, c in enumerate(TARJETAS):
         ini, fin = n * SEG, (n + 1) * SEG
-        if c["tipo"] == "titular":
-            tit.append(g.titular_remotion(c, ini, fin, oy, len(tit), False))
-            fondo, huecos = oy + g.fondo_titular(c), g.huecos_titular(c, oy)
+        if c["tipo"] in g.TEXTOS_RM:
+            tit.append(g.texto_remotion(c, ini, fin, oy, len(tit), False))
+            fondo, huecos = oy + g.fondo_texto(c), g.huecos_texto(c, oy)
         else:
             pla.append(g.placa_remotion(c, ini, fin, oy, False))
             fondo, huecos = oy + g.fondo_placa(c), ()
