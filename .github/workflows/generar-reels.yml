@@ -91,6 +91,18 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
 
+      - name: Guardar la prueba en la rama claude/pruebas-reels (para revisarla desde el chat)
+        if: always() && inputs.prueba
+        run: |
+          shopt -s nullglob
+          files=(salida/*.mp4 salida/*.jpg salida/*.txt)
+          if [ ${#files[@]} -eq 0 ]; then echo "Sin archivos"; exit 0; fi
+          d=$(mktemp -d); cp "${files[@]}" "$d"/
+          cd "$d" && git init -q -b claude/pruebas-reels && git add -A
+          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -qm "Prueba ${{ github.run_id }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:claude/pruebas-reels
+          echo "Prueba en la rama claude/pruebas-reels" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Publicar videos en un Release (enlaces publicos para Metricool)
         if: success() && !inputs.prueba
         env:
