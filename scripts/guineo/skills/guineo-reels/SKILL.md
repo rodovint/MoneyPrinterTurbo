@@ -50,6 +50,7 @@ Guineo Comunicaciones es la agencia de Mui, de Machala (El Oro, Ecuador; NO de G
 - **Remotion** hace la capa gráfica de todos los reels (Cinetic incluido). Antes de tocar `scripts/guineo/remotion/`, lee las skills de Remotion copiadas en `.claude/skills/` del repo.
 - **Stickers Lottie propios**: en una escena, `"sticker": "pregunta" | "alerta" | "flecha" | "check" | "equis" | "confeti"`. 2 o 3 por reel como máximo, nunca en la primera escena; el generador los omite si tapan algo. Detalle en RECURSOS.md.
 - **Informes especiales**: gráficos de datos con Manim (`scripts/guineo/manim/`) y apertura 3D con three.js (`Informe3D`, acción "Apertura 3D de informe especial"). Manim no va en los reels.
+- **Gráficos animados**: `titular`, `marcador`, `partido`, `portada` y `cifra` ya entran animados con el estilo de siempre (Remotion). El JSON es el mismo; no hay que pedir nada extra. Para ver la librería: acción "Muestra de la librería de gráficos animados".
 - **gifenc** (`remotion/gif.mjs`) para GIF transparentes livianos de stickers o piezas.
 
 ## Ahorro de uso (ideas de context-mode, 18/12)
