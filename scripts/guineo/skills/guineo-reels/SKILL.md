@@ -47,8 +47,8 @@ Guineo Comunicaciones es la agencia de Mui, de Machala (El Oro, Ecuador; NO de G
 - Gráficos de datos (12/12): `estadisticas` (barras local | rival; acepta `"api"` de /fixtures/statistics) y `tabla` (tramo de posiciones con `"destacar"`). En la última escena, `"opciones": ["SÍ", "NO"]` para la pregunta cerrada; el botón SÍGUENOS sale solo en los últimos 3 s. Formatos en PROMPT-JSON-REEL.md.
 
 ## Herramientas de animación (Mui, 18/12)
-- **Remotion** hace la capa gráfica de todos los reels (Cinetic incluido). Antes de tocar `scripts/guineo/remotion/`, lee las skills de Remotion copiadas en `.claude/skills/` del repo.
-- **Stickers Lottie propios**: en una escena, `"sticker": "pregunta" | "alerta" | "flecha" | "check" | "equis" | "confeti"`. 2 o 3 por reel como máximo, nunca en la primera escena; el generador los omite si tapan algo. Detalle en RECURSOS.md.
+- **Remotion** hace la capa gráfica de todos los reels (Cinetic incluido). Antes de tocar `scripts/guineo/remotion/`, instala y lee las skills de Remotion (`npx remotion skills add` en esa carpeta; no van en el repo porque es público y no traen licencia).
+- **Stickers Lottie propios**: en una escena, `"sticker": "pregunta" | "alerta" | "flecha" | "check" | "equis" | "confeti"`; para festejos grandes `"confeti_ecuador" | "confeti_guineo" | "confeti_uruguay"` (pantalla completa, por detrás). 2 o 3 por reel como máximo, nunca en la primera escena; el generador los omite si tapan algo. Detalle en RECURSOS.md.
 - **Informes especiales**: gráficos de datos con Manim (`scripts/guineo/manim/`) y apertura 3D con three.js (`Informe3D`, acción "Apertura 3D de informe especial"). Manim no va en los reels.
 - **Gráficos animados**: `titular`, `escudo`, `cita`, `marcador`, `partido`, `portada` y `cifra` ya entran animados con el estilo de siempre (Remotion). El JSON es el mismo; no hay que pedir nada extra. Para ver la librería: acción "Muestra de la librería de gráficos animados".
 - **gifenc** (`remotion/gif.mjs`) para GIF transparentes livianos de stickers o piezas.

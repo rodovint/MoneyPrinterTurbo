@@ -118,8 +118,8 @@ def revisar_reel(r, n, base):
         st = e.get("sticker")
         if st:  # 18/12: stickers Lottie propios (ver RECURSOS.md)
             nom = str(st.get("nombre", "") if isinstance(st, dict) else st).lower()
-            if nom not in ("alerta", "pregunta", "flecha", "check", "equis", "confeti"):
-                av.append(f"{donde}: sticker '{nom}' no existe (alerta, pregunta, flecha, check, equis, confeti); se omite")
+            if nom not in ("alerta", "pregunta", "flecha", "check", "equis", "confeti", "confeti_ecuador", "confeti_guineo", "confeti_uruguay"):
+                av.append(f"{donde}: sticker '{nom}' no existe (alerta, pregunta, flecha, check, equis, confeti, confeti_ecuador, confeti_guineo, confeti_uruguay); se omite")
             elif i == 1:
                 av.append(f"{donde}: sticker en la primera escena: ahí manda el gancho, se omite")
             elif nom == "confeti" and (e.get("grafico") or {}).get("tipo") != "cifra":

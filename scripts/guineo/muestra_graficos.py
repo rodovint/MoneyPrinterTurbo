@@ -22,7 +22,7 @@ TARJETAS = [
     {"tipo": "titular", "sobre": "BOCA JUNIORS", "texto": "ALAN FRANCO YA TIENE NUEVO CLUB", "sticker": "check"},
     {"tipo": "marcador", "pie": "SUPERCOPA · 13 DE MAYO", "equipos": [
         {"nombre": "INDEPENDIENTE DEL VALLE", "color": "#1F6FC5", "escudo": "img/escudos/independiente-del-valle.png", "goles": 3},
-        {"nombre": "U. CATÓLICA", "color": "#003DA5", "escudo": "img/escudos/universidad-catolica.png", "goles": 0}]},
+        {"nombre": "U. CATÓLICA", "color": "#003DA5", "escudo": "img/escudos/universidad-catolica.png", "goles": 0}], "sticker": "confeti_ecuador"},
     {"tipo": "titular", "sobre": "LIBERTADORES", "texto": "¿EN QUÉ PUESTO JUGARÁ?", "sticker": "pregunta"},
     {"tipo": "partido", "hora": "¿SE CRUZAN?", "pie": "LIBERTADORES · FASE 2", "equipos": [
         {"nombre": "AUCAS", "color": "#D71920", "escudo": "img/escudos/aucas.png"},

@@ -1290,6 +1290,8 @@ LOGO = os.path.join(ROOT, "scripts/guineo/logo-guineo.png")
 
 
 STICKERS = {"alerta", "pregunta", "flecha", "check", "equis", "confeti"}
+# 18/12: confetis de pantalla completa de Guineo Animacion (lottie_fx.py), misma libreria: para festejos en reels
+FIESTA = {"confeti_ecuador", "confeti_guineo", "confeti_uruguay"}
 
 
 def sticker_remotion(pedido, inicio, fin, cap_y, fondo_graf, animado, cifra_rm, portada_rm, primera, hora_y, hora_txt, huecos=()):
@@ -1301,8 +1303,8 @@ def sticker_remotion(pedido, inicio, fin, cap_y, fondo_graf, animado, cifra_rm, 
         return []
     d = pedido if isinstance(pedido, dict) else {"nombre": str(pedido)}
     nombre = str(d.get("nombre", "")).lower()
-    if nombre not in STICKERS:
-        print(f"::warning::Sticker '{nombre}' no existe (hay: {', '.join(sorted(STICKERS))}); se omite", flush=True)
+    if nombre not in STICKERS | FIESTA:
+        print(f"::warning::Sticker '{nombre}' no existe (hay: {', '.join(sorted(STICKERS | FIESTA))}); se omite", flush=True)
         return []
     if primera or portada_rm:
         print(f"::warning::Sticker '{nombre}' en la primera escena o en la portada: ahi manda el gancho; se omite", flush=True)
@@ -1311,6 +1313,8 @@ def sticker_remotion(pedido, inicio, fin, cap_y, fondo_graf, animado, cifra_rm, 
     t1 = round(fin - 0.1, 3)
     if t1 - t0 < 1.0:
         return []
+    if nombre in FIESTA:  # cae por toda la pantalla, por detras de tarjetas y textos, 3 s
+        return [{"ini": t0, "fin": round(min(t1, t0 + 3.0), 3), "nombre": nombre, "x": 540, "y": 960, "size": 1080, "alto": 1920, "detras": True, "loop": False}]
     if nombre != "confeti":
         t0 = round(inicio + 0.7, 3)  # cuando el titular ya termino de entrar: ni de paso se cruzan
     if nombre == "confeti":

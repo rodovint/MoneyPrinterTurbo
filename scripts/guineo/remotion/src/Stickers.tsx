@@ -10,10 +10,13 @@ import { Easing, Sequence, cancelRender, continueRender, delayRender, interpolat
 export type StickerRM = {
   ini: number; // segundo en que aparece
   fin: number; // segundo en que se va
-  nombre: "alerta" | "pregunta" | "flecha" | "check" | "equis" | "confeti";
+  // stickers de reels (alerta, pregunta, flecha, check, equis, confeti) o cualquier efecto de public/lottie
+  // (los 8 de Guineo Animacion, lottie_fx.py: confeti_ecuador, confeti_guineo, confeti_uruguay, chispas, anillo...)
+  nombre: string;
   x: number; // centro del sticker en el reel (1080 x 1920)
   y: number;
-  size: number; // lado del cuadro en px
+  size: number; // lado del cuadro en px (ancho)
+  alto?: number; // alto, si no es cuadrado (los confetis de pantalla completa: 1080 x 1920)
   voltear?: boolean; // espejo horizontal (la flecha apunta a la derecha)
   detras?: boolean; // va debajo de portada y cifras (el confeti sale por detras del numero)
   loop?: boolean;
@@ -75,9 +78,9 @@ const Sticker: React.FC<{ s: StickerRM; c: Colores; dur: number }> = ({ s, c, du
       style={{
         position: "absolute",
         left: s.x - s.size / 2,
-        top: s.y - s.size / 2,
+        top: s.y - (s.alto ?? s.size) / 2,
         width: s.size,
-        height: s.size,
+        height: s.alto ?? s.size,
         // sale achicandose en los ultimos 6 cuadros (nunca un corte seco)
         scale: interpolate(frame, [dur - 6, dur], [1, 0], {
           extrapolateLeft: "clamp",
@@ -87,7 +90,7 @@ const Sticker: React.FC<{ s: StickerRM; c: Colores; dur: number }> = ({ s, c, du
         transform: s.voltear ? "scaleX(-1)" : undefined,
       }}
     >
-      <Lottie animationData={pintado} loop={s.loop ?? s.nombre !== "confeti"} style={{ width: s.size, height: s.size }} />
+      <Lottie animationData={pintado} loop={s.loop ?? !s.nombre.startsWith("confeti")} style={{ width: s.size, height: s.alto ?? s.size }} />
     </div>
   );
 };

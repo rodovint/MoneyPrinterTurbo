@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition } from "remotion";
 import { Capa, CapaProps, EJEMPLO } from "./Capa";
+import { Animacion, AnimacionProps, EJEMPLO_ANIMACION } from "./Animacion";
 import { CapaStickers, StickerRM } from "./Stickers";
 import { EJEMPLO_3D, Escena3D, Escena3DProps } from "./Escena3D";
 
@@ -10,8 +11,9 @@ const StickerSolo: React.FC<StickerProps> = ({ nombre, acento, claro }) => (
   <CapaStickers stickers={[{ ini: 0, fin: 99, nombre, x: 200, y: 200, size: 400, loop: false }]} c={{ acento, acentoClaro: claro }} detras={false} />
 );
 
-// Una sola composicion: la capa grafica transparente que generar.py monta encima del reel.
-// La duracion sale de los props que escribe generar.py (capa.json).
+// CapaGuineo: la capa grafica transparente que generar.py monta encima del reel.
+// AnimacionCine: el pulido de Guineo Animacion (color, luces en los cortes y efectos Lottie sobre el fondo animado).
+// La duracion de cada una sale de sus props.
 export const Root: React.FC = () => (
   <>
   <Composition
@@ -44,5 +46,18 @@ export const Root: React.FC = () => (
     defaultProps={EJEMPLO_3D}
     calculateMetadata={({ props }: { props: Escena3DProps }) => ({ durationInFrames: Math.round((props.segundos ?? 6) * 25) })}
   />
+    <Composition
+      id="AnimacionCine"
+      component={Animacion}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={EJEMPLO_ANIMACION.frames}
+      defaultProps={EJEMPLO_ANIMACION}
+      calculateMetadata={({ props }: { props: AnimacionProps }) => ({
+        durationInFrames: Math.max(1, props.frames),
+        fps: props.fps || 30,
+      })}
+    />
   </>
 );
