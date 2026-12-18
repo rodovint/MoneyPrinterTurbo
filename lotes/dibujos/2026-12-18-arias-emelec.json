@@ -1,0 +1,12 @@
+{
+  "modelo": "9b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic arena lights, rich saturated colors. No text, no letters, no numbers, no logos, no crests, no flags with symbols, no sponsors anywhere. No recognizable real people, no visible faces.",
+  "ancho": 1080, "alto": 1920,
+  "escenas": [
+    {"id": "arias-tunel", "seed": 1812, "referencias": [0], "prompt": "Vertical illustration: a football coach seen only from behind, grey hair, wearing a plain dark blue tracksuit jacket, walking alone through a dark concrete stadium tunnel toward a bright pitch lit by blue floodlights, long shadow on the floor, emotional homecoming mood, no face visible."},
+    {"id": "arias-estadio-copa", "seed": 1813, "referencias": [0], "prompt": "Vertical illustration: a packed football stadium at night bathed in blue and silver light, a shiny silver championship trophy on a pedestal in the center of the green pitch, blue fireworks and confetti in the sky, fans seen from behind waving plain blue flags without any symbols, epic celebration, no faces visible."},
+    {"id": "arias-festejo", "seed": 1814, "referencias": [0], "prompt": "Vertical illustration: football players in plain electric blue shirts without numbers seen from behind, jumping and hugging in celebration in front of a stand full of fans in blue, a round black-and-white soccer ball on the grass, floodlights, night match, no faces visible."},
+    {"id": "arias-pizarra", "seed": 1815, "referencias": [0], "prompt": "Vertical illustration: a dim football locker room, a green tactical whiteboard with magnetic player pieces scattered in total disorder and some fallen on the floor, plain blue jerseys without numbers thrown messily on a wooden bench, cold harsh light, worried tense mood, nobody in the room."}
+  ]
+}
