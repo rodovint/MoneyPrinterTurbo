@@ -189,7 +189,8 @@ def main():
         "cortes": cortes,
         "fx": resolver_fx(fxdef["fx"], anclas, n),
         "grado": fxdef["grado"],
-        "leak": fxdef.get("leak", {"dur": 0.7, "opacidad": 0.8}),
+        "leak": fxdef.get("leak", {"dur": 0.7, "opacidad": 0.55}),
+        "sombraTitular": fxdef.get("sombraTitular", 0.35),
     }
     (trabajo / "props.json").write_text(json.dumps(props))
     pulido = trabajo / "pulido.mp4"

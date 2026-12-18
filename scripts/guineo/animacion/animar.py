@@ -330,7 +330,7 @@ def pulir(vid, tmp, n, cortes, fx, grado, dir_f, dir_u):
     Si Remotion falla, sigue con el video normal (sin pulido) para no perder el corto."""
     rem = os.path.join(os.path.dirname(AQUI), "remotion")
     props = {"frames": n, "fps": FPS, "fondo": "fondo", "ext": "jpg", "cortes": cortes, "fx": fx,
-             "grado": dict(GRADO_PLASTILINA, **(grado or {})), "leak": {"dur": 0.6, "opacidad": 0.75}}
+             "grado": dict(GRADO_PLASTILINA, **(grado or {})), "leak": {"dur": 0.6, "opacidad": 0.55}, "sombraTitular": 0.2}
     pp = os.path.join(tmp, "pulido.json"); json.dump(props, open(pp, "w"))
     salida = os.path.join(tmp, "pulido.mp4")
     try:

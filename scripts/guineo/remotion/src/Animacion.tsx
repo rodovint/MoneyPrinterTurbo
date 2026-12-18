@@ -16,6 +16,7 @@ import { curves } from "@remotion/effects/curves";
 import { vignette } from "@remotion/effects/vignette";
 import { noise } from "@remotion/effects/noise";
 import { lightLeak } from "@remotion/effects/light-leak";
+import { zoomBlur } from "@remotion/effects/zoom-blur";
 
 // Pulido de Guineo Animación (Cine 3D y plastilina).
 // Toma los cuadros del fondo animado (solo el dibujo, sin textos) y les suma:
@@ -35,6 +36,7 @@ export type Fx = {
   opacidad?: number;
   modo?: "screen" | "normal" | "lighten" | "overlay";
   giro?: number; // grados
+  espejo?: boolean; // lo da vuelta de izquierda a derecha (rayos que entran desde la derecha)
   velocidad?: number;
   pista?: [number, number][]; // posiciones por cuadro desde el arranque (para seguir a la pelota o la moneda)
 };
@@ -62,6 +64,8 @@ export type AnimacionProps = {
   fx: Fx[];
   grado: Grado;
   leak: { dur: number; opacidad: number };
+  golpe?: boolean; // golpe de cámara en los cortes (por defecto sí)
+  sombraTitular?: number; // sombra suave arriba para que el titular se lea sobre cielos claros (0 = sin sombra)
 };
 
 export const GRADO_CINE: Grado = {
@@ -130,11 +134,17 @@ const Fondo: React.FC<{ p: AnimacionProps }> = ({ p }) => {
   const n = Math.min(frame, p.frames - 1);
   const g = p.grado;
   const s = 0.06 * g.curva; // curva en S: baja un poco las sombras y sube las luces
+  // Golpe de cámara en cada corte (transición con profundidad, idea de Cinetic): desenfoque radial y un empujón
+  // de zoom que se apagan en 0,27 s.
+  const ultimo = Math.max(-1e9, ...p.cortes.map((c) => Math.round(c * p.fps)).filter((c) => c <= frame));
+  const q = frame - ultimo;
+  const golpe = p.golpe !== false && q >= 0 && q < 8 ? Math.pow(1 - q / 8, 2) : 0;
   return (
     <Img
       src={staticFile(`${p.fondo}/f-${String(n).padStart(5, "0")}.${p.ext}`)}
-      style={{ width: 1080, height: 1920 }}
+      style={{ width: 1080, height: 1920, transform: golpe ? `scale(${1 + 0.05 * golpe})` : undefined }}
       effects={[
+        ...(golpe > 0.02 ? [zoomBlur({ amount: 70 * golpe, samples: 24 })] : []),
         colorCorrection({
           exposure: g.exposure,
           contrast: g.contrast,
@@ -188,7 +198,7 @@ const Efecto: React.FC<{ fx: Fx; data: LottieAnimationData }> = ({ fx, data }) =
         height: h,
         opacity: fx.opacidad ?? 1,
         mixBlendMode: fx.modo ?? "screen",
-        transform: fx.giro ? `rotate(${fx.giro}deg)` : undefined,
+        transform: `${fx.giro ? `rotate(${fx.giro}deg)` : ""}${fx.espejo ? " scaleX(-1)" : ""}` || undefined,
         pointerEvents: "none",
       }}
     >
@@ -225,6 +235,13 @@ export const Animacion: React.FC<AnimacionProps> = (p) => {
             </Sequence>
           );
         })}
+      {(p.sombraTitular ?? 0.35) > 0 ? (
+        <AbsoluteFill
+          style={{
+            background: `linear-gradient(180deg, rgba(0,0,0,${p.sombraTitular ?? 0.35}) 0px, rgba(0,0,0,0) 640px)`,
+          }}
+        />
+      ) : null}
     </AbsoluteFill>
   );
 };

@@ -4,7 +4,7 @@
 # luces en los cortes, polvo/chispas/anillos/confeti pegados a la pelota y al trofeo, textos encima y voz a -14 LUFS.
 # Deja todo en cinecode-out/animacion-fx. HASTA=segundos hace solo el comienzo (prueba rápida); 0 = corto entero.
 set -e
-HASTA=6
+HASTA=0
 O=cinecode/out/animacion-fx; mkdir -p $O
 # conserva todo lo que otros chats dejaron en cinecode-out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out && rm -rf cinecode/out/animacion-fx/* || true
