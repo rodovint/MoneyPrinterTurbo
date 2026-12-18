@@ -1,117 +1,109 @@
 [
  {
-  "titulo": "Alan Franco a Boca Juniors: el puesto que le pide Arruabarrena #Shorts",
-  "etiqueta": "BOCA · MERCADO 2027",
-  "club": "boca",
+  "titulo": "Emelec jugará la Serie Río de la Plata 2027 en Uruguay #Shorts",
+  "etiqueta": "EMELEC · PRETEMPORADA 2027",
+  "club": "emelec",
   "franja": [
-   "BOCA JUNIORS · MERCADO 2027",
-   "UN PEDIDO DEL DT",
-   "FUENTE: ESPN ARGENTINA · STUDIO FÚTBOL"
+   "EMELEC · PRETEMPORADA 2027",
+   "PEDIDO DE ALFREDO ARIAS",
+   "FUENTES: EL UNIVERSO · STUDIO FÚTBOL · EXTRA · @JAMOLESTINA"
   ],
   "escenas": [
    {
-    "texto": "Enner pidió un compatriota en Boca, y el técnico ya anotó a uno de los nuestros.",
+    "texto": "Emelec arranca 2027 lejos de Guayaquil, y ya lo invitaron a un torneo internacional.",
+    "dicho": "Emelec arranca dos mil veintisiete lejos de Guayaquil, y ya lo invitaron a un torneo internacional.",
     "voz": "mui",
+    "foto_commons": "Alfredo Arias 2017.jpg",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "portada",
-     "texto": "BOCA QUIERE|OTRO|ECUATORIANO",
-     "sobre": "ECUATORIANOS EN EL MUNDO",
+     "texto": "EMELEC|SALE DEL|PAÍS",
+     "sobre": "PRETEMPORADA 2027",
      "fecha": "18.12.2026",
-     "pie": "¿QUIÉN ES?"
-    },
-    "foto": "img/2026-12-18/franco-cara.png",
-    "credito": "Foto: Transfermarkt"
-   },
-   {
-    "texto": "No es Plata, es un volante campeón con el Valle que juega en Brasil.",
-    "voz": "andrea",
-    "foto": "img/2026-12-18/franco-mineiro.png",
-    "movimiento": "subir",
-    "transicion": "barrido",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/atletico-mineiro.png",
-     "sobre": "HOY JUEGA EN BRASIL",
-     "texto": "ATLÉTICO MINEIRO"
-    },
-    "credito": "Foto: Ecuavisa"
-   },
-   {
-    "texto": "Tiene 28 años, más de 60 partidos con la Selección y 2 listas mundialistas.",
-    "dicho": "Tiene veintiocho años, más de sesenta partidos con la Selección y dos listas mundialistas.",
-    "voz": "andrea",
-    "foto": "img/reels-1712/tri-cordillera.png",
-    "movimiento": "zoom_out",
-    "transicion": "zoom",
-    "grafico": {
-     "tipo": "duo",
-     "a": "+60",
-     "a_texto": "PARTIDOS CON ECUADOR",
-     "b": "2",
-     "b_texto": "LISTAS MUNDIALISTAS",
-     "pie": "28 AÑOS · VOLANTE"
+     "pie": "¿A DÓNDE VA?"
     }
    },
    {
-    "texto": "Pero allá no lo quieren en el medio, sino en otro puesto.",
-    "voz": "mui",
-    "foto": "img/fondos/pizarra.png",
+    "texto": "La idea salió del nuevo técnico, que quiere rivales exigentes antes de la LigaPro.",
+    "voz": "andrea",
+    "foto": "img/reels-1612/emelec-banca.png",
+    "movimiento": "subir",
+    "transicion": "barrido",
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "PRETEMPORADA 2027",
+     "texto": "PEDIDO DE ALFREDO ARIAS"
+    }
+   },
+   {
+    "texto": "Los trabajos arrancan el 4 de enero, y el campeonato empieza el 29.",
+    "dicho": "Los trabajos arrancan el cuatro de enero, y el campeonato empieza el veintinueve.",
+    "voz": "andrea",
+    "foto": "img/emelec-estadio.png",
     "movimiento": "paneo_der",
     "transicion": "glitch",
     "grafico": {
-     "tipo": "titular",
-     "sobre": "EL PEDIDO DEL DT",
-     "texto": "¿EN QUÉ PUESTO?"
-    },
-    "tono": "urgente"
+     "tipo": "cifra",
+     "valor": "4",
+     "texto": "DE ENERO · ARRANCA"
+    }
    },
    {
-    "texto": "Según ESPN Argentina, Arruabarrena pidió a Alan Franco como lateral derecho.",
+    "texto": "Y todo el viaje lo pagan los auspiciantes, más de 20 marcas.",
+    "dicho": "Y todo el viaje lo pagan los auspiciantes, más de veinte marcas.",
     "voz": "andrea",
-    "foto": "img/reels-1812/franco-lateral.png",
+    "foto": "img/reels-1812/franco-mesa.png",
+    "movimiento": "zoom_out",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "MÁS DE 20 MARCAS",
+     "texto": "100 % AUSPICIANTES"
+    }
+   },
+   {
+    "texto": "El destino es Uruguay, y el Bombillo jugará por primera vez la Serie Río de la Plata.",
+    "voz": "mui",
+    "foto": "img/2026-12-18/emelec-serie-rdlp.png",
+    "credito": "Imagen: Serie Río de la Plata",
     "movimiento": "zoom_in",
     "transicion": "flash",
     "grafico": {
-     "tipo": "titular",
-     "sobre": "ALAN FRANCO · PEDIDO DE ARRUABARRENA",
-     "texto": "LATERAL DERECHO"
+     "tipo": "ninguno"
     },
     "destello": true,
     "hinchada": true,
     "resaltar": [
-     "lateral",
-     "derecho"
+     "Uruguay"
     ]
    },
    {
-    "texto": "Ojo, todavía no hay oferta, y Boca primero va por otros 2 refuerzos.",
-    "dicho": "Ojo, todavía no hay oferta, y Boca primero va por otros dos refuerzos.",
-    "voz": "mui",
-    "foto": "img/reels-1812/franco-mesa.png",
+    "texto": "Serán 3 amistosos en enero, en un torneo con San Lorenzo, Estudiantes y Talleres.",
+    "dicho": "Serán tres amistosos en enero, en un torneo con San Lorenzo, Estudiantes y Talleres.",
+    "voz": "andrea",
+    "foto": "img/2026-12-18/serie-rdlp-equipos.png",
+    "credito": "Imágenes: Serie Río de la Plata · clubes",
     "movimiento": "bajar",
     "transicion": "rota",
     "grafico": {
-     "tipo": "titular",
-     "sobre": "PRIORIDADES: ÁLVAREZ Y GALARZA",
-     "texto": "SIN OFERTA FORMAL"
-    },
-    "suspenso": true
+     "tipo": "ninguno"
+    }
    },
    {
-    "texto": "Síguenos para no perderte lo que hacen los nuestros afuera.",
+    "texto": "Síguenos para no perderte el arranque de los eléctricos.",
     "voz": "andrea",
-    "foto": "img/2026-12-18/franco-pecho.png",
+    "foto": "img/emelec-hincha.png",
     "movimiento": "paneo_izq",
     "transicion": "barrido",
     "grafico": {
      "tipo": "ninguno"
-    },
-    "credito": "Foto: Fútbol Ecuador"
+    }
    },
    {
-    "texto": "¿Alan Franco juega en Boca al lado de Enner, sí o no?",
+    "texto": "¿Con esta pretemporada, Emelec pelea el título en 2027, sí o no?",
+    "dicho": "¿Con esta pretemporada, Emelec pelea el título en dos mil veintisiete, sí o no?",
     "voz": "mui",
+    "foto_commons": "Alfredo Arias 2017.jpg",
     "movimiento": "zoom_out",
     "transicion": "flash",
     "grafico": {
@@ -120,9 +112,7 @@
     "opciones": [
      "SÍ",
      "NO"
-    ],
-    "foto": "img/2026-12-18/franco-cara.png",
-    "credito": "Foto: Transfermarkt"
+    ]
    }
   ]
  }
