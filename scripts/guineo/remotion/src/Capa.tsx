@@ -1,7 +1,8 @@
 import React from "react";
-import { AbsoluteFill, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { loadFont } from "@remotion/fonts";
 import { CapaCinetic, CifraRM, PortadaRM } from "./Cinetic";
+import { CapaStickers, StickerRM } from "./Stickers";
 
 // Capa grafica de Guineo Comunicaciones hecha con Remotion (regla de Mui, 13/12).
 // Va con fondo transparente encima del video que arma generar.py. Plantillas:
@@ -10,6 +11,10 @@ import { CapaCinetic, CifraRM, PortadaRM } from "./Cinetic";
 //   3. Hora del partido (previas) que cae con rebote.
 //   4. Opciones de la pregunta final cerrada (SI / NO) que saltan una tras otra y laten.
 //   5. Boton SIGUENOS de los ultimos 3 s, con rebote, latido, mano y clic.
+//   6. (18/12) Stickers Lottie propios de Guineo en los colores del club (Stickers.tsx).
+// 18/12, skills oficiales de Remotion (github.com/remotion-dev/skills, .claude/skills/): el tamano del subtitulo
+// se MIDE con la fuente real para que entre siempre en 2 lineas dentro de su caja (antes se adivinaba por letras),
+// y las cifras y palabras resaltadas llevan un subrayado a mano que se dibuja cuando suenan.
 
 loadFont({ family: "Anton", url: staticFile("Anton.ttf") });
 loadFont({ family: "BeVietnam", url: staticFile("BeVietnamPro-Bold.ttf"), weight: "700" });
@@ -27,6 +32,50 @@ export type CapaProps = {
   boton: { t0: number; texto: string } | null;
   portadas?: PortadaRM[]; // 17/12: portada animada con Cinetic (se ve completa desde el fotograma 0)
   cifras?: CifraRM[]; // 17/12: cifra que cae, anillo, brillo y fichas de la enumeracion
+  stickers?: StickerRM[]; // 18/12: stickers Lottie (alerta, pregunta, flecha, check, equis, confeti)
+};
+
+// ---- Medir el texto con la fuente real (skill remotion-markup/measuring-text) ----
+// Se mide con canvas y SIN cache: el primer render puede ocurrir antes de que cargue la fuente
+// (la cache de @remotion/layout-utils guardaria esa medida equivocada); cada cuadro capturado ya la tiene.
+let lienzo: CanvasRenderingContext2D | null = null;
+const ancho = (texto: string, size: number) => {
+  if (!lienzo) lienzo = document.createElement("canvas").getContext("2d");
+  if (!lienzo) return texto.length * size * 0.55;
+  lienzo.font = `700 ${size}px BeVietnam`;
+  return lienzo.measureText(texto).width;
+};
+const CAJA = 800; // ancho de la caja del subtitulo
+// Tamano mas grande (desde "max") con el que la frase entra en 2 lineas, contando el salto de la palabra que suena,
+// el agrandado de las cifras y el margen entre palabras.
+const tamanoSub = (palabras: Palabra[], max: number) => {
+  for (let size = max; size > 44; size -= 2) {
+    const margen = 0.26 * size;
+    let lineas = 1;
+    let usado = 0;
+    for (const p of palabras) {
+      const w = ancho(p.w, size) * 1.28 * (p.clave ? 1.12 : 1) + margen + 0.4 * size; // +0.4 por el contorno
+      if (usado > 0 && usado + w > CAJA) {
+        lineas += 1;
+        usado = 0;
+      }
+      usado += w;
+    }
+    if (lineas <= 2) return size;
+  }
+  return 44;
+};
+
+// Subrayado a mano que se dibuja debajo de la palabra (cifras y "resaltar").
+const Subrayado: React.FC<{ p: number; color: string; oscuro: string }> = ({ p, color, oscuro }) => {
+  if (p <= 0) return null;
+  const d = "M4 14 C 30 6, 70 4, 100 9 S 150 16, 196 7";
+  return (
+    <svg viewBox="0 0 200 20" preserveAspectRatio="none" style={{ position: "absolute", left: "-4%", width: "108%", bottom: "-0.06em", height: "0.22em", overflow: "visible" }}>
+      <path d={d} fill="none" stroke={oscuro} strokeWidth={9} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} vectorEffect="non-scaling-stroke" />
+      <path d={d} fill="none" stroke={color} strokeWidth={5} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} vectorEffect="non-scaling-stroke" />
+    </svg>
+  );
 };
 
 const COL_OPC = ["#2E7DD7", "#D7263D", "#7DBA2F", "#F6C90E"];
@@ -37,8 +86,7 @@ const Subtitulo: React.FC<{ s: Sub; c: CapaProps["colores"] }> = ({ s, c }) => {
   const t = frame / fps;
   if (t < s.ini || t >= s.fin) return null;
   const local = frame - Math.round(s.ini * fps);
-  const largo = s.palabras.map((p) => p.w).join(" ").length;
-  const base = s.gancho ? (largo > 26 ? 76 : 88) : largo > 34 ? 58 : 66;
+  const base = tamanoSub(s.palabras, s.gancho ? 88 : 66);
   // gancho: entra con golpe (escala 1.35 -> 1) y sacudon corto
   const golpe = s.gancho ? spring({ frame: local, fps, config: { damping: 9, stiffness: 180 } }) : 1;
   const sac = s.gancho ? Math.sin(local * 2.2) * Math.max(0, 1 - local / 9) * 14 : 0;
@@ -72,10 +120,19 @@ const Subtitulo: React.FC<{ s: Sub; c: CapaProps["colores"] }> = ({ s, c }) => {
           const destacada = p.clave || i === actual;
           const salto = sonando ? interpolate(pop, [0, 1], [1.28, 1.1]) : 1;
           const esc = salto * (p.clave ? 1.12 : 1);
+          // el subrayado de la cifra se dibuja en 8 cuadros desde que suena (en el gancho, desde el inicio)
+          const raya = p.clave
+            ? interpolate(frame, [Math.round((s.gancho ? s.ini : p.t) * fps), Math.round((s.gancho ? s.ini : p.t) * fps) + 8], [0, 1], {
+                extrapolateLeft: "clamp",
+                extrapolateRight: "clamp",
+                easing: Easing.bezier(0.16, 1, 0.3, 1),
+              })
+            : 0;
           return (
             <span
               key={i}
               style={{
+                position: "relative",
                 display: "inline-block",
                 // la escala no empuja a las vecinas: se compensa con margen (aprox. medio ancho de letra por letra)
                 margin: `0 ${0.13 * base + (esc - 1) * p.w.length * base * 0.3}px`,
@@ -88,6 +145,7 @@ const Subtitulo: React.FC<{ s: Sub; c: CapaProps["colores"] }> = ({ s, c }) => {
               }}
             >
               {p.w}
+              {p.clave && <Subrayado p={raya} color={c.acentoClaro} oscuro={c.oscuro} />}
             </span>
           );
         })}
@@ -226,8 +284,11 @@ const Boton: React.FC<{ t0: number; texto: string }> = ({ t0, texto }) => {
 
 export const Capa: React.FC<CapaProps> = (p) => (
   <AbsoluteFill style={{ backgroundColor: "transparent" }}>
+    {/* el confeti sale por detras de la cifra; los demas stickers van en su esquina libre */}
+    <CapaStickers stickers={p.stickers} c={p.colores} detras />
     {/* primero portada y cifras: los subtitulos, la hora, las opciones y el boton van siempre encima */}
     <CapaCinetic portadas={p.portadas} cifras={p.cifras} c={p.colores} />
+    <CapaStickers stickers={p.stickers} c={p.colores} detras={false} />
     {p.subs.map((s, i) => (
       <Subtitulo key={`s${i}`} s={s} c={p.colores} />
     ))}
@@ -252,4 +313,5 @@ export const EJEMPLO: CapaProps = {
   horas: [{ ini: 1.6, fin: 5, y: 1050, texto: "DOM 15:30" }],
   opciones: [],
   boton: { t0: 2, texto: "SÍGUENOS" },
+  stickers: [{ ini: 1.6, fin: 5, nombre: "alerta", x: 920, y: 1010, size: 220 }],
 };

@@ -1149,6 +1149,52 @@ def fx():
 LOGO = os.path.join(ROOT, "scripts/guineo/logo-guineo.png")
 
 
+STICKERS = {"alerta", "pregunta", "flecha", "check", "equis", "confeti"}
+
+
+def sticker_remotion(pedido, inicio, fin, cap_y, baja, c, animado, cifra_rm, portada_rm, primera, hora_y, hora_txt):
+    """18/12 (Lottie): sticker animado de la escena, solo donde no tapa nada (regla de Mui del 13/12).
+    En el JSON de la escena: "sticker": "alerta" | "pregunta" | "flecha" | "check" | "equis" | "confeti",
+    o {"nombre": "flecha", "lado": "izq"}. El confeti va solo en escenas con cifra y sale por detras del numero;
+    los demas van en una esquina libre entre la tarjeta y el subtitulo. Si no hay lugar, se omite con aviso."""
+    if not pedido:
+        return []
+    d = pedido if isinstance(pedido, dict) else {"nombre": str(pedido)}
+    nombre = str(d.get("nombre", "")).lower()
+    if nombre not in STICKERS:
+        print(f"::warning::Sticker '{nombre}' no existe (hay: {', '.join(sorted(STICKERS))}); se omite", flush=True)
+        return []
+    if primera or portada_rm:
+        print(f"::warning::Sticker '{nombre}' en la primera escena o en la portada: ahi manda el gancho; se omite", flush=True)
+        return []
+    t0 = round(inicio + 0.3, 3)
+    t1 = round(fin - 0.1, 3)
+    if t1 - t0 < 1.0:
+        return []
+    if nombre == "confeti":
+        if not cifra_rm:
+            print("::warning::El confeti va solo en escenas con cifra; se omite", flush=True)
+            return []
+        return [{"ini": t0, "fin": round(min(t1, t0 + 1.6), 3), "nombre": "confeti", "x": 540, "y": 240 + baja + 260, "size": 700, "detras": True}]
+    if cifra_rm or animado:
+        print(f"::warning::Sticker '{nombre}': la cifra o el grafico animado ocupan el centro; se omite", flush=True)
+        return []
+    izq = str(d.get("lado", "der")).lower().startswith("i")
+    size = 220
+    x = 180 if izq else 900
+    y = cap_y - 140  # cuadro de cap_y-250 a cap_y-30: encima del subtitulo
+    techo = (240 + baja + c.height + 10) if c is not None else 260  # bajo la tarjeta, o bajo la marca de arriba
+    if y - size / 2 < techo:
+        print(f"::warning::Sticker '{nombre}': no cabe entre la tarjeta y el subtitulo sin tapar; se omite", flush=True)
+        return []
+    if hora_y and hora_txt:  # la pildora de la hora va centrada: el sticker no la pisa
+        medio = (len(str(hora_txt)) * 40 + 72) / 2
+        if abs(hora_y + 55 - y) < 55 + size / 2 and abs(540 - x) < medio + size / 2:
+            print(f"::warning::Sticker '{nombre}': chocaria con la hora; se omite", flush=True)
+            return []
+    return [{"ini": t0, "fin": t1, "nombre": nombre, "x": x, "y": y, "size": size, "voltear": bool(izq and nombre == "flecha")}]
+
+
 def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, color, lote, gap=GAP, efectos=None, capa_rm=None):
     """capa_rm: lista; si viene, los subtitulos, la hora, las opciones y el boton los dibuja Remotion (aqui solo se anotan)."""
     efectos = efectos or {}
@@ -1241,6 +1287,8 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     boton_t0 = max(0.0, dur - 3.0) if efectos.get("boton") else None
     if capa_rm is not None:
         fin_esc = inicio + n / FPS
+        stickers = sticker_remotion(esc.get("sticker"), inicio, fin_esc, cap_y, baja, c, animado, cifra_rm, portada_rm,
+                                    efectos.get("primera"), hora_esc and hora_y, hora_esc)
         capa_rm.append({
             "subs": subs_remotion(esc["texto"], marcas, wav_dur, inicio, fin_esc, cap_y, efectos.get("primera"), esc.get("resaltar", ())),
             "horas": [{"ini": round(inicio, 3), "fin": round(fin_esc, 3), "y": hora_y, "texto": str(hora_esc).upper()}] if hora_esc else [],
@@ -1249,6 +1297,7 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
             "portadas": [portada_remotion(g, inicio, fin_esc)] if portada_rm else [],
             "cifras": [cifra_remotion(g, inicio, fin_esc, 240 + baja, contar and not efectos.get("primera"), esc["texto"],
                                       marcas, wav_dur, (hora_y if hora_esc and hora_y and hora_y > 240 + baja else cap_y) - 12)] if cifra_rm else [],
+            "stickers": stickers,
         })
         caps, ops, boton_t0 = [], None, None
     capa = {}
@@ -1556,7 +1605,8 @@ def generar_reel(reel, idx, salida, clips, work, lote):
                  "opciones": [x for e in capa_rm for x in e["opciones"]],
                  "boton": next((e["boton"] for e in capa_rm if e["boton"]), None),
                  "portadas": [x for e in capa_rm for x in e.get("portadas", [])],
-                 "cifras": [x for e in capa_rm for x in e.get("cifras", [])]}
+                 "cifras": [x for e in capa_rm for x in e.get("cifras", [])],
+                 "stickers": [x for e in capa_rm for x in e.get("stickers", [])]}
         os.makedirs(f"{pref}_rm", exist_ok=True)
         capa_png = render_capa(props, f"{pref}_rm")
         if capa_png is None:  # sin capa: se vuelven a dibujar las escenas con los subtitulos de siempre

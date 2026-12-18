@@ -115,6 +115,15 @@ def revisar_reel(r, n, base):
                 (err if campo == "foto" else av).append(f"{donde}: no existe {campo} '{ruta}'" + (" (generar.py se cae)" if campo == "foto" else ""))
         if (e.get("video") or "").strip() and not e.get("credito") and not str(e["video"]).startswith("img/propio"):
             av.append(f"{donde}: clip sin \"credito\" (06/12)")
+        st = e.get("sticker")
+        if st:  # 18/12: stickers Lottie propios (ver RECURSOS.md)
+            nom = str(st.get("nombre", "") if isinstance(st, dict) else st).lower()
+            if nom not in ("alerta", "pregunta", "flecha", "check", "equis", "confeti"):
+                av.append(f"{donde}: sticker '{nom}' no existe (alerta, pregunta, flecha, check, equis, confeti); se omite")
+            elif i == 1:
+                av.append(f"{donde}: sticker en la primera escena: ahí manda el gancho, se omite")
+            elif nom == "confeti" and (e.get("grafico") or {}).get("tipo") != "cifra":
+                av.append(f"{donde}: el confeti va solo en escenas con gráfico \"cifra\"")
     if esc:
         ult = plano(esc[-1].get("texto", ""))
         cola = plano(" ".join(x.get("texto", "") for x in esc[-2:]))
