@@ -1,0 +1,39 @@
+name: Demo de narrador para El Profe
+
+# Mui 18/12: el narrador (voz sintética, Chatterbox con Kokoro Alex) relata y ella comenta.
+# Solo frases del narrador; su voz no se graba aquí. No toca main.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/voces-elprofe]
+    paths:
+      - "scripts/guineo/voces/relato_demo.py"
+      - ".github/workflows/voces-relato.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  narrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Voz base sintética (Kokoro Alex)
+        run: |
+          uv venv -q --python 3.11 /tmp/k
+          uv pip install -q --python /tmp/k/bin/python kokoro-onnx soundfile
+          /tmp/k/bin/python scripts/guineo/voces/muestras.py kokoro /tmp/kok
+      - name: Narrador en dos versiones
+        run: |
+          uv venv -q --python 3.11 /tmp/cb
+          uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81"
+          /tmp/cb/bin/python scripts/guineo/voces/relato_demo.py /tmp/kok/ref_kokoro_alex.wav scripts/guineo/voces/relato_demo 2>&1 | grep -v Sampling
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull -q --rebase origin claude/voces-elprofe || true
+          git add scripts/guineo/voces/relato_demo
+          git commit -q -m "Demo de narrador para El Profe [skip ci]" && git push
