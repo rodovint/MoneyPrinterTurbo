@@ -1,0 +1,73 @@
+name: Relato a dos voces de El Profe
+
+# Mui 18/12: narrador sintético + su voz comentando táctica; un solo grito de gol largo.
+# Su voz se cifra con la clave pública de la carpeta antes de guardarse (el repo es público). No toca main.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/voces-elprofe]
+    paths:
+      - "scripts/guineo/voces/duo_demo.py"
+      - ".github/workflows/voces-duo.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  narrador:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          uv venv -q --python 3.11 /tmp/k
+          uv pip install -q --python /tmp/k/bin/python kokoro-onnx soundfile
+          /tmp/k/bin/python scripts/guineo/voces/muestras.py kokoro /tmp/kok
+          uv venv -q --python 3.11 /tmp/cb
+          uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81"
+          /tmp/cb/bin/python scripts/guineo/voces/duo_demo.py narrador /tmp/kok/ref_kokoro_alex.wav duo 2>&1 | grep -v Sampling
+      - uses: actions/upload-artifact@v4
+        with: { name: duo-narrador, path: duo/*.wav, retention-days: 3 }
+
+  comentarista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          uv venv -q --python 3.11 /tmp/cb
+          uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81" faster-whisper
+          /tmp/cb/bin/python scripts/guineo/voces/duo_demo.py comentarista /tmp/com 2>&1 | grep -v Sampling
+      - name: Cifrar su voz
+        run: |
+          mkdir -p cif
+          tar -C /tmp/com -czf /tmp/com.tgz .
+          openssl rand -hex 32 > /tmp/k.txt
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in /tmp/com.tgz -out cif/comentarista.tgz.enc -pass file:/tmp/k.txt
+          openssl pkeyutl -encrypt -pubin -inkey scripts/guineo/voces/clave_publica.pem -in /tmp/k.txt -out cif/comentarista.clave.enc
+          rm -rf /tmp/com /tmp/com.tgz /tmp/k.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: duo-comentarista, path: cif/*, retention-days: 3 }
+
+  guardar:
+    needs: [narrador, comentarista]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: duo-*, merge-multiple: true, path: scripts/guineo/voces/duo }
+      - run: |
+          ls -la scripts/guineo/voces/duo
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull -q --rebase origin claude/voces-elprofe || true
+          git add scripts/guineo/voces/duo
+          git commit -q -m "Relato a dos voces: narrador y comentarista cifrado [skip ci]" && git push
