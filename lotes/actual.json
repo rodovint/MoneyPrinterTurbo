@@ -1,111 +1,137 @@
 [
  {
-  "titulo": "Emelec jugará la Serie Río de la Plata 2027 en Uruguay #Shorts",
-  "etiqueta": "EMELEC · PRETEMPORADA 2027",
+  "titulo": "Emelec va por 2 Agustín: un ex Barcelona SC y un arquero argentino #Shorts",
+  "etiqueta": "EMELEC · MERCADO 2027",
   "club": "emelec",
   "franja": [
-   "EMELEC · PRETEMPORADA 2027",
-   "PEDIDO DE ALFREDO ARIAS",
-   "FUENTES: EL UNIVERSO · STUDIO FÚTBOL · EXTRA · @JAMOLESTINA"
+   "EMELEC · MERCADO 2027",
+   "RUMORES SIN CONFIRMAR",
+   "FUENTES: BOLAVIP · FUTBOLECUADOR · KCH · @RADIODIBLUFM · @JRNOCHI"
   ],
   "escenas": [
    {
-    "texto": "Emelec arranca 2027 lejos de Guayaquil, y ya lo invitaron a un torneo internacional.",
-    "dicho": "Emelec arranca dos mil veintisiete lejos de Guayaquil, y ya lo invitaron a un torneo internacional.",
+    "texto": "Emelec busca un nuevo goleador, y el nombre viene de la vereda de enfrente.",
     "voz": "mui",
-    "foto_commons": "Alfredo Arias 2017.jpg",
+    "foto": "img/2026-12-18/agustin-rodriguez.png",
+    "foco": [
+     0.58,
+     0.33
+    ],
+    "credito": "Foto: captura de X · @RadioDibluFM",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "portada",
-     "texto": "EMELEC|SALE DEL|PAÍS",
-     "sobre": "PRETEMPORADA 2027",
+     "texto": "EMELEC|VA POR|UN 9",
+     "sobre": "MERCADO 2027",
      "fecha": "18.12.2026",
-     "pie": "¿A DÓNDE VA?"
+     "pie": "¿DE DÓNDE VIENE?"
     }
    },
    {
-    "texto": "La idea salió del nuevo técnico, que quiere rivales exigentes antes de la LigaPro.",
+    "texto": "Es Agustín Rodríguez, uruguayo de 28 años, que hoy está sin club.",
+    "dicho": "Es Agustín Rodríguez, uruguayo de veintiocho años, que hoy está sin club.",
     "voz": "andrea",
-    "foto": "img/reels-1612/emelec-banca.png",
+    "foto": "img/emelec-plata.png",
     "movimiento": "subir",
     "transicion": "barrido",
     "grafico": {
      "tipo": "titular",
-     "sobre": "PRETEMPORADA 2027",
-     "texto": "PEDIDO DE ALFREDO ARIAS"
+     "sobre": "DELANTERO · AGENTE LIBRE",
+     "texto": "AGUSTÍN RODRÍGUEZ"
     }
    },
    {
-    "texto": "Los trabajos arrancan el 4 de enero, y el campeonato empieza el 29.",
-    "dicho": "Los trabajos arrancan el cuatro de enero, y el campeonato empieza el veintinueve.",
-    "voz": "andrea",
-    "foto": "img/emelec-estadio.png",
-    "movimiento": "paneo_der",
-    "transicion": "glitch",
+    "texto": "Pero hay un detalle, en 2023 vistió la camiseta de Barcelona SC.",
+    "dicho": "Pero hay un detalle, en dos mil veintitrés vistió la camiseta de Barcelona SC.",
+    "voz": "mui",
+    "foto": "img/reels-1812/bsc-hincha.png",
+    "movimiento": "zoom_in",
+    "transicion": "flash",
+    "suspenso": true,
+    "destello": true,
     "grafico": {
-     "tipo": "cifra",
-     "valor": "4",
-     "texto": "DE ENERO · ARRANCA"
+     "tipo": "escudo",
+     "escudo": "img/escudos/Barcelonasc.png",
+     "sobre": "TEMPORADA 2023",
+     "texto": "EX BARCELONA SC"
     }
    },
    {
-    "texto": "Y todo el viaje lo pagan los auspiciantes, más de 20 marcas.",
-    "dicho": "Y todo el viaje lo pagan los auspiciantes, más de veinte marcas.",
+    "texto": "Con el Ídolo jugó 16 partidos, hizo 3 goles y salió a los 6 meses.",
+    "dicho": "Con el Ídolo jugó dieciséis partidos, hizo tres goles y salió a los seis meses.",
     "voz": "andrea",
-    "foto": "img/reels-1812/franco-mesa.png",
-    "movimiento": "zoom_out",
+    "foto": "img/2026-12-18/agustin-rodriguez.png",
+    "foco": [
+     0.58,
+     0.33
+    ],
+    "credito": "Foto: captura de X · @RadioDibluFM",
+    "movimiento": "paneo_der",
+    "transicion": "rota",
+    "grafico": {
+     "tipo": "duo",
+     "a": "16",
+     "a_texto": "PARTIDOS",
+     "b": "3",
+     "b_texto": "GOLES",
+     "pie": "BARCELONA SC · 2023"
+    }
+   },
+   {
+    "texto": "Y para el arco, tras irse Pedro Ortiz, suena el argentino Agustín Rufinetti.",
+    "voz": "andrea",
+    "foto": "img/2026-12-18/rufinetti.png",
+    "foco": [
+     0.6,
+     0.3
+    ],
+    "credito": "Foto: captura de X · @Jrnochi",
+    "movimiento": "bajar",
     "transicion": "zoom",
     "grafico": {
      "tipo": "titular",
-     "sobre": "MÁS DE 20 MARCAS",
-     "texto": "100 % AUSPICIANTES"
+     "sobre": "ARQUERO · 26 AÑOS",
+     "texto": "AGUSTÍN RUFINETTI"
     }
    },
    {
-    "texto": "El destino es Uruguay, y el Bombillo jugará por primera vez la Serie Río de la Plata.",
-    "voz": "mui",
-    "foto": "img/2026-12-18/emelec-serie-rdlp.png",
-    "credito": "Imagen: Serie Río de la Plata",
-    "movimiento": "zoom_in",
-    "transicion": "flash",
-    "grafico": {
-     "tipo": "ninguno"
-    },
-    "destello": true,
-    "hinchada": true,
-    "resaltar": [
-     "Uruguay"
-    ]
-   },
-   {
-    "texto": "Serán 3 amistosos en enero, en un torneo con San Lorenzo, Estudiantes y Talleres.",
-    "dicho": "Serán tres amistosos en enero, en un torneo con San Lorenzo, Estudiantes y Talleres.",
+    "texto": "A mitad de año, en el ascenso, peleaba un ranking con el Dibu.",
     "voz": "andrea",
-    "foto": "img/2026-12-18/serie-rdlp-equipos.png",
-    "credito": "Imágenes: Serie Río de la Plata · clubes",
-    "movimiento": "bajar",
-    "transicion": "rota",
-    "grafico": {
-     "tipo": "ninguno"
-    }
-   },
-   {
-    "texto": "Síguenos para no perderte el arranque de los eléctricos.",
-    "voz": "andrea",
-    "foto": "img/emelec-hincha.png",
+    "foto": "img/emelec-contrato.png",
     "movimiento": "paneo_izq",
     "transicion": "barrido",
     "grafico": {
-     "tipo": "ninguno"
+     "tipo": "duo",
+     "a": "8,17",
+     "a_texto": "RUFINETTI",
+     "b": "8,58",
+     "b_texto": "DIBU MARTÍNEZ",
+     "pie": "GOLES EVITADOS · MAYO 2026"
     }
    },
    {
-    "texto": "¿Con esta pretemporada, Emelec pelea el título en 2027, sí o no?",
-    "dicho": "¿Con esta pretemporada, Emelec pelea el título en dos mil veintisiete, sí o no?",
+    "texto": "Por ahora solo hay contactos, síguenos para saber si firman con los eléctricos.",
+    "voz": "andrea",
+    "foto": "img/emelec-hincha.png",
+    "movimiento": "zoom_in",
+    "transicion": "glitch",
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "ESTADO",
+     "texto": "SOLO CONTACTOS"
+    }
+   },
+   {
+    "texto": "¿Te ilusionan los dos Agustín en el Bombillo, sí o no?",
     "voz": "mui",
-    "foto_commons": "Alfredo Arias 2017.jpg",
+    "foto": "img/2026-12-18/agustin-rodriguez.png",
+    "foco": [
+     0.58,
+     0.33
+    ],
+    "credito": "Foto: captura de X · @RadioDibluFM",
     "movimiento": "zoom_out",
-    "transicion": "flash",
+    "transicion": "rota",
     "grafico": {
      "tipo": "ninguno"
     },
