@@ -52,7 +52,7 @@ await renderMedia({
     const p = Math.floor(progress * 10);
     if (p !== ultimo) {
       ultimo = p;
-      console.log(`pulido ${p * 10}%`);
+      console.log(`pulido ${p * 10}% (${((Date.now() - t0) / 1000).toFixed(0)} s)`);
     }
   },
   logLevel: "error",

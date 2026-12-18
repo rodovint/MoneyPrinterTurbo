@@ -59,8 +59,11 @@ def preparar_web(carpeta: Path, web: Path):
 
 
 def servir(web: Path):
-    srv = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(web)))
-    srv.RequestHandlerClass.log_message = lambda *a: None
+    class Callado(SimpleHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+
+    srv = ThreadingHTTPServer(("127.0.0.1", 0), partial(Callado, directory=str(web)))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     return srv, f"http://127.0.0.1:{srv.server_address[1]}"
 

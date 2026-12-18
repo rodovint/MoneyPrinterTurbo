@@ -210,7 +210,7 @@ export const Animacion: React.FC<AnimacionProps> = (p) => {
       <Fondo p={p} />
       {p.cortes.map((c, i) => (
         <Sequence key={`leak-${i}`} from={Math.max(0, Math.round(c * p.fps) - Math.round(leakFr / 2))} durationInFrames={leakFr} layout="none">
-          <Leak dur={leakFr} seed={i * 3 + 1} hue={(i * 37) % 70 - 20} opacidad={p.leak.opacidad} />
+          <Leak dur={leakFr} seed={i * 3 + 1} hue={(i * 13) % 40} opacidad={p.leak.opacidad} />
         </Sequence>
       ))}
       {lotties &&

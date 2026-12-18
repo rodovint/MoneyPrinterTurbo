@@ -309,6 +309,43 @@ def cambio_auto(fr, paso, dt, seg):
     return fr
 
 
+# Grado de color para plastilina: más suave que el de Cine 3D (la textura ya tiene grano propio).
+GRADO_PLASTILINA = {"exposure": 0.0, "contrast": 1.06, "saturation": 1.04, "vibrance": 0.1, "temperature": 0.05, "tint": 0.0,
+                    "shadows": -0.04, "highlights": -0.05, "curva": 0.5, "vineta": 0.28, "grano": 0.025}
+
+
+def guardar_pulido(arr, capa, idx, dir_f, dir_u):
+    """Guarda el dibujo (sin textos) y la capa de textos de un cuadro; devuelve el cuadro con textos para el video normal."""
+    Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).save(os.path.join(dir_f, f"f-{idx:05d}.jpg"), quality=93)
+    if capa is None:
+        capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    capa.save(os.path.join(dir_u, f"u-{idx:05d}.png"))
+    c = np.asarray(capa).astype(np.float32)
+    a = c[..., 3:4] / 255
+    return arr * (1 - a) + c[..., :3] * a
+
+
+def pulir(vid, tmp, n, cortes, fx, grado, dir_f, dir_u):
+    """Pasa el dibujo por Remotion (scripts/guineo/remotion/render_animacion.mjs) y monta los textos encima.
+    Si Remotion falla, sigue con el video normal (sin pulido) para no perder el corto."""
+    rem = os.path.join(os.path.dirname(AQUI), "remotion")
+    props = {"frames": n, "fps": FPS, "fondo": "fondo", "ext": "jpg", "cortes": cortes, "fx": fx,
+             "grado": dict(GRADO_PLASTILINA, **(grado or {})), "leak": {"dur": 0.6, "opacidad": 0.75}}
+    pp = os.path.join(tmp, "pulido.json"); json.dump(props, open(pp, "w"))
+    salida = os.path.join(tmp, "pulido.mp4")
+    try:
+        subprocess.check_call(["node", "render_animacion.mjs", pp, dir_f, salida], cwd=rem)
+        final = os.path.join(tmp, "v-pulido.mp4")
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", salida, "-framerate", str(FPS), "-i", os.path.join(dir_u, "u-%05d.png"),
+                               "-filter_complex", "[0:v][1:v]overlay=0:0:format=auto,format=yuv420p", "-c:v", "libx264", "-preset", "medium",
+                               "-crf", "18", "-pix_fmt", "yuv420p", final])
+        print("pulido Remotion ok", flush=True)
+        return final
+    except Exception as err:  # noqa: BLE001
+        print(f"aviso: el pulido de Remotion falló ({err}); sale el corto sin pulido", flush=True)
+        return vid
+
+
 def main(cfg_path, out):
     cfg = json.load(open(cfg_path, encoding="utf-8"))
     acento = rgb(cfg.get("color", "#F6C90E"))
@@ -406,6 +443,12 @@ def main(cfg_path, out):
     if cfg.get("boton_suscribir", True) and subs:
         boton = (max(subs[-1][0], subs[-1][1] - 3.0), (t_cierre if cierre else total))
     vid = os.path.join(tmp, "v.mp4")
+    # 18/12 "pulido": true -> además del video normal guarda el dibujo y los textos por separado para pasarlos
+    # por Remotion (color de cine, luces en los cortes, efectos Lottie) sin que nada tape los textos.
+    pulido = bool(cfg.get("pulido"))
+    dir_f, dir_u = os.path.join(tmp, "fondo"), os.path.join(tmp, "ui")
+    if pulido:
+        os.makedirs(dir_f, exist_ok=True); os.makedirs(dir_u, exist_ok=True)
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", vid], stdin=subprocess.PIPE)
     n_total = int(total * FPS)
@@ -471,7 +514,8 @@ def main(cfg_path, out):
             rebob_fin = rebobina and i == len(escenas) - 1 and tg >= fin_escenas - 1.6
             if rebob_fin:  # Mui 29/11: cierre "rebobina" con la imagen apenas oscurecida
                 fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 70)))
-            d = ImageDraw.Draw(fr)
+            capa = Image.new("RGBA", (W, H), (0, 0, 0, 0)) if pulido else None
+            d = ImageDraw.Draw(capa if pulido else fr)
             if rebob_fin:
                 d.text((W / 2, int(H * 0.42)), "◀◀ REBOBINA", font=MONO(96), fill=(255, 255, 255), anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
             if e.get("texto") and kk / FPS > (0 if i == 0 else 0.3):  # gancho desde el cuadro 0
@@ -553,6 +597,10 @@ def main(cfg_path, out):
                 g = arr.mean(2, keepdims=True); arr = arr * 0.55 + g * 0.45
             if not cierre and (f0 + kk) >= n_total - 12:  # fundido final
                 arr *= max(0, (n_total - (f0 + kk)) / 12)
+                if pulido:
+                    capa.putalpha(capa.getchannel("A").point(lambda v, k_=max(0, (n_total - (f0 + kk)) / 12): int(v * k_)))
+            if pulido:
+                arr = guardar_pulido(arr, capa, f0 + kk, dir_f, dir_u)
             p.stdin.write(np.clip(arr, 0, 255).astype(np.uint8).tobytes())
     if cierre:  # placa final: escudo de Guineo + llamado
         logo = Image.open(os.path.join(os.path.dirname(AQUI), "logo-guineo.png")).convert("RGBA")
@@ -574,10 +622,16 @@ def main(cfg_path, out):
                     d.text((W / 2, y), linea.strip(), font=ANTON(fz_c), fill=acento, anchor="mm"); y += 112
                 d.text((W / 2, y + 40), "@GUINEOCOMUNICACIONES", font=NEG(46), fill=(240, 240, 230), anchor="mm")
             arr = np.asarray(im.convert("RGB")).astype(np.float32)
-            if kk < 6:
+            if kk < 6 and not pulido:  # con pulido el corte lleva luz de cine en vez de flash
                 arr += (255 - arr) * (1 - kk / 6)
+            if pulido:
+                arr = guardar_pulido(arr, None, f0 + kk, dir_f, dir_u)
             p.stdin.write(np.clip(arr, 0, 255).astype(np.uint8).tobytes())
     p.stdin.close(); p.wait()
+    if pulido:
+        cortes_p = [c for c in cortes[1:]] + ([fin_escenas] if cierre else [])
+        fx = [dict(f, t=m(f["t"])) for f in cfg.get("fx", [])]
+        vid = pulir(vid, tmp, n_total, cortes_p, fx, cfg.get("grado"), dir_f, dir_u)
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", wav, "-af", "loudnorm=I=-14:TP=-1.5", "-c:v", "copy",
                            "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out])
     print(f"listo {out} {total:.1f}s")
