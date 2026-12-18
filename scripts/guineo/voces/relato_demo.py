@@ -19,6 +19,16 @@ JUGADA = [
 # exageración, cfg (más bajo = más suelto y rápido), temperatura, velocidad final
 NIVEL = {0: (0.40, 0.70, 0.60, 1.00), 1: (0.60, 0.50, 0.70, 1.06), 2: (0.85, 0.35, 0.75, 1.10), 3: (1.00, 0.30, 0.80, 1.04)}
 PLANO = (0.50, 0.50, 0.65, 1.00)
+# Mui 18/12 04:18 "más ritmo y emoción": guion más corto y seguido, todo más rápido y suelto
+JUGADA_MAS = [
+    ("Toca Ecuador, la pide el diez, levanta la cabeza.", 0),
+    ("¡Abre por derecha, desborda, se mete, se mete!", 1),
+    ("¡Remata, remata!... ¡Uy, la sacó el arquero!", 2),
+    ("Córner para Ecuador, todos al área.", 0),
+    ("¡Centro, segundo palo, cabecea!", 2),
+    ("¡Goooooool! ¡Gol de Ecuador! ¡Gol, gol, gol, gol de Ecuador!", 3),
+]
+NIVEL_MAS = {0: (0.55, 0.50, 0.70, 1.10), 1: (0.80, 0.35, 0.75, 1.15), 2: (1.10, 0.25, 0.80, 1.18), 3: (1.30, 0.25, 0.85, 1.08)}
 
 
 def main(ref, out):
@@ -27,9 +37,10 @@ def main(ref, out):
     torch.set_num_threads(os.cpu_count() or 4)
     m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
     os.makedirs(out, exist_ok=True)
-    for version in ("plano", "estilo"):
-        for i, (t, nivel) in enumerate(JUGADA):
-            exa, cfg, temp, vel = PLANO if version == "plano" else NIVEL[nivel]
+    versiones = sys.argv[3].split(",") if len(sys.argv) > 3 else ["plano", "estilo"]
+    for version in versiones:
+        for i, (t, nivel) in enumerate(JUGADA_MAS if version == "mas" else JUGADA):
+            exa, cfg, temp, vel = {"plano": PLANO}.get(version) or (NIVEL_MAS if version == "mas" else NIVEL)[nivel]
             torch.manual_seed(3000 + i)
             w = m.generate(t, language_id="es", audio_prompt_path=ref, exaggeration=exa, cfg_weight=cfg, temperature=temp)
             crudo = os.path.join(out, f"{version}_{i}.wav")
@@ -42,4 +53,4 @@ def main(ref, out):
             print("ok", version, i, t, flush=True)
 
 
-main(sys.argv[1], sys.argv[2])
+main(sys.argv[1], sys.argv[2])  # 3er argumento opcional: versiones, ej. "mas"
