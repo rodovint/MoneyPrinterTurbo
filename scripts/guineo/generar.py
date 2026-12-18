@@ -1162,7 +1162,7 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     # Mui 30/11: la cara del protagonista nunca bajo los graficos. Portada: ventana del medio;
     # escena con tarjeta: arriba (la tarjeta y el subtitulo bajan); escena limpia: tercio superior (sobre el subtitulo).
     if g0.get("tipo") == "portada":
-        ty = 0.56
+        ty = 0.50  # 18/12: la cara sube para que el subtitulo (1170) no tape boca ni menton
     elif g0 and g0.get("tipo") not in ANIMADOS and g0.get("tipo") != "ninguno":
         ty = 0.2
     else:
