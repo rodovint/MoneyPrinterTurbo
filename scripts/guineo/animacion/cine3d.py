@@ -12,6 +12,7 @@ Arma el corto final a partir de una carpeta de historia (como final-1930/):
 Uso:
   python3 -I cine3d.py final-1930 --audio ../../../lotes/audio/final-1930-mezcla.m4a --salida corto.mp4
   opciones: --fx fx1930.json  --trabajadores 2  --hasta 8 (solo los primeros segundos, para probar)
+           --tramo 0/8 (solo una parte del fondo, para repartirlo entre varias máquinas de GitHub)
 
 Necesita: google-chrome (o CHROME=ruta), python playwright, node con scripts/guineo/remotion instalado (npm ci) y ffmpeg.
 """
@@ -71,6 +72,7 @@ def servir(web: Path):
 async def trabajador(pw, url, cuadros, salida: Path, modo: str, anclas: dict, n_total: int, t0: float):
     b = await pw.chromium.launch(executable_path=CHROME, args=ARGS_CHROME)
     pg = await b.new_page(viewport={"width": 1080, "height": 1920})
+    pg.set_default_timeout(180000)  # algunas tomas del estadio tardan más de 30 s por cuadro sin GPU
     await pg.goto(url)
     await pg.wait_for_function("window.ready===true", timeout=180000)
     await pg.evaluate("document.fonts.ready")
@@ -86,16 +88,17 @@ async def trabajador(pw, url, cuadros, salida: Path, modo: str, anclas: dict, n_
     await b.close()
 
 
-async def dibujar(base, html, n, carpeta_out: Path, modo: str, trabajadores: int):
+async def dibujar(base, html, n, carpeta_out: Path, modo: str, trabajadores: int, cuadros=None):
     from playwright.async_api import async_playwright
 
     q = "capa=fondo" if modo == "fondo" else "capa=ui&flash=0"
     anclas: dict = {}
     t0 = time.time()
     async with async_playwright() as pw:
-        partes = [list(range(w, n, trabajadores)) for w in range(trabajadores)]
+        cuadros = list(range(n)) if cuadros is None else cuadros
+        partes = [cuadros[w::trabajadores] for w in range(trabajadores)]
         await asyncio.gather(*[trabajador(pw, f"{base}/{html}?{q}", p, carpeta_out, modo, anclas, n, t0) for p in partes])
-    print(f"{modo}: {n} cuadros en {time.time() - t0:.0f} s", flush=True)
+    print(f"{modo}: {len(cuadros)} cuadros en {time.time() - t0:.0f} s", flush=True)
     return anclas
 
 
@@ -152,6 +155,8 @@ def main():
     ap.add_argument("--trabajadores", type=int, default=2)
     ap.add_argument("--hasta", type=float, default=0)
     ap.add_argument("--trabajo", help="carpeta para cuadros intermedios (se puede reusar)")
+    ap.add_argument("--tramo", help="i/k: dibuja solo el fondo de los cuadros i, i+k, i+2k... y termina "
+                    "(para repartir el dibujo entre varias máquinas; después se juntan en --trabajo)")
     a = ap.parse_args()
 
     carpeta = (AQUI / a.carpeta) if not Path(a.carpeta).is_absolute() else Path(a.carpeta)
@@ -171,7 +176,20 @@ def main():
         preparar_web(carpeta, web)
     srv, base = servir(web)
 
+    if a.tramo:
+        i, k = (int(x) for x in a.tramo.split("/"))
+        anclas = asyncio.run(dibujar(base, html, n, fondo, "fondo", a.trabajadores, list(range(i, n, k))))
+        (trabajo / f"anclas-{i}.json").write_text(json.dumps({str(c): v for c, v in sorted(anclas.items())}))
+        srv.shutdown()
+        return
+
     anc_path = trabajo / "anclas.json"
+    partes = sorted(trabajo.glob("anclas-*.json"))
+    if not anc_path.exists() and partes:
+        junto = {}
+        for p in partes:
+            junto.update(json.loads(p.read_text()))
+        anc_path.write_text(json.dumps(junto))
     if len(list(fondo.glob("f-*.jpg"))) < n or not anc_path.exists():
         anclas = asyncio.run(dibujar(base, html, n, fondo, "fondo", a.trabajadores))
         anc_path.write_text(json.dumps({str(k): v for k, v in sorted(anclas.items())}))
