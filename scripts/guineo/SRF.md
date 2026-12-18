@@ -84,3 +84,6 @@ Actúa como director creativo, guionista y editor audiovisual de fútbol digital
 ## Titulares del SRF (Mui, 24/11)
 - Los titulares son lo más llamativo del episodio: guion GRACIOSO, picante, casi jugando al límite (sin faltar el respeto ni groserías antes de 0:30), sin revelar desenlaces.
 - Edición a ritmo de la intro: titular → meme → frase graciosa → meme → titular…, cortes de 1–3 s, efectos de sonido en cada cambio. Que se sienta como una continuación de la intro zapping.
+
+## Mejoras nuevas (Mui, 18/12)
+- El SRF también usa las mejoras de todos los videos (ver RECURSOS.md, "Mejoras nuevas en TODOS los videos"): capa Remotion + Cinetic, palabras resaltadas, stickers Lottie, confeti en títulos y récords, y versión liviana para celular en la entrega. Si srf_episodio.py todavía no los tiene, el agente los agrega o se lo avisa a Mui antes de producir.

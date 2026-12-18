@@ -124,6 +124,11 @@ def revisar_reel(r, n, base):
                 av.append(f"{donde}: sticker en la primera escena: ahí manda el gancho, se omite")
             elif nom == "confeti" and (e.get("grafico") or {}).get("tipo") != "cifra":
                 av.append(f"{donde}: el confeti va solo en escenas con gráfico \"cifra\"")
+    # Mui 18/12: TODOS los agentes usan las mejoras nuevas (stickers Lottie y palabras resaltadas)
+    if esc and not any(e.get("sticker") for e in esc):
+        av.append(f"{pre}: sin \"sticker\" (2-3 por reel: alerta, pregunta, flecha, check, equis, confeti) (Mui 18/12)")
+    if esc and sum(1 for e in esc if e.get("resaltar")) < len(esc) // 2:
+        av.append(f"{pre}: pocas escenas con \"resaltar\" (palabra clave subrayada y en color en al menos la mitad) (Mui 18/12)")
     if esc:
         ult = plano(esc[-1].get("texto", ""))
         cola = plano(" ".join(x.get("texto", "") for x in esc[-2:]))
