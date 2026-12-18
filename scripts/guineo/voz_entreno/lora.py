@@ -16,10 +16,10 @@ class LoRALinear(nn.Module):
         return self.base(x) + (x @ self.A.t() @ self.B.t()) * self.escala
 
 
-def inyectar(tfmr, r=16, alfa=32):
+def inyectar(tfmr, r=16, alfa=32, objetivos=OBJETIVOS):
     for nombre, mod in list(tfmr.named_modules()):
         for hijo, sub in list(mod.named_children()):
-            if hijo in OBJETIVOS and isinstance(sub, nn.Linear):
+            if hijo in objetivos and isinstance(sub, nn.Linear):
                 setattr(mod, hijo, LoRALinear(sub, r, alfa))
 
 
@@ -29,6 +29,8 @@ def estado(tfmr):
 
 def aplicar(tfmr, sd, alfa=32):
     """Suma B·A·escala a cada Linear del modelo original (sin capas nuevas: la inferencia queda igual de rápida)."""
+    if "_alfa" in sd:
+        alfa = float(sd["_alfa"])
     mods = dict(tfmr.named_modules())
     for k in [k for k in sd if k.endswith(".A")]:
         pref = k[:-2]

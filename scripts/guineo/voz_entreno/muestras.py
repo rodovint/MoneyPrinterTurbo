@@ -2,7 +2,7 @@
 entrenado, con el mismo proceso de voz_clon.py (tomas, revisión con whisper, 5 % más grave, ecualización).
 Mide cuánto se entiende (whisper) y cuánto se parece a su voz media (VoiceEncoder).
 
-Uso: python muestras.py DATOS LORA.pt SALIDA [n_frases]"""
+Uso: python muestras.py DATOS SALIDA N_FRASES(0 = todas) LORA.pt [LORA2.pt ...]  (una versión por LoRA)"""
 import json, os, sys, time
 import numpy as np, torch
 
@@ -22,7 +22,7 @@ FRASES = [
 ]
 
 
-def main(datos, lora_pt, salida, n=None):
+def main(datos, salida, n, loras):
     torch.set_num_threads(os.cpu_count())
     frases = FRASES[:n] if n else FRASES
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
@@ -31,8 +31,9 @@ def main(datos, lora_pt, salida, n=None):
     voz_media = torch.load(f"{datos}/frases.pt", weights_only=False)["voz_media"].numpy()
     t3_original = {k: v.clone() for k, v in m.t3.tfmr.state_dict().items()}
     filas = []
-    for version in ("antes", "despues"):
-        if version == "despues":
+    versiones = [("antes", None)] + [(os.path.basename(l)[:-3], l) for l in loras]
+    for version, lora_pt in versiones:
+        if lora_pt:
             m.t3.tfmr.load_state_dict(t3_original)
             voz_clon.fijar_voz(m, torch.load(lora_pt))
         os.makedirs(f"{salida}/{version}", exist_ok=True)
@@ -50,7 +51,7 @@ def main(datos, lora_pt, salida, n=None):
             os.system(f'ffmpeg -loglevel error -y -i {dest} -b:a 128k {dest[:-4]}.mp3 && rm {dest}')
     json.dump(filas, open(f"{salida}/medidas.json", "w"), ensure_ascii=False, indent=1)
     with open(f"{salida}/resumen.txt", "w", encoding="utf-8") as fh:
-        for v in ("antes", "despues"):
+        for v, _ in versiones:
             fs = [f for f in filas if f["version"] == v]
             fh.write(f"{v}: se entiende {np.mean([f['se_entiende'] for f in fs]):.3f}, "
                      f"parecido a su voz {np.mean([f['parecido_a_su_voz'] for f in fs]):.3f}\n")
@@ -61,4 +62,4 @@ def main(datos, lora_pt, salida, n=None):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    main(a[0], a[1], a[2], int(a[3]) if len(a) > 3 else None)
+    main(a[0], a[1], int(a[2]) or None, [l for l in a[3:] if os.path.exists(l)])

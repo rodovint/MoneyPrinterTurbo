@@ -11,7 +11,11 @@ import lora
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
 from chatterbox.models.t3.modules.cond_enc import T3Cond
 
-R, ALFA, LR, ACUM = 16, 32, 1e-4, 4
+# 18/12, ronda 2: la ronda 1 (r16 en atención y MLP, lr 1e-4) hablaba más rápido y se entendía peor;
+# se puede cambiar por variables de entorno sin tocar el código.
+R = int(os.environ.get("VOZ_R", 16)); ALFA = 2 * R; LR = float(os.environ.get("VOZ_LR", 1e-4)); ACUM = 4
+OBJ = tuple(os.environ.get("VOZ_OBJETIVOS", ",".join(lora.OBJETIVOS)).split(","))
+GUARDAR = {int(x) for x in os.environ.get("VOZ_GUARDAR", "").split(",") if x}
 
 
 def perdida(t3, f, prompt, voz_media):
@@ -41,7 +45,7 @@ def main(datos, salida, fin, pasos_max=None, previo=None):
     t3 = m.t3
     for p in t3.parameters():
         p.requires_grad_(False)
-    lora.inyectar(t3.tfmr, R, ALFA)
+    lora.inyectar(t3.tfmr, R, ALFA, OBJ)
     if previo and os.path.exists(previo):
         t3.tfmr.load_state_dict(torch.load(previo), strict=False)
         print("sigue desde", previo, flush=True)
@@ -62,7 +66,7 @@ def main(datos, salida, fin, pasos_max=None, previo=None):
     t0 = time.time()
     mejor = validar()
     print(f"pérdida de control al inicio: {mejor:.4f} ({time.time() - t0:.0f} s)", flush=True)
-    torch.save({**lora.estado(t3.tfmr), "_voz_media": voz_media}, salida)
+    torch.save({**lora.estado(t3.tfmr), "_voz_media": voz_media, "_alfa": torch.tensor(float(ALFA))}, salida)
     paso, epoca, hist = 0, 0, []
     t3.train()
     while True:
@@ -81,17 +85,20 @@ def main(datos, salida, fin, pasos_max=None, previo=None):
                 if paso % 10 == 0:
                     print(f"paso {paso} (época {epoca}): pérdida {sum(hist[-40:]) / len(hist[-40:]):.4f}, "
                           f"{(time.time() - t0) / paso:.1f} s/paso", flush=True)
+                if paso in GUARDAR:
+                    torch.save({**lora.estado(t3.tfmr), "_voz_media": voz_media, "_alfa": torch.tensor(float(ALFA))},
+                               salida.replace(".pt", f"-p{paso}.pt"))
                 if paso % 75 == 0:
                     v = validar()
                     print(f"  control: {v:.4f} (mejor {mejor:.4f})", flush=True)
                     if v < mejor:
-                        mejor = v; torch.save({**lora.estado(t3.tfmr), "_voz_media": voz_media}, salida)
+                        mejor = v; torch.save({**lora.estado(t3.tfmr), "_voz_media": voz_media, "_alfa": torch.tensor(float(ALFA))}, salida)
                 apurado = time.time() + 120 + (time.time() - t0) / paso * 1.2 > fin
                 if (pasos_max and paso >= pasos_max) or apurado:
                     v = validar()
                     print(f"fin: paso {paso}, control {v:.4f} (mejor {mejor:.4f}), {(time.time() - t0) / 60:.0f} min", flush=True)
                     if v < mejor:
-                        torch.save({**lora.estado(t3.tfmr), "_voz_media": voz_media}, salida)
+                        torch.save({**lora.estado(t3.tfmr), "_voz_media": voz_media, "_alfa": torch.tensor(float(ALFA))}, salida)
                     return
         epoca += 1
 

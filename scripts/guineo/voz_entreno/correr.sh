@@ -4,7 +4,11 @@ set -euo pipefail
 INICIO=$(date +%s)
 D=scripts/guineo/voz_entreno
 MODO=$(grep -oP '^modo=\K\w+' $D/orden.txt); SEGUIR=$(grep -oP '^seguir=\K\w+' $D/orden.txt)
-if [ "$MODO" = completo ]; then LIMITE=340; MAXA=""; PASOS=0; NFR=""; else LIMITE=55; MAXA=4; PASOS=30; NFR=2; fi
+if [ "$MODO" = completo ]; then LIMITE=340; MAXA=""; PASOS=$(grep -oP '^pasos=\K\d+' $D/orden.txt || echo 0); NFR=0; else LIMITE=55; MAXA=4; PASOS=30; NFR=2; fi
+# ajustes del LoRA (orden.txt): r=, lr=, capas=atencion|todas, guardar=200,400
+export VOZ_R=$(grep -oP '^r=\K\d+' $D/orden.txt || echo 16) VOZ_LR=$(grep -oP '^lr=\K[0-9.e-]+' $D/orden.txt || echo 1e-4)
+export VOZ_GUARDAR=$(grep -oP '^guardar=\K[0-9,]+' $D/orden.txt || echo "")
+grep -q '^capas=atencion' $D/orden.txt && export VOZ_OBJETIVOS=q_proj,k_proj,v_proj,o_proj || true
 OUT=voz-out; mkdir -p $OUT/muestras
 DATOS=.voz-datos-$MODO
 uv venv -q --python 3.11 /tmp/cb
@@ -20,12 +24,13 @@ if [ "$SEGUIR" = si ] && [ -n "$CLAVE" ] && git fetch -q --depth 1 origin voz-en
   git show FETCH_HEAD:mui-lora.enc > /tmp/previo.enc && \
   openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:CLAVE -in /tmp/previo.enc -out /tmp/previo.pt && PREVIO=/tmp/previo.pt
 fi
-FIN=$((INICIO + (LIMITE - 40) * 60))
+FIN=$((INICIO + (LIMITE - 70) * 60))  # deja ~1 h para las muestras de 3 versiones
 $PY $D/entrenar.py $DATOS /tmp/mui-lora.pt $FIN $PASOS $PREVIO 2>&1 | tee $OUT/entreno-log.txt
 if [ -n "$CLAVE" ] && [ "$MODO" = completo ]; then
   openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:CLAVE -in /tmp/mui-lora.pt -out $OUT/mui-lora.enc
 elif [ -z "$CLAVE" ]; then
   echo "::warning::Sin HF_TOKEN no se puede guardar el LoRA cifrado"
 fi
-$PY $D/muestras.py $DATOS /tmp/mui-lora.pt $OUT/muestras $NFR 2>&1 | grep -v Sampling
+EXTRA=$(for p in ${VOZ_GUARDAR//,/ }; do echo /tmp/mui-lora-p$p.pt; done)
+$PY $D/muestras.py $DATOS $OUT/muestras $NFR /tmp/mui-lora.pt $EXTRA 2>&1 | grep -v Sampling
 echo "listo en $(( ($(date +%s) - INICIO) / 60 )) min"
