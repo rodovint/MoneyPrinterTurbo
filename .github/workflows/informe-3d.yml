@@ -1,7 +1,13 @@
 name: Apertura 3D de informe especial (three.js)
 
-# 18/12 (Mui: three.js para escenas 3D en los informes). Se lanza a mano; deja el mp4 como artefacto (no publica nada).
+# 18/12 (Mui: three.js para escenas 3D en los informes). Se lanza a mano (o al cambiar una apertura de ejemplo);
+# deja el mp4 como artefacto y no publica nada.
 on:
+  push:
+    paths:
+      - "scripts/guineo/remotion/ejemplos/apertura-*.json"
+      - "scripts/guineo/remotion/src/Escena3D.tsx"
+      - ".github/workflows/informe-3d.yml"
   workflow_dispatch:
     inputs:
       props:
@@ -13,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
-      PROPS: ${{ inputs.props }}
+      PROPS: ${{ inputs.props || 'scripts/guineo/remotion/ejemplos/apertura-sad.json scripts/guineo/remotion/ejemplos/apertura-estadio-bsc.json' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
