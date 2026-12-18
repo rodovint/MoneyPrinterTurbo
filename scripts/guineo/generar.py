@@ -4,7 +4,7 @@ Cada escena lleva una oracion narrada y un grafico de la noticia. Los clips de
 Pixabay solo se usan de fondo, oscurecidos, y se filtran por etiquetas para que
 sean de futbol. Uso: python scripts/guineo/generar.py lotes/actual.json salida
 """
-import asyncio, json, math, os, random, re, shutil, subprocess, sys, tempfile, time, traceback, urllib.error, urllib.parse, urllib.request, wave
+import asyncio, base64, io, json, math, os, random, re, shutil, subprocess, sys, tempfile, time, traceback, urllib.error, urllib.parse, urllib.request, wave
 
 import edge_tts
 import numpy as np
@@ -502,6 +502,76 @@ def fondo_titular(c):
     return int(y0 + len(l) * f.size * 1.16)
 
 
+def nombre_equipo(d, nombre, maxw, sizes):
+    """Nombre de un equipo en su franja: en 1 linea si entra; si no, en 2 (antes se cortaba: 'INDEPENDIENTE DEL' sin VALLE)."""
+    f, l = fit(d, nombre, maxw, 1, sizes)
+    if len(l) > 1 or d.textlength(l[0], font=f) > maxw:
+        f, l = fit(d, nombre, maxw, 2, [s for s in (96, 84, 72, 62, 54, 48) if s <= sizes[0]])
+    return f, l[:2]
+
+
+def lineas_equipo(d, l, f, x, cy, anchor):
+    """Dibuja el nombre (1 o 2 lineas) centrado en altura sobre cy."""
+    paso = f.size * 1.05
+    for k, t in enumerate(l):
+        d.text((x, cy + (k - (len(l) - 1) / 2) * paso), t, font=f, fill=INK, anchor=anchor)
+
+
+PLACAS_RM = ("marcador", "partido")  # 18/12: tarjetas de equipos que tambien anima Remotion (104 y 82 escenas)
+
+
+def escudo_uri(ruta, lado):
+    """El mismo escudo que pega la version PIL, como imagen embebida para la capa Remotion."""
+    e = escudo_img(ruta, lado)
+    if e is None:
+        return None
+    b = io.BytesIO()
+    e.save(b, "PNG")
+    return {"src": "data:image/png;base64," + base64.b64encode(b.getvalue()).decode(), "w": e.width, "h": e.height}
+
+
+def placa_remotion(c, ini, fin, oy, estatico):
+    """18/12: marcador y partido animados en Remotion con las MISMAS medidas, fuentes y colores que card()."""
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    kind = c["tipo"]
+    con = todos_con_escudo(c["equipos"])
+    eqs = []
+    for i, e in enumerate(c["equipos"]):
+        if kind == "marcador":
+            esc = escudo_uri(escudo_auto(e), 180) if con else None
+            x0 = 280 if esc else 105
+            f, l = nombre_equipo(d, e["nombre"], W - 300 - x0 - 20, [130, 112, 96, 84, 72, 62])
+            eqs.append({"nombre": l, "size": f.size, "color": e["color"], "goles": str(e.get("goles", "")), "escudo": esc,
+                        "ex": 170, "ey": 140, "x": x0, "centro": False})
+        else:
+            esc = escudo_uri(escudo_auto(e), 190) if con else None
+            if esc:
+                f, l = nombre_equipo(d, e["nombre"], 680, [120, 104, 92, 80, 70])
+                x = (290 + W - 60) / 2
+            else:
+                f, l = nombre_equipo(d, e["nombre"], 880, [130, 112, 96, 84, 72])
+                x = W / 2
+            eqs.append({"nombre": l, "size": f.size, "color": e["color"], "goles": "", "escudo": esc,
+                        "ex": 175, "ey": 140 + (-20 if i == 0 else 20), "x": x, "centro": True})
+    f, l = fit(d, c["pie"], 900, 2, [52, 46, 40], B)
+    a, de = f.getmetrics()
+    out = {"ini": round(ini, 3), "fin": round(fin, 3), "y": oy, "tipo": kind, "equipos": eqs,
+           "pie": {"lineas": l, "size": f.size, "paso": int((a + de) * 1.12), "alto": a + de, "top": 710},
+           "estatico": bool(estatico)}
+    if kind == "partido":
+        hora = c.get("hora", "VS")
+        out["hora"] = {"texto": hora, "w": round(d.textlength(hora, font=A(84)) + 70)}
+    return out
+
+
+def fondo_placa(c):
+    """Donde termina el pie de un marcador/partido (coordenadas de la tarjeta)."""
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    f, l = fit(d, c["pie"], 900, 2, [52, 46, 40], B)
+    a, de = f.getmetrics()
+    return 710 + len(l) * int((a + de) * 1.12)
+
+
 def card(c):
     if not c or c.get("tipo") in ANIMADOS or c.get("tipo") in ("ninguno", "portada"):
         return None
@@ -526,8 +596,8 @@ def card(c):
             x0 = 105
             if con_escudo and pegar_escudo(im, escudo_auto(e), 170, y + 140, 180):
                 x0 = 280
-            f, l = fit(d, e["nombre"], W - 300 - x0 - 20, 1, [130, 112, 96, 84, 72, 62])
-            d.text((x0, y + 140), l[0], font=f, fill=INK, anchor="lm")
+            f, l = nombre_equipo(d, e["nombre"], W - 300 - x0 - 20, [130, 112, 96, 84, 72, 62])
+            lineas_equipo(d, l, f, x0, y + 140, "lm")
             d.rectangle([W - 300, y, W - 60, y + 280], fill=INK)
             d.text((W - 180, y + 140), str(e["goles"]), font=A(210), fill=BG, anchor="mm")
         f, l = fit(d, c["pie"], 900, 2, [52, 46, 40], B)
@@ -559,11 +629,11 @@ def card(c):
             y = 90 + i * 300
             d.rectangle([60, y, W - 60, y + 280], fill=rgb(e["color"]))
             if con_escudo and pegar_escudo(im, escudo_auto(e), 175, y + 140 + (-20 if i == 0 else 20), 190):
-                f, l = fit(d, e["nombre"], 680, 1, [120, 104, 92, 80, 70])
-                d.text(((290 + W - 60) / 2, y + 140), l[0], font=f, fill=INK, anchor="mm")
+                f, l = nombre_equipo(d, e["nombre"], 680, [120, 104, 92, 80, 70])
+                lineas_equipo(d, l, f, (290 + W - 60) / 2, y + 140, "mm")
             else:
-                f, l = fit(d, e["nombre"], 880, 1, [130, 112, 96, 84, 72])
-                d.text((W / 2, y + 140), l[0], font=f, fill=INK, anchor="mm")
+                f, l = nombre_equipo(d, e["nombre"], 880, [130, 112, 96, 84, 72])
+                lineas_equipo(d, l, f, W / 2, y + 140, "mm")
         w = d.textlength(c.get("hora", "VS"), font=A(84)) + 70
         d.rectangle([(W - w) / 2, 325, (W + w) / 2, 435], fill=Y)
         d.text((W / 2, 380), c.get("hora", "VS"), font=A(84), fill=YT, anchor="mm")
@@ -1301,19 +1371,22 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     portada_rm = capa_rm is not None and bool(g) and g.get("tipo") == "portada"
     # 18/12: el titular (la tarjeta mas usada) tambien lo anima Remotion; aqui solo se mide
     titular_rm = capa_rm is not None and bool(g) and g.get("tipo") == "titular"
+    # 18/12: marcador y partido (las siguientes mas usadas) tambien entran animados en Remotion
+    placa_rm = capa_rm is not None and bool(g) and g.get("tipo") in PLACAS_RM
+    medido_rm = titular_rm or placa_rm  # tarjetas que dibuja Remotion pero que aqui se miden
     contar = bool(numero)
     if cifra_rm:
         numero = None
-    c, ch = (None if (cifra_rm or titular_rm) else card({**g, "valor": ""} if numero else g)), marca(tag)
+    c, ch = (None if (cifra_rm or medido_rm) else card({**g, "valor": ""} if numero else g)), marca(tag)
     # hasta donde llega de verdad el grafico (para la hora y los stickers): el texto del titular o lo dibujado de la tarjeta
-    alto_graf = fondo_titular(g) if titular_rm else ((c.getbbox() or (0, 0, 0, c.height))[3] if c is not None else (900 if cifra_rm else 0))
+    alto_graf = fondo_titular(g) if titular_rm else fondo_placa(g) if placa_rm else ((c.getbbox() or (0, 0, 0, c.height))[3] if c is not None else (900 if cifra_rm else 0))
     F = fx() if (efectos.get("entrada") or efectos.get("franja") or efectos.get("tono") or numero) else None
     logo = Image.open(LOGO).convert("RGBA") if efectos.get("franja") and os.path.exists(LOGO) else None
     n_tr = 7
-    limpio = c is None and not animado and not cifra_rm and not titular_rm  # sin grafico: la imagen se ve con brillo completo
+    limpio = c is None and not animado and not cifra_rm and not medido_rm  # sin grafico: la imagen se ve con brillo completo
     luz_foto, luz_video = (0.92, 0.9) if limpio else (0.45, 0.5)
     # Con cara y tarjeta: la tarjeta baja 320 px, el subtitulo baja a 1440 y la franja de arriba se ve con luz.
-    baja = 320 if (cara and (c is not None or cifra_rm or titular_rm) and not animado) else 0
+    baja = 320 if (cara and (c is not None or cifra_rm or medido_rm) and not animado) else 0
     cap_y = 1440 if baja else 1170
     luz_mapa = None
     if baja:
@@ -1330,8 +1403,8 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     if hora_esc and g and g.get("tipo") == "partido" and g.get("hora"):
         hora_esc = None  # la tarjeta ya trae la hora en grande: repetirla tapaba el pie (estadio y fecha)
     hora_y = cap_y - 120
-    if hora_esc and (c is not None or cifra_rm or titular_rm):
-        fondo_tarjeta = 240 + baja + (c.height if c is not None else (alto_graf if titular_rm else 900)) + 10
+    if hora_esc and (c is not None or cifra_rm or medido_rm):
+        fondo_tarjeta = 240 + baja + (c.height if c is not None else (alto_graf if medido_rm else 900)) + 10
         if hora_y < fondo_tarjeta:  # la pildora caeria sobre la tarjeta: va debajo del subtitulo
             hora_y = cap_y + 250 if cap_y + 250 + 130 <= 1690 else None
             if hora_y is None:
@@ -1353,6 +1426,7 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
                                       marcas, wav_dur, (hora_y if hora_esc and hora_y and hora_y > 240 + baja else cap_y) - 12)] if cifra_rm else [],
             "stickers": stickers,
             "titulares": [titular_remotion(g, inicio, fin_esc, 240 + baja, len(capa_rm), efectos.get("primera"))] if titular_rm else [],
+            "placas": [placa_remotion(g, inicio, fin_esc, 240 + baja, efectos.get("primera"))] if placa_rm else [],
         })
         caps, ops, boton_t0 = [], None, None
     capa = {}
@@ -1662,7 +1736,8 @@ def generar_reel(reel, idx, salida, clips, work, lote):
                  "portadas": [x for e in capa_rm for x in e.get("portadas", [])],
                  "cifras": [x for e in capa_rm for x in e.get("cifras", [])],
                  "stickers": [x for e in capa_rm for x in e.get("stickers", [])],
-                 "titulares": [x for e in capa_rm for x in e.get("titulares", [])]}
+                 "titulares": [x for e in capa_rm for x in e.get("titulares", [])],
+                 "placas": [x for e in capa_rm for x in e.get("placas", [])]}
         os.makedirs(f"{pref}_rm", exist_ok=True)
         capa_png = render_capa(props, f"{pref}_rm")
         if capa_png is None:  # sin capa: se vuelven a dibujar las escenas con los subtitulos de siempre

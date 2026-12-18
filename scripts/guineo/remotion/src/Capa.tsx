@@ -4,6 +4,7 @@ import { loadFont } from "@remotion/fonts";
 import { CapaCinetic, CifraRM, PortadaRM } from "./Cinetic";
 import { CapaStickers, StickerRM } from "./Stickers";
 import { CapaTitulares, TitularRM } from "./Titular";
+import { CapaPlacas, PlacaRM } from "./Placa";
 
 // Capa grafica de Guineo Comunicaciones hecha con Remotion (regla de Mui, 13/12).
 // Va con fondo transparente encima del video que arma generar.py. Plantillas:
@@ -34,6 +35,7 @@ export type CapaProps = {
   portadas?: PortadaRM[]; // 17/12: portada animada con Cinetic (se ve completa desde el fotograma 0)
   cifras?: CifraRM[]; // 17/12: cifra que cae, anillo, brillo y fichas de la enumeracion
   titulares?: TitularRM[]; // 18/12: el titular (tarjeta mas usada) entra animado
+  placas?: PlacaRM[]; // 18/12: marcador y partido entran animados (mismo estilo)
   stickers?: StickerRM[]; // 18/12: stickers Lottie (alerta, pregunta, flecha, check, equis, confeti)
 };
 
@@ -291,6 +293,7 @@ export const Capa: React.FC<CapaProps> = (p) => (
     {/* primero portada y cifras: los subtitulos, la hora, las opciones y el boton van siempre encima */}
     <CapaCinetic portadas={p.portadas} cifras={p.cifras} c={p.colores} />
     <CapaTitulares titulares={p.titulares} c={p.colores} />
+    <CapaPlacas placas={p.placas} c={p.colores} />
     <CapaStickers stickers={p.stickers} c={p.colores} detras={false} />
     {p.subs.map((s, i) => (
       <Subtitulo key={`s${i}`} s={s} c={p.colores} />

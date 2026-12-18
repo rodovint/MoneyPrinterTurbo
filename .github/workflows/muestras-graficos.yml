@@ -1,0 +1,54 @@
+name: Muestra de la libreria de graficos animados (sin voz)
+
+# 18/12 (Mui: los graficos mejorados deben quedar para que todos los agentes de Guineo los usen).
+# Arma en 1 minuto un video de muestra con las tarjetas animadas de la capa Remotion (titular, marcador,
+# partido y stickers), con las mismas funciones de generar.py, sin voz ni reel completo. No publica nada:
+# deja el mp4 en la rama claude/pruebas-graficos para revisarlo antes de usarlo en reels.
+on:
+  push:
+    paths:
+      - "scripts/guineo/muestra_graficos.py"
+      - "scripts/guineo/remotion/src/Placa.tsx"
+      - "scripts/guineo/remotion/src/Titular.tsx"
+      - ".github/workflows/muestras-graficos.yml"
+  workflow_dispatch:
+
+jobs:
+  muestra:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: scripts/guineo/remotion/package-lock.json
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q pillow numpy
+          cd scripts/guineo/remotion && npm ci --no-audit --no-fund && npx remotion browser ensure
+      - name: Armar la capa de muestra
+        run: python scripts/guineo/muestra_graficos.py salida/capa.json
+      - name: Dibujar con Remotion y montar sobre una foto oscurecida (como en los reels)
+        run: |
+          node scripts/guineo/remotion/render.mjs salida/capa.json salida/capa
+          ffmpeg -y -loglevel error -loop 1 -framerate 30 -i lotes/img/sub17-corea-hinchas.jpg \
+            -framerate 30 -pattern_type glob -i 'salida/capa/c-*.png' \
+            -filter_complex "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,lutrgb=r=val*0.45:g=val*0.45:b=val*0.45[f];[f][1:v]overlay=0:0:shortest=1,format=yuv420p[v]" \
+            -map "[v]" -c:v libx264 -preset veryfast -crf 21 -movflags +faststart salida/muestra-graficos.mp4
+          rm -rf salida/capa
+      - name: Guardar la muestra en la rama claude/pruebas-graficos (para revisarla desde el chat)
+        if: always()
+        run: |
+          shopt -s nullglob
+          files=(salida/*.mp4 salida/*.json)
+          if [ ${#files[@]} -eq 0 ]; then echo "Sin archivos"; exit 0; fi
+          d=$(mktemp -d); cp "${files[@]}" "$d"/
+          cd "$d" && git init -q -b claude/pruebas-graficos && git add -A
+          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -qm "Muestra ${{ github.run_id }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:claude/pruebas-graficos
+          echo "Muestra en la rama claude/pruebas-graficos" >> "$GITHUB_STEP_SUMMARY"
