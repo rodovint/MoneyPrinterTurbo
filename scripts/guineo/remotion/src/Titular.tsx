@@ -54,10 +54,12 @@ const Linea: React.FC<{ k: TitularRM; c: Colores; i: number }> = ({ k, c, i }) =
         {pal.map((p, j) => {
           const e = spring({ frame: f - j * 3, fps, config: { damping: 12, stiffness: 200 } });
           return (
-            <span key={j} style={{ display: "inline-block", opacity: Math.min(1, e * 2), transform: `translateY(${(1 - e) * 60}px) scale(${interpolate(e, [0, 1], [0.6, 1])})` }}>
-              {p}
+            <React.Fragment key={j}>
+              <span style={{ display: "inline-block", opacity: Math.min(1, e * 2), transform: `translateY(${(1 - e) * 60}px) scale(${interpolate(e, [0, 1], [0.6, 1])})` }}>
+                {p}
+              </span>
               {j < pal.length - 1 ? " " : ""}
-            </span>
+            </React.Fragment>
           );
         })}
       </div>

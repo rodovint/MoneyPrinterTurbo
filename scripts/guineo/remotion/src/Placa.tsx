@@ -81,11 +81,12 @@ const Hora: React.FC<{ p: PlacaRM; c: Colores }> = ({ p, c }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (!p.hora) return null;
-  const e = p.estatico ? 1 : spring({ frame: frame - 12, fps, config: { damping: 9, stiffness: 170 } });
+  // aparece en su lugar cuando los nombres ya estan quietos (si cayera desde arriba pasaria por encima del nombre)
+  const e = p.estatico ? 1 : spring({ frame: frame - 18, fps, config: { damping: 9, stiffness: 170 } });
   return (
     <div style={{ position: "absolute", left: (W - p.hora.w) / 2, top: p.y + 325, width: p.hora.w, height: 110, background: c.acento,
       display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Anton", fontSize: 84, color: c.acentoTexto, whiteSpace: "pre",
-      transform: `translateY(${(1 - e) * -160}px) scale(${interpolate(e, [0, 1], [0.5, 1])})`, opacity: Math.min(1, e * 3) }}>
+      transform: `scale(${e})`, opacity: Math.min(1, e * 3) }}>
       {p.hora.texto}
     </div>
   );
@@ -97,7 +98,7 @@ const Pie: React.FC<{ p: PlacaRM; c: Colores }> = ({ p, c }) => {
   return (
     <>
       {lineas.map((t, i) => {
-        const e = p.estatico ? 1 : interpolate(frame - 18 - i * 3, [0, 8], [0, 1], { ...clamp, easing: suave });
+        const e = p.estatico ? 1 : interpolate(frame - 22 - i * 3, [0, 8], [0, 1], { ...clamp, easing: suave });
         return (
           <div key={i} style={{ position: "absolute", left: 0, width: W, top: p.y + top + i * paso - (paso - alto) / 2, height: paso, lineHeight: `${paso}px`,
             textAlign: "center", fontFamily: "BeVietnam", fontWeight: 700, fontSize: size, color: c.acentoClaro, whiteSpace: "pre",
