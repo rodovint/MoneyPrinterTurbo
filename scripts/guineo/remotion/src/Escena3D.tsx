@@ -83,16 +83,17 @@ const Estadio: React.FC<{ acento: string; acento2: string; luces: number }> = ({
       {[0, 1, 2].map((b) =>
         Array.from({ length: tramos }).map((_, k) => (
           <mesh key={`${b}-${k}`} position={[0, -0.2 + b * 1.6, 0]} scale={[1.35, 1, 1]} receiveShadow castShadow>
-            <cylinderGeometry args={[13.5 + b * 2.4, 12 + b * 2.4, 1.6, 4, 1, true, (k / tramos) * Math.PI * 2, (Math.PI * 2) / tramos]} />
+            <cylinderGeometry args={[13.5 + b * 2.4, 12 + b * 2.4, 1.6, 6, 1, true, (k / tramos) * Math.PI * 2, (Math.PI * 2) / tramos]} />
             <meshStandardMaterial color={(k + b) % 2 ? acento : acento2} roughness={0.7} side={THREE.DoubleSide} />
           </mesh>
         )),
       )}
       {/* torres de luz en las 4 esquinas: se encienden una por una */}
-      {[[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([x, z], i) => {
+      {/* fuera del recorrido de la camara (que barre de -0,9 a 0,35 rad): nunca le pasa por delante */}
+      {[1.35, 2.3, -2.3, -1.75].map((a) => [Math.sin(a) * 26 / 19, Math.cos(a)]).map(([x, z], i) => {
         const on = interpolate(luces, [i * 0.18, i * 0.18 + 0.15], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
         return (
-          <group key={i} position={[x * 19, 0, z * 13]}>
+          <group key={i} position={[x * 19, 0, z * 19]}>
             <mesh position={[0, 5, 0]} castShadow>
               <boxGeometry args={[0.35, 11, 0.35]} />
               <meshStandardMaterial color="#2A2A2A" />
@@ -139,7 +140,7 @@ export const Escena3D: React.FC<Escena3DProps> = ({ titulo, subtitulo, objeto, a
         camera={{ fov: 38, near: 0.1, far: 200, position: [0, 16, 30] }}
         gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, outputColorSpace: THREE.SRGBColorSpace }}
       >
-        <CamaraQueMira x={Math.sin(ang) * radio} y={alto} z={Math.cos(ang) * radio} mira={mira} />
+        <CamaraQueMira x={Math.sin(ang) * radio} y={alto} z={Math.cos(ang) * radio} mira={mira} corre={objeto === "trofeo" ? 520 * eTit : 0} />
         <color attach="background" args={["#06090A"]} />
         <fog attach="fog" args={["#06090A", 25, 70]} />
         <ambientLight intensity={0.25 + 0.25 * luces} />
@@ -167,8 +168,12 @@ export const Escena3D: React.FC<Escena3DProps> = ({ titulo, subtitulo, objeto, a
 };
 
 // La camara se mueve por props (cuadro a cuadro) y siempre mira al centro.
-const CamaraQueMira: React.FC<{ x: number; y: number; z: number; mira: number }> = ({ x, y, z, mira }) => {
-  const camera = useThree((s) => s.camera);
+const CamaraQueMira: React.FC<{ x: number; y: number; z: number; mira: number; corre: number }> = ({ x, y, z, mira, corre }) => {
+  const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
+  const size = useThree((s) => s.size);
+  // corre el encuadre a la derecha: el objeto queda en el tercio derecho y el titulo (abajo a la izquierda) no lo tapa
+  if (corre) camera.setViewOffset(size.width, size.height, -corre, 0, size.width, size.height);
+  else camera.clearViewOffset();
   camera.position.set(x, y, z);
   camera.lookAt(0, mira, 0);
   camera.updateProjectionMatrix();
