@@ -460,6 +460,48 @@ def cifra_remotion(c, ini, fin, oy, contar, texto_voz, marcas, wav_dur, lane_max
     return out
 
 
+def titular_layout(c):
+    """Medidas del titular (etiqueta, tamano y lineas), las mismas para la version PIL y para la capa Remotion."""
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    kf = B(40)
+    kw = d.textlength(c["sobre"], font=kf) + 56
+    for sz in [190, 170, 150, 130, 112, 100, 90, 80, 70]:
+        f, l = fit(d, c["texto"], 900, 4, [sz])
+        if len(l) * sz * 1.16 <= 650 and all(d.textlength(x, font=f) <= 900 for x in l):
+            break
+    return kf, kw, f, l, 215 + (660 - len(l) * f.size * 1.16) / 2
+
+
+ESTILOS_TITULAR = ["palabra", "linea", "caida", "mascara"]
+
+
+def titular_remotion(c, ini, fin, oy, n, estatico):
+    """18/12: el titular entra animado en la capa Remotion; el estilo de entrada rota escena a escena (n)."""
+    _, kw, f, l, y0 = titular_layout(c)
+    return {"ini": round(ini, 3), "fin": round(fin, 3), "y": oy, "sobre": c["sobre"], "sobreW": round(kw), "lineas": l,
+            "size": f.size, "y0": round(y0, 1), "estilo": ESTILOS_TITULAR[n % len(ESTILOS_TITULAR)], "estatico": bool(estatico)}
+
+
+def huecos_titular(c, oy):
+    """Espacios libres a los costados de cada linea del titular (x0, x1, arriba, abajo, lado), en el reel."""
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    _, _, f, l, y0 = titular_layout(c)
+    alto = f.size * 1.16
+    out = []
+    for i, t in enumerate(l):
+        w = d.textlength(t, font=f)
+        top = oy + y0 + i * alto
+        out.append((W / 2 + w / 2 + 18, W - 40, top, top + alto, "der"))
+        out.append((40, W / 2 - w / 2 - 18, top, top + alto, "izq"))
+    return out
+
+
+def fondo_titular(c):
+    """Donde termina de verdad el texto del titular (coordenadas de la tarjeta)."""
+    _, _, f, l, y0 = titular_layout(c)
+    return int(y0 + len(l) * f.size * 1.16)
+
+
 def card(c):
     if not c or c.get("tipo") in ANIMADOS or c.get("tipo") in ("ninguno", "portada"):
         return None
@@ -467,15 +509,10 @@ def card(c):
     d = ImageDraw.Draw(im)
     kind = c["tipo"]
     if kind == "titular":
-        kf = B(40)
-        kw = d.textlength(c["sobre"], font=kf) + 56
+        kf, kw, f, l, y0 = titular_layout(c)
         d.rectangle([(W - kw) / 2, 110, (W + kw) / 2, 186], fill=Y)
         d.text((W / 2, 148), c["sobre"], font=kf, fill=YT, anchor="mm")
-        for sz in [190, 170, 150, 130, 112, 100, 90, 80, 70]:
-            f, l = fit(d, c["texto"], 900, 4, [sz])
-            if len(l) * sz * 1.16 <= 650 and all(d.textlength(x, font=f) <= 900 for x in l):
-                break
-        titular(d, l, f, 215 + (660 - len(l) * f.size * 1.16) / 2, W // 2)
+        titular(d, l, f, y0, W // 2)
     elif kind == "cifra":
         f, l = fit(d, c["valor"], 920, 1, [430, 380, 320, 280, 240])
         ctext(d, 60, l, f, YC, 1.0)
@@ -1152,7 +1189,7 @@ LOGO = os.path.join(ROOT, "scripts/guineo/logo-guineo.png")
 STICKERS = {"alerta", "pregunta", "flecha", "check", "equis", "confeti"}
 
 
-def sticker_remotion(pedido, inicio, fin, cap_y, baja, c, animado, cifra_rm, portada_rm, primera, hora_y, hora_txt):
+def sticker_remotion(pedido, inicio, fin, cap_y, fondo_graf, animado, cifra_rm, portada_rm, primera, hora_y, hora_txt, huecos=()):
     """18/12 (Lottie): sticker animado de la escena, solo donde no tapa nada (regla de Mui del 13/12).
     En el JSON de la escena: "sticker": "alerta" | "pregunta" | "flecha" | "check" | "equis" | "confeti",
     o {"nombre": "flecha", "lado": "izq"}. El confeti va solo en escenas con cifra y sale por detras del numero;
@@ -1171,21 +1208,33 @@ def sticker_remotion(pedido, inicio, fin, cap_y, baja, c, animado, cifra_rm, por
     t1 = round(fin - 0.1, 3)
     if t1 - t0 < 1.0:
         return []
+    if nombre != "confeti":
+        t0 = round(inicio + 0.7, 3)  # cuando el titular ya termino de entrar: ni de paso se cruzan
     if nombre == "confeti":
         if not cifra_rm:
             print("::warning::El confeti va solo en escenas con cifra; se omite", flush=True)
             return []
-        return [{"ini": t0, "fin": round(min(t1, t0 + 1.6), 3), "nombre": "confeti", "x": 540, "y": 240 + baja + 260, "size": 700, "detras": True}]
+        return [{"ini": t0, "fin": round(min(t1, t0 + 1.6), 3), "nombre": "confeti", "x": 540, "y": (fondo_graf or 1140) - 640, "size": 700, "detras": True}]
     if cifra_rm or animado:
         print(f"::warning::Sticker '{nombre}': la cifra o el grafico animado ocupan el centro; se omite", flush=True)
         return []
     izq = str(d.get("lado", "der")).lower().startswith("i")
-    size = 220
-    x = 180 if izq else 900
-    y = cap_y - 140  # cuadro de cap_y-250 a cap_y-30: encima del subtitulo
-    techo = (240 + baja + c.height + 10) if c is not None else 260  # bajo la tarjeta, o bajo la marca de arriba
-    if y - size / 2 < techo:
-        print(f"::warning::Sticker '{nombre}': no cabe entre la tarjeta y el subtitulo sin tapar; se omite", flush=True)
+    # entre lo que termina el grafico (o la marca de arriba) y el subtitulo; de 220 px, o mas chico si no entra
+    techo = (fondo_graf + 12) if fondo_graf else 260
+    piso = cap_y - 12
+    lado = "izq" if izq else "der"
+    # opcion 1: debajo del grafico, en la esquina; opcion 2: al costado de la linea mas corta del titular
+    size = min(220, piso - techo)
+    x = 40 + size / 2 if izq else W - 40 - size / 2
+    y = piso - size / 2
+    for x0, x1, a, b, ld in huecos:
+        lado_ok = ld == lado or (not isinstance(pedido, dict) or "lado" not in pedido)
+        s2 = min(220, x1 - x0, (b - a) * 1.15)
+        if lado_ok and s2 > size + 10:
+            size, x, y = s2, (x0 + x1) / 2, (a + b) / 2
+            izq = ld == "izq"
+    if size < 140:
+        print(f"::warning::Sticker '{nombre}': no cabe entre el grafico y el subtitulo sin tapar; se omite", flush=True)
         return []
     if hora_y and hora_txt:  # la pildora de la hora va centrada: el sticker no la pisa
         medio = (len(str(hora_txt)) * 40 + 72) / 2
@@ -1250,17 +1299,21 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     # 17/12 (Cinetic): con la capa Remotion, la portada y la cifra se animan alla; aqui solo el fondo (y los escudos)
     cifra_rm = capa_rm is not None and bool(g) and g.get("tipo") == "cifra"
     portada_rm = capa_rm is not None and bool(g) and g.get("tipo") == "portada"
+    # 18/12: el titular (la tarjeta mas usada) tambien lo anima Remotion; aqui solo se mide
+    titular_rm = capa_rm is not None and bool(g) and g.get("tipo") == "titular"
     contar = bool(numero)
     if cifra_rm:
         numero = None
-    c, ch = (None if cifra_rm else card({**g, "valor": ""} if numero else g)), marca(tag)
+    c, ch = (None if (cifra_rm or titular_rm) else card({**g, "valor": ""} if numero else g)), marca(tag)
+    # hasta donde llega de verdad el grafico (para la hora y los stickers): el texto del titular o lo dibujado de la tarjeta
+    alto_graf = fondo_titular(g) if titular_rm else ((c.getbbox() or (0, 0, 0, c.height))[3] if c is not None else (900 if cifra_rm else 0))
     F = fx() if (efectos.get("entrada") or efectos.get("franja") or efectos.get("tono") or numero) else None
     logo = Image.open(LOGO).convert("RGBA") if efectos.get("franja") and os.path.exists(LOGO) else None
     n_tr = 7
-    limpio = c is None and not animado and not cifra_rm  # sin grafico: la imagen se ve con brillo completo
+    limpio = c is None and not animado and not cifra_rm and not titular_rm  # sin grafico: la imagen se ve con brillo completo
     luz_foto, luz_video = (0.92, 0.9) if limpio else (0.45, 0.5)
     # Con cara y tarjeta: la tarjeta baja 320 px, el subtitulo baja a 1440 y la franja de arriba se ve con luz.
-    baja = 320 if (cara and (c is not None or cifra_rm) and not animado) else 0
+    baja = 320 if (cara and (c is not None or cifra_rm or titular_rm) and not animado) else 0
     cap_y = 1440 if baja else 1170
     luz_mapa = None
     if baja:
@@ -1277,8 +1330,8 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     if hora_esc and g and g.get("tipo") == "partido" and g.get("hora"):
         hora_esc = None  # la tarjeta ya trae la hora en grande: repetirla tapaba el pie (estadio y fecha)
     hora_y = cap_y - 120
-    if hora_esc and (c is not None or cifra_rm):
-        fondo_tarjeta = 240 + baja + (c.height if c is not None else 900) + 10
+    if hora_esc and (c is not None or cifra_rm or titular_rm):
+        fondo_tarjeta = 240 + baja + (c.height if c is not None else (alto_graf if titular_rm else 900)) + 10
         if hora_y < fondo_tarjeta:  # la pildora caeria sobre la tarjeta: va debajo del subtitulo
             hora_y = cap_y + 250 if cap_y + 250 + 130 <= 1690 else None
             if hora_y is None:
@@ -1287,8 +1340,9 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     boton_t0 = max(0.0, dur - 3.0) if efectos.get("boton") else None
     if capa_rm is not None:
         fin_esc = inicio + n / FPS
-        stickers = sticker_remotion(esc.get("sticker"), inicio, fin_esc, cap_y, baja, c, animado, cifra_rm, portada_rm,
-                                    efectos.get("primera"), hora_esc and hora_y, hora_esc)
+        stickers = sticker_remotion(esc.get("sticker"), inicio, fin_esc, cap_y, 240 + baja + alto_graf if alto_graf else None,
+                                    animado, cifra_rm, portada_rm, efectos.get("primera"), hora_esc and hora_y, hora_esc,
+                                    huecos_titular(g, 240 + baja) if titular_rm else ())
         capa_rm.append({
             "subs": subs_remotion(esc["texto"], marcas, wav_dur, inicio, fin_esc, cap_y, efectos.get("primera"), esc.get("resaltar", ())),
             "horas": [{"ini": round(inicio, 3), "fin": round(fin_esc, 3), "y": hora_y, "texto": str(hora_esc).upper()}] if hora_esc else [],
@@ -1298,6 +1352,7 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
             "cifras": [cifra_remotion(g, inicio, fin_esc, 240 + baja, contar and not efectos.get("primera"), esc["texto"],
                                       marcas, wav_dur, (hora_y if hora_esc and hora_y and hora_y > 240 + baja else cap_y) - 12)] if cifra_rm else [],
             "stickers": stickers,
+            "titulares": [titular_remotion(g, inicio, fin_esc, 240 + baja, len(capa_rm), efectos.get("primera"))] if titular_rm else [],
         })
         caps, ops, boton_t0 = [], None, None
     capa = {}
@@ -1606,7 +1661,8 @@ def generar_reel(reel, idx, salida, clips, work, lote):
                  "boton": next((e["boton"] for e in capa_rm if e["boton"]), None),
                  "portadas": [x for e in capa_rm for x in e.get("portadas", [])],
                  "cifras": [x for e in capa_rm for x in e.get("cifras", [])],
-                 "stickers": [x for e in capa_rm for x in e.get("stickers", [])]}
+                 "stickers": [x for e in capa_rm for x in e.get("stickers", [])],
+                 "titulares": [x for e in capa_rm for x in e.get("titulares", [])]}
         os.makedirs(f"{pref}_rm", exist_ok=True)
         capa_png = render_capa(props, f"{pref}_rm")
         if capa_png is None:  # sin capa: se vuelven a dibujar las escenas con los subtitulos de siempre
