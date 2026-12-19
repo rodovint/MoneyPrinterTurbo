@@ -1,178 +1,96 @@
 [
- {
-  "titulo": "Emelec va por 2 Agustín: un ex Barcelona SC y un arquero argentino #Shorts",
-  "etiqueta": "EMELEC · MERCADO 2027",
-  "club": "emelec",
-  "franja": [
-   "EMELEC · MERCADO 2027",
-   "RUMORES SIN CONFIRMAR",
-   "FUENTES: BOLAVIP · FUTBOLECUADOR · KCH · @RADIODIBLUFM · @JRNOCHI"
-  ],
-  "escenas": [
-   {
-    "texto": "Emelec busca un nuevo goleador, y el nombre viene de la vereda de enfrente.",
-    "voz": "mui",
-    "foto": "img/2026-12-18/agustin-rodriguez.png",
-    "foco": [
-     0.58,
-     0.33
+  {
+    "titulo": "Liga de Quito camiseta 2027: el detalle que encendió el debate",
+    "etiqueta": "LIGAPRO · 2027",
+    "club": "liga",
+    "boton": true,
+    "franja": [
+      "COLECCIÓN 2027",
+      "MARATHON SPORTS",
+      "LIGA DE QUITO"
     ],
-    "credito": "Foto: captura de X · @RadioDibluFM",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "portada",
-     "texto": "EMELEC|VA POR|UN 9",
-     "sobre": "MERCADO 2027",
-     "fecha": "18.12.2026",
-     "pie": "¿DE DÓNDE VIENE?"
-    },
-    "resaltar": [
-     "goleador"
+    "escenas": [
+      {
+        "voz": "mui",
+        "texto": "Liga de Quito presentó su piel 2027, y el detalle dividió opiniones.",
+        "foto": "img/183467B2-7329-40E5-B7EC-4C65F2FBF812.jpeg",
+        "foco": [0.5, 0.3],
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "titular",
+          "sobre": "LIGA DE QUITO",
+          "texto": "PIEL 2027 EN DEBATE"
+        },
+        "transicion": "flash",
+        "suspenso": true
+      },
+      {
+        "voz": "mui",
+        "texto": "La blanca mantiene la franja roja, con cuello polo y vivos clásicos.",
+        "foto": "img/183467B2-7329-40E5-B7EC-4C65F2FBF812.jpeg",
+        "foco": [0.5, 0.35],
+        "movimiento": "paneo_der",
+        "resaltar": ["blanca"],
+        "grafico": {
+          "tipo": "titular",
+          "sobre": "DETALLE",
+          "texto": "CUELLO POLO Y FRANJA"
+        },
+        "transicion": "barrido"
+      },
+      {
+        "voz": "mui",
+        "texto": "Las alternas apuestan por el azul profundo, con escudo y detalles sobrios.",
+        "foto": "img/escudos/liga.png",
+        "movimiento": "zoom_out",
+        "grafico": {
+          "tipo": "escudo",
+          "escudo": "img/escudos/liga.png",
+          "sobre": "ALTERNAS",
+          "texto": "AZUL PROFUNDO"
+        },
+        "sticker": "flecha",
+        "transicion": "glitch"
+      },
+      {
+        "voz": "mui",
+        "texto": "Es edición limitada de Marathon, pensada para colección y no solo cancha.",
+        "foto": "img/183467B2-7329-40E5-B7EC-4C65F2FBF812.jpeg",
+        "foco": [0.5, 0.3],
+        "movimiento": "subir",
+        "grafico": {
+          "tipo": "cita",
+          "texto": "Colección Juego 2027 · Edición Limitada",
+          "autor": "Marathon Sports"
+        },
+        "sticker": "alerta",
+        "destello": true,
+        "transicion": "zoom"
+      },
+      {
+        "voz": "mui",
+        "texto": "Guineo Comunicaciones te muestra lo nuevo, para enterarte de lanzamientos como estos.",
+        "foto": "img/escudos/liga.png",
+        "movimiento": "quieto",
+        "grafico": {
+          "tipo": "titular",
+          "sobre": "GUINEO COMUNICACIONES",
+          "texto": "LANZAMIENTOS 2027"
+        },
+        "tono": "urgente",
+        "transicion": "rota"
+      },
+      {
+        "voz": "mui",
+        "texto": "¿Te convence esta camiseta 2027, o esperabas otro diseño?",
+        "foto": "img/183467B2-7329-40E5-B7EC-4C65F2FBF812.jpeg",
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "ninguno"
+        },
+        "sticker": "pregunta",
+        "opciones": ["SÍ", "NO"]
+      }
     ]
-   },
-   {
-    "texto": "Es Agustín Rodríguez, uruguayo de 28 años, que hoy está sin club.",
-    "dicho": "Es Agustín Rodríguez, uruguayo de veintiocho años, que hoy está sin club.",
-    "voz": "andrea",
-    "foto": "img/emelec-plata.png",
-    "movimiento": "subir",
-    "transicion": "barrido",
-    "grafico": {
-     "tipo": "titular",
-     "sobre": "DELANTERO · AGENTE LIBRE",
-     "texto": "AGUSTÍN RODRÍGUEZ"
-    },
-    "resaltar": [
-     "Agustín",
-     "Rodríguez"
-    ],
-    "sticker": "flecha"
-   },
-   {
-    "texto": "Pero hay un detalle, en 2023 vistió la camiseta de Barcelona SC.",
-    "dicho": "Pero hay un detalle, en dos mil veintitrés vistió la camiseta de Barcelona SC.",
-    "voz": "mui",
-    "foto": "img/reels-1812/bsc-hincha.png",
-    "movimiento": "zoom_in",
-    "transicion": "flash",
-    "suspenso": true,
-    "destello": true,
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/Barcelonasc.png",
-     "sobre": "TEMPORADA 2023",
-     "texto": "EX BARCELONA SC"
-    },
-    "resaltar": [
-     "Barcelona"
-    ],
-    "sticker": "pregunta"
-   },
-   {
-    "texto": "Con el Ídolo jugó 16 partidos, hizo 3 goles y salió a los 6 meses.",
-    "dicho": "Con el Ídolo jugó dieciséis partidos, hizo tres goles y salió a los seis meses.",
-    "voz": "andrea",
-    "foto": "img/2026-12-18/agustin-rodriguez.png",
-    "foco": [
-     0.58,
-     0.33
-    ],
-    "credito": "Foto: captura de X · @RadioDibluFM",
-    "movimiento": "paneo_der",
-    "transicion": "rota",
-    "grafico": {
-     "tipo": "duo",
-     "a": "16",
-     "a_texto": "PARTIDOS",
-     "b": "3",
-     "b_texto": "GOLES",
-     "pie": "BARCELONA SC · 2023"
-    },
-    "resaltar": [
-     "16",
-     "3"
-    ]
-   },
-   {
-    "texto": "Y para el arco, tras irse Pedro Ortiz, suena el argentino Agustín Rufinetti.",
-    "voz": "andrea",
-    "foto": "img/2026-12-18/rufinetti.png",
-    "foco": [
-     0.6,
-     0.3
-    ],
-    "credito": "Foto: captura de X · @Jrnochi",
-    "movimiento": "bajar",
-    "transicion": "zoom",
-    "grafico": {
-     "tipo": "titular",
-     "sobre": "ARQUERO · 26 AÑOS",
-     "texto": "AGUSTÍN RUFINETTI"
-    },
-    "resaltar": [
-     "Rufinetti"
-    ],
-    "sticker": {
-     "nombre": "flecha",
-     "lado": "izq"
-    }
-   },
-   {
-    "texto": "A mitad de año, en el ascenso, peleaba un ranking con el Dibu.",
-    "voz": "andrea",
-    "foto": "img/emelec-contrato.png",
-    "movimiento": "paneo_izq",
-    "transicion": "barrido",
-    "grafico": {
-     "tipo": "duo",
-     "a": "8,17",
-     "a_texto": "RUFINETTI",
-     "b": "8,58",
-     "b_texto": "DIBU MARTÍNEZ",
-     "pie": "GOLES EVITADOS · MAYO 2026"
-    },
-    "resaltar": [
-     "Dibu"
-    ]
-   },
-   {
-    "texto": "Por ahora solo hay contactos, síguenos para saber si firman con los eléctricos.",
-    "voz": "andrea",
-    "foto": "img/emelec-hincha.png",
-    "movimiento": "zoom_in",
-    "transicion": "glitch",
-    "grafico": {
-     "tipo": "titular",
-     "sobre": "ESTADO",
-     "texto": "SOLO CONTACTOS"
-    },
-    "resaltar": [
-     "contactos"
-    ],
-    "sticker": "alerta"
-   },
-   {
-    "texto": "¿Te ilusionan los dos Agustín en el Bombillo, sí o no?",
-    "voz": "mui",
-    "foto": "img/2026-12-18/agustin-rodriguez.png",
-    "foco": [
-     0.58,
-     0.33
-    ],
-    "credito": "Foto: captura de X · @RadioDibluFM",
-    "movimiento": "zoom_out",
-    "transicion": "rota",
-    "grafico": {
-     "tipo": "ninguno"
-    },
-    "opciones": [
-     "SÍ",
-     "NO"
-    ],
-    "resaltar": [
-     "Agustín"
-    ]
-   }
-  ]
- }
+  }
 ]
