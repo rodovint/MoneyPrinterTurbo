@@ -1,0 +1,29 @@
+{
+  "modelo": "4b",
+  "referencias": [
+    "scripts/guineo/ref/estilo1.jpg"
+  ],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic lighting, rich saturated colors. No text, no letters, no numbers, no logos, no crests, no sponsors anywhere. No recognizable real people, no visible faces.",
+  "ancho": 1080,
+  "alto": 1920,
+  "escenas": [
+    {
+      "id": "aguarico-selva",
+      "seed": 191,
+      "referencias": [0],
+      "prompt": "Vertical illustration: a small football stadium with floodlights in a town in the Amazon rainforest, dense green jungle and a wide brown river around it, misty sunset sky, empty green pitch, no people."
+    },
+    {
+      "id": "aguarico-camino",
+      "seed": 192,
+      "referencias": [0],
+      "prompt": "Vertical illustration: a football team bus driving on a long winding road through the Amazon rainforest towards distant mountains, dramatic clouds, sense of a long journey, no people visible."
+    },
+    {
+      "id": "rojo-avellaneda",
+      "seed": 193,
+      "referencias": [0],
+      "prompt": "Vertical illustration: a packed football stadium at night with all-red stands, red flares and red smoke, fans seen from behind raising their arms, an empty coach bench in the foreground, no faces visible."
+    }
+  ]
+}
