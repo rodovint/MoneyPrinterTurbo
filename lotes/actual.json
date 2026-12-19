@@ -1,89 +1,94 @@
 [
   {
-    "titulo": "Liga de Quito camiseta 2027: el detalle que encendió el debate",
-    "etiqueta": "LIGAPRO · 2027",
-    "club": "liga",
+    "titulo": "Patria campeón del Ascenso Nacional 2026: de 222 equipos a la Serie B",
+    "etiqueta": "ASCENSO NACIONAL · 2026",
+    "paleta": {
+      "fondo": "#1B5E20",
+      "texto": "#FFFFFF"
+    },
     "boton": true,
     "franja": [
-      "COLECCIÓN 2027",
-      "MARATHON SPORTS",
-      "LIGA DE QUITO"
+      "222 EN PROVINCIAS",
+      "48 EN NACIONAL",
+      "PATRIA 1-0 INSUTEC"
     ],
     "escenas": [
       {
         "voz": "mui",
-        "texto": "Liga de Quito presentó su piel 2027, y el detalle dividió opiniones.",
-        "foto": "img/183467B2-7329-40E5-B7EC-4C65F2FBF812.jpeg",
-        "foco": [0.5, 0.3],
+        "texto": "Llegar a la Serie B no es fácil, y la última fecha lo confirmó.",
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "titular",
-          "sobre": "LIGA DE QUITO",
-          "texto": "PIEL 2027 EN DEBATE"
+          "sobre": "ASCENSO NACIONAL",
+          "texto": "222 EQUIPOS PARA UN SUEÑO"
         },
         "transicion": "flash",
         "suspenso": true
       },
       {
         "voz": "mui",
-        "texto": "La blanca mantiene la franja roja, con cuello polo y vivos clásicos.",
-        "foto": "img/183467B2-7329-40E5-B7EC-4C65F2FBF812.jpeg",
-        "foco": [0.5, 0.35],
+        "texto": "Todo arranca con 222 equipos en la etapa provincial, peleando cupo en cada asociación.",
         "movimiento": "paneo_der",
-        "resaltar": ["blanca"],
+        "resaltar": ["222"],
         "grafico": {
-          "tipo": "titular",
-          "sobre": "DETALLE",
-          "texto": "CUELLO POLO Y FRANJA"
+          "tipo": "cifra",
+          "valor": "222",
+          "texto": "ETAPA PROVINCIAL"
         },
         "transicion": "barrido"
       },
       {
         "voz": "mui",
-        "texto": "Las alternas apuestan por el azul profundo, con escudo y detalles sobrios.",
-        "foto": "img/escudos/liga.png",
+        "texto": "Solo 48 clubes pasan a la etapa nacional, tras una criba larguísima en todo el país.",
         "movimiento": "zoom_out",
+        "resaltar": ["48"],
         "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/liga.png",
-          "sobre": "ALTERNAS",
-          "texto": "AZUL PROFUNDO"
+          "tipo": "cifra",
+          "valor": "48",
+          "texto": "ETAPA NACIONAL"
         },
         "sticker": "flecha",
         "transicion": "glitch"
       },
       {
         "voz": "mui",
-        "texto": "Es edición limitada de Marathon, pensada para colección y no solo cancha.",
-        "foto": "img/183467B2-7329-40E5-B7EC-4C65F2FBF812.jpeg",
-        "foco": [0.5, 0.3],
+        "texto": "Patria venció 1 a 0 a Insutec con gol de Juan Cruz, y cerró el título.",
         "movimiento": "subir",
         "grafico": {
-          "tipo": "cita",
-          "texto": "Colección Juego 2027 · Edición Limitada",
-          "autor": "Marathon Sports"
+          "tipo": "marcador",
+          "equipos": [
+            {
+              "nombre": "PATRIA",
+              "color": "#1B5E20",
+              "goles": 1
+            },
+            {
+              "nombre": "INSUTEC",
+              "color": "#0B3D91",
+              "goles": 0
+            }
+          ],
+          "pie": "GOL 70' · JUAN CRUZ"
         },
-        "sticker": "alerta",
+        "sticker": "confeti",
         "destello": true,
         "transicion": "zoom"
       },
       {
         "voz": "mui",
-        "texto": "Guineo Comunicaciones te muestra lo nuevo, para enterarte de lanzamientos como estos.",
-        "foto": "img/escudos/liga.png",
+        "texto": "Guineo Comunicaciones sigue el mapa completo, para enterarte de finales como estas.",
         "movimiento": "quieto",
         "grafico": {
           "tipo": "titular",
           "sobre": "GUINEO COMUNICACIONES",
-          "texto": "LANZAMIENTOS 2027"
+          "texto": "RUMBO A SERIE B"
         },
-        "tono": "urgente",
+        "tono": "celebracion",
         "transicion": "rota"
       },
       {
         "voz": "mui",
-        "texto": "¿Te convence esta camiseta 2027, o esperabas otro diseño?",
-        "foto": "img/183467B2-7329-40E5-B7EC-4C65F2FBF812.jpeg",
+        "texto": "¿Crees que el formato de 222 equipos es justo, o cambiarías el ascenso?",
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "ninguno"
