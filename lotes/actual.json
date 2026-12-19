@@ -1,58 +1,186 @@
 [
   {
-    "titulo": "Patria campeón del Ascenso Nacional 2026: de 222 equipos a la Serie B",
-    "etiqueta": "ASCENSO NACIONAL · 2026",
+    "titulo": "Patria campeón del Ascenso Nacional 2026: vuelve al profesionalismo tras 56 años",
+    "etiqueta": "ASCENSO NACIONAL · CUADRANGULAR FINAL",
     "paleta": {
       "fondo": "#1B5E20",
       "texto": "#FFFFFF"
     },
     "boton": true,
     "franja": [
-      "222 EN PROVINCIAS",
-      "48 EN NACIONAL",
-      "PATRIA 1-0 INSUTEC"
+      "CUADRANGULAR FINAL",
+      "PATRIA · RÍO AGUARICO · INSUTEC · 11 DE MAYO",
+      "ESTADIO GEORGE CAPWELL"
     ],
     "escenas": [
       {
         "voz": "mui",
-        "texto": "Llegar a la Serie B no es fácil, y la última fecha lo confirmó.",
+        "texto": "Pasaron 56 años esperando esta tarde, y todo se jugó en la última fecha.",
+        "foto": "img/2026-12-19/patria-campeon-1.png",
+        "credito": "Imagen: transmisión del partido",
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "titular",
           "sobre": "ASCENSO NACIONAL",
-          "texto": "222 EQUIPOS PARA UN SUEÑO"
+          "texto": "56 AÑOS ESPERANDO"
         },
-        "transicion": "flash",
         "suspenso": true
       },
       {
-        "voz": "mui",
-        "texto": "Todo arranca con 222 equipos en la etapa provincial, peleando cupo en cada asociación.",
+        "voz": "andrea",
+        "texto": "Río Aguarico llegaba arriba con 9 puntos, Patria con 8 e Insutec con 7.",
         "movimiento": "paneo_der",
-        "resaltar": ["222"],
+        "resaltar": [
+          "9",
+          "8",
+          "7"
+        ],
         "grafico": {
-          "tipo": "cifra",
-          "valor": "222",
-          "texto": "ETAPA PROVINCIAL"
+          "tipo": "tabla",
+          "sobre": "ANTES DE LA ÚLTIMA FECHA",
+          "destacar": "Patria",
+          "escudos": false,
+          "filas": [
+            [
+              1,
+              "Río Aguarico",
+              9
+            ],
+            [
+              2,
+              "Patria",
+              8
+            ],
+            [
+              3,
+              "Insutec",
+              7
+            ],
+            [
+              4,
+              "11 de Mayo",
+              3
+            ]
+          ],
+          "fuente": "FEF · El Comercio"
         },
         "transicion": "barrido"
       },
       {
-        "voz": "mui",
-        "texto": "Solo 48 clubes pasan a la etapa nacional, tras una criba larguísima en todo el país.",
+        "voz": "andrea",
+        "texto": "El último rival era el equipo de Quevedo, y la lluvia mandó el partido al Capwell.",
         "movimiento": "zoom_out",
-        "resaltar": ["48"],
+        "resaltar": [
+          "lluvia"
+        ],
         "grafico": {
-          "tipo": "cifra",
-          "valor": "48",
-          "texto": "ETAPA NACIONAL"
+          "tipo": "partido",
+          "equipos": [
+            {
+              "nombre": "PATRIA",
+              "color": "#1B5E20"
+            },
+            {
+              "nombre": "INSUTEC",
+              "color": "#0B3D91"
+            }
+          ],
+          "hora": "SÁB 19/12",
+          "pie": "ESTADIO GEORGE CAPWELL"
         },
-        "sticker": "flecha",
+        "sticker": "alerta",
         "transicion": "glitch"
       },
       {
         "voz": "mui",
-        "texto": "Patria venció 1 a 0 a Insutec con gol de Juan Cruz, y cerró el título.",
+        "texto": "Al minuto 70, Juan Cruz acomodó la pelota y clavó el tiro libre.",
+        "movimiento": "quieto",
+        "resaltar": [
+          "70"
+        ],
+        "grafico": {
+          "tipo": "tv",
+          "titulo": "ASÍ FUE EL 1-0",
+          "local": {
+            "nombre": "PATRIA",
+            "color": "#1B5E20"
+          },
+          "rival": {
+            "nombre": "INSUTEC",
+            "color": "#0B3D91"
+          },
+          "jugadores": [
+            {
+              "id": "10",
+              "equipo": "local",
+              "x": 45,
+              "y": 30
+            },
+            {
+              "id": "4",
+              "equipo": "rival",
+              "x": 40,
+              "y": 20
+            },
+            {
+              "id": "5",
+              "equipo": "rival",
+              "x": 45,
+              "y": 20
+            },
+            {
+              "id": "6",
+              "equipo": "rival",
+              "x": 50,
+              "y": 20
+            },
+            {
+              "id": "1",
+              "equipo": "rival",
+              "x": 52,
+              "y": 4,
+              "arquero": true
+            }
+          ],
+          "balon": "10",
+          "pasos": [
+            {
+              "balon": [
+                45,
+                29
+              ],
+              "texto": "TIRO LIBRE"
+            },
+            {
+              "balon": [
+                58,
+                -2
+              ],
+              "flecha": "tiro",
+              "gol": true,
+              "texto": "GOL DE JUAN CRUZ"
+            }
+          ],
+          "marcador": {
+            "local": "PAT",
+            "rival": "INS",
+            "antes": [
+              0,
+              0
+            ],
+            "despues": [
+              1,
+              0
+            ],
+            "minuto": "70'"
+          }
+        },
+        "destello": true,
+        "transicion": "flash"
+      },
+      {
+        "voz": "andrea",
+        "texto": "Patria ganó 1 a 0, y en Santo Domingo, Río Aguarico empató sin goles.",
         "movimiento": "subir",
         "grafico": {
           "tipo": "marcador",
@@ -68,33 +196,449 @@
               "goles": 0
             }
           ],
-          "pie": "GOL 70' · JUAN CRUZ"
+          "pie": "TIRO LIBRE 70' · JUAN CRUZ"
         },
-        "sticker": "confeti",
-        "destello": true,
+        "hinchada": true,
         "transicion": "zoom"
       },
       {
-        "voz": "mui",
-        "texto": "Guineo Comunicaciones sigue el mapa completo, para enterarte de finales como estas.",
-        "movimiento": "quieto",
+        "voz": "andrea",
+        "texto": "El Decano, fundado en 1908, cerró con 11 puntos y vuelve al profesionalismo tras 56 años.",
+        "foto": "img/2026-12-19/patria-campeon-2.png",
+        "credito": "Imagen: transmisión del partido",
+        "movimiento": "zoom_in",
+        "resaltar": [
+          "1908",
+          "56"
+        ],
         "grafico": {
-          "tipo": "titular",
-          "sobre": "GUINEO COMUNICACIONES",
-          "texto": "RUMBO A SERIE B"
+          "tipo": "tabla",
+          "sobre": "TABLA FINAL",
+          "destacar": "Patria",
+          "escudos": false,
+          "filas": [
+            [
+              1,
+              "Patria",
+              11
+            ],
+            [
+              2,
+              "Río Aguarico",
+              10
+            ],
+            [
+              3,
+              "Insutec",
+              7
+            ],
+            [
+              4,
+              "11 de Mayo",
+              4
+            ]
+          ],
+          "fuente": "FEF · Diario Extra"
         },
+        "sticker": "check",
+        "confeti_ecuador": true,
         "tono": "celebracion",
         "transicion": "rota"
       },
       {
         "voz": "mui",
-        "texto": "¿Crees que el formato de 222 equipos es justo, o cambiarías el ascenso?",
+        "texto": "Síguenos para más ascensos como este. ¿Después de tanta espera, Patria se mantiene en la Serie B?",
+        "foto": "img/2026-12-19/patria-campeon-1.png",
+        "credito": "Imagen: transmisión del partido",
+        "movimiento": "paneo_der",
+        "grafico": {
+          "tipo": "ninguno"
+        },
+        "sticker": "pregunta",
+        "opciones": [
+          "SÍ",
+          "NO"
+        ],
+        "transicion": "zoom"
+      }
+    ]
+  },
+  {
+    "titulo": "Río Aguarico, el primer club de la Amazonía que llega al fútbol profesional",
+    "etiqueta": "ASCENSO NACIONAL · HISTORIA",
+    "paleta": {
+      "fondo": "#0F5132",
+      "texto": "#FFFFFF"
+    },
+    "boton": true,
+    "franja": [
+      "NUEVA LOJA · SUCUMBÍOS",
+      "FUNDADO EN 2022",
+      "TÉCNICO: JAIRO ESTACIO"
+    ],
+    "escenas": [
+      {
+        "voz": "mui",
+        "texto": "Ningún club de la Amazonía lo había logrado, y este lo hizo en 4 años.",
+        "foto": "img/2026-12-19/aguarico-selva.png",
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "titular",
+          "sobre": "AMAZONÍA",
+          "texto": "NUNCA HABÍA PASADO"
+        },
+        "suspenso": true,
+        "resaltar": [
+          "Amazonía"
+        ]
+      },
+      {
+        "voz": "andrea",
+        "texto": "Río Aguarico nació en marzo de 2022, en Nueva Loja, provincia de Sucumbíos.",
+        "movimiento": "paneo_der",
+        "resaltar": [
+          "2022"
+        ],
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "2022",
+          "texto": "AÑO DE FUNDACIÓN"
+        },
+        "transicion": "barrido"
+      },
+      {
+        "voz": "andrea",
+        "texto": "Antes, Pastaza Moto Club, Cumandá y Deportivo Puyo se quedaron en la puerta.",
+        "movimiento": "zoom_out",
+        "grafico": {
+          "tipo": "titular",
+          "sobre": "2006 · 2008 · 2016",
+          "texto": "SE QUEDARON EN LA PUERTA"
+        },
+        "sticker": "equis",
+        "tono": "recuerdo",
+        "transicion": "glitch",
+        "resaltar": [
+          "Puyo"
+        ]
+      },
+      {
+        "voz": "andrea",
+        "texto": "El equipo ganó 5 títulos provinciales seguidos antes de dar el salto.",
+        "movimiento": "subir",
+        "resaltar": [
+          "5"
+        ],
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "5",
+          "texto": "TÍTULOS LOCALES"
+        },
+        "transicion": "rota"
+      },
+      {
+        "voz": "mui",
+        "texto": "En Samborondón, John Santacruz abrió el marcador de penal ante Patria.",
+        "foto": "img/2026-12-19/aguarico-camino.png",
+        "movimiento": "quieto",
+        "grafico": {
+          "tipo": "tv",
+          "titulo": "EL PENAL DEL ASCENSO",
+          "local": {
+            "nombre": "RÍO AGUARICO",
+            "color": "#0F5132"
+          },
+          "rival": {
+            "nombre": "PATRIA",
+            "color": "#1B5E20"
+          },
+          "jugadores": [
+            {
+              "id": "9",
+              "equipo": "local",
+              "x": 50,
+              "y": 14
+            },
+            {
+              "id": "1",
+              "equipo": "rival",
+              "x": 50,
+              "y": 4,
+              "arquero": true
+            }
+          ],
+          "balon": "9",
+          "pasos": [
+            {
+              "balon": [
+                50,
+                13
+              ],
+              "texto": "PENAL"
+            },
+            {
+              "balon": [
+                42,
+                -2
+              ],
+              "flecha": "tiro",
+              "gol": true,
+              "texto": "GOL DE SANTACRUZ"
+            }
+          ],
+          "marcador": {
+            "local": "RAG",
+            "rival": "PAT",
+            "antes": [
+              0,
+              0
+            ],
+            "despues": [
+              1,
+              0
+            ]
+          }
+        },
+        "destello": true,
+        "transicion": "flash",
+        "resaltar": [
+          "penal"
+        ]
+      },
+      {
+        "voz": "andrea",
+        "texto": "Bryan Rodríguez empató, pero ese 1 a 1 ya le aseguraba el ascenso.",
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "marcador",
+          "equipos": [
+            {
+              "nombre": "PATRIA",
+              "color": "#1B5E20",
+              "goles": 1
+            },
+            {
+              "nombre": "RÍO AGUARICO",
+              "color": "#0F5132",
+              "goles": 1
+            }
+          ],
+          "pie": "SAMBORONDÓN ARENA · 13/12"
+        },
+        "hinchada": true,
+        "transicion": "zoom",
+        "resaltar": [
+          "ascenso"
+        ]
+      },
+      {
+        "voz": "andrea",
+        "texto": "Terminó invicto, segundo detrás de Patria, con 2 triunfos y 4 empates.",
+        "movimiento": "paneo_izq",
+        "resaltar": [
+          "invicto"
+        ],
+        "grafico": {
+          "tipo": "tabla",
+          "sobre": "CUADRANGULAR FINAL",
+          "destacar": "Río Aguarico",
+          "escudos": false,
+          "filas": [
+            [
+              1,
+              "Patria",
+              11
+            ],
+            [
+              2,
+              "Río Aguarico",
+              10,
+              "+6"
+            ],
+            [
+              3,
+              "Insutec",
+              7
+            ],
+            [
+              4,
+              "11 de Mayo",
+              4
+            ]
+          ],
+          "fuente": "FEF · El Comercio"
+        },
+        "sticker": "check",
+        "transicion": "barrido"
+      },
+      {
+        "voz": "mui",
+        "texto": "Síguenos para más clubes que hacen historia. ¿El primero de la Amazonía llegará algún día a la Serie A?",
+        "foto": "img/2026-12-19/aguarico-camino.png",
         "movimiento": "zoom_in",
         "grafico": {
           "tipo": "ninguno"
         },
         "sticker": "pregunta",
-        "opciones": ["SÍ", "NO"]
+        "opciones": [
+          "SÍ",
+          "NO"
+        ],
+        "transicion": "zoom"
+      }
+    ]
+  },
+  {
+    "titulo": "Gustavo Álvarez deja Liga de Quito y será el nuevo DT de Independiente",
+    "etiqueta": "MERCADO DE TÉCNICOS · 2027",
+    "paleta": {
+      "fondo": "#C8102E",
+      "texto": "#FFFFFF"
+    },
+    "boton": true,
+    "franja": [
+      "LIGA DE QUITO",
+      "INDEPENDIENTE DE AVELLANEDA",
+      "MERCADO 2027"
+    ],
+    "escenas": [
+      {
+        "voz": "mui",
+        "texto": "Liga ya armaba el 2027 con él, y en un día se quedó sin nada.",
+        "foto_commons_categoria": "Gustavo Álvarez (coach)",
+        "movimiento": "zoom_in",
+        "grafico": {
+          "tipo": "titular",
+          "sobre": "LIGA DE QUITO",
+          "texto": "NADIE LO ESPERABA"
+        },
+        "suspenso": true,
+        "resaltar": [
+          "2027"
+        ]
+      },
+      {
+        "voz": "andrea",
+        "texto": "El viernes renunció Gustavo Álvarez, y el sábado lo confirmaron en Argentina.",
+        "foto": "img/capturas/alvarez-independiente-tyc.png",
+        "credito": "Captura de X · TyC Sports",
+        "movimiento": "quieto",
+        "grafico": {
+          "tipo": "ninguno"
+        },
+        "transicion": "barrido",
+        "resaltar": [
+          "renunció"
+        ]
+      },
+      {
+        "voz": "mui",
+        "texto": "Su nuevo club es Independiente de Avellaneda, en reemplazo de Jadson Viera.",
+        "foto": "img/2026-12-19/rojo-avellaneda.png",
+        "movimiento": "zoom_out",
+        "grafico": {
+          "tipo": "escudo",
+          "escudo": "img/escudos/independiente.png",
+          "sobre": "NUEVO CLUB",
+          "texto": "INDEPENDIENTE"
+        },
+        "destello": true,
+        "transicion": "flash",
+        "resaltar": [
+          "Independiente"
+        ]
+      },
+      {
+        "voz": "andrea",
+        "texto": "En la U dirigió 26 partidos, con 12 triunfos, 6 empates y 8 derrotas.",
+        "movimiento": "paneo_der",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": "26",
+          "texto": "PARTIDOS",
+          "fichas": [
+            {
+              "num": "12",
+              "texto": "Triunfos"
+            },
+            {
+              "num": "6",
+              "texto": "Empates"
+            },
+            {
+              "num": "8",
+              "texto": "Derrotas"
+            }
+          ]
+        },
+        "transicion": "glitch",
+        "resaltar": [
+          "26"
+        ]
+      },
+      {
+        "voz": "andrea",
+        "texto": "Llegó a cuartos de la Libertadores, y Palmeiras lo eliminó por penales.",
+        "movimiento": "subir",
+        "resaltar": [
+          "cuartos"
+        ],
+        "grafico": {
+          "tipo": "titular",
+          "sobre": "COPA LIBERTADORES 2026",
+          "texto": "FUERA EN CUARTOS"
+        },
+        "sticker": "flecha",
+        "transicion": "rota"
+      },
+      {
+        "voz": "andrea",
+        "texto": "En la liguilla terminó cuarto, y los albos irán a la Sudamericana 2027.",
+        "movimiento": "zoom_in",
+        "resaltar": [
+          "Sudamericana"
+        ],
+        "grafico": {
+          "tipo": "escudo",
+          "escudo": "img/escudos/liga-de-quito.png",
+          "sobre": "LIGAPRO 2026",
+          "texto": "4.º · VA A LA SUDAMERICANA"
+        },
+        "sticker": "equis",
+        "transicion": "barrido"
+      },
+      {
+        "voz": "andrea",
+        "texto": "Según El Comercio, su salida molestó, porque ya había acuerdos para el plantel.",
+        "foto": "img/reels-1412/maleta.png",
+        "movimiento": "paneo_izq",
+        "resaltar": [
+          "molestó"
+        ],
+        "grafico": {
+          "tipo": "titular",
+          "sobre": "EN LA CASA BLANCA",
+          "texto": "MALESTAR POR LA SALIDA"
+        },
+        "sticker": "alerta",
+        "tono": "urgente",
+        "transicion": "zoom"
+      },
+      {
+        "voz": "mui",
+        "texto": "Síguenos para cada cambio en los bancos grandes. ¿Hizo bien Álvarez en dejar a Liga por Independiente?",
+        "foto_commons_categoria": "Gustavo Álvarez (coach)",
+        "foto_n": 1,
+        "movimiento": "paneo_der",
+        "grafico": {
+          "tipo": "ninguno"
+        },
+        "sticker": "pregunta",
+        "opciones": [
+          "SÍ",
+          "NO"
+        ],
+        "transicion": "zoom"
       }
     ]
   }
