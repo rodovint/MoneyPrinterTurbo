@@ -136,6 +136,10 @@ def revisar_reel(r, n, base):
             av.append(f"{pre}: la pregunta final es abierta; cerrada (sí/no, A/B o emoji) con las opciones en pantalla (07/12)")
         if "?" in esc[-1].get("texto", "") and not esc[-1].get("opciones"):
             av.append(f"{pre}: la pregunta final no tiene \"opciones\" en pantalla (ej. [\"SÍ\", \"NO\"]) (07/12)")
+        for e in esc:
+            for campo in ("texto", "dicho"):
+                if re.search(r",?\s*\b(si|sí)\s+o\s+no\s*\?", e.get(campo) or "", re.I):
+                    av.append(f"{pre}: la pregunta termina en \"sí o no\"; quitarlo, la pregunta ya es cerrada (Mui 20/12)")
         if not re.search(r"\bsigue(nos)?\b|\bsiguenos\b|guineo comunicaciones", cola):
             av.append(f"{pre}: el cierre no invita a seguir a Guineo Comunicaciones según el tema (07/12)")
     txt = plano(todo)
