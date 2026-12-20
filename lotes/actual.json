@@ -1,133 +1,184 @@
 [
  {
-  "titulo": "Daniel Betancourth y «Barcelona soy yo»: la despedida del Ídolo",
-  "etiqueta": "BARCELONA SC · DESPEDIDA",
-  "club": "barcelona",
+  "titulo": "Emelec tricampeón en Casa Blanca: un 20 de diciembre de 2015",
+  "etiqueta": "UN DÍA COMO HOY · 20/12/2015",
+  "club": "emelec",
   "boton": true,
   "franja": [
-   "«BARCELONA SOY YO»",
-   "CANTAUTOR GUAYAQUILEÑO",
-   "HINCHA DEL ÍDOLO"
+   "FINAL DEL CAMPEONATO 2015",
+   "LIGA DE QUITO VS EMELEC",
+   "ESTADIO RODRIGO PAZ DELGADO"
   ],
   "escenas": [
    {
-    "texto": "Le escribió una canción al Ídolo, y ahora la tribuna se la canta a él.",
-    "foto": "img/2026-12-20/daniel-saludo-vertical.jpg",
-    "foco": [
-     0.32,
-     0.36
-    ],
-    "credito": "Imagen: Barcelona SC (@BarcelonaSC)",
+    "texto": "Un 20 de diciembre, Casa Blanca se quedó muda, y el Bombillo hizo historia.",
+    "foto": "img/emelec-hincha.png",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "titular",
-     "sobre": "BARCELONA SC",
-     "texto": "SU CANCIÓN, SU TRIBUNA"
+     "sobre": "UN DÍA COMO HOY",
+     "texto": "CASA BLANCA MUDA"
     },
-    "tono": "recuerdo",
-    "inicio": 0.0,
-    "fin": 5.27
+    "suspenso": true,
+    "inicio": 1.1,
+    "fin": 4.86
    },
    {
-    "texto": "Su tema nació para la hinchada, la que alienta como el jugador 12.",
-    "foto": "img/reels-1812/bsc-hincha.png",
+    "voz": "andrea",
+    "texto": "Llegaba con ventaja: 3-1 en Portoviejo, con doblete de Ángel Mena.",
+    "foto": "img/emelec-estadio.png",
+    "movimiento": "paneo_der",
+    "resaltar": [
+     "3-1",
+     "Mena"
+    ],
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "EMELEC",
+       "color": "#0B4EA2",
+       "escudo": "img/escudos/emelec.png",
+       "goles": 3
+      },
+      {
+       "nombre": "LIGA DE QUITO",
+       "color": "#1A1A1A",
+       "escudo": "img/escudos/liga-de-quito.png",
+       "goles": 1
+      }
+     ],
+     "pie": "IDA · 16/12/2015 · PORTOVIEJO"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "voz": "andrea",
+    "texto": "En Quito, Liga necesitaba 2 goles para darle vuelta a la serie.",
+    "foto": "img/emelec-estadio.png",
+    "credito": "Imágenes: DirecTV Sports",
+    "movimiento": "zoom_out",
+    "resaltar": [
+     "2 goles"
+    ],
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "voz": "andrea",
+    "texto": "Pasaban los minutos, y el arco de Esteban Dreer seguía en cero.",
+    "foto": "img/emelec-hincha.png",
     "movimiento": "subir",
     "resaltar": [
-     "12"
+     "cero"
     ],
     "grafico": {
      "tipo": "titular",
-     "sobre": "EL HIMNO DE LA TRIBUNA",
-     "texto": "«BARCELONA SOY YO»"
+     "sobre": "ARCO ELÉCTRICO",
+     "texto": "NI UNO MÁS"
     },
-    "transicion": "barrido",
-    "inicio": 5.88,
-    "fin": 9.47
+    "sticker": "alerta",
+    "transicion": "zoom"
    },
    {
-    "texto": "Con los años se volvió un clásico que suena en el estadio.",
-    "foto": "img/reels-1812/bsc-tienda.png",
-    "movimiento": "paneo_izq",
+    "voz": "andrea",
+    "texto": "Terminó 0-0, y los eléctricos levantaron su tercer título seguido.",
+    "foto": "img/emelec-estadio.png",
+    "credito": "Imágenes: DirecTV Sports",
+    "movimiento": "quieto",
     "resaltar": [
-     "clásico"
+     "tercer título"
     ],
     "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/Barcelonasc.png",
-     "sobre": "CANTAUTOR GUAYAQUILEÑO",
-     "texto": "LA VOZ DE UNA HINCHADA"
+     "tipo": "ninguno"
     },
-    "transicion": "glitch",
-    "inicio": 9.86,
-    "fin": 12.59
+    "destello": true,
+    "transicion": "flash"
    },
    {
-    "texto": "La cantó en la presentación del equipo, y en Nueva Jersey la corearon unos 7.000 hinchas.",
-    "foto": "img/reels-1812/bsc-hincha.png",
-    "movimiento": "zoom_out",
+    "voz": "andrea",
+    "texto": "Miler Bolaños, goleador del torneo con 25 tantos, alzó la copa.",
+    "foto": "img/emelec-estadio.png",
+    "movimiento": "zoom_in",
     "resaltar": [
-     "7.000"
+     "25"
     ],
     "grafico": {
      "tipo": "cifra",
-     "valor": "7.000",
-     "texto": "HINCHAS EN NUEVA JERSEY"
+     "valor": "25",
+     "texto": "GOLES DE BOLAÑOS"
     },
-    "sticker": "flecha",
+    "sticker": "confeti",
     "hinchada": true,
-    "transicion": "zoom",
-    "inicio": 13.16,
-    "fin": 17.87
-   },
-   {
-    "texto": "Daniel Betancourth falleció este sábado en Guayaquil, a los 46 años.",
-    "foto": "img/2026-12-20/daniel-bsc-vertical.jpg",
-    "credito": "Imagen: Barcelona SC (@BarcelonaSC)",
-    "movimiento": "quieto",
-    "resaltar": [
-     "46"
-    ],
-    "grafico": {
-     "tipo": "ninguno"
-    },
-    "suspenso": true,
-    "transicion": "flash",
-    "inicio": 18.33,
-    "fin": 22.13
-   },
-   {
-    "texto": "El club lo despidió con una promesa: volver a cantar con él cada vez que suene.",
-    "foto": "img/2026-12-20/daniel-bsc-comunicado-vertical.jpg",
-    "credito": "Imagen: Barcelona SC (@BarcelonaSC)",
-    "movimiento": "zoom_in",
-    "resaltar": [
-     "promesa"
-    ],
-    "grafico": {
-     "tipo": "cita",
-     "texto": "Cada vez que suene «Barcelona soy yo», volveremos a cantar contigo, Daniel.",
-     "autor": "Barcelona SC"
-    },
     "transicion": "rota",
-    "inicio": 22.53,
-    "fin": 26.94
+    "dicho": "Míler Bolaños, goleador del torneo con veinticinco tantos, alzó la copa."
    },
    {
-    "texto": "Síguenos para despedir a quienes le pusieron voz a nuestro fútbol.",
-    "foto": "img/reels-1812/bsc-hincha.png",
-    "movimiento": "paneo_der",
+    "voz": "andrea",
+    "texto": "Antes, solo El Nacional lo había logrado, y hoy está en Segunda Categoría.",
+    "foto": "img/reels-1812/vitrina-vieja.png",
+    "movimiento": "paneo_izq",
+    "resaltar": [
+     "El Nacional"
+    ],
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "TRICAMPEONES",
+     "texto": "EL OTRO YA CAYÓ"
+    },
+    "tono": "recuerdo",
+    "transicion": "barrido"
+   },
+   {
+    "texto": "En 2013, 2014 y 2015, Emelec ganó todo, y es el único tricampeón en primera.",
+    "foto": "img/emelec-hincha.png",
+    "movimiento": "zoom_out",
+    "resaltar": [
+     "único"
+    ],
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "3",
+     "texto": "TÍTULOS SEGUIDOS",
+     "fichas": [
+      {
+       "num": "2013",
+       "texto": "CAMPEÓN"
+      },
+      {
+       "num": "2014",
+       "texto": "CAMPEÓN"
+      },
+      {
+       "num": "2015",
+       "texto": "CAMPEÓN"
+      }
+     ]
+    },
+    "confeti_guineo": true,
+    "tono": "celebracion",
+    "transicion": "flash",
+    "inicio": 5.56,
+    "fin": 8.97
+   },
+   {
+    "voz": "andrea",
+    "texto": "Síguenos para revivir noches azules como esta.",
+    "foto": "img/emelec-estadio.png",
+    "credito": "Video: El Universo",
+    "movimiento": "subir",
     "grafico": {
      "tipo": "ninguno"
     },
-    "transicion": "barrido",
-    "inicio": 27.52,
-    "fin": 30.46
+    "hinchada": true,
+    "transicion": "glitch"
    },
    {
-    "texto": "¿Debe sonar su canción en la próxima Noche Amarilla?",
-    "foto": "img/2026-12-20/daniel-saludo-vertical.jpg",
-    "credito": "Imagen: Barcelona SC (@BarcelonaSC)",
-    "movimiento": "zoom_out",
+    "texto": "¿Volverá el Bombillo a ser tricampeón?",
+    "foto": "img/emelec-hincha.png",
+    "movimiento": "paneo_der",
     "grafico": {
      "tipo": "ninguno"
     },
@@ -137,10 +188,10 @@
      "NO"
     ],
     "transicion": "zoom",
-    "inicio": 30.93,
-    "fin": 33.2
+    "inicio": 9.6,
+    "fin": 13.42
    }
   ],
-  "audio": "audio/101"
+  "audio": "audio/103"
  }
 ]
