@@ -1,0 +1,11 @@
+{
+  "modelo": "9b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, rich saturated colors. No text, no letters, no numbers, no logos, no crests, no flags with symbols, no sponsors anywhere. No recognizable real people, no visible faces. Every person has exactly two arms and two legs, anatomically correct.",
+  "ancho": 1080, "alto": 1920,
+  "escenas": [
+    {"id": "orense-entreno", "seed": 2201, "referencias": [0], "prompt": "Vertical illustration: a tropical football training ground at sunrise surrounded by green banana plantations, a group of players in plain dark green training shirts seen from behind jogging on the grass, orange cones and round black-and-white soccer balls, a coach seen from behind with a whistle, warm humid light, no faces visible."},
+    {"id": "orense-fichajes", "seed": 2202, "referencias": [0], "prompt": "Vertical illustration: a wooden desk in a small club office at night, two blank plain green football shirts without numbers folded on the desk next to an unsigned contract and a pen, a question-mark shaped shadow on the wall, a window showing banana trees under the moon, mysterious mood, no people."},
+    {"id": "bombonera-noche", "seed": 2203, "referencias": [0], "prompt": "Vertical illustration: a steep vertical-walled football stadium at night packed with fans in plain blue and gold colors seen from behind, huge blue and yellow smoke, fireworks over the pitch, a single player in a plain blue and gold shirt seen from behind walking out of the tunnel with arms raised, emotional farewell mood, no faces visible."}
+  ]
+}
