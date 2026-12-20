@@ -1,162 +1,20 @@
 [
  {
-  "titulo": "Barcelona SC vs Universitario en Lima: el viaje que el club borró",
-  "etiqueta": "BARCELONA SC · PRETEMPORADA 2027",
-  "club": "barcelona",
+  "titulo": "Despedida de Tévez en La Bombonera: hoy 17:00 con Messi",
+  "etiqueta": "BOCA · DESPEDIDA DE CARLOS TÉVEZ",
+  "club": "boca",
+  "audio": "audio/Tévez_",
   "boton": true,
-  "franja": [
-   "NOCHE CREMA 2027",
-   "MONUMENTAL DE ATE · LIMA",
-   "PRETEMPORADA TORERA"
-  ],
+  "franja": ["HOY 17:00 HORA DE ECUADOR", "LA BOMBONERA", "ESPN · DISNEY+"],
   "escenas": [
-   {
-    "texto": "Barcelona anunció un viaje a Lima, y al día siguiente borró el anuncio.",
-    "foto": "img/reels-1812/bsc-hincha.png",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "sobre": "BARCELONA SC",
-     "texto": "EL VIAJE QUE BORRARON"
-    },
-    "suspenso": true,
-    "inicio": 1.1,
-    "fin": 4.86
-   },
-   {
-    "voz": "andrea",
-    "texto": "El rival sería Universitario, en la presentación de su plantel.",
-    "foto": "img/reels-1412/maleta.png",
-    "movimiento": "paneo_der",
-    "resaltar": [
-     "Universitario"
-    ],
-    "grafico": {
-     "tipo": "partido",
-     "equipos": [
-      {
-       "nombre": "UNIVERSITARIO",
-       "color": "#8B1E2D"
-      },
-      {
-       "nombre": "BARCELONA SC",
-       "color": "#1A1A1A"
-      }
-     ],
-     "hora": "16/01",
-     "pie": "NOCHE CREMA · LIMA"
-    },
-    "transicion": "glitch"
-   },
-   {
-    "voz": "andrea",
-    "texto": "Y en el banco crema espera un técnico que ya fue campeón con los toreros.",
-    "foto": "img/reels-1412/maleta.png",
-    "movimiento": "zoom_out",
-    "resaltar": [
-     "campeón"
-    ],
-    "grafico": {
-     "tipo": "titular",
-     "sobre": "EN EL BANCO CREMA",
-     "texto": "UN VIEJO CONOCIDO"
-    },
-    "sticker": "alerta",
-    "transicion": "barrido"
-   },
-   {
-    "texto": "Fabián Bustos, el que le dio la estrella 16 en 2020.",
-    "foto": "img/reels-1812/vitrina-vieja.png",
-    "movimiento": "subir",
-    "resaltar": [
-     "16"
-    ],
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/Barcelonasc.png",
-     "sobre": "FABIÁN BUSTOS · 2020",
-     "texto": "LA ESTRELLA 16"
-    },
-    "destello": true,
-    "transicion": "flash",
-    "inicio": 5.56,
-    "fin": 8.97
-   },
-   {
-    "voz": "andrea",
-    "texto": "Serían 2 amistosos en Lima, el 16 y el 17 de enero.",
-    "foto": "img/reels-1412/maleta.png",
-    "movimiento": "quieto",
-    "resaltar": [
-     "16",
-     "17"
-    ],
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "2",
-     "texto": "AMISTOSOS EN LIMA",
-     "fichas": [
-      {
-       "num": "16",
-       "texto": "ENERO"
-      },
-      {
-       "num": "17",
-       "texto": "ENERO"
-      }
-     ]
-    },
-    "transicion": "zoom"
-   },
-   {
-    "voz": "andrea",
-    "texto": "Además, por las lluvias en Santa Elena, la pretemporada podría mudarse a Perú.",
-    "foto": "img/reels-1812/bsc-tienda.png",
-    "movimiento": "paneo_izq",
-    "resaltar": [
-     "lluvias"
-    ],
-    "grafico": {
-     "tipo": "titular",
-     "sobre": "PRETEMPORADA",
-     "texto": "¿SALINAS O PERÚ?"
-    },
-    "sticker": "pregunta",
-    "transicion": "rota"
-   },
-   {
-    "voz": "andrea",
-    "texto": "El club todavía no explicó por qué quitó las publicaciones.",
-    "foto": "img/reels-1812/bsc-hincha.png",
-    "movimiento": "zoom_in",
-    "resaltar": [
-     "no explicó"
-    ],
-    "grafico": {
-     "tipo": "titular",
-     "sobre": "SIN RESPUESTA",
-     "texto": "SILENCIO EN EL ÍDOLO"
-    },
-    "tono": "urgente",
-    "transicion": "glitch"
-   },
-   {
-    "texto": "Síguenos para saber qué pasa con el Ídolo. ¿Debe Barcelona ir a Lima ante Bustos?",
-    "foto": "img/reels-1412/maleta.png",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "ninguno"
-    },
-    "sticker": "check",
-    "opciones": [
-     "SÍ",
-     "NO"
-    ],
-    "transicion": "barrido",
-    "inicio": 9.6,
-    "fin": 13.42
-   }
-  ],
-  "audio": "audio/103"
+   {"texto": "Hoy La Bombonera despide al Apache, y en la cancha estará un invitado de lujo.", "inicio": 0.55, "fin": 5.2, "foto": "img/2026-12-20/bombonera-noche.png", "movimiento": "zoom_in", "grafico": {"tipo": "titular", "sobre": "HOY · LA BOMBONERA", "texto": "ADIÓS, APACHE"}, "hora": "HOY 17:00", "suspenso": true},
+   {"voz": "andrea", "texto": "Boca enfrentará a un combinado del Resto del Mundo, desde las 17:00 de Ecuador.", "dicho": "Boca enfrentará a un combinado del Resto del Mundo, desde las cinco de la tarde, hora de Ecuador.", "foto": "img/2026-12-20/bombonera-noche.png", "movimiento": "paneo_der", "resaltar": ["17:00"], "grafico": {"tipo": "partido", "equipos": [{"nombre": "BOCA", "color": "#0B3D91"}, {"nombre": "RESTO DEL MUNDO", "color": "#1A1A1A"}], "hora": "HOY 17:00", "pie": "LA BOMBONERA · PARTIDO DESPEDIDA"}, "transicion": "barrido"},
+   {"voz": "andrea", "texto": "Carlos Bianchi dirigirá a los locales, y Roberto Mancini a las estrellas de afuera.", "foto_commons": "Carlos Tevez, UEFA CL match Celtic vs Manchester - by Tsutomu Takasu (Light).jpg", "movimiento": "zoom_out", "resaltar": ["Bianchi", "Mancini"], "grafico": {"tipo": "titular", "sobre": "EN LOS BANCOS", "texto": "BIANCHI · MANCINI"}, "sticker": "flecha", "transicion": "glitch"},
+   {"texto": "Y el invitado de lujo es Lionel Messi, que ya confirmó que juega.", "inicio": 6.1, "fin": 9.2, "foto": "img/2026-12-20/bombonera-noche.png", "movimiento": "zoom_in", "resaltar": ["Messi"], "grafico": {"tipo": "titular", "sobre": "CONFIRMADO", "texto": "JUEGA MESSI"}, "destello": true, "transicion": "flash"},
+   {"voz": "andrea", "texto": "Riquelme estará en el estadio, aunque no se espera que juegue.", "foto_commons": "La Bombonera - panoramica.jpg", "movimiento": "subir", "resaltar": ["Riquelme"], "grafico": {"tipo": "titular", "sobre": "EN LA TRIBUNA", "texto": "ROMÁN PRESENTE"}, "sticker": "alerta", "transicion": "rota"},
+   {"voz": "andrea", "texto": "También vienen Agüero, Rooney, Buffon y Palermo, entre muchos otros.", "dicho": "También vienen Agüero, Runi, Bufón y Palermo, entre muchos otros.", "foto": "img/2026-12-20/bombonera-noche.png", "movimiento": "paneo_izq", "resaltar": ["Palermo"], "grafico": {"tipo": "escudo", "escudo": "img/escudos/boca-2026.png", "sobre": "LOS INVITADOS", "texto": "AGÜERO · ROONEY · BUFFON · PALERMO"}, "hinchada": true, "transicion": "zoom"},
+   {"voz": "andrea", "texto": "Se verá por ESPN y Disney+, y las entradas ya se agotaron.", "dicho": "Se verá por E, S, P, N, y Disni plus, y las entradas ya se agotaron.", "foto_commons": "La Bombonera - panoramica.jpg", "movimiento": "zoom_out", "resaltar": ["agotaron"], "grafico": {"tipo": "titular", "sobre": "ESPN · DISNEY+", "texto": "SIN ENTRADAS"}, "sticker": "check", "transicion": "barrido"},
+   {"texto": "Síguenos para no perderte noches como esta. ¿Te vas a quedar a ver la despedida del Apache?", "inicio": 10.0, "fin": 14.0, "foto": "img/2026-12-20/bombonera-noche.png", "movimiento": "paneo_der", "grafico": {"tipo": "ninguno"}, "sticker": "pregunta", "opciones": ["SÍ", "NO"], "transicion": "glitch"}
+  ]
  }
 ]
