@@ -243,7 +243,9 @@ ESCUDO_COMMONS = {"palmeiras": ["Palmeiras logo.svg", "SE Palmeiras.svg"],
                   # 04/12 (Mui: "si faltan escudos buscarlos bien"): Liga MX, semifinal Monterrey vs Chivas
                   "monterrey": ["Club de Fútbol Monterrey 2019 Logo.svg", "Club de Fútbol Monterrey logo.svg"],
                   "guadalajara": ["Logo del Club Deportivo Guadalajara (México).svg"],
-                  "chivas": ["Logo del Club Deportivo Guadalajara (México).svg"]}
+                  "chivas": ["Logo del Club Deportivo Guadalajara (México).svg"],
+                  # 20/12 (Mui): Universitario de Deportes (Lima, Perú)
+                  "universitario": ["Escudo del Club Universitario de Deportes.svg", "Logo oficial de Universitario.svg", "Logo oficial de Universitario.png"]}
 
 
 def escudo_de_commons(base, destino):
