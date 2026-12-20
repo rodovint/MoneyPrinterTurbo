@@ -1,61 +1,72 @@
 {
- "fecha": "2026-12-20T14:58-05:00",
+ "fecha": "2026-12-20T15:44-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
    {
-    "tema": "atalanta - napoli",
+    "tema": "atalanta",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-20T12:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Serie A Wk 16 Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more (Football Italia)",
+     "Napoli: Lucca and Rrahmani absent from training camp for transfer reasons (Goal.com)"
+    ]
+   },
+   {
+    "tema": "posiciones de alavés contra elche c. f.",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-20T11:20:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-20T12:00:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "Atalanta-Napoli, formazioni ufficiali: De Bruyne in panchina (365Scores)",
-     "Atalanta, Bellanova tiene alta la guardia: \"Ancora tanto da migliorare\" (TUTTOmercatoWEB)"
+     "Alavés vs. Elche - Game Highlights (ESPN)",
+     "Preview: Alaves vs Elche - prediction, team news, lineups (Sports Mole)"
+    ]
+   },
+   {
+    "tema": "psv vs",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-20T12:00:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Preview: PSV Eindhoven vs PEC Zwolle - prediction, team news, lineups (Sports Mole)",
+     "Peter Bosz names PSV's final line-up of 2026 (Goal.com)"
+    ]
+   },
+   {
+    "tema": "atalanta - napoli",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-20T11:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "LIVE Atalanta-Napoli 1-2: gol convalidato a McTominay (La Gazzetta dello Sport)",
+     "Atalanta-Napoli, perché solo Sportiello indossa la tradizionale maglia nerazzurra? (DAZN)"
     ]
    },
    {
     "tema": "deportivo - real madrid",
-    "volumen": "10000+",
-    "volumen_min": 10000,
+    "volumen": "20000+",
+    "volumen_min": 20000,
     "desde": "2026-12-20T11:10:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Deportivo - Real Madrid en directo | Última hora de LALIGA EA Sports en vivo hoy (MARCA)",
-     "Mourinho vuelve a la delantera de gala; Vinicius es suplente: el once del Real Madrid ante el RC Deportivo (madridistahoy.com)"
+     "Deportivo - Real Madrid, en directo | Última hora de LALIGA EA Sports en vivo hoy (MARCA)",
+     "Fútbol: Sigue las noticias de última hora en directo (Flashscore.es)"
     ]
    },
    {
     "tema": "psv",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2026-12-20T10:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
      "LIVE eredivisie | Koploper PSV wil profiteren van misstap naaste belager Ajax, laatste eredivisieduel van 2026 onderweg (AD.nl)",
-     "MATCHDAY | Peter Bosz wijzigt PSV op liefst zeven(!) plekken (PSVFans)"
-    ]
-   },
-   {
-    "tema": "al-nassr football club",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-20T10:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Postecoglou sends veiled message ahead of Al-Ahli final and gives update on Al-Nassr duo (Goal.com)",
-     "How Mané and João Félix sparked Al-Nassr into the Saudi Super Cup final in Kuwait (VAVEL.com)"
-    ]
-   },
-   {
-    "tema": "alaves",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-20T10:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Alavés 2-0 Elche: Martínez and Boyé seal LaLiga win (Sofascore)",
-     "Deportivo Alaves vs Elche Confirmed Lineups (WhoScored.com)"
+     "Winterkampioen PSV met verdediger Obispo tegen PEC Zwolle (Nieuws.nl)"
     ]
    },
    {
@@ -63,21 +74,21 @@
     "volumen": "500+",
     "volumen_min": 500,
     "desde": "2026-12-20T10:10:00-08:00",
-    "deporte_probable": true,
+    "deporte_probable": false,
     "titulares": [
-     "Arsenal 3 - Manchester United 2: Resumen, resultado y goles del partido | Premier League en directo (Diario AS)",
+     "Caos histórico del United (Diario AS)",
      "(Video) Golazo de ‘palomita’ de Piero Hincapié hunde al Manchester United (El Comercio)"
     ]
    },
    {
     "tema": "getafe - levante",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2026-12-20T10:00:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "EN VIVO: Empate 0-0 en el segundo tiempo entre Getafe y Levante (DSports)",
-     "Unal, con gol en un penalti polémico en el 90', saca al Getafe del descenso (COPE)"
+     "Otro penaltito condena al Levante (Diario AS)",
+     "EN VIVO: Empate 0-0 en el segundo tiempo entre Getafe y Levante (DSports)"
     ]
    },
    {
@@ -85,10 +96,10 @@
     "volumen": "500+",
     "volumen_min": 500,
     "desde": "2026-12-20T09:50:00-08:00",
-    "deporte_probable": true,
+    "deporte_probable": false,
     "titulares": [
-     "Union Saint-Gilloise vs Club Brugge: Belgian Pro League stats & head-to-head (BBC)",
-     "Surprises in Union and Club Brugge's line-ups for the top clash (Tu Futbolero)"
+     "Kevin Rodríguez and Tresoldi share points: Union 2-2 Brugge (Tu Futbolero)",
+     "Rele’s USG Extend Unbeaten Run (iDiski Times)"
     ]
    },
    {
@@ -101,159 +112,314 @@
      "Bundesliga: Absturz von Union Berlin immer schlimmer (BILD)",
      "Daghim: „Wir sind glücklich“ (TSG Hoffenheim)"
     ]
-   },
-   {
-    "tema": "ajax",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-20T09:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Ajax loopt pijnlijk puntenverlies op uit bij Go Ahead Eagles in jacht op koploper PSV (De Telegraaf)",
-     "Míchel legt uit waarom hij Bissouma niet eerder naar de kant haalde tegen Go Ahead (Voetbal International)"
-    ]
    }
   ],
   "US": [
    {
-    "tema": "rockets vs raptors",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-20T11:40:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Rockets prepare for international incident vs. Raptors (Yahoo Sports)",
-     "Houston Rockets vs. Toronto Raptors game preview (The Dream Shake)"
-    ]
-   },
-   {
-    "tema": "tommy tremble",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-20T11:40:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Week 15 Fantasy football sleepers: Jalen Coker could provide the spark for a championship run (CBS Sports)",
-     "Fantasy Start or Sit: Jalen Coker, Bryce Young, and Tommy Tremble (Yahoo Sports)"
-    ]
-   },
-   {
-    "tema": "panthers schedule",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-20T11:40:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Week 15 Inactives vs. Cincinnati: Darren Waller out again this week (Carolina Panthers)",
-     "Bucky Irving officially inactive vs. Saints (NBC Sports)"
-    ]
-   },
-   {
-    "tema": "kyle pitts",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-20T11:40:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "NFL Fantasy 2026 Start 'Em, Sit 'Em: Tight ends for Week 15 (NFL.com)",
-     "Fantasy football rankings for Week 15: Tight end (ESPN)"
-    ]
-   },
-   {
-    "tema": "jaxson dart",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-20T11:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Jaxson Dart’s girlfriend Marissa Ayers debunks biggest ‘misconception’ about dating Giants star (Yahoo)",
-     "Jaxson Dart’s Girlfriend Marissa Ayers Reveals the Unexpected Way They Met After Failed DM Slide (Exclusive) (People.com)"
-    ]
-   },
-   {
-    "tema": "jaylen wright",
+    "tema": "kevin mccallister",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-20T11:40:00-08:00",
+    "desde": "2026-12-20T12:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Jaylen Wright (shoulder) questionable to return (NBC Sports)",
-     "Dolphins down to their fourth RB after another injury hits the room (Yahoo Sports)"
+     "'Home Alone' sequel with Macaulay Culkin in the works: Where the original cast is now (Fox News)",
+     "18 faces from the Home Alone cast: where are they now? (PinkNews)"
     ]
    },
    {
-    "tema": "jacory croskey-merritt",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-20T11:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Jacory Croskey-Merritt exits in Q3 vs. Falcons (NBC Sports)",
-     "Commanders vs. Falcons | How to watch, listen, stream (Washington Commanders)"
-    ]
-   },
-   {
-    "tema": "nico collins",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-20T11:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "What to Expect From Nico Collins Against the Jaguars in Week 15 (Yahoo Sports)",
-     "Marvin Harrison Jr. Fantasy Football Week 15: Stats and Projections vs. Jaguars (FanDuel)"
-    ]
-   },
-   {
-    "tema": "john metchie iii",
+    "tema": "jack campbell update",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-20T11:30:00-08:00",
-    "deporte_probable": true,
+    "desde": "2026-12-20T12:30:00-08:00",
+    "deporte_probable": false,
     "titulares": [
-     "Fantasy football rankings for Week 15: Kicker (ESPN)",
-     "NFL Fantasy 2026 Start 'Em, Sit 'Em: Kickers for Week 15 (NFL.com)"
+     "Jack Campbell's neck injury shook the Lions. His spirit still lifts them | Opinion (USA Today)"
     ]
    },
    {
-    "tema": "ben sauls",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-20T11:20:00-08:00",
+    "tema": "tj watt",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-20T12:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Giants forced to bench their kicker over bizarre issue: One glaring weakness the team couldn't fix (CBS Sports)",
-     "Week 15 Tracker: Latest news, notes & roster moves (Giants.com)"
+     "Photo: Pittsburgh Steelers T.J. Watt Sacks Ravens Jacoby Brissett - PIT2026122002 (UPI.com)",
+     "Photo: Pittsburgh Steelers T.J. Watt Sacks Ravens Jacoby Brissett - PIT2026122003 (UPI.com)"
+    ]
+   },
+   {
+    "tema": "colton hood",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "After ‘borderline begging’, Colton Hood taking advantage of kick return opportunity (Big Blue View)",
+     "New York Giants mailbag: J.J. McCarthy, Matt Nagy, run game, injuries, more (Big Blue View)"
+    ]
+   },
+   {
+    "tema": "kylian mbappé",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Kylian Mbappe’s Girlfriend Shares Glimpse of Birthday Celebrations as Real Madrid Star Turns 28 (Yahoo)",
+     "Mbappé turns 28 years old (Real Madrid CF | Web Oficial)"
+    ]
+   },
+   {
+    "tema": "mbappe",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Kylian Mbappe and Real Madrid are still not being shown on TV in China. What happens next? (The New York Times)",
+     "Tebas optimistic Real Madrid's China TV blackout can end this month (Reuters)"
+    ]
+   },
+   {
+    "tema": "tyrone tracy jr.",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Tyrone Tracy Jr. or Xavier Gipson: Who Should I Start in Week 15? Fantasy Football (RotoBaller)",
+     "Giants RB Cam Skattebo Faces Ball Security Test Before Browns (Yahoo Sports)"
+    ]
+   },
+   {
+    "tema": "erin andrews",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Erin Andrews on Her Grueling IVF Journey, Life as a Working Mom and the Power of Giving Back (Us Weekly)",
+     "Erin Andrews, 48, shares heartbreaking update on journey to baby No. 2: ‘I’m mad at my body’ (Yahoo)"
+    ]
+   },
+   {
+    "tema": "savion williams",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more (ESPN)",
+     "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts (CBS Sports)"
+    ]
+   },
+   {
+    "tema": "lukas van ness",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Packers list three questionable, rule out four vs. Dolphins | Week 15 Injury Report (Green Bay Packers – packers.com)",
+     "Packers place Karl Brooks on injured list, elevate Mazi Smith, Drake Dabney vs Dolphins (PackersNews.com)"
     ]
    }
   ],
   "ES": [
    {
-    "tema": "bushwick",
+    "tema": "cronología de deportivo la coruña contra real madrid",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-20T11:50:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-20T12:30:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "NYC juvenile detention leader stepping down after child's death in custody (Gothamist)",
-     "Leader Of Acs Steps Down Just Weeks After Child Dies At Brooklyn Juvenile Detention Center (News12 | New Jersey)"
+     "Deportivo de A Coruña vs Real Madrid: Spanish La Liga stats & head-to-head (BBC)",
+     "CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga (Managing Madrid)"
     ]
    },
    {
-    "tema": "policia",
+    "tema": "bil nsongo",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-20T11:50:00-08:00",
+    "desde": "2026-12-20T12:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El joven que iba con el fallecido por un disparo de un policía en San Javier: «No íbamos armados, pero mataron a mi amigo» (La Verdad)",
-     "Los padres de Bilal, abatido por la Policía de San Javier en un robo: \"Lo tenían que arrestar, pero dispararon a la cabeza\" (El Español)"
+     "En el nombre de Bil Nsongo: el recado del Dépor tras las confusiones con el apellido del camerunés (DXT Campeón)",
+     "ANTONIO HIDALGO ESPERA \"UN AMBIENTE GRANDE, DE DÍA GRANDE, DE DÍA DE ILUSIÓN\" (RC Deportivo)"
+    ]
+   },
+   {
+    "tema": "kylian mbappé",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Ester Expósito rompe su discreción con Kylian Mbappé: el gesto que muchos leen como su declaración más pública (Diez Minutos ES)",
+     "Ester Expósito felicita a Mbappé por su 28 cumpleaños con 'The Best', de Tina Turner, y un corazón rojo (El Economista)"
+    ]
+   },
+   {
+    "tema": "atalanta",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Atalanta - Napoli LIVE. Serie A latest updates (MARCA)",
+     "Preview: Atalanta BC vs Napoli - prediction, team news, lineups (Sports Mole)"
+    ]
+   },
+   {
+    "tema": "carlos gonzález",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-20T12:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Carlos González, actor de 'La bola negra': \"Lo he pasado un poquito mal. Las marcas de ropa con más nivel no han querido trabajar conmigo, pese al boom de la película de Los Javis\" (Semana)",
+     "Carlos González denuncia el rechazo de las marcas de ropa de lujo hacia él por su talla: \"Lo he pasado mal\" (El Periódico)"
+    ]
+   },
+   {
+    "tema": "aubameyang",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-20T12:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "¡Mbappé o Aubameyang marcan, a 7.50 euros! Aprovecha la Mega Cuota de Betway (Jornada Perfecta)",
+     "Aubameyang Credits Diet and Rest for Form at 37 (BeritaJejaring.co.id)"
+    ]
+   },
+   {
+    "tema": "nets - wizards",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-20T12:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Preview: Wizards play Nets on Sunday in Brooklyn (Bullets Forever)",
+     "Brooklyn plays Washington, looks to stop home slide (FOX Sports)"
+    ]
+   },
+   {
+    "tema": "problemas del milenio",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-20T12:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses (EL PAÍS)",
+     "OpenAI anuncia la prueba de otro de los grandes enigmas matemáticos de la historia: la conjetura de Birch y Swinnerton-Dye (El Mundo)"
+    ]
+   },
+   {
+    "tema": "tiempo de mañana",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-20T12:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "AEMET: el tiempo en Níjar para mañana, lunes 21 de diciembre, al detalle (El Confidencial)",
+     "El sol regresará este domingo a Cabo de Gata, aunque el viento y el fuerte oleaje aconsejan precaución (La Crónica del Parque)"
+    ]
+   },
+   {
+    "tema": "pierre-emerick aubameyang",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-20T12:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Aubameyang Credits Diet and Rest for Form at 37 (BeritaJejaring.co.id)",
+     "Deportivo La Coruña: Aubameyang reveals the secret to his longevity (Foot-Africa.com)"
+    ]
+   }
+  ],
+  "AR": [
+   {
+    "tema": "precio dolar hoy",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-20T12:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Dólar blue, dólar hoy: a cuánto cotizan el viernes 18 de diciembre de 2026 (Página|12)",
+     "Dólar blue hoy: a cuánto opera este domingo 20 de diciembre (Ambito)"
+    ]
+   },
+   {
+    "tema": "copa argentina 2027",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Copa Argentina 2027: los 64 equipos clasificados y cuándo es el sorteo (Olé)",
+     "La Copa Argentina puede regalar un cruce mendocino en los 32avos de final (MDZ Online)"
+    ]
+   },
+   {
+    "tema": "nets - wizards",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Preview: Wizards play Nets on Sunday in Brooklyn (Bullets Forever)",
+     "Brooklyn plays Washington, looks to stop home slide (FOX Sports)"
+    ]
+   },
+   {
+    "tema": "arsenal de sarandi",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-20T12:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Fue fundado por los Moyano, tiene 17 años de vida y va por su tercer ascenso consecutivo (TyC Sports)",
+     "El super Arse presente para el partido decisivo (Olé)"
+    ]
+   },
+   {
+    "tema": "napoli vs",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-20T12:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Serie A Wk 16 Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more (Football Italia)",
+     "Manna: ‘Napoli need players 100 per cent focused’ as Rrahmani and De Bruyne absent (OneFootball)"
+    ]
+   },
+   {
+    "tema": "farid chaâl",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-20T12:00:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Un arquero le salvó la vida a un defensor del equipo rival en pleno partido (TyC Sports)",
+     "Video: un jugador se desplomó en pleno partido en África, el árbitro no frenó el juego y el arquero rival le salvó la vida (TN)"
+    ]
+   },
+   {
+    "tema": "schalke 04",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-20T12:00:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "FC Schalke 04 – Bor. Mönchengladbach im Liveticker (Sport Bild)",
+     "Fußball-Bundesliga: 2:1 - Schalke jubelt im Abstiegskracher gegen Gladbach spät (DIE ZEIT)"
     ]
    },
    {
     "tema": "posiciones de alavés contra elche c. f.",
-    "volumen": "5000+",
-    "volumen_min": 5000,
-    "desde": "2026-12-20T11:40:00-08:00",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-20T11:50:00-08:00",
     "deporte_probable": true,
     "titulares": [
      "Alavés vs. Elche - Game Highlights (ESPN)",
@@ -261,192 +427,106 @@
     ]
    },
    {
-    "tema": "recreativo don benito",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-20T11:40:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Recuerdos y solidaridad en el Nuevo Colombino (Recreativo de Huelva)",
-     "Recre-Don Benito: Resumen, resultado y goles (Huelva Información)"
-    ]
-   },
-   {
-    "tema": "clasificacion segunda",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-20T11:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Así acaba el Córdoba CF el 2026 en la clasificación de Segunda División: la permanencia encarrilada y la llama del play off sigue viva (ABC)",
-     "El Córdoba CF sueña con una Navidad en 'play off' (elDiario.es)"
-    ]
-   },
-   {
-    "tema": "ayuntamiento",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-20T11:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": []
-   },
-   {
-    "tema": "álvaro fidalgo",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-20T11:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Los dos inviernos de Fidalgo (Muchodeporte)",
-     "Álvaro Fidalgo aprovecha su oportunidad y discute un guion invernal casi escrito: \"No sobra\" (Estadio Deportivo)"
-    ]
-   },
-   {
     "tema": "deportivo - real madrid",
-    "volumen": "50000+",
-    "volumen_min": 50000,
+    "volumen": "20000+",
+    "volumen_min": 20000,
     "desde": "2026-12-20T11:10:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo (Diario AS)",
-     "Deportivo - Real Madrid EN VIVO | Mbappé hoy en directo en LaLiga (MARCA)"
+     "Deportivo - Real Madrid, en directo | Última hora de LALIGA EA Sports en vivo hoy (MARCA)",
+     "Deportivo - Real Madrid en directo, el partido de LaLiga en vivo (EL PAÍS)"
     ]
    },
    {
-    "tema": "castellón - granada",
+    "tema": "atalanta - napoli",
     "volumen": "2000+",
     "volumen_min": 2000,
     "desde": "2026-12-20T11:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Castellón - Granada, en directo: LaLiga Hypermotion hoy en vivo (Diario AS)",
-     "Pablo Hernández: «Queremos despedir el año con una victoria en casa, con nuestra gente» (CD Castellón)"
-    ]
-   },
-   {
-    "tema": "atalanta - napoli",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-20T11:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "LIVE Atalanta-Napoli alle 20.45, le ufficiali: Allegri si affida a McTominay, Sarri con Kessie (La Gazzetta dello Sport)",
-     "Atalanta-Napoli, le formazioni ufficiali (Fantacalcio)"
-    ]
-   }
-  ],
-  "AR": [
-   {
-    "tema": "schalke 04 - mönchengladbach",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-20T11:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Deutliche Proteste bei Schalke – Gladbach: Fans machen ihren Unmut deutlich (DerWesten)",
-     "Kleindienst in der Startelf (Borussia Mönchengladbach)"
-    ]
-   },
-   {
-    "tema": "deportivo - real madrid",
-    "volumen": "5000+",
-    "volumen_min": 5000,
-    "desde": "2026-12-20T11:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Deportivo - Real Madrid en directo | Última hora de LALIGA EA Sports en vivo hoy (MARCA)",
-     "¡EN VIVO! Real Madrid visita al Deportivo con la necesidad de ganar en LaLiga (ESPN Argentina)"
-    ]
-   },
-   {
-    "tema": "atalanta - napoli",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-20T11:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Atalanta-Napoli, formazioni ufficiali: De Bruyne in panchina (365Scores)",
-     "Atalanta, Bellanova tiene alta la guardia: \"Ancora tanto da migliorare\" (TUTTOmercatoWEB)"
-    ]
-   },
-   {
-    "tema": "psv",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-20T11:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "LIVE eredivisie | Koploper PSV wil profiteren van misstap naaste belager Ajax, laatste eredivisieduel van 2026 onderweg (AD.nl)",
-     "MATCHDAY | Peter Bosz wijzigt PSV op liefst zeven(!) plekken (PSVFans)"
-    ]
-   },
-   {
-    "tema": "raúl padovani murió",
-    "volumen": "5000+",
-    "volumen_min": 5000,
-    "desde": "2026-12-20T10:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Murió el cantante Raúl Padovani, ídolo de “Música en libertad” (Infobae)",
-     "Murió un reconocido cantante y actor que se hizo famoso con “Música en libertad” (TN)"
-    ]
-   },
-   {
-    "tema": "mauricio macri",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-20T10:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "El guiño de Mauricio Macri a Carlos Tevez antes de su despedida (El Litoral)",
-     "“En algún momento vas a dirigir a Boca”: el mensaje de Macri a Tevez antes de su despedida (Cadena 3 Argentina)"
-    ]
-   },
-   {
-    "tema": "atalanta",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-20T10:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Serie A Wk 16 Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more (Football Italia)",
-     "Atalanta-Napoli, Sunday in Serie A: Napoli arrive with six absences (Tu Futbolero)"
-    ]
-   },
-   {
-    "tema": "dolar blue hoy argentina",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-20T10:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Dólar oficial hoy: a cuánto cotiza en los bancos de la City este martes 8 de diciembre (El Cronista)"
-    ]
-   },
-   {
-    "tema": "manchester united vs",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-20T10:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Man United star pictured in training ahead of Arsenal game after missing Crystal Palace (Daily Cannon)",
-     "\"What are you thinking?\", \"This manager is undercover\" - Manchester United fans react to star's exclusion from XI for Arsenal clash (Sportskeeda)"
-    ]
-   },
-   {
-    "tema": "cristian pavón",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-20T10:00:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Fin de la novela: Cristian Pavón vuelve al fútbol argentino y ya tiene equipo (TyC Sports)",
-     "Oficial: Cristian Pavón es refuerzo de Talleres de Córdoba (Olé)"
+     "Atalanta-Napoli 1-2 LIVE, il risultato in diretta (Sky Sport)",
+     "Atalanta-Napoli, perché solo Sportiello indossa la tradizionale maglia nerazzurra? (DAZN)"
     ]
    }
   ],
   "MX": [
+   {
+    "tema": "cardinals - jets",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-20T12:30:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Jets vs Cardinals LIVE, NFL Score Updates and Touchdowns (VAVEL.com)",
+     "Aaron Glenn credits Jets players for staying healthy in 2026 (AOL.com)"
+    ]
+   },
+   {
+    "tema": "kylian mbappé",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Kylian Mbappe’s Girlfriend Shares Glimpse of Birthday Celebrations as Real Madrid Star Turns 28 (Yahoo)",
+     "Mbappe vs. Messi vs. Ronaldo: Comparing their career stats at the age of 28 (Planet Football)"
+    ]
+   },
+   {
+    "tema": "julio iglesias",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Julio Iglesias reaparece en Punta Cana: al volante de un carrito de golf y junto a un viejo amigo (ABC)",
+     "Julio Iglesias reaparece en Punta Cana junto al expresidente dominicano Hipólito Mejía, al que le une una buena amistad (HOLA)"
+    ]
+   },
+   {
+    "tema": "openai",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-20T12:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "OpenAI faces harsher demands from lenders as doubts about its future grow (Financial Times)",
+     "OpenAI faces harsher demands from lenders, FT reports (Reuters)"
+    ]
+   },
+   {
+    "tema": "raptors - rockets",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-20T12:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Rockets vs Raptors LIVE, Score Updates, Stats and NBA Play-by-Play (0-0) (VAVEL.com)",
+     "Houston Rockets vs. Toronto Raptors game preview (The Dream Shake)"
+    ]
+   },
+   {
+    "tema": "pensión bienestar adultos mayores",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-20T12:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Feliz noticia para pensionados del IMSS e ISSSTE: aumenta el monto del Fondo de Pensiones para el Bienestar a partir del 1 de enero y superará los $18,000 (Ambito)",
+     "¿Hay pago de la Pensión Bienestar en Navidad? Calendario oficial de pagos de los Programas Bienestar (MARCA)"
+    ]
+   },
+   {
+    "tema": "floyd mayweather jr.",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-20T12:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Tracking Mayweather's route from billionaire to bankruptcy target (ESPN)",
+     "Floyd Mayweather Faces Involuntary Bankruptcy Filing: Creditors Claim $15M in Unpaid Debts (Complex)"
+    ]
+   },
    {
     "tema": "nets - wizards",
     "volumen": "200+",
@@ -454,7 +534,7 @@
     "desde": "2026-12-20T11:50:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Wizards vs Nets LIVE, Score Updates, Stats and NBA Play-by-Play (VAVEL.com)",
+     "Wizards vs Nets LIVE, Score Updates, Stats and NBA Play-by-Play (21-17) (VAVEL.com)",
      "Brooklyn plays Washington, looks to stop home slide (FOX Sports)"
     ]
    },
@@ -465,95 +545,19 @@
     "desde": "2026-12-20T11:40:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Alavés vs Elche: Spanish La Liga stats & head-to-head (BBC)",
+     "Alavés vs. Elche - Game Highlights (ESPN)",
      "Preview: Alaves vs Elche - prediction, team news, lineups (Sports Mole)"
     ]
    },
    {
     "tema": "michelle núñez ponce",
-    "volumen": "500+",
-    "volumen_min": 500,
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-20T11:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "FGR cumple orden de aprehensión contra ex alcaldesa de Valle de Bravo por operaciones con recursos ilícitos (La Jornada)",
-     "Nuevo frente abierto para la exalcaldesa de Valle de Bravo por una casa millonaria (EL PAÍS)"
-    ]
-   },
-   {
-    "tema": "pierre emerick aubameyang",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-20T11:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Deportivo La Coruña: Aubameyang reveals the secret to his longevity (Foot-Africa.com)",
-     "Aubameyang reveals the secret to his brilliance at… | Yalla Shoot (YSscores)"
-    ]
-   },
-   {
-    "tema": "chelsea vs aston villa",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-20T11:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Alan Shearer gives exciting Chelsea vs Aston Villa prediction as Nicolas Jackson point made (Football London)",
-     "Unai Emery looks ahead to Blues battle (Aston Villa)"
-    ]
-   },
-   {
-    "tema": "atalanta",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-20T11:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Preview: Atalanta BC vs Napoli - prediction, team news, lineups (Sports Mole)",
-     "Atalanta-Napoli, Sunday in Serie A: Napoli arrive with six absences (Tu Futbolero)"
-    ]
-   },
-   {
-    "tema": "deportivo vs. barcelona",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-20T11:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Real Madrid: alineación y qué saber vs Deportivo (ESPN México)",
-     "Deportivo - Real Madrid en directo | Última hora de LALIGA EA Sports en vivo hoy (MARCA)"
-    ]
-   },
-   {
-    "tema": "deportivo - real madrid",
-    "volumen": "20000+",
-    "volumen_min": 20000,
-    "desde": "2026-12-20T11:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Real Madrid: alineación y qué saber vs Deportivo (ESPN México)",
-     "Deportivo - Real Madrid en directo | Última hora de LALIGA EA Sports en vivo hoy (MARCA)"
-    ]
-   },
-   {
-    "tema": "atalanta - napoli",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-20T11:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Atalanta-Napoli: Formazioni ufficiali e Cronaca in diretta (Virgilio)",
-     "Atalanta, Bellanova tiene alta la guardia: \"Ancora tanto da migliorare\" (TUTTOmercatoWEB)"
-    ]
-   },
-   {
-    "tema": "psv vs",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-20T11:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Dónde ver el PSV - PEC Zwolle: canal de TV, streaming, hora de inicio y estado de forma de ambos equipos (Goal.com)"
+     "Nuevo frente abierto para la exalcaldesa de Valle de Bravo por una casa millonaria (EL PAÍS)",
+     "FGR cumple orden de aprehensión contra ex alcaldesa de Valle de Bravo por operaciones con recursos ilícitos (La Jornada)"
     ]
    }
   ]
