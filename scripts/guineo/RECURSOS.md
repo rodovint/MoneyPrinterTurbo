@@ -775,3 +775,4 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 
 ## Un solo video por reel (Mui, 20/12/2026 — todos los agentes, reemplaza la entrega doble del 18/12)
 - Mui: "mándame una sola, no gastes tanto uso". Se entrega SOLO el mp4 completo, el que se sube a las redes (y solo ese se copia a Descargas\guineo-reels). No se hace ni se manda la versión liviana para celular, salvo que Mui la pida para un video que no le abra.
+- (Mui 20/12, reel de Daniel Betancourth) Andrea leyó "7.000" como "siete cero cero cero": toda cifra con punto de miles que diga una voz sintética lleva "dicho" en letras ("siete mil"); el "texto" sigue en cifras. Y no repetir la misma palabra en el reel aunque no sea en frases seguidas cuando suena cerca del cierre ("Noches Amarillas" y "Noche Amarilla" en la pregunta). Mui regraba el reel entero en el audio 101.
