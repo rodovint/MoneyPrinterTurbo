@@ -1,23 +1,23 @@
 [
  {
-  "titulo": "Emelec tricampeón en Casa Blanca: un 20 de diciembre de 2015",
-  "etiqueta": "UN DÍA COMO HOY · 20/12/2015",
-  "club": "emelec",
+  "titulo": "Barcelona SC vs Universitario en Lima: el viaje que el club borró",
+  "etiqueta": "BARCELONA SC · PRETEMPORADA 2027",
+  "club": "barcelona",
   "boton": true,
   "franja": [
-   "FINAL DEL CAMPEONATO 2015",
-   "LIGA DE QUITO VS EMELEC",
-   "ESTADIO RODRIGO PAZ DELGADO"
+   "NOCHE CREMA 2027",
+   "MONUMENTAL DE ATE · LIMA",
+   "PRETEMPORADA TORERA"
   ],
   "escenas": [
    {
-    "texto": "Un 20 de diciembre, Casa Blanca se quedó muda, y el Bombillo hizo historia.",
-    "foto": "img/emelec-hincha.png",
+    "texto": "Barcelona anunció un viaje a Lima, y al día siguiente borró el anuncio.",
+    "foto": "img/reels-1812/bsc-hincha.png",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "titular",
-     "sobre": "UN DÍA COMO HOY",
-     "texto": "CASA BLANCA MUDA"
+     "sobre": "BARCELONA SC",
+     "texto": "EL VIAJE QUE BORRARON"
     },
     "suspenso": true,
     "inicio": 1.1,
@@ -25,169 +25,134 @@
    },
    {
     "voz": "andrea",
-    "texto": "Llegaba con ventaja: 3-1 en Portoviejo, con doblete de Ángel Mena.",
-    "foto": "img/emelec-estadio.png",
+    "texto": "El rival sería Universitario, en la presentación de su plantel.",
+    "foto": "img/reels-1412/maleta.png",
     "movimiento": "paneo_der",
     "resaltar": [
-     "3-1",
-     "Mena"
+     "Universitario"
     ],
     "grafico": {
-     "tipo": "marcador",
+     "tipo": "partido",
      "equipos": [
       {
-       "nombre": "EMELEC",
-       "color": "#0B4EA2",
-       "escudo": "img/escudos/emelec.png",
-       "goles": 3
+       "nombre": "UNIVERSITARIO",
+       "color": "#8B1E2D"
       },
       {
-       "nombre": "LIGA DE QUITO",
-       "color": "#1A1A1A",
-       "escudo": "img/escudos/liga-de-quito.png",
-       "goles": 1
+       "nombre": "BARCELONA SC",
+       "color": "#1A1A1A"
       }
      ],
-     "pie": "IDA · 16/12/2015 · PORTOVIEJO"
-    },
-    "transicion": "barrido"
-   },
-   {
-    "voz": "andrea",
-    "texto": "En Quito, Liga necesitaba 2 goles para darle vuelta a la serie.",
-    "foto": "img/emelec-estadio.png",
-    "credito": "Imágenes: DirecTV Sports",
-    "movimiento": "zoom_out",
-    "resaltar": [
-     "2 goles"
-    ],
-    "grafico": {
-     "tipo": "ninguno"
+     "hora": "16/01",
+     "pie": "NOCHE CREMA · LIMA"
     },
     "transicion": "glitch"
    },
    {
     "voz": "andrea",
-    "texto": "Pasaban los minutos, y el arco de Esteban Dreer seguía en cero.",
-    "foto": "img/emelec-hincha.png",
-    "movimiento": "subir",
+    "texto": "Y en el banco crema espera un técnico que ya fue campeón con los toreros.",
+    "foto": "img/reels-1412/maleta.png",
+    "movimiento": "zoom_out",
     "resaltar": [
-     "cero"
+     "campeón"
     ],
     "grafico": {
      "tipo": "titular",
-     "sobre": "ARCO ELÉCTRICO",
-     "texto": "NI UNO MÁS"
+     "sobre": "EN EL BANCO CREMA",
+     "texto": "UN VIEJO CONOCIDO"
     },
     "sticker": "alerta",
-    "transicion": "zoom"
-   },
-   {
-    "voz": "andrea",
-    "texto": "Terminó 0-0, y los eléctricos levantaron su tercer título seguido.",
-    "foto": "img/emelec-estadio.png",
-    "credito": "Imágenes: DirecTV Sports",
-    "movimiento": "quieto",
-    "resaltar": [
-     "tercer título"
-    ],
-    "grafico": {
-     "tipo": "ninguno"
-    },
-    "destello": true,
-    "transicion": "flash"
-   },
-   {
-    "voz": "andrea",
-    "texto": "Miler Bolaños, goleador del torneo con 25 tantos, alzó la copa.",
-    "foto": "img/emelec-estadio.png",
-    "movimiento": "zoom_in",
-    "resaltar": [
-     "25"
-    ],
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "25",
-     "texto": "GOLES DE BOLAÑOS"
-    },
-    "sticker": "confeti",
-    "hinchada": true,
-    "transicion": "rota",
-    "dicho": "Míler Bolaños, goleador del torneo con veinticinco tantos, alzó la copa."
-   },
-   {
-    "voz": "andrea",
-    "texto": "Antes, solo El Nacional lo había logrado, y hoy está en Segunda Categoría.",
-    "foto": "img/reels-1812/vitrina-vieja.png",
-    "movimiento": "paneo_izq",
-    "resaltar": [
-     "El Nacional"
-    ],
-    "grafico": {
-     "tipo": "titular",
-     "sobre": "TRICAMPEONES",
-     "texto": "EL OTRO YA CAYÓ"
-    },
-    "tono": "recuerdo",
     "transicion": "barrido"
    },
    {
-    "texto": "En 2013, 2014 y 2015, Emelec ganó todo, y es el único tricampeón en primera.",
-    "foto": "img/emelec-hincha.png",
-    "movimiento": "zoom_out",
+    "texto": "Fabián Bustos, el que le dio la estrella 16 en 2020.",
+    "foto": "img/reels-1812/vitrina-vieja.png",
+    "movimiento": "subir",
     "resaltar": [
-     "único"
+     "16"
     ],
     "grafico": {
-     "tipo": "cifra",
-     "valor": "3",
-     "texto": "TÍTULOS SEGUIDOS",
-     "fichas": [
-      {
-       "num": "2013",
-       "texto": "CAMPEÓN"
-      },
-      {
-       "num": "2014",
-       "texto": "CAMPEÓN"
-      },
-      {
-       "num": "2015",
-       "texto": "CAMPEÓN"
-      }
-     ]
+     "tipo": "escudo",
+     "escudo": "img/escudos/Barcelonasc.png",
+     "sobre": "FABIÁN BUSTOS · 2020",
+     "texto": "LA ESTRELLA 16"
     },
-    "confeti_guineo": true,
-    "tono": "celebracion",
+    "destello": true,
     "transicion": "flash",
     "inicio": 5.56,
     "fin": 8.97
    },
    {
     "voz": "andrea",
-    "texto": "Síguenos para revivir noches azules como esta.",
-    "foto": "img/emelec-estadio.png",
-    "credito": "Video: El Universo",
-    "movimiento": "subir",
+    "texto": "Serían 2 amistosos en Lima, el 16 y el 17 de enero.",
+    "foto": "img/reels-1412/maleta.png",
+    "movimiento": "quieto",
+    "resaltar": [
+     "16",
+     "17"
+    ],
     "grafico": {
-     "tipo": "ninguno"
+     "tipo": "cifra",
+     "valor": "2",
+     "texto": "AMISTOSOS EN LIMA",
+     "fichas": [
+      {
+       "num": "16",
+       "texto": "ENERO"
+      },
+      {
+       "num": "17",
+       "texto": "ENERO"
+      }
+     ]
     },
-    "hinchada": true,
+    "transicion": "zoom"
+   },
+   {
+    "voz": "andrea",
+    "texto": "Además, por las lluvias en Santa Elena, la pretemporada podría mudarse a Perú.",
+    "foto": "img/reels-1812/bsc-tienda.png",
+    "movimiento": "paneo_izq",
+    "resaltar": [
+     "lluvias"
+    ],
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "PRETEMPORADA",
+     "texto": "¿SALINAS O PERÚ?"
+    },
+    "sticker": "pregunta",
+    "transicion": "rota"
+   },
+   {
+    "voz": "andrea",
+    "texto": "El club todavía no explicó por qué quitó las publicaciones.",
+    "foto": "img/reels-1812/bsc-hincha.png",
+    "movimiento": "zoom_in",
+    "resaltar": [
+     "no explicó"
+    ],
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "SIN RESPUESTA",
+     "texto": "SILENCIO EN EL ÍDOLO"
+    },
+    "tono": "urgente",
     "transicion": "glitch"
    },
    {
-    "texto": "¿Volverá el Bombillo a ser tricampeón?",
-    "foto": "img/emelec-hincha.png",
-    "movimiento": "paneo_der",
+    "texto": "Síguenos para saber qué pasa con el Ídolo. ¿Debe Barcelona ir a Lima ante Bustos?",
+    "foto": "img/reels-1412/maleta.png",
+    "movimiento": "zoom_out",
     "grafico": {
      "tipo": "ninguno"
     },
-    "sticker": "pregunta",
+    "sticker": "check",
     "opciones": [
      "SÍ",
      "NO"
     ],
-    "transicion": "zoom",
+    "transicion": "barrido",
     "inicio": 9.6,
     "fin": 13.42
    }
