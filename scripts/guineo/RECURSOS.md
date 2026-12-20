@@ -782,3 +782,7 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 ## Escudos e imágenes que faltan: buscarlos, bajarlos y, si no aparecen, pedirlos en la lista (Mui, 20/12/2026 — todos los agentes)
 - Si falta un escudo o una imagen para un reel, el agente lo BUSCA (Commons con ESCUDO_COMMONS o foto_commons verificada, la web, la habilidad descargar-videos con la laptop) y lo DESCARGA y guarda en el repo (lotes/img/escudos/<slug>.png sin fondo, lotes/img/AAAA-MM-DD/…) ANTES de generar. Nunca generar una tarjeta sin escudos o una escena sin la imagen solo porque no estaba en el repo.
 - Si no lo encuentra, se lo pide a Mui y lo pone en la LISTA DE COSAS QUE NECESITA PARA EL REEL (el primer mensaje del Paso B, con el nombre exacto con el que se guardará), no al final ni después de generar.
+
+## Miler Bolaños se pronuncia "Míler" (Mui, 20/12/2026 — todos los agentes)
+- En el reel de Emelec tricampeón, Andrea dijo "Mailer" Bolaños. Se pronuncia como se escribe en español: "Míler". Toda frase con voz sintética (Andrea, Luis o el clon) que diga Miler lleva "dicho" con "Míler"; el texto en pantalla queda "Miler". revisar_lote.py lo marca como ERROR.
+- Regla general: nombres ecuatorianos o latinos con forma de nombre inglés (Miler, Byron, Jefferson, Kevin, Brayan, Jackson, Washington…) se revisan antes de generar y llevan "dicho" escrito como se dice en Ecuador si la voz los puede leer en inglés.

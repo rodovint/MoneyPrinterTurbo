@@ -74,6 +74,8 @@ def revisar_reel(r, n, base):
         donde = f"{pre} escena {i}"
         if "xavi" in p and "chavi" not in dicho:
             err.append(f"{donde}: Xavi sin \"dicho\" con 'Chavi' (Mui 17/11)")
+        if re.search(r"\bmiler\b", p) and str(e.get("voz", "")).lower() in ("andrea", "luis", "mui") and "miler" not in dicho:
+            err.append(f"{donde}: Miler sin \"dicho\" con 'Míler' (la voz dice 'Mailer'; se pronuncia como se escribe, Mui 20/12)")
         voz = str(e.get("voz", "")).lower()
         if re.search(r"\btri\b", p) and voz in ("andrea", "luis") and "tri" not in dicho.replace("trí", "tri"):
             av.append(f"{donde}: 'Tri' con Andrea sin \"dicho\" ('la Trí'); mejor que la diga Mui (30/11)")
