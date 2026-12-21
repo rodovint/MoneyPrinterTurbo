@@ -92,7 +92,7 @@
     "grafico": {
      "tipo": "cita",
      "texto": "El proyecto deportivo fue lo principal, no vi que fuera serio.",
-     "autor": "Sebastián Rodríguez, 2023 (Radio Redonda)"
+     "autor": "Sebastián Rodríguez, 2023"
     },
     "destello": true,
     "resaltar": [
@@ -137,6 +137,190 @@
     "credito": "Foto: vía @Celestesxmundo",
     "resaltar": [
      "volver"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Emelec vs Barcelona 2014: la final del siglo, un día como hoy",
+  "etiqueta": "UN DÍA COMO HOY · 21.12.2014",
+  "club": "emelec",
+  "franja": [
+   "LA FINAL DEL SIGLO",
+   "CAMPEONATO ECUATORIANO 2014",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Un 21 de diciembre, Guayaquil se paralizó por la final que llamaron del siglo.",
+    "dicho": "Un veintiuno de diciembre, Guayaquil se paralizó por la final que llamaron del siglo.",
+    "voz": "mui",
+    "foto": "img/2026-12-21/capwell-explota.png",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "LA FINAL DEL SIGLO",
+     "sobre": "UN DÍA COMO HOY"
+    },
+    "tono": "recuerdo"
+   },
+   {
+    "texto": "Emelec y Barcelona jugaban una de sus únicas 2 finales oficiales.",
+    "dicho": "Emelec y Barcelona jugaban una de sus únicas dos finales oficiales.",
+    "voz": "andrea",
+    "foto": "img/2026-12-21/hermanos-frente.png",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "EMELEC",
+       "color": "#0047AB",
+       "escudo": "img/escudos/emelec.png"
+      },
+      {
+       "nombre": "BARCELONA SC",
+       "color": "#1A1A1A",
+       "escudo": "img/escudos/Barcelonasc.png"
+      }
+     ],
+     "hora": "FINAL",
+     "pie": "CAMPEONATO ECUATORIANO 2014"
+    },
+    "resaltar": [
+     "finales"
+    ]
+   },
+   {
+    "texto": "En la ida, en el Monumental, Ismael Blanco empató sobre el final.",
+    "voz": "andrea",
+    "foto_commons": "Emelec 0 River 1 (9).jpg",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "BARCELONA SC",
+       "color": "#1A1A1A",
+       "escudo": "img/escudos/Barcelonasc.png",
+       "goles": 1
+      },
+      {
+       "nombre": "EMELEC",
+       "color": "#0047AB",
+       "escudo": "img/escudos/emelec.png",
+       "goles": 1
+      }
+     ],
+     "pie": "IDA · ESTADIO MONUMENTAL"
+    },
+    "resaltar": [
+     "Blanco"
+    ]
+   },
+   {
+    "texto": "Tres días después, todo se definía en el Capwell.",
+    "voz": "mui",
+    "foto": "img/2026-12-21/capwell-explota.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "suspenso": true,
+    "sticker": "pregunta",
+    "resaltar": [
+     "Capwell"
+    ]
+   },
+   {
+    "texto": "Muy temprano, Barcelona se quedó con 10: expulsaron a Álex Bolaños.",
+    "dicho": "Muy temprano, Barcelona se quedó con diez: expulsaron a Álex Bolaños.",
+    "voz": "andrea",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "ROJA TEMPRANA",
+     "sobre": "LA VUELTA"
+    },
+    "sticker": "alerta",
+    "foto_commons": "Emelec 0 River 1 (9).jpg"
+   },
+   {
+    "texto": "Y del otro lado estaba su hermano, Miler, con hambre de gol.",
+    "dicho": "Y del otro lado estaba su hermano, Míler, con hambre de gol.",
+    "voz": "mui",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "resaltar": [
+     "hermano"
+    ],
+    "foto": "img/2026-12-21/hermanos-frente.png"
+   },
+   {
+    "texto": "Ángel Mena marcó 1, Miler hizo 2, y el Capwell estalló con un 3 a 0.",
+    "dicho": "Ángel Mena marcó uno, Míler hizo dos, y el Capwell estalló con un tres a cero.",
+    "voz": "andrea",
+    "foto": "img/2026-12-21/copa-azul.png",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "EMELEC",
+       "color": "#0047AB",
+       "escudo": "img/escudos/emelec.png",
+       "goles": 3
+      },
+      {
+       "nombre": "BARCELONA SC",
+       "color": "#1A1A1A",
+       "escudo": "img/escudos/Barcelonasc.png",
+       "goles": 0
+      }
+     ],
+     "pie": "MENA · BOLAÑOS 2 · 21.12.2014"
+    },
+    "destello": true,
+    "resaltar": [
+     "3",
+     "0"
+    ]
+   },
+   {
+    "texto": "Fue la estrella 12 y el bicampeonato para el equipo de Gustavo Quinteros.",
+    "dicho": "Fue la estrella doce y el bicampeonato para el equipo de Gustavo Quinteros.",
+    "voz": "andrea",
+    "foto": "img/2026-12-21/copa-azul.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "12",
+     "texto": "ESTRELLAS · BICAMPEÓN"
+    },
+    "sticker": "confeti",
+    "resaltar": [
+     "bicampeonato"
+    ]
+   },
+   {
+    "texto": "Síguenos para recordar más clásicos como este.",
+    "voz": "andrea",
+    "foto_commons": "Emelec 0 River 1 (9).jpg",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "ninguno"
+    }
+   },
+   {
+    "texto": "¿Fue la final del siglo la mejor noche del Bombillo?",
+    "voz": "mui",
+    "foto": "img/2026-12-21/capwell-explota.png",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "resaltar": [
+     "noche"
     ]
    }
   ]
