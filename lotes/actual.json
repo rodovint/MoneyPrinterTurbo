@@ -1,213 +1,132 @@
 [
  {
-  "titulo": "Liga de Quito vs Manchester United 2008: la noche de Yokohama",
-  "etiqueta": "UN DÍA COMO HOY · 21.12.2008",
-  "club": "liga",
+  "titulo": "Sebastián Rodríguez vuelve a Emelec para 2027",
+  "etiqueta": "EMELEC · MERCADO 2027",
+  "club": "emelec",
   "franja": [
-   "MUNDIAL DE CLUBES 2008",
-   "YOKOHAMA · JAPÓN",
+   "EMELEC · MERCADO 2027",
+   "EL PEDIDO DE ALFREDO ARIAS",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "Un 21 de diciembre, Liga de Quito quedó a 1 partido de ser campeón del mundo.",
-    "dicho": "Un veintiuno de diciembre, Liga de Quito quedó a un partido de ser campeón del mundo.",
+    "texto": "Arias pidió jugadores uruguayos, y el primero sería un viejo conocido del Capwell.",
     "voz": "mui",
+    "foto": "img/2026-12-21/sebas-cara.png",
+    "foco": [
+     0.33,
+     0.19
+    ],
     "grafico": {
      "tipo": "titular",
-     "texto": "LA NOCHE DE YOKOHAMA",
-     "sobre": "UN DÍA COMO HOY"
+     "texto": "PEGA LA VUELTA",
+     "sobre": "EMELEC 2027"
     },
-    "tono": "recuerdo",
-    "foto_commons": "Estadio de LDU Tribuna E.jpg"
+    "credito": "Foto: vía @Celestesxmundo"
    },
    {
-    "texto": "De negro entero, enfrentó al Manchester United de Cristiano Ronaldo.",
-    "dicho": "De negro entero, enfrentó al Mánchester Iunáited de Cristiano Ronaldo.",
+    "texto": "Celestes por el mundo publicó que Sebastián Rodríguez vuelve a Emelec.",
     "voz": "andrea",
-    "grafico": {
-     "tipo": "partido",
-     "equipos": [
-      {
-       "nombre": "LIGA DE QUITO",
-       "color": "#1A1A1A",
-       "escudo": "img/escudos/liga-de-quito.png"
-      },
-      {
-       "nombre": "MAN. UNITED",
-       "color": "#DA291C",
-       "escudo": "img/escudos/manchester-united.png"
-      }
-     ],
-     "hora": "FINAL",
-     "pie": "MUNDIAL DE CLUBES · YOKOHAMA 2008"
-    },
-    "resaltar": [
-     "negro"
-    ],
-    "foto": "img/reels-1812/vitrina-vieja.png"
-   },
-   {
-    "texto": "Cevallos sostenía el cero, y el gigante inglés no encontraba el camino.",
-    "voz": "mui",
-    "grafico": {
-     "tipo": "ninguno"
-    },
-    "resaltar": [
-     "Cevallos"
-    ],
-    "foto_commons_categoria": "Nemanja Vidić",
-    "foto_n": 1
-   },
-   {
-    "texto": "Al arrancar el segundo tiempo, Vidić se fue expulsado tras chocar con Bieler.",
-    "dicho": "Al arrancar el segundo tiempo, Vídich se fue expulsado tras chocar con Bíeler.",
-    "voz": "andrea",
-    "foto_commons_categoria": "Nemanja Vidić",
-    "foto_n": 0,
-    "grafico": {
-     "tipo": "titular",
-     "texto": "ROJA PARA VIDIĆ",
-     "sobre": "SEGUNDO TIEMPO"
-    },
-    "sticker": "alerta"
-   },
-   {
-    "texto": "Con un hombre más, los albos empezaron a soñar en Japón.",
-    "voz": "mui",
+    "foto": "img/capturas/celestes-sebas-vertical.png",
     "movimiento": "zoom_in",
     "grafico": {
      "tipo": "ninguno"
     },
-    "suspenso": true,
+    "credito": "Captura de X · Celestes por el mundo (@Celestesxmundo)",
     "resaltar": [
-     "soñar"
-    ],
-    "foto": "img/reels-1712/puerta-mundial.png"
+     "Sebastián",
+     "Rodríguez"
+    ]
    },
    {
-    "texto": "Pero a los 73 minutos, Rooney definió tras un pase de Cristiano.",
-    "dicho": "Pero a los setenta y tres minutos, Runi definió tras un pase de Cristiano.",
+    "texto": "Llegó en 2020, y en 3 temporadas terminó con la cinta de capitán.",
+    "dicho": "Llegó en dos mil veinte, y en tres temporadas terminó con la cinta de capitán.",
     "voz": "andrea",
+    "foto_commons": "Emelec 0 River 1 (9).jpg",
     "grafico": {
-     "tipo": "retro",
-     "titulo": "EL GOL DE ROONEY",
-     "local": {
-      "nombre": "MAN. UNITED",
-      "color": "#DA291C",
-      "color2": "#FFFFFF"
-     },
-     "rival": {
-      "nombre": "LIGA",
-      "color": "#1A1A1A"
-     },
-     "jugadores": [
-      {
-       "id": "7",
-       "equipo": "local",
-       "x": 70,
-       "y": 30,
-       "nombre": "CRISTIANO"
-      },
-      {
-       "id": "10",
-       "equipo": "local",
-       "x": 38,
-       "y": 20,
-       "nombre": "ROONEY",
-       "destacado": true
-      },
-      {
-       "id": "1",
-       "equipo": "rival",
-       "x": 50,
-       "y": 3,
-       "arquero": true
-      }
-     ],
-     "balon": "7",
-     "pasos": [
-      {
-       "balon": [
-        40,
-        16
-       ],
-       "flecha": "pase",
-       "texto": "PASE DE CRISTIANO",
-       "mover": {
-        "10": [
-         40,
-         16
-        ]
-       }
-      },
-      {
-       "balon": [
-        56,
-        -2
-       ],
-       "flecha": "tiro",
-       "gol": true,
-       "texto": "DEFINE ROONEY"
-      }
-     ],
-     "marcador": {
-      "local": "MUN",
-      "rival": "LDU",
-      "antes": [
-       0,
-       0
-      ],
-      "despues": [
-       1,
-       0
-      ],
-      "minuto": "73'"
-     }
+     "tipo": "escudo",
+     "escudo": "img/escudos/emelec.png",
+     "texto": "CAPITÁN 2020-2022",
+     "sobre": "SU PRIMERA ETAPA"
     },
-    "destello": true
-   },
-   {
-    "texto": "Fue 1 a 0 ante 68.682 personas, y Manso se llevó el Balón de Bronce.",
-    "dicho": "Fue uno a cero ante sesenta y ocho mil seiscientas ochenta y dos personas, y Manso se llevó el Balón de Bronce.",
-    "voz": "andrea",
-    "grafico": {
-     "tipo": "marcador",
-     "equipos": [
-      {
-       "nombre": "MAN. UNITED",
-       "color": "#DA291C",
-       "escudo": "img/escudos/manchester-united.png",
-       "goles": 1
-      },
-      {
-       "nombre": "LIGA DE QUITO",
-       "color": "#1A1A1A",
-       "escudo": "img/escudos/liga-de-quito.png",
-       "goles": 0
-      }
-     ],
-     "pie": "21.12.2008 · YOKOHAMA"
-    },
-    "tono": "recuerdo",
     "resaltar": [
-     "Bronce"
-    ],
-    "foto_commons_categoria": "Wayne Rooney",
-    "foto_n": 1
+     "capitán"
+    ]
    },
    {
-    "texto": "Síguenos para recordar más partidos que marcaron a nuestro fútbol.",
+    "texto": "En la Libertadores 2022, le hizo 3 goles a Táchira en una sola noche.",
+    "dicho": "En la Libertadores dos mil veintidós, le hizo tres goles a Táchira en una sola noche.",
     "voz": "andrea",
-    "movimiento": "paneo_der",
+    "foto": "img/reels-1512/posse-gol.png",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "3",
+     "texto": "GOLES A TÁCHIRA"
+    },
+    "sticker": "confeti",
+    "resaltar": [
+     "3"
+    ]
+   },
+   {
+    "texto": "Pero su salida dejó una frase que en el Bombillo no se olvida.",
+    "voz": "mui",
+    "foto": "img/2026-12-21/sebas-emelec.png",
+    "foco": [
+     0.44,
+     0.27
+    ],
+    "movimiento": "zoom_out",
     "grafico": {
      "tipo": "ninguno"
     },
-    "foto": "img/reels-1812/vitrina-vieja.png"
+    "suspenso": true,
+    "sticker": "pregunta",
+    "credito": "Foto: vía @Celestesxmundo"
    },
    {
-    "texto": "¿Fue esa la mejor Liga de Quito de la historia?",
+    "texto": "En 2023 dijo que el proyecto deportivo, para él, no era serio.",
+    "dicho": "En dos mil veintitrés dijo que el proyecto deportivo, para él, no era serio.",
+    "voz": "andrea",
+    "foto": "img/reels-1412/maleta.png",
+    "grafico": {
+     "tipo": "cita",
+     "texto": "El proyecto deportivo fue lo principal, no vi que fuera serio.",
+     "autor": "Sebastián Rodríguez, 2023 (Radio Redonda)"
+    },
+    "destello": true,
+    "resaltar": [
+     "serio"
+    ]
+   },
+   {
+    "texto": "Su contrato con Danubio vence el 31 de diciembre, y Emelec aún no lo anuncia.",
+    "dicho": "Su contrato con Danubio vence el treinta y uno de diciembre, y Emelec aún no lo anuncia.",
+    "voz": "andrea",
+    "foto": "img/reels-1812/franco-mesa.png",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "AÚN NO ES OFICIAL",
+     "sobre": "OJO"
+    },
+    "sticker": "alerta",
+    "resaltar": [
+     "aún"
+    ]
+   },
+   {
+    "texto": "Síguenos para no perderte ningún fichaje de los eléctricos.",
+    "voz": "andrea",
+    "foto_commons": "Emelec 0 River 1 (9).jpg",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "ninguno"
+    }
+   },
+   {
+    "texto": "¿Debe volver Sebastián Rodríguez a Emelec?",
     "voz": "mui",
+    "foto": "img/2026-12-21/sebas-cara.png",
     "grafico": {
      "tipo": "ninguno"
     },
@@ -215,10 +134,10 @@
      "SÍ",
      "NO"
     ],
+    "credito": "Foto: vía @Celestesxmundo",
     "resaltar": [
-     "mejor"
-    ],
-    "foto_commons": "Estadio de LDU Tribuna E.jpg"
+     "volver"
+    ]
    }
   ]
  }
