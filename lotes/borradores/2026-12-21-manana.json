@@ -1,0 +1,168 @@
+[
+ {
+  "titulo": "Alfredo Arias y su primer pedido a Emelec",
+  "etiqueta": "EMELEC · MERCADO 2027",
+  "club": "emelec",
+  "franja": [
+   "ALFREDO ARIAS VUELVE A EMELEC",
+   "BICAMPEÓN CON JUNIOR DE BARRANQUILLA",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "El nuevo técnico de Emelec ya hizo su primer pedido, y lo dijo en televisión.",
+    "voz": "mui",
+    "foto": "privado/arias-emelec/cara-portada.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "EL PRIMER PEDIDO DE ARIAS",
+     "sobre": "EMELEC 2027"
+    },
+    "credito": "Imágenes: Teledoce · vía @RonaldPin_",
+    "foco": [
+     0.54,
+     0.43
+    ]
+   },
+   {
+    "texto": "Alfredo Arias llega de ser bicampeón con Junior, y habló en la tele uruguaya.",
+    "dicho": "Alfredo Arias llega de ser bicampeón con Yúnior, y habló en la tele uruguaya.",
+    "voz": "andrea",
+    "foto": "privado/arias-emelec/estudio.png",
+    "movimiento": "paneo_der",
+    "transicion": "barrido",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "resaltar": [
+     "bicampeón"
+    ],
+    "credito": "Imágenes: Teledoce · vía @RonaldPin_"
+   },
+   {
+    "texto": "«Siempre llevo jugadores uruguayos.»",
+    "voz": "andrea",
+    "video": "privado/arias-emelec/c1.mp4",
+    "transicion": "flash",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "credito": "Video: Alfredo Arias en Teledoce · vía @RonaldPin_"
+   },
+   {
+    "texto": "En su primera etapa le dio al Bombillo su último título, en 2017.",
+    "dicho": "En su primera etapa le dio al Bombillo su último título, en dos mil diecisiete.",
+    "voz": "andrea",
+    "foto": "privado/arias-emelec/gesto.png",
+    "movimiento": "zoom_out",
+    "transicion": "glitch",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/emelec.png",
+     "texto": "CAMPEÓN 2017",
+     "sobre": "SU ÚLTIMA ESTRELLA"
+    },
+    "sticker": "check",
+    "tono": "recuerdo",
+    "resaltar": [
+     "2017"
+    ]
+   },
+   {
+    "texto": "«Pido. Ojalá que me puedan escuchar.»",
+    "voz": "andrea",
+    "video": "privado/arias-emelec/c2.mp4",
+    "transicion": "flash",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "credito": "Video: Alfredo Arias en Teledoce · vía @RonaldPin_"
+   },
+   {
+    "texto": "Le preguntaron dónde los quiere, y no se guardó nada.",
+    "voz": "mui",
+    "foto": "privado/arias-emelec/manos.png",
+    "movimiento": "subir",
+    "transicion": "rota",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "suspenso": true,
+    "sticker": "pregunta",
+    "credito": "Imágenes: Teledoce · vía @RonaldPin_",
+    "resaltar": [
+     "nada"
+    ]
+   },
+   {
+    "texto": "«¿En qué puestos, Alfredo?» «La columna vertebral, toda.»",
+    "voz": "andrea",
+    "video": "privado/arias-emelec/c3.mp4",
+    "transicion": "flash",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "destello": true,
+    "resaltar": [
+     "columna",
+     "vertebral"
+    ],
+    "credito": "Video: Alfredo Arias en Teledoce · vía @RonaldPin_"
+   },
+   {
+    "texto": "El club debe cerca de 36 millones, y necesita 3 para inscribir jugadores.",
+    "dicho": "El club debe cerca de treinta y seis millones de dólares, y necesita tres para inscribir jugadores.",
+    "voz": "andrea",
+    "foto": "img/reels-1812/franco-mesa.png",
+    "movimiento": "zoom_in",
+    "transicion": "zoom",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "36",
+     "texto": "MILLONES DE DEUDA",
+     "fichas": [
+      {
+       "num": "3",
+       "texto": "PARA INSCRIBIR"
+      }
+     ]
+    },
+    "sticker": "alerta",
+    "credito": "Datos: Primicias (presidente José David Jiménez)"
+   },
+   {
+    "texto": "Sigue a Guineo Comunicaciones para no perderte el mercado de los eléctricos.",
+    "voz": "andrea",
+    "foto": "privado/arias-emelec/mira.png",
+    "movimiento": "paneo_izq",
+    "transicion": "barrido",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "resaltar": [
+     "Guineo"
+    ],
+    "credito": "Imágenes: Teledoce · vía @RonaldPin_"
+   },
+   {
+    "texto": "¿Le cumplirá Emelec el pedido a Arias?",
+    "voz": "mui",
+    "foto": "privado/arias-emelec/cara.png",
+    "movimiento": "zoom_out",
+    "transicion": "glitch",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "credito": "Imágenes: Teledoce · vía @RonaldPin_",
+    "resaltar": [
+     "pedido"
+    ]
+   }
+  ]
+ }
+]
