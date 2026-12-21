@@ -1,581 +1,886 @@
 [
-  {
-    "titulo": "Orense hizo respetar el 9 de Mayo ante Emelec",
-    "etiqueta": "LIGAPRO · MACHALA",
-    "club": "orense",
-    "audio": "audio/02",
-    "franja": [
-      "ESTADIO 9 DE MAYO",
-      "FORTÍN BANANERO",
-      "LIGAPRO SERIE A"
-    ],
-    "escenas": [
+ {
+  "titulo": "Atalanta vs Napoli 2-2: el VAR y los 2 goles salvados",
+  "etiqueta": "SERIE A · FECHA 16",
+  "franja": [
+   "ATALANTA VS NAPOLI",
+   "SERIE A · BÉRGAMO",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Napoli se puso adelante 2 veces en Bérgamo, y las 2 veces pasó lo mismo.",
+    "dicho": "Nápoli se puso adelante dos veces en Bérgamo, y las dos veces pasó lo mismo.",
+    "voz": "mui",
+    "foto_commons_categoria": "Scott McTominay",
+    "foto_n": 0,
+    "grafico": {
+     "tipo": "titular",
+     "texto": "ATALANTA VS NAPOLI",
+     "sobre": "SERIE A"
+    }
+   },
+   {
+    "texto": "El delantero danés abrió el marcador a los 15 minutos, con pase de Politano.",
+    "dicho": "El delantero danés abrió el marcador a los quince minutos, con pase de Politano.",
+    "voz": "andrea",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
       {
-        "texto": "Orense recibía a Emelec en Machala, con todo el estadio repleto de hinchas.",
-        "movimiento": "paneo_der",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "FORTÍN BANANERO",
-          "sobre": "LIGAPRO · MACHALA"
-        },
-        "hinchada": true
+       "nombre": "ATALANTA",
+       "color": "#111111",
+       "escudo": "img/escudos/atalanta.png",
+       "goles": 0
       },
       {
-        "texto": "El bombillo intentó imponer su juego, pero los machaleños cerraron todas las líneas.",
-        "movimiento": "zoom_in",
-        "transicion": "barrido",
-        "grafico": {
-          "tipo": "estadisticas",
-          "sobre": "DISPUTA DE BALÓN",
-          "local": {
-            "nombre": "ORENSE",
-            "color": "#1E8A4C",
-            "escudo": "img/escudos/orense.png"
-          },
-          "rival": {
-            "nombre": "EMELEC",
-            "color": "#0B4EA2",
-            "escudo": "img/escudos/emelec.png"
-          },
-          "filas": [
-            [
-              "POSESIÓN",
-              "51%",
-              "49%"
-            ],
-            [
-              "RECUPERACIONES",
-              16,
-              12
-            ]
-          ],
-          "fuente": "LigaPro"
-        }
-      },
-      {
-        "texto": "El vendaval verde atacó por bandas, y abrió el marcador con furia local.",
-        "movimiento": "subir",
-        "transicion": "flash",
-        "grafico": {
-          "tipo": "tv",
-          "titulo": "ATAQUE VERDE",
-          "local": {
-            "nombre": "ORENSE",
-            "color": "#1E8A4C"
-          },
-          "rival": {
-            "nombre": "EMELEC",
-            "color": "#0B4EA2"
-          },
-          "jugadores": [
-            {
-              "id": "7",
-              "equipo": "local",
-              "x": 15,
-              "y": 60
-            },
-            {
-              "id": "9",
-              "equipo": "local",
-              "x": 48,
-              "y": 45
-            },
-            {
-              "id": "4",
-              "equipo": "rival",
-              "x": 45,
-              "y": 30
-            },
-            {
-              "id": "1",
-              "equipo": "rival",
-              "x": 50,
-              "y": 5,
-              "arquero": true
-            }
-          ],
-          "balon": "7",
-          "pasos": [
-            {
-              "mover": {
-                "7": [
-                  20,
-                  30
-                ]
-              },
-              "balon": [
-                20,
-                30
-              ],
-              "flecha": "conduccion",
-              "texto": "DESBORDE"
-            },
-            {
-              "mover": {
-                "9": [
-                  50,
-                  15
-                ]
-              },
-              "balon": [
-                50,
-                15
-              ],
-              "flecha": "pase",
-              "texto": "CENTRO"
-            },
-            {
-              "balon": [
-                48,
-                -2
-              ],
-              "flecha": "tiro",
-              "gol": true,
-              "texto": "DEFINICIÓN"
-            }
-          ],
-          "marcador": {
-            "local": "ORE",
-            "rival": "EME",
-            "antes": [
-              0,
-              0
-            ],
-            "despues": [
-              1,
-              0
-            ],
-            "minuto": "38'"
-          }
-        }
-      },
-      {
-        "texto": "Emelec empató con drama, aunque Orense sentenció la victoria dos a uno definitivo.",
-        "movimiento": "zoom_out",
-        "transicion": "glitch",
-        "destello": true,
-        "grafico": {
-          "tipo": "marcador",
-          "equipos": [
-            {
-              "nombre": "ORENSE SC",
-              "color": "#1E8A4C",
-              "escudo": "img/escudos/orense.png",
-              "goles": 2
-            },
-            {
-              "nombre": "CS EMELEC",
-              "color": "#0B4EA2",
-              "escudo": "img/escudos/emelec.png",
-              "goles": 1
-            }
-          ],
-          "pie": "TRIUNFO BANANERO"
-        }
-      },
-      {
-        "texto": "Sigue a Guineo Comunicaciones, ¿crees que el nueve de mayo es un fortín?",
-        "movimiento": "quieto",
-        "transicion": "zoom",
-        "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/orense.png",
-          "texto": "MACHALA HACE RESPETAR LA CASA",
-          "sobre": "FORTÍN BANANERO"
-        },
-        "opciones": [
-          "SÍ",
-          "NO"
-        ]
+       "nombre": "NAPOLI",
+       "color": "#12A0D7",
+       "escudo": "img/escudos/napoli.png",
+       "goles": 1
       }
-    ]
-  },
-  {
-    "titulo": "Santos 0-1 Barcelona SC: la hazaña en Brasil 2017",
-    "etiqueta": "LIBERTADORES · CUARTOS",
-    "club": "barcelona",
-    "audio": "audio/03",
-    "franja": [
-      "VILA BELMIRO",
-      "JONATAN ÁLVEZ",
-      "SEMIFINAL AMÉRICA"
+     ],
+     "pie": "HØJLUND 15'"
+    },
+    "resaltar": [
+     "15"
     ],
-    "escenas": [
-      {
-        "texto": "Barcelona visitaba el mítico Vila Belmiro, buscando clasificar a semifinales de América.",
-        "movimiento": "subir",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "HAZAÑA EN BRASIL",
-          "sobre": "LIBERTADORES 2017"
-        }
-      },
-      {
-        "texto": "Santos presionaba con todo su poderío, mientras Banguera salvaba balones casi imposibles.",
-        "movimiento": "zoom_in",
-        "transicion": "rota",
-        "grafico": {
-          "tipo": "estadisticas",
-          "sobre": "CUARTOS DE FINAL",
-          "local": {
-            "nombre": "SANTOS",
-            "color": "#000000",
-            "escudo": "img/escudos/barcelona.png"
-          },
-          "rival": {
-            "nombre": "BARCELONA SC",
-            "color": "#FFD100",
-            "escudo": "img/escudos/barcelona.png"
-          },
-          "filas": [
-            [
-              "ATAJADAS",
-              2,
-              6
-            ],
-            [
-              "REMATES AL ARCO",
-              7,
-              4
-            ]
-          ],
-          "fuente": "CONMEBOL"
-        }
-      },
-      {
-        "texto": "Marcos Caicedo metió un centro perfecto, y Jonatan Álvez clavó un cabezazo letal.",
-        "movimiento": "paneo_izq",
-        "transicion": "flash",
-        "tono": "celebracion",
-        "grafico": {
-          "tipo": "retro",
-          "titulo": "CABEZAZO DE ÁLVEZ",
-          "local": {
-            "nombre": "SANTOS",
-            "color": "#222222"
-          },
-          "rival": {
-            "nombre": "BARCELONA",
-            "color": "#FFD100"
-          },
-          "jugadores": [
-            {
-              "id": "17",
-              "equipo": "rival",
-              "x": 10,
-              "y": 40
-            },
-            {
-              "id": "9",
-              "equipo": "rival",
-              "x": 48,
-              "y": 20
-            },
-            {
-              "id": "2",
-              "equipo": "local",
-              "x": 52,
-              "y": 18
-            },
-            {
-              "id": "1",
-              "equipo": "local",
-              "x": 50,
-              "y": 4,
-              "arquero": true
-            }
-          ],
-          "balon": "17",
-          "pasos": [
-            {
-              "balon": [
-                48,
-                20
-              ],
-              "flecha": "pase",
-              "texto": "CENTRO CAICEDO"
-            },
-            {
-              "balon": [
-                52,
-                -2
-              ],
-              "flecha": "tiro",
-              "gol": true,
-              "texto": "CABEZAZO ÁLVEZ"
-            }
-          ],
-          "marcador": {
-            "local": "SAN",
-            "rival": "BSC",
-            "antes": [
-              0,
-              0
-            ],
-            "despues": [
-              0,
-              1
-            ],
-            "minuto": "68'"
-          }
-        }
-      },
-      {
-        "texto": "El ídolo venció uno a cero en Brasil, logrando una clasificación heroica inolvidable.",
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
-        "destello": true,
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "1-0",
-          "texto": "GLOBAL DOS A UNO Y A SEMIFINALES"
-        }
-      },
-      {
-        "texto": "Sigue a Guineo Comunicaciones, ¿fue esta la mayor hazaña torera en Brasil?",
-        "movimiento": "quieto",
-        "transicion": "zoom",
-        "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/barcelona.png",
-          "texto": "BARCELONA HISTÓRICO EN AMÉRICA",
-          "sobre": "HAZAÑA EN BRASIL"
-        },
-        "opciones": [
-          "SÍ",
-          "NO"
-        ]
-      }
+    "foto_commons_categoria": "Rasmus Højlund",
+    "foto_n": 0
+   },
+   {
+    "texto": "Antes del descanso, Kessié empató de penal, tras una falta sobre Pasalić.",
+    "dicho": "Antes del descanso, Kesié empató de penal, tras una falta sobre Pásalich.",
+    "voz": "andrea",
+    "foto_commons_categoria": "Franck Kessié",
+    "foto_n": 0,
+    "grafico": {
+     "tipo": "alineacion",
+     "equipo": "ATALANTA",
+     "color": "#1E71B8",
+     "escudo": "img/escudos/atalanta.png",
+     "sobre": "ALINEACIÓN",
+     "esquema": "4-2-3-1",
+     "lineas": [
+      [
+       "Sportiello"
+      ],
+      [
+       "Kristensen",
+       "Scalvini",
+       "Bellanova",
+       "Zappacosta"
+      ],
+      [
+       "Kessié",
+       "Pasalić"
+      ],
+      [
+       "Elmas",
+       "De Ketelaere",
+       "Zalewski"
+      ],
+      [
+       "Krstović"
+      ]
+     ],
+     "dt": "Maurizio Sarri"
+    },
+    "resaltar": [
+     "penal"
     ]
-  },
-  {
-    "titulo": "Liga de Quito Campeón Copa Sudamericana 2023",
-    "etiqueta": "SUDAMERICANA · FINAL",
-    "club": "liga",
-    "audio": "audio/04",
-    "franja": [
-      "MALDONADO 2023",
-      "DIDA DOMÍNGUEZ",
-      "QUINTA ESTRELLA"
+   },
+   {
+    "texto": "Y en la última del primer tiempo, McTominay metió el cabezazo.",
+    "dicho": "Y en la última del primer tiempo, Mactómini metió el cabezazo.",
+    "voz": "andrea",
+    "grafico": {
+     "tipo": "tv",
+     "titulo": "EL CABEZAZO DEL 45+1'",
+     "local": {
+      "nombre": "NAPOLI",
+      "color": "#12A0D7",
+      "color2": "#FFFFFF"
+     },
+     "rival": {
+      "nombre": "ATALANTA",
+      "color": "#111111"
+     },
+     "jugadores": [
+      {
+       "id": "22",
+       "equipo": "local",
+       "x": 85,
+       "y": 30,
+       "nombre": "DI LORENZO"
+      },
+      {
+       "id": "8",
+       "equipo": "local",
+       "x": 48,
+       "y": 22,
+       "nombre": "McTOMINAY",
+       "destacado": true
+      },
+      {
+       "id": "4",
+       "equipo": "rival",
+       "x": 45,
+       "y": 15
+      },
+      {
+       "id": "1",
+       "equipo": "rival",
+       "x": 50,
+       "y": 3,
+       "arquero": true
+      }
+     ],
+     "balon": "22",
+     "pasos": [
+      {
+       "balon": [
+        50,
+        10
+       ],
+       "flecha": "pase",
+       "curva": true,
+       "texto": "CENTRO",
+       "mover": {
+        "8": [
+         50,
+         10
+        ]
+       }
+      },
+      {
+       "balon": [
+        47,
+        -2
+       ],
+       "flecha": "tiro",
+       "gol": true,
+       "texto": "CABEZAZO"
+      }
+     ],
+     "marcador": {
+      "local": "NAP",
+      "rival": "ATA",
+      "antes": [
+       1,
+       1
+      ],
+      "despues": [
+       2,
+       1
+      ],
+      "minuto": "45+1'"
+     }
+    }
+   },
+   {
+    "texto": "Pero el línea levantó la bandera, y todo quedó en manos del VAR.",
+    "voz": "mui",
+    "foto": "img/reels-1412/tension.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "suspenso": true,
+    "sticker": "alerta",
+    "resaltar": [
+     "VAR"
+    ]
+   },
+   {
+    "texto": "El gol valió, y Napoli se fue al descanso arriba.",
+    "dicho": "El gol valió, y Nápoli se fue al descanso arriba.",
+    "voz": "andrea",
+    "foto_commons_categoria": "Scott McTominay",
+    "foto_n": 1,
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "ATALANTA",
+       "color": "#111111",
+       "escudo": "img/escudos/atalanta.png",
+       "goles": 1
+      },
+      {
+       "nombre": "NAPOLI",
+       "color": "#12A0D7",
+       "escudo": "img/escudos/napoli.png",
+       "goles": 2
+      }
+     ],
+     "pie": "McTOMINAY 45+1'"
+    },
+    "sticker": "check",
+    "resaltar": [
+     "valió"
+    ]
+   },
+   {
+    "texto": "A los 65, Krstović empató con otro gol que el VAR tuvo que validar.",
+    "dicho": "A los sesenta y cinco, Krstóvich empató con otro gol que el VAR tuvo que validar.",
+    "voz": "andrea",
+    "foto_commons_categoria": "Nikola Krstović",
+    "foto_n": 0,
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "ATALANTA",
+       "color": "#111111",
+       "escudo": "img/escudos/atalanta.png",
+       "goles": 2
+      },
+      {
+       "nombre": "NAPOLI",
+       "color": "#12A0D7",
+       "escudo": "img/escudos/napoli.png",
+       "goles": 2
+      }
+     ],
+     "pie": "KRSTOVIĆ 65' · FINAL"
+    },
+    "destello": true,
+    "resaltar": [
+     "Krstović"
+    ]
+   },
+   {
+    "texto": "Síguenos para enterarte de partidos como este, apenas terminan.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "foto": "img/reels-1712/sorteo-hinchas.png"
+   },
+   {
+    "texto": "¿Merecía Napoli llevarse los 3 puntos de Bérgamo?",
+    "dicho": "¿Merecía Nápoli llevarse los tres puntos de Bérgamo?",
+    "voz": "mui",
+    "foto_commons_categoria": "Scott McTominay",
+    "foto_n": 0,
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
     ],
-    "escenas": [
-      {
-        "texto": "Liga de Quito buscaba su quinta estrella continental, frente a un durísimo Fortaleza.",
-        "movimiento": "paneo_der",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "LA QUINTA ESTRELLA",
-          "sobre": "FINAL SUDAMERICANA 2023"
-        }
-      },
-      {
-        "texto": "El conjunto brasileño pegó primero, pero Lisandro Alzugaray empató con un golazo zurdo.",
-        "movimiento": "zoom_in",
-        "transicion": "flash",
-        "grafico": {
-          "tipo": "tv",
-          "titulo": "EMPATE DE ALZUGARAY",
-          "local": {
-            "nombre": "FORTALEZA",
-            "color": "#1C3565"
-          },
-          "rival": {
-            "nombre": "LIGA",
-            "color": "#C8102E"
-          },
-          "jugadores": [
-            {
-              "id": "9",
-              "equipo": "rival",
-              "x": 25,
-              "y": 40
-            },
-            {
-              "id": "3",
-              "equipo": "local",
-              "x": 42,
-              "y": 25
-            },
-            {
-              "id": "1",
-              "equipo": "local",
-              "x": 50,
-              "y": 5,
-              "arquero": true
-            }
-          ],
-          "balon": "9",
-          "pasos": [
-            {
-              "mover": {
-                "9": [
-                  38,
-                  28
-                ]
-              },
-              "balon": [
-                38,
-                28
-              ],
-              "flecha": "conduccion",
-              "texto": "ENGANCHE"
-            },
-            {
-              "balon": [
-                52,
-                -2
-              ],
-              "flecha": "tiro",
-              "gol": true,
-              "texto": "ZURDAZO AL ÁNGULO"
-            }
-          ],
-          "marcador": {
-            "local": "FOR",
-            "rival": "LDU",
-            "antes": [
-              1,
-              0
-            ],
-            "despues": [
-              1,
-              1
-            ],
-            "minuto": "56'"
-          }
-        }
-      },
-      {
-        "texto": "El título se definió en los penales, donde la tensión paralizó a Ecuador.",
-        "movimiento": "subir",
-        "transicion": "rota",
-        "suspenso": true,
-        "grafico": {
-          "tipo": "cita",
-          "texto": "Confíen en mí, vamos a salir campeones",
-          "autor": "Alexander Domínguez, figura de la final"
-        }
-      },
-      {
-        "texto": "Dida Domínguez atajó tres penales decisivos, consagrando campeona a la gloriosa U.",
-        "movimiento": "zoom_out",
-        "transicion": "glitch",
-        "tono": "celebracion",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "3",
-          "texto": "PENALES ATAJADOS POR DIDA",
-          "fichas": [
-            {
-              "num": "1",
-              "texto": "Romero"
-            },
-            {
-              "num": "2",
-              "texto": "Augusto"
-            },
-            {
-              "num": "3",
-              "texto": "Tinga"
-            }
-          ]
-        }
-      },
-      {
-        "texto": "Sigue a Guineo Comunicaciones, ¿es Dida Domínguez el mejor arquero albo histórico?",
-        "movimiento": "quieto",
-        "transicion": "zoom",
-        "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/liga.png",
-          "texto": "LIGA DE QUITO REY DE COPAS",
-          "sobre": "QUINTA CORONA"
-        },
-        "opciones": [
-          "SÍ",
-          "NO"
-        ]
-      }
+    "resaltar": [
+     "Bérgamo"
     ]
-  },
-  {
-    "titulo": "Qatar 0-2 Ecuador: debut histórico en el Mundial 2022",
-    "etiqueta": "MUNDIAL · GRUPO A",
-    "club": "ecuador",
-    "audio": "audio/05",
-    "franja": [
-      "AL BAYT 2022",
-      "DOBLETE DE ENNER",
-      "HISTORIA PURA"
+   }
+  ]
+ },
+ {
+  "titulo": "Emelec y la asamblea de la SAD: la regla que cambia el 26 de diciembre",
+  "etiqueta": "EMELEC · ASAMBLEA SAD",
+  "club": "emelec",
+  "franja": [
+   "EMELEC · SOCIEDAD ANÓNIMA DEPORTIVA",
+   "SÁBADO 26 · ESTADIO CAPWELL",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Emelec necesitaba 1.364 socios para decidir su futuro, y fueron muy pocos.",
+    "dicho": "Emelec necesitaba mil trescientos sesenta y cuatro socios para decidir su futuro, y fueron muy pocos.",
+    "voz": "mui",
+    "foto_commons": "EMELEC GANA SU ESTRELLA NÚMERO 14 (38237079025).jpg",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "EMELEC SE JUEGA SU FUTURO",
+     "sobre": "ASAMBLEA SAD"
+    }
+   },
+   {
+    "texto": "La asamblea era para convertir al club en sociedad anónima deportiva.",
+    "voz": "andrea",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿CLUB O EMPRESA?",
+     "sobre": "LA PREGUNTA"
+    },
+    "resaltar": [
+     "sociedad",
+     "anónima"
     ],
-    "escenas": [
-      {
-        "texto": "Ecuador abría la Copa del Mundo en Qatar, desafiando toda la presión histórica.",
-        "movimiento": "paneo_der",
-        "grafico": {
-          "tipo": "titular",
-          "texto": "EL MUNDO MIRA A LA TRI",
-          "sobre": "QATAR 2022 · INAUGURACIÓN"
-        }
-      },
-      {
-        "texto": "El árbitro anuló un gol inicial, pero la Tri no bajó los brazos.",
-        "movimiento": "zoom_in",
-        "transicion": "glitch",
-        "tono": "urgente",
-        "grafico": {
-          "tipo": "cita",
-          "texto": "Gol anulado por fuera de juego milimétrico en el arranque",
-          "autor": "VAR FIFA, minuto 3"
-        }
-      },
-      {
-        "texto": "Enner Valencia no perdonó de penal, y luego liquidó con cabezazo impecable.",
-        "movimiento": "subir",
-        "transicion": "flash",
-        "destello": true,
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "2",
-          "texto": "GOLES EN EL DEBUT",
-          "fichas": [
-            {
-              "num": "16'",
-              "texto": "Penal"
-            },
-            {
-              "num": "31'",
-              "texto": "Cabezazo"
-            }
-          ]
-        }
-      },
-      {
-        "texto": "Ecuador derrotó dos a cero al anfitrión, quebrando un récord mundial de noventa años.",
-        "movimiento": "zoom_out",
-        "transicion": "barrido",
-        "tono": "celebracion",
-        "grafico": {
-          "tipo": "cifra",
-          "valor": "92",
-          "texto": "AÑOS SIN QUE UN ANFITRIÓN CAIGA EN EL DEBUT"
-        }
-      },
-      {
-        "texto": "Sigue a Guineo Comunicaciones, ¿es Enner Valencia el máximo ídolo de la Tri?",
-        "movimiento": "quieto",
-        "transicion": "zoom",
-        "grafico": {
-          "tipo": "escudo",
-          "escudo": "img/escudos/fef.png",
-          "texto": "ENNER GOLEADOR HISTÓRICO",
-          "sobre": "HAZAÑA MUNDIALISTA"
-        },
-        "opciones": [
-          "SÍ",
-          "NO"
-        ]
-      }
+    "foto_commons": "EMELEC GANA SU ESTRELLAS NÚMERO 14 (39087774772) (cropped).jpg"
+   },
+   {
+    "texto": "El 4 de diciembre, de 2.727 socios habilitados, aparecieron apenas 107.",
+    "dicho": "El cuatro de diciembre, de dos mil setecientos veintisiete socios habilitados, aparecieron apenas ciento siete.",
+    "voz": "andrea",
+    "foto": "img/reels-1512/granda-sillas.png",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "107",
+     "texto": "DE 2.727 SOCIOS"
+    },
+    "sticker": "equis",
+    "resaltar": [
+     "107"
     ]
-  }
+   },
+   {
+    "texto": "Pero en la segunda convocatoria, las reglas del juego son otras.",
+    "voz": "mui",
+    "foto_commons": "Emelec 0 River 1 (9).jpg",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "suspenso": true,
+    "sticker": "pregunta",
+    "resaltar": [
+     "otras"
+    ]
+   },
+   {
+    "texto": "Será el sábado 26 de diciembre, a las 9 de la mañana, en el Capwell.",
+    "dicho": "Será el sábado veintiséis de diciembre, a las nueve de la mañana, en el Capwell.",
+    "voz": "andrea",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/emelec.png",
+     "texto": "ASAMBLEA EXTRAORDINARIA",
+     "sobre": "SEGUNDA CONVOCATORIA"
+    },
+    "hora": "SÁB 26 · 09:00",
+    "foto": "img/reels-1512/granda-sillas.png"
+   },
+   {
+    "texto": "Primero se espera 1 hora, para ver si se completa el cuórum.",
+    "dicho": "Primero se espera una hora, para ver si se completa el cuórum.",
+    "voz": "andrea",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "1",
+     "texto": "HORA DE ESPERA"
+    },
+    "resaltar": [
+     "cuórum"
+    ],
+    "foto_commons": "EMELEC GANA SU ESTRELLA NÚMERO 14 (38237079025).jpg"
+   },
+   {
+    "texto": "Si no llegan, la asamblea igual se hace con los socios presentes.",
+    "voz": "mui",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "DECIDEN LOS QUE VAYAN",
+     "sobre": "LA REGLA"
+    },
+    "destello": true,
+    "resaltar": [
+     "presentes"
+    ],
+    "foto_commons": "Emelec 0 River 1 (9).jpg"
+   },
+   {
+    "texto": "Síguenos para estar al tanto de lo que pasa en los clubes grandes.",
+    "voz": "andrea",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "foto_commons": "EMELEC GANA SU ESTRELLAS NÚMERO 14 (39087774772) (cropped).jpg"
+   },
+   {
+    "texto": "¿Debe Emelec convertirse en sociedad anónima?",
+    "voz": "mui",
+    "foto_commons": "EMELEC GANA SU ESTRELLA NÚMERO 14 (38237079025).jpg",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "resaltar": [
+     "Emelec"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Ecuatorianos que le marcaron al Manchester United: Hincapié y Caicedo",
+  "etiqueta": "TOP 3 · ECUATORIANOS EN EL MUNDO",
+  "franja": [
+   "ECUATORIANOS EN LA PREMIER LEAGUE",
+   "HINCAPIÉ · CAICEDO",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Hincapié entró en un club especial: el de los ecuatorianos que le marcaron al United.",
+    "dicho": "Hincapié entró en un club especial: el de los ecuatorianos que le marcaron al Mánchester Iunáited.",
+    "voz": "mui",
+    "foto_commons": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "LE MARCARON AL UNITED",
+     "sobre": "TOP 3 ECUATORIANOS"
+    }
+   },
+   {
+    "texto": "En el puesto 3, mayo de 2022: Caicedo abrió el 4 a 0 del Brighton.",
+    "dicho": "En el puesto tres, mayo de dos mil veintidós: Caicedo abrió el cuatro a cero del Bráiton.",
+    "voz": "andrea",
+    "foto_commons": "Moises Caicedo 2022 (cropped).jpg",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "BRIGHTON",
+       "color": "#0057B8",
+       "escudo": "img/escudos/brighton.png",
+       "goles": 4
+      },
+      {
+       "nombre": "MAN. UNITED",
+       "color": "#DA291C",
+       "escudo": "img/escudos/manchester-united.png",
+       "goles": 0
+      }
+     ],
+     "pie": "07.05.2022 · PREMIER LEAGUE"
+    },
+    "resaltar": [
+     "Caicedo"
+    ]
+   },
+   {
+    "texto": "El número 2 es otra vez Moisés, ya con la camiseta del Chelsea.",
+    "dicho": "El número dos es otra vez Moisés, ya con la camiseta del Chélsi.",
+    "voz": "mui",
+    "foto_commons": "Moises Caicedo Ecuador v Germany 25 June 2026-051 (cropped).jpg",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "2",
+     "texto": "MOISÉS CAICEDO · 2024"
+    },
+    "resaltar": [
+     "Chelsea"
+    ]
+   },
+   {
+    "texto": "Noviembre de 2024: volea desde el borde del área para el 1 a 1.",
+    "dicho": "Noviembre de dos mil veinticuatro: volea desde el borde del área para el uno a uno.",
+    "voz": "andrea",
+    "foto": "img/reels-1712/tri-cordillera.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "MAN. UNITED",
+       "color": "#DA291C",
+       "escudo": "img/escudos/manchester-united.png",
+       "goles": 1
+      },
+      {
+       "nombre": "CHELSEA",
+       "color": "#034694",
+       "escudo": "img/escudos/chelsea.png",
+       "goles": 1
+      }
+     ],
+     "pie": "03.11.2024 · OLD TRAFFORD"
+    },
+    "sticker": "flecha",
+    "resaltar": [
+     "volea"
+    ]
+   },
+   {
+    "texto": "Y el número 1 es el más reciente, y el que más le dolió al United.",
+    "dicho": "Y el número uno es el más reciente, y el que más le dolió al Iunáited.",
+    "voz": "mui",
+    "foto_commons": "Piero Hincapié, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "suspenso": true,
+    "sticker": "pregunta"
+   },
+   {
+    "texto": "Este domingo, Hincapié cabeceó un centro de Ben White en el Emirates.",
+    "dicho": "Este domingo, Hincapié cabeceó un centro de Ben Uáit en el Emirates.",
+    "voz": "andrea",
+    "grafico": {
+     "tipo": "tv",
+     "titulo": "EL CABEZAZO DE HINCAPIÉ",
+     "local": {
+      "nombre": "ARSENAL",
+      "color": "#EF0107",
+      "color2": "#FFFFFF"
+     },
+     "rival": {
+      "nombre": "MAN. UNITED",
+      "color": "#1A1A1A"
+     },
+     "jugadores": [
+      {
+       "id": "4",
+       "equipo": "local",
+       "x": 86,
+       "y": 28,
+       "nombre": "WHITE"
+      },
+      {
+       "id": "5",
+       "equipo": "local",
+       "x": 42,
+       "y": 20,
+       "nombre": "HINCAPIÉ",
+       "destacado": true
+      },
+      {
+       "id": "6",
+       "equipo": "rival",
+       "x": 47,
+       "y": 13
+      },
+      {
+       "id": "1",
+       "equipo": "rival",
+       "x": 50,
+       "y": 3,
+       "arquero": true
+      }
+     ],
+     "balon": "4",
+     "pasos": [
+      {
+       "balon": [
+        46,
+        9
+       ],
+       "flecha": "pase",
+       "curva": true,
+       "texto": "CENTRO DE WHITE",
+       "mover": {
+        "5": [
+         46,
+         9
+        ]
+       }
+      },
+      {
+       "balon": [
+        53,
+        -2
+       ],
+       "flecha": "tiro",
+       "gol": true,
+       "texto": "¡CABEZAZO!"
+      }
+     ],
+     "marcador": {
+      "local": "ARS",
+      "rival": "MUN",
+      "antes": [
+       1,
+       0
+      ],
+      "despues": [
+       2,
+       0
+      ],
+      "minuto": "32'"
+     }
+    },
+    "resaltar": [
+     "Hincapié"
+    ]
+   },
+   {
+    "texto": "Arsenal ganó 3 a 2, y dejó al United último, con apenas 11 puntos.",
+    "dicho": "Arsenal ganó tres a dos, y dejó al Iunáited último, con apenas once puntos.",
+    "voz": "andrea",
+    "foto_commons": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "ARSENAL",
+       "color": "#EF0107",
+       "escudo": "img/escudos/arsenal.png",
+       "goles": 3
+      },
+      {
+       "nombre": "MAN. UNITED",
+       "color": "#1A1A1A",
+       "escudo": "img/escudos/manchester-united.png",
+       "goles": 2
+      }
+     ],
+     "pie": "20.12.2026 · EMIRATES"
+    },
+    "destello": true,
+    "resaltar": [
+     "último"
+    ]
+   },
+   {
+    "texto": "Síguenos para no perderte lo que hacen los nuestros afuera.",
+    "voz": "andrea",
+    "foto": "img/reels-1712/tri-cordillera.png",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "ninguno"
+    }
+   },
+   {
+    "texto": "¿Fue el de Hincapié el mejor de los 3 goles?",
+    "dicho": "¿Fue el de Hincapié el mejor de los tres goles?",
+    "voz": "mui",
+    "foto_commons": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "resaltar": [
+     "mejor"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Liga de Quito vs Manchester United 2008: la noche de Yokohama",
+  "etiqueta": "UN DÍA COMO HOY · 21.12.2008",
+  "club": "liga",
+  "franja": [
+   "MUNDIAL DE CLUBES 2008",
+   "YOKOHAMA · JAPÓN",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Un 21 de diciembre, Liga de Quito quedó a 1 partido de ser campeón del mundo.",
+    "dicho": "Un veintiuno de diciembre, Liga de Quito quedó a un partido de ser campeón del mundo.",
+    "voz": "mui",
+    "foto_commons_categoria": "Damián Manso",
+    "foto_n": 0,
+    "grafico": {
+     "tipo": "titular",
+     "texto": "LA NOCHE DE YOKOHAMA",
+     "sobre": "UN DÍA COMO HOY"
+    },
+    "tono": "recuerdo"
+   },
+   {
+    "texto": "De negro entero, enfrentó al Manchester United de Cristiano Ronaldo.",
+    "dicho": "De negro entero, enfrentó al Mánchester Iunáited de Cristiano Ronaldo.",
+    "voz": "andrea",
+    "foto_commons": "Estadio de LDU Tribuna E.jpg",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "LIGA DE QUITO",
+       "color": "#1A1A1A",
+       "escudo": "img/escudos/liga-de-quito.png"
+      },
+      {
+       "nombre": "MAN. UNITED",
+       "color": "#DA291C",
+       "escudo": "img/escudos/manchester-united.png"
+      }
+     ],
+     "hora": "FINAL",
+     "pie": "MUNDIAL DE CLUBES · YOKOHAMA 2008"
+    },
+    "resaltar": [
+     "negro"
+    ]
+   },
+   {
+    "texto": "Cevallos sostenía el cero, y el gigante inglés no encontraba el camino.",
+    "voz": "mui",
+    "foto_commons_categoria": "José Francisco Cevallos",
+    "foto_n": 0,
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "resaltar": [
+     "Cevallos"
+    ]
+   },
+   {
+    "texto": "Al arrancar el segundo tiempo, Vidić se fue expulsado tras chocar con Bieler.",
+    "dicho": "Al arrancar el segundo tiempo, Vídich se fue expulsado tras chocar con Bíeler.",
+    "voz": "andrea",
+    "foto_commons_categoria": "Nemanja Vidić",
+    "foto_n": 0,
+    "grafico": {
+     "tipo": "titular",
+     "texto": "ROJA PARA VIDIĆ",
+     "sobre": "SEGUNDO TIEMPO"
+    },
+    "sticker": "alerta"
+   },
+   {
+    "texto": "Con un hombre más, los albos empezaron a soñar en Japón.",
+    "voz": "mui",
+    "foto": "img/reels-1812/vitrina-vieja.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "suspenso": true,
+    "resaltar": [
+     "soñar"
+    ]
+   },
+   {
+    "texto": "Pero a los 73 minutos, Rooney definió tras un pase de Cristiano.",
+    "dicho": "Pero a los setenta y tres minutos, Runi definió tras un pase de Cristiano.",
+    "voz": "andrea",
+    "grafico": {
+     "tipo": "retro",
+     "titulo": "EL GOL DE ROONEY",
+     "local": {
+      "nombre": "MAN. UNITED",
+      "color": "#DA291C",
+      "color2": "#FFFFFF"
+     },
+     "rival": {
+      "nombre": "LIGA",
+      "color": "#1A1A1A"
+     },
+     "jugadores": [
+      {
+       "id": "7",
+       "equipo": "local",
+       "x": 70,
+       "y": 30,
+       "nombre": "CRISTIANO"
+      },
+      {
+       "id": "10",
+       "equipo": "local",
+       "x": 38,
+       "y": 20,
+       "nombre": "ROONEY",
+       "destacado": true
+      },
+      {
+       "id": "1",
+       "equipo": "rival",
+       "x": 50,
+       "y": 3,
+       "arquero": true
+      }
+     ],
+     "balon": "7",
+     "pasos": [
+      {
+       "balon": [
+        40,
+        16
+       ],
+       "flecha": "pase",
+       "texto": "PASE DE CRISTIANO",
+       "mover": {
+        "10": [
+         40,
+         16
+        ]
+       }
+      },
+      {
+       "balon": [
+        56,
+        -2
+       ],
+       "flecha": "tiro",
+       "gol": true,
+       "texto": "DEFINE ROONEY"
+      }
+     ],
+     "marcador": {
+      "local": "MUN",
+      "rival": "LDU",
+      "antes": [
+       0,
+       0
+      ],
+      "despues": [
+       1,
+       0
+      ],
+      "minuto": "73'"
+     }
+    },
+    "destello": true
+   },
+   {
+    "texto": "Fue 1 a 0 ante 68.682 personas, y Manso se llevó el Balón de Bronce.",
+    "dicho": "Fue uno a cero ante sesenta y ocho mil seiscientas ochenta y dos personas, y Manso se llevó el Balón de Bronce.",
+    "voz": "andrea",
+    "foto_commons_categoria": "Damián Manso",
+    "foto_n": 1,
+    "grafico": {
+     "tipo": "marcador",
+     "equipos": [
+      {
+       "nombre": "MAN. UNITED",
+       "color": "#DA291C",
+       "escudo": "img/escudos/manchester-united.png",
+       "goles": 1
+      },
+      {
+       "nombre": "LIGA DE QUITO",
+       "color": "#1A1A1A",
+       "escudo": "img/escudos/liga-de-quito.png",
+       "goles": 0
+      }
+     ],
+     "pie": "21.12.2008 · YOKOHAMA"
+    },
+    "tono": "recuerdo",
+    "resaltar": [
+     "Bronce"
+    ]
+   },
+   {
+    "texto": "Síguenos para recordar más partidos que marcaron a nuestro fútbol.",
+    "voz": "andrea",
+    "foto_commons": "Estadio de LDU Tribuna E.jpg",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "ninguno"
+    }
+   },
+   {
+    "texto": "¿Fue esa la mejor Liga de Quito de la historia?",
+    "voz": "mui",
+    "foto_commons_categoria": "Damián Manso",
+    "foto_n": 0,
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "resaltar": [
+     "mejor"
+    ]
+   }
+  ]
+ }
 ]
