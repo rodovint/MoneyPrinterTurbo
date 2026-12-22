@@ -19,16 +19,23 @@ def tint(p,col,a=0.45,dark=0.35,blur=0):
     im=Image.open(p).convert('RGB').resize((W,H))
     if blur: im=im.filter(ImageFilter.GaussianBlur(blur))
     im=Image.blend(im,Image.new('RGB',(W,H),col),a); return Image.blend(im,Image.new('RGB',(W,H),BLK),dark)
-def guineo_bg():
-    im=Image.new('RGB',(W,H),(12,16,10)); lg=Image.open(R+'scripts/guineo/logo-guineo.png').convert('RGBA').resize((1100,1100))
-    lg.putalpha(lg.split()[3].point(lambda v:int(v*0.10))); im.paste(lg,(1150,-60),lg)
-    m=Image.linear_gradient('L').rotate(90).resize((W,H)).point(lambda v:int(v*0.18)); return Image.composite(Image.new('RGB',(W,H),GV),im,m)
-AKD=(0,51,153); GRANA=(140,20,40); ROJO=(200,16,46); AZUL=(0,56,140); PATRIA=(150,150,150); AGUA=(0,120,70)
-BGS={'bokeh':tint(FD+'bokeh-estadio.png',BLK,0,0.1),'pizarra':tint(FD+'pizarra.png',BLK,0,0.05),'red':tint(FD+'red-arco.png',BLK,0,0.1),
- 'flujo':tint(FD+'flujo-verde.png',BLK,0,0.15),'rayos':tint(FD+'rayos-amarillos.png',BLK,0,0),'guineo':guineo_bg(),
- 'akd':tint(FD+'bokeh-estadio.png',AKD,0.55,0.3,4),'nacional':tint(FD+'bokeh-estadio.png',ROJO,0.55,0.3,4),'olmedo':tint(FD+'bokeh-estadio.png',ROJO,0.4,0.4,4),
- 'patria':tint(FD+'bokeh-estadio.png',PATRIA,0.5,0.35,4),'agua':tint(FD+'bokeh-estadio.png',AGUA,0.5,0.35,4),'liga':tint(FD+'flujo-verde.png',(20,20,60),0.4,0.3),
- 'egas':tint(FD+'pizarra.png',(30,30,30),0.3,0.2)}
+LOGO=Image.open(R+'scripts/guineo/logo-guineo.png').convert('RGBA')
+def wm(im,op=0.30,size=1000,pos=(1080,40)):
+    lg=LOGO.resize((size,size)); lg.putalpha(lg.split()[3].point(lambda v:int(v*op))); im=im.copy(); im.paste(lg,pos,lg); return im
+def grad(c1,c2):
+    m=Image.linear_gradient('L').rotate(90).resize((W,H)); v=Image.linear_gradient('L').resize((W,H)); m=Image.blend(m,v,0.5)
+    return Image.composite(Image.new('RGB',(W,H),c2),Image.new('RGB',(W,H),c1),m)
+def clubbg(c1,c2,op=0.26):
+    from PIL import ImageChops
+    b=Image.open(FD+'bokeh-estadio.png').convert('L').resize((W,H)).filter(ImageFilter.GaussianBlur(3)).point(lambda v:int(v*0.55))
+    im=ImageChops.screen(grad(c1,c2),Image.merge('RGB',(b,b,b))); return wm(im,op)
+def lift(p,g=1.35,op=0.26):
+    im=Image.open(p).convert('RGB').resize((W,H)).point(lambda v:min(255,int(255*(v/255)**(1/g)))); return wm(im,op)
+AKD=(0,51,153); GRANA=(140,20,40); ROJO=(200,16,46); AZUL=(0,56,140); PATRIA=(120,126,138); AGUA=(0,120,70)
+BGS={'bokeh':clubbg((18,40,96),(38,112,40)),'pizarra':lift(FD+'pizarra.png',1.25),'red':clubbg((150,24,24),(96,20,60)),'flujo':lift(FD+'flujo-verde.png',1.3),
+ 'rayos':tint(FD+'rayos-amarillos.png',BLK,0,0),'guineo':clubbg((14,60,16),(58,120,26),0.34),
+ 'akd':clubbg((6,34,110),(120,16,40)),'nacional':clubbg((150,10,34),(10,40,120)),'olmedo':clubbg((170,16,36),(20,50,140)),
+ 'patria':clubbg((66,72,86),(130,136,150)),'agua':clubbg((0,84,60),(16,110,170)),'liga':clubbg((24,30,90),(20,96,50)),'egas':clubbg((20,40,90),(110,90,10))}
 CUR=['bokeh']
 _bg=bg
 def bg(col=DARK,col2=None,split=False):
@@ -42,7 +49,7 @@ def ov(fn_draw):
     im=Image.new('RGBA',(W,H),(0,0,0,0)); fn_draw(ImageDraw.Draw(im),im); return im
 def chapter(title,concl=False):
     def f():
-        im=Image.new('RGB',(W,H),YEL if concl else BLK); LAST[0]=im.copy(); d=ImageDraw.Draw(im)
+        im=Image.new('RGB',(W,H),YEL) if concl else BGS['guineo'].copy(); LAST[0]=im.copy(); d=ImageDraw.Draw(im)
         d.rectangle([0,430,W,650],fill=BLK if concl else GV)
         T(d,(W//2,380),'CONCLUSIONES' if concl and title!='Conclusiones' else 'INFORME ESPECIAL',INT(40),BLK if concl else GV)
         T(d,(W//2,540),title.upper(),ANT(120),YEL if concl else BLK)
@@ -63,14 +70,14 @@ def cita(q1,q2,who,col=GV):
     def f():
         im=bg(); d=ImageDraw.Draw(im)
         d.rounded_rectangle([160,230,1760,820],30,fill=(10,10,10),outline=col,width=5)
-        T(d,(250,300),'“',ANT(220),col,'lm'); T(d,(W//2,450),q1,ANT(76),WH); T(d,(W//2,560),q2,ANT(76),WH); T(d,(W//2,720),'— '+who,INT(38),col)
+        T(d,(250,300),'“',ANT(220),col,'lm'); T(d,(W//2,450),q1,ANT(76),WH); T(d,(W//2,560),q2,ANT(76),WH); T(d,(W//2,720),'— '+who,INT(38),(255,170,170) if col==RED else col)
         return im
     return f
 def enum_list(title,items,k,col=GV,x0=260,w=1400,top=260,gap=130,size=42,tcol=None):
     def f():
         im=bg(); d=ImageDraw.Draw(im)
         if CUR[0]=='rayos': d.rectangle([0,125,W,235],fill=BLK)
-        T(d,(W//2,180),title,ANT(78),tcol or col,st=4)
+        T(d,(W//2,180),title,ANT(78),tcol or YEL,st=5)
         for i,(a,b) in enumerate(items[:k]):
             y=top+i*gap; d.rounded_rectangle([x0,y,x0+w,y+gap-22],22,fill=(16,16,16),outline=col,width=4)
             T(d,(x0+70,y+(gap-22)//2),a,ANT(64),col); T(d,(x0+150,y+(gap-22)//2),b,INT(size),WH,'lm')
@@ -78,7 +85,7 @@ def enum_list(title,items,k,col=GV,x0=260,w=1400,top=260,gap=130,size=42,tcol=No
     return f
 def enum2(title,items,k,col=RED,tcol=None):
     def f():
-        im=bg(); d=ImageDraw.Draw(im); T(d,(W//2,170),title,ANT(78),tcol or col,st=4)
+        im=bg(); d=ImageDraw.Draw(im); T(d,(W//2,170),title,ANT(78),tcol or YEL,st=5)
         for i,(a,b) in enumerate(items[:k]):
             cx=60+(i//5)*920; y=250+(i%5)*150
             d.rounded_rectangle([cx,y,cx+880,y+128],20,fill=(16,16,16),outline=col,width=4)
@@ -223,7 +230,7 @@ add(find('18 equipos',c),'enum',[enum_list('LA SERIE C DE LIGAPRO',[('18','equip
 add(find('la firmaron',c),'card',signers())
 add(find('para miguel',c),'card',cita('“Bajar de la B a la Segunda es','prácticamente desaparecer”','Miguel Ángel Loor, presidente de LigaPro'))
 setbg('egas'); add(find('del otro lado',c),'card',cita('“Muy peligrosa”: no a los cupos','a dedo ni por pagar','Francisco Egas, presidente de la FEF (paráfrasis)',RED))
-add(find('la propuesta se',c),'card',big('SE CAYÓ',None,RED))
+add(find('la propuesta se',c),'card',big('SE CAYÓ',None,WH))
 setbg('guineo'); add(find('si te gustan',c),'card',siguenos_mid())
 c=CH['Cómo lo hacen otros países']+1.4
 setbg('bokeh'); add(find('en sudamérica',c),'enum',[paises(k) for k in range(0,6)],[find('en sudamérica',c)+0.3,find('chile',c),find('perú',c),find('argentina',c),find('brasil',c),find('ecuador',c)])

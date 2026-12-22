@@ -1,0 +1,76 @@
+NA=9.3
+# (inicio, tipo, datos) — cada toma dura hasta el inicio de la siguiente; None = deja la escena de scenes.py
+def v(k,**p): return (k,p)
+TL=[
+(0.0,v('full',c='gol',ts=12.2,h='56 AÑOS',cr=['pat'])),(1.7,v('tv',c='gol',ts=31.2,h='VOLVIÓ A LA SERIE B',cr=['pat'],col='pat',bg='patria')),
+(3.24,v('crest',cr=['agu'],bg='agua',h='RÍO AGUARICO')),(4.44,v('img',i='selva',h='EN SOLO 4 AÑOS',cr=['agu'])),
+(5.6,v('full',c='copa',ts=15.2,h='UNOS FESTEJAN...',hc=WH)),(6.8,v('crest',cr=['akd','nac'],bg='akd',h='LA AKD Y EL ROJO')),(8.16,v('full',c='inv',ts=9.2,h='ATRAPADOS ABAJO')),
+(9.6,v('wall',h='+200 CLUBES',s='empiezan el ascenso cada año',tt=0.85)),(11.76,v('crest',cr=['pat','agu'],bg='guineo',h='SOLO 2 SUBEN',hc=YEL)),
+(13.88,v('full',c='hin',ts=8.2,h='¿SISTEMA JUSTO?',hc=WH,cr=['akd'])),(15.2,v('full',c='nac',ts=NA,h='¿O PIRÁMIDE ROTA?',crop=(0,20,576,324))),(16.7,None),
+# EL EMBUDO
+(24.0,v('tv',c='ini',ts=52,h='ASÍ SE JUEGA EL ASCENSO',cr=['fef'],col='bokeh',bg='guineo')),(26.3,v('full',c='ini',ts=33.6,h='1.er SEMESTRE',s='fase provincial')),
+(27.72,v('big',c='olm',ts=9,h='22 PROVINCIAS',s='cada una con su propio torneo',col='guineo',e='punch')),(29.64,v('tv',c='ini',ts=5,h='CADA ASOCIACIÓN ORGANIZA EL SUYO',cr=[],col='bokeh',bg='flujo',side='r')),
+(31.88,v('wall',h='MÁS CLUBES: GRUPOS',tt=0.7)),(34.36,v('tv',c='olm',ts=1.5,h='TODOS CONTRA TODOS',s='las provincias pequeñas',cr=['olm'],col='olm',bg='olmedo')),
+(36.6,None),(44.68,v('tv',c='min',ts=17.5,h='2.º SEMESTRE',cr=['min','akd'],col='akd',bg='akd')),(46.2,v('full',c='ini',ts=1,h='FASE NACIONAL',crop=None)),
+(47.48,v('card',f=embudo(1),p=embudo(0),bg='bokeh')),(48.32,v('card',f=embudo(2),p=embudo(1),bg='bokeh')),(50.0,v('tv',c='min',ts=24.5,h='8 HEXAGONALES',s='48 clubes',cr=['min','akd'],col='bokeh',bg='guineo',side='r')),
+(52.08,v('card',f=embudo(3),p=embudo(2),bg='bokeh')),(53.48,v('tv',c='gol',ts=19.6,h='4 CUADRANGULARES',s='solo pasa el líder',cr=['pat'],col='pat',bg='patria')),(55.44,v('card',f=embudo(4),p=embudo(3),bg='bokeh')),(56.68,v('full',c='cierre',ts=7.2,h='CUADRANGULAR FINAL')),
+(58.08,v('card',f=embudo(5),p=embudo(4),bg='bokeh')),(59.0,v('crest',cr=['pat','agu'],bg='guineo',h='LOS 2 QUE SUBIERON',dir=-1)),(59.92,v('full',c='cierre',ts=12.5,h='LLEGAR A LA FINAL',s='cuesta...')),
+(61.44,v('big',c='min',ts=20,h='22 PARTIDOS',s='solo en la fase nacional',col='guineo')),(63.08,v('img',i='bus',h='+ LOS PROVINCIALES',y=(0.55,0.85))),
+(64.68,v('tv',c='gol',ts=5,h='EL FORMATO',s='casi nunca se repite',col='bokeh',bg='pizarra',side='r')),(66.0,v('card',f=formatos(0),p=None,bg='pizarra')),(67.24,v('card',f=formatos(1),p=formatos(0),bg='pizarra')),(68.08,v('card',f=formatos(2),p=formatos(1),bg='pizarra')),
+(69.2,v('full',c='gol',ts=22.4,h='ELIMINACIÓN DIRECTA')),(70.32,v('big',c='hin',ts=10,h='64 EQUIPOS',s='playoffs en 2024 y 2025',col='guineo',e='punch')),(71.88,v('card',f=formatos(3),p=formatos(2),bg='pizarra')),
+(73.0,v('crest',cr=['fef'],bg='egas',h='CONGRESO DE LA FEF')),(74.2,v('tv',c='egas',ts=8,h='LO DESCARTÓ',s='Francisco Egas, presidente de la FEF',col='egas',bg='egas')),(75.68,v('big',c='olm',ts=12,h='“POCO EQUITATIVO”',col='red',e='pop')),
+(77.0,v('crest',cr=['lp'],bg='liga',h='SERIE B: 12 EQUIPOS',hc=YEL)),(79.2,v('big',c='ini',ts=37,h='2027: 3 FILIALES',col='liga')),(81.2,v('full',c='min',ts=15.5,h='NO PUEDEN ASCENDER')),(82.8,v('wall',h='MENOS CUPOS PARA TODOS',tt=0.35)),
+(84.2,None),
+# LOS ATRAPADOS
+(86.08,v('crest',cr=['akd','nac','olm'],bg='guineo',h='GIGANTES ATRAPADOS',hc=YEL)),(88.2,v('tv',c='fest',ts=0.6,h='CAMPEÓN NACIONAL',s='Deportivo Quito',cr=['akd'],col='akd',bg='akd')),(89.72,v('full',c='hin',ts=18,h='A SEGUNDA EN 2016',s='por deudas',cr=['akd'])),
+(91.68,v('tv',c='min',ts=14.6,h='AL FÚTBOL AMATEUR',cr=['akd'],col='akd',bg='akd',side='r')),(93.0,v('crest',cr=['akd'],bg='akd',h='TOCÓ FONDO')),(94.4,v('full',c='fest',ts=5.6,h='2026: LOS CHULLAS',cr=['akd'])),
+(95.72,v('crest',cr=['akd','dun'],mid='7-0',bg='akd',h='GOLEADA AL DUNAMIS',s='en Tulcán')),(97.6,v('full',c='hin',ts=5.8,h='...Y ELIMINADOS',s='ni así alcanzó')),(99.68,v('crest',cr=['akd','min'],mid='1-1',bg='akd',h='UN AÑO ANTES',s='global 1-2: clasificó Mineros',dir=-1)),
+(101.4,v('full',c='inv',ts=0.4,h='INVASIÓN',cr=['akd'])),(102.8,v('tv',c='inv',ts=33.5,h='HINCHAS EN LA CANCHA',s='31/10/2025',cr=['akd'],col='akd',bg='akd')),
+(104.68,v('crest',cr=['nac'],bg='nacional',h='EL NACIONAL')),(105.84,v('tv',c='nac',ts=19.7,h='ÚNICO BI-TRICAMPEÓN',cr=['nac'],col='nac',bg='nacional')),(107.08,v('full',c='nac',ts=NA,h='1.er DESCENSO',s='a Segunda',crop=(0,20,576,324))),(109.12,v('tv',c='nac',ts=33.4,h='EN 64 AÑOS',cr=['nac'],col='nac',bg='nacional',side='r',crop=(0,430,576,324))),
+(111.12,v('full',c='nac',ts=4.2,h='EMPLEADOS Y JUGADORES',size=130,crop=(0,420,576,324))),(112.6,v('tv',c='nac',ts=30.7,crop=(0,330,576,324),h='SIN COBRAR',cr=['nac'],col='nac',bg='nacional')),
+(113.8,v('crest',cr=['olm'],bg='olmedo',h='OLMEDO, OTRO CAMPEÓN')),(114.92,v('full',c='olm',ts=4.5,h='CAYÓ EN 2023',cr=['olm'])),(116.36,v('tv',c='olm',ts=10.2,h='DT: TIN DELGADO',s='con una base de jóvenes',cr=['olm'],col='olm',bg='olmedo',side='r')),
+(118.6,v('wall',h='Y LA LISTA SIGUE',tt=0.45)),(119.88,v('big',c='olm',ts=14,h='ESPOLI',s='subcampeón en 1995',col='liga',e='punch')),(121.4,v('tv',c='ini',ts=57,h='DE LA A... AL ASCENSO',col='liga',bg='liga')),
+(122.4,v('crest',cr=['ame'],bg='agua',h='AMÉRICA DE QUITO',s='subcampeón en 1969 y 1971')),(124.6,v('full',c='min',ts=30.5,h='1969 Y 1971')),(125.84,v('crest',cr=['ame'],bg='guineo',h='HOY, EN SEGUNDA',dir=-1)),
+(127.0,v('big',c='fest',ts=8.5,h='PICHINCHA 2027',col='liga')),(128.2,v('crest',cr=['akd','nac'],mid='VS.',bg='nacional',h='¿CLÁSICO EN SEGUNDA?',hc=YEL)),(130.0,v('tv',c='fest',ts=11.4,h='AKD Y ROJO, MISMO TORNEO',cr=['akd','nac'],col='akd',bg='akd')),(131.88,v('full',c='hin',ts=21,h='¿TE LO IMAGINABAS?',hc=WH)),
+(133.66,None),
+# amaños y clubes de papel: SIN clips reconocibles de clubes; solo gráficos, fondos desenfocados y Egas
+(135.72,v('big',c='cierre',ts=13,h='DENUNCIAS',s='que asustan',col='red')),(137.2,v('big',c='ini',ts=11,h='¿PARTIDOS VENDIDOS?',size=170,col='red',e='punch')),(138.5,v('big',c='cierre',ts=12,h='UN TITULAR DE PRENSA',size=170,col='liga',e='pop')),(140.12,None),
+(142.88,v('big',c='ini',ts=6,h='SANTIAGO DELGADO',s='Ciudad de Tulcán',size=170,col='liga')),(145.0,v('big',c='cierre',ts=13.5,h='LO CONTÓ ASÍ',col='red',e='punch')),(146.4,None),(148.7,v('big',c='ini',ts=8,h='EN VENTA',s='según su relato',col='red',e='pop')),(150.72,None),
+(152.4,v('crest',cr=['fef'],bg='egas',h='PIDIÓ AYUDA A LA FEF')),(153.92,v('tv',c='egas',ts=1.2,h='LO ADMITIÓ EGAS',s='presidente de la FEF',cr=['fef'],col='egas',bg='egas',side='r')),(156.4,None),(158.6,v('tv',c='egas',ts=32,h='“TODO EL FÚTBOL”',s='palabras de Egas',cr=[],col='egas',bg='egas')),(160.2,v('big',c='cierre',ts=12.5,h='EL PROBLEMA ES GENERAL',size=160,col='egas',e='punch')),(161.36,None),
+(163.0,v('big',c='ini',ts=5,h='¿QUIÉNES SON?',col='guineo',e='punch')),(164.6,v('big',c='ini',ts=9,h='CLUBES DE PAPEL',hc=YEL,col='liga')),(166.96,v('wall',h='APARECEN CADA AÑO',tt=0.0) if False else v('big',c='ini',ts=12,h='CADA AÑO APARECEN',size=170,col='guineo',e='pop')),
+(168.36,v('big',c='ini',ts=14,h='SIN ESTADIO',col='red',e='punch')),(169.12,v('big',c='cierre',ts=12.4,h='SIN ESTRUCTURA',col='egas',e='punch')),(169.92,v('big',c='cierre',ts=13.6,h='SIN DINERO',col='red',e='punch')),
+(170.9,v('big',c='ini',ts=35,h='LO CALCULÓ LA AFE',s='Asociación de Futbolistas del Ecuador',size=170,col='liga')),(172.88,v('big',c='ini',ts=37,h='DEUDA CON JUGADORES',size=170,col='guineo',e='pop')),(174.28,None),
+(176.68,v('crest',cr=['akd'],bg='akd',h='UN EX-AKD LO CONTÓ',s='“sin rodeos”')),(178.92,v('big',c='cierre',ts=13,h='SU SUELDO...',col='akd',e='pop')),(180.16,v('big',c='ini',ts=34,h='1 SOLO MES',col='akd',e='punch')),(181.08,v('big',c='cierre',ts=14,h='EN 7 CUOTAS',hc=YEL,col='akd',e='punch')),
+(182.8,v('crest',cr=['akd'],bg='nacional',h='ÉL Y SUS COMPAÑEROS',dir=-1)),(184.2,v('big',c='ini',ts=36,h='FIRMARON SIN COBRAR',size=170,col='akd')),(185.96,v('big',c='cierre',ts=12.6,h='¿POR QUÉ?',col='red',e='punch')),(187.0,v('big',c='ini',ts=38,h='EVITAR LA RESTA DE PUNTOS',s='para proteger al club',size=160,col='akd')),
+(188.28,v('big',c='ini',ts=6,h='ASÍ SE JUEGA',col='guineo',e='pop')),(189.7,v('big',c='ini',ts=10,h='EL ASCENSO',hc=YEL,s='muchas veces',col='guineo')),(191.4,v('big',c='cierre',ts=13.2,h='PERO...',col='liga',e='punch')),(192.44,None),
+# LOS QUE SÍ PUDIERON
+(193.9,v('full',c='copa',ts=8.5,h='LOS QUE SÍ PUDIERON',size=130)),(195.4,v('tv',c='cam',ts=6,h='EL PREMIO',cr=['pat'],col='pat',bg='patria')),(197.0,v('full',c='cam',ts=27,h='LA OTRA CARA')),
+(199.12,v('crest',cr=['agu'],bg='agua',h='RÍO AGUARICO')),(200.2,v('img',i='selva',h='NACIÓ EL 7/3/2022',cr=['agu'],y=(0.6,0.3),dir=-1)),(201.6,v('img',i='bus',h='LAGO AGRIO',s='Sucumbíos',y=(0.5,0.75))),
+(202.8,v('crest',cr=['agu'],bg='guineo',h='EN APENAS 4 AÑOS',dir=-1)),(204.2,v('big',c='gol',ts=23,h='A LA SERIE B',cr=['agu'],col='agu',e='punch')),(205.6,v('img',i='selva',h='1.er CLUB AMAZÓNICO',s='en la historia de la Serie B',cr=['agu'],y=(0.75,0.95))),
+(207.2,v('crest',cr=['agu'],bg='agua',h='HISTÓRICO')),(208.2,v('crest',cr=['pat'],bg='patria',h='EL MÁS ANTIGUO DEL PAÍS',s='fundado en 1908')),(210.2,v('full',c='copa',ts=20,h='CAMPEÓN DEL ASCENSO',size=130,cr=['pat'])),(212.0,v('full',c='gol',ts=26.6,h='¡A LA B!',punch=0)),
+(213.36,v('tv',c='gol',ts=32.8,h='56 AÑOS DESPUÉS',cr=['pat'],col='pat',bg='patria')),(215.08,v('full',c='gol',ts=34.6,h='LA PUERTA ABIERTA')),(216.72,v('tv',c='copa',ts=30,h='LO QUE VALE LA PENA CUIDAR',cr=['pat','agu'],col='bokeh',bg='guineo',side='r')),(218.8,v('crest',cr=['pat','agu'],bg='guineo',h='SÍ SE PUEDE',hc=YEL)),
+(220.6,None),
+# LAS VOCES y resto: cortes puntuales
+(222.6,v('full',c='hin',ts=9,h='LAS VOCES')),(224.4,v('tv',c='olm',ts=6.5,h='LOS QUE LO VIVEN',cr=['olm'],col='olm',bg='olmedo')),(226.3,None),
+(232.8,v('tv',c='fest',ts=2.4,h='JOSÉ PARDO',s='presidente de Deportivo Quito',cr=['akd'],col='akd',bg='akd')),(234.8,None),(240.2,v('tv',c='nac',ts=30.7,crop=(0,330,576,324),h='EL DOLOR DEL HINCHA',cr=['nac'],col='nac',bg='nacional')),(242.0,None),
+(260.6,v('crest',cr=['lp','fef'],bg='liga',h='PROPUESTA FORMAL',s='30/12/2024 · de LigaPro a la FEF')),(262.9,None),
+(275.8,v('crest',cr=['lp'],bg='liga',h='MIGUEL ÁNGEL LOOR',s='presidente de LigaPro')),(278.2,None),
+(281.12,v('tv',c='egas',ts=26,h='LA RESPUESTA DE EGAS',cr=['fef'],col='egas',bg='egas')),(283.4,None),(287.0,v('tv',c='egas',ts=44,h='“MUY PELIGROSA”',s='no a los cupos a dedo ni por pagar (paráfrasis)',cr=['fef'],col='egas',bg='egas',side='r')),(289.2,None),
+(454.4,v('crest',cr=['agu'],bg='agua',h='SUBIR POR MÉRITO',hc=YEL)),(456.84,v('img',i='selva',h='RÍO AGUARICO',s='podría seguir subiendo',cr=['agu'],y=(0.3,0.55))),(458.9,v('crest',cr=['nac'],bg='nacional',h='30 FECHAS PARA LEVANTARSE')),(461.2,v('tv',c='nac',ts=19.8,h='NO 5 SEMANAS',cr=['nac'],col='nac',bg='nacional') if False else v('tv',c='nac',ts=19.8,h='UNA TEMPORADA ENTERA',cr=['nac'],col='nac',bg='nacional')),(463.2,None),
+]
+
+TL+=[
+(247.96,v('big',c='ini',ts=11,h='FRED LARREÁTEGUI',s='presidente de AFNA',size=170,col='liga')),(249.96,None),(251.6,v('big',c='olm',ts=13,h='¿Y LOS CLUBES CHICOS?',size=170,col='red',e='punch')),(253.2,v('wall',h='NO DEJARLOS FUERA',tt=0.6)),(255.4,None),
+(311.32,v('big',c='ini',ts=13,h='37 CLUBES',s='Liga 3 de Perú, desde 2025',col='red',e='punch')),(313.0,None),(328.4,v('big',c='min',ts=20,h='B: 12 EQUIPOS',col='liga',e='punch')),(330.2,v('wall',h='+222 ABAJO',tt=0.6)),(332.4,None),
+(342.5,v('big',c='gol',ts=17.5,h='30 FECHAS',s='una temporada completa',col='guineo')),(344.6,v('full',c='nac',ts=NA+1,h='NO UNA MALA SEMANA',size=130,crop=(0,20,576,324))),(346.6,None),
+(349.92,v('big',c='copa',ts=15,h='16 EN LA A',col='liga',e='punch')),(351.4,v('big',c='gol',ts=20,h='12 EN LA B',col='guineo',e='punch')),(352.6,v('wall',h='+200 ABAJO',tt=0.35)),(354.2,None),
+(355.2,v('crest',cr=['akd','nac','olm'],bg='guineo',h='NO DESAPARECEN',hc=YEL)),(357.2,None),(363.0,v('big',c='cierre',ts=13,h='USD 20 MILLONES',s='de deuda con jugadores',hc=YEL,col='red')),(365.2,None),
+(370.4,v('tv',c='cam',ts=22,h='VITRINA SUB-23',s='cupos obligatorios',col='bokeh',bg='guineo')),(372.6,None),(375.1,v('big',c='ini',ts=57,h='SIN EMPEZAR DE CERO',size=170,col='guineo',e='pop')),(377.0,None),(378.88,v('big',c='gol',ts=7,h='240 PARTIDOS',col='liga',e='punch')),(380.6,v('tv',c='egas',ts=38,h='TV Y PATROCINIO',col='bokeh',bg='guineo') if False else v('full',c='gol',ts=23,h='PARA LA TV')),(382.2,None),
+(391.6,v('big',c='cierre',ts=12.4,h='USD 50.000',s='la cuota propuesta',hc=YEL,col='red')),(394.0,None),(396.08,v('img',i='bus',h='6 HORAS DE VIAJE',s='Lago Agrio–Quito',y=(0.5,0.8))),(398.4,None),(400.4,v('crest',cr=['agu'],bg='agua',h='UN ESCALÓN MÁS')),(402.4,None),
+(422.0,v('big',c='ini',ts=11,h='SIN TV PROBADA',col='red',e='pop')),(423.8,None),(431.0,v('crest',cr=['lp'],bg='liga',h='¿PRIMERO LA SERIE B?',hc=YEL)),(433.0,None),
+(466.16,v('ybig',h='UN CAMINO INTERMEDIO',s='lo que cree Guineo Comunicaciones')),(468.4,None),
+(471.4,v('ybig',h='UN LUGAR PARA PROBAR')),(472.4,v('ybig',h='TIEMPO EFECTIVO')),(473.6,v('ybig',h='VAR MÁS BARATO')),(475.08,v('ybig',h='LICENCIAS')),(475.88,v('ybig',h='CUPOS JUVENILES')),(477.0,None),(479.2,v('ybig',h='EN LA A, UN ERROR SE PAGA CARO')),(481.2,None),
+(482.4,v('ybig',h='FEF: LA SERIE C',s='ya maneja el ascenso',cr=['fef'])),(484.6,None),(485.4,v('ybig',h='LIGAPRO: LA SERIE A',s='su producto principal',cr=['lp'])),(487.8,None),(489.92,v('ybig',h='SIN CAMPO DE BATALLA',s='entre las 2 instituciones',cr=['fef','lp'])),(492.2,None),
+(493.9,v('ybig',h='QUE UN CLUB DE SEGUNDA SÍ PUEDE')),(495.6,None),(507.3,v('ybig',h='COSTA')),(507.88,v('ybig',h='SIERRA')),(508.4,v('ybig',h='ORIENTE')),(509.3,None),(513.96,v('ybig',h='NUNCA A DEDO')),(515.0,None),
+]
+TL.sort(key=lambda x:x[0])

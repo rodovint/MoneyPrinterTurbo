@@ -838,3 +838,12 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 - Búsquedas: "video ytsearch5:tema" (el descargador baja el primero de menos de 20 min). Nunca ytsearch1: trajo partidos completos de 2–4 GB que bloquearon la cola.
 - (22/12) Post oficial de Emelec en X: Jordan Mohor (lateral izquierdo, 26 años, llega de Macará, subcampeón 2026) para 2027. Imágenes en lotes/img/2026-12-20/: mohor-cara-vertical.jpg (cara y camiseta en vertical, sin letras; "foco" [0.37, 0.38]; la versión horizontal mohor-cara.jpg sale tapada en la portada), mohor-emelec.jpg (afiche completo "JORDAN A LA ZURDA") y mohor-emelec-vertical.jpg. Crédito: "Imagen: Emelec (@CSEmelec)".
 - (22/12, tarde) YouTube bloquea el buzón de la laptop ("Sign in to confirm you're not a bot") y el descargador no logra usar las cookies (Chrome abierto bloquea su base; Edge falla con DPAPI). TikTok SÍ baja sin cookies (`video https://www.tiktok.com/@cuenta/video/ID`); X baja solo si el tuit tiene video propio. Fotos de notas: con Claude in Chrome se abre la imagen original del medio y se captura con zoom (sale en /tmp/claude-chrome-screenshots-*/), crédito al medio.
+
+## Informes especiales con clips y escudos (22/12, correcciones de Mui)
+- Los primeros minutos enganchan con CLIPS y ESCUDOS de los equipos que se nombran, no con texto. Nunca la misma pantalla más de 2,5 s en todo el informe (también en la segunda mitad: partir listas y citas con golpes cortos, escudos o clips).
+- Nunca fondos negros: usar los fondos con el logo del canal y los colores de cada club (BGS/clubbg en scripts/guineo/informe-piramide/scenes.py). También en capítulos y en la apertura 3D.
+- Meter clips genéricos de equipos de Segunda (hinchada, camerino, llegada, medallas) como apoyo.
+- En partes de amaños, deudas o "clubes de papel" NO usar clips reconocibles de un club que no es parte del caso: la imagen lo estaría acusando. Solo gráficos, fondos desenfocados y la persona que declara.
+- Motor de tomas: scripts/guineo/informe-piramide/shots.py (tv, full, crest, wall, big, img, ybig) + timeline.py (segundo a segundo) + render2.py + final.py.
+- Escudos nuevos en lotes/img/escudos/: patria, rio-aguarico, deportivo-quito, el-nacional, olmedo, mineros-sc-ecuador, america-de-quito, dunamis-04, insutec, cumbaya y segunda-ec-*.png.
+- YouTube sigue bloqueando la laptop aun con cookies y Deno (22/12, 14:50). X y TikTok SÍ bajan: buscar ahí primero. "corte" y "final" sirven para sacar pedazos de partidos ya bajados.

@@ -38,6 +38,7 @@ for x in words:
     cur.append(x)
     if len(cur)>=5 or x['w'][-1:] in '.,?!:;': lines.append(cur); cur=[]
 if cur: lines.append(cur)
+LF={'Hoy lo dirige el team':'Hoy lo dirige el Tin','delegado con una base de':'Delgado con una base de','los clubes de papel.':'Los clubes de papel.','las voces,':'Las voces.','rojo,':'Rojo,','cuota de 50 .000 dólares':'cuota de USD 50.000','sus jugadores unos 20 millones':'sus jugadores unos','de dólares.':'USD 20 millones.','sigue aquí,':'sigue a Guineo','no comunicaciones.':'Comunicaciones.','cupos obligatorios Sub- 23.':'cupos obligatorios Sub-23.','ocho,':'8.','Siete,':'7.','Sólo la cuota propuesta era':'Solo la cuota propuesta era','está a 6 horas de quito':'está a 6 horas de Quito','vez esperan esos pagos.':'B esperan esos pagos.','veo a la,':'B y a la A,','que lo organize la Federación':'que la organice la Federación','Empuatoriana de Fútbol que llama':'Ecuatoriana de Fútbol, que ya','Nege el Ascenso y que':'maneja el ascenso, y que','batalla entre las dos instituciones.':'batalla entre las 2 instituciones.','Y cuatro,':'Y 4.','Ecuador,':'¿Ecuador','necesite una Serie C?':'necesita una Serie C?','Responde sí o no en':'Responde SÍ o NO en','Guineo Comunicaciones por más':'Guineo Comunicaciones para más','en 2016 y hasta cayó':'en 2016 y hasta cayó','en Tulcán y aún así':'en Tulcán y aun así','Un ex jugador de la AKD':'Un exjugador de la AKD','El Nacional, el único bi-tricampeón':'El Nacional, el único bi-tricampeón,'}
 ass=open('subs.ass','w')
 ass.write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1920\nPlayResY: 1080\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\nStyle: D,Anton,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,0,2,80,80,36,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
 chs=[c[0] for c in CHAP]
@@ -47,6 +48,8 @@ for i,l in enumerate(lines):
     txt=' '.join(FIXW.get(x['w'],x['w']) for x in l)
     txt=' '+txt+' '
     for a,b in FIXP: txt=txt.replace(a,b)
+    q=txt.strip(); txt=LF.get(q,q)
+    if q=='Ecuador,' and s<400: txt=q
     ass.write(f"Dialogue: 0,{ts(s)},{ts(e)},D,,0,0,0,,{{\\fad(80,0)}}{txt.strip()}\n")
 ass.close()
 F='/home/claude/moneyprinterturbo/scripts/guineo/fonts/'
