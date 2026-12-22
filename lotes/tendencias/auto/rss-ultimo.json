@@ -1,8 +1,30 @@
 {
- "fecha": "2026-12-22T07:43-05:00",
+ "fecha": "2026-12-22T12:24-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
+   {
+    "tema": "ministerio de salud",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-22T07:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Registro Oficial del día: Transmisión maternoinfantil, el Ministerio de Salud Pública fija estrategia (Lexis Ecuador)",
+     "Se eleva a 85 la cifra de víctimas de las lluvias e inundaciones causadas por El Niño en Ecuador (DW.com)"
+    ]
+   },
+   {
+    "tema": "empresario",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-22T06:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "La Riviera sale de la Lista Clinton tras diez años de sanciones (ELHERALDO.CO)",
+     "Abdul Waked reafirma su compromiso con Panamá tras salir de la lista de la OFAC (La Estrella de Panamá)"
+    ]
+   },
    {
     "tema": "weather",
     "volumen": "100+",
@@ -10,14 +32,14 @@
     "desde": "2026-12-22T03:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "First Warning Weather: Severe weather possible as a front arrives tonight (KXAN Austin)",
-     "Parts of Texas could see snow before Christmas. Here’s when. (MySA)"
+     "Alert Center Action Day Wednesday (WTVM.com)",
+     "Heavy rain, gusty winds, and isolated strong storms possible Wednesday (WJCL)"
     ]
    },
    {
     "tema": "9 de octubre fútbol club",
-    "volumen": "100+",
-    "volumen_min": 100,
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2026-12-22T01:20:00-08:00",
     "deporte_probable": true,
     "titulares": [
@@ -32,8 +54,8 @@
     "desde": "2026-12-21T20:30:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "NFL Power Rankings entering Week 16: Can anyone knock off the 49ers or Bills before Super Bowl LXI? (Yahoo Sports)",
-     "NFC North power ranking, Week 16: Lions are hitting their stride while deeply injured (SideLion Report)"
+     "AFC Playoff Picture: Broncos can clinch the AFC West with a win on Christmas (Mile High Report)",
+     "NFL power rankings: See where the Broncos land after Week 15 (Broncos Wire)"
     ]
    },
    {
@@ -43,8 +65,8 @@
     "desde": "2026-12-21T19:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Meet Kate Middleton and Prince William’s 2 Dogs, Orla and Otto (People.com)",
-     "Prince William Makes Huge Mistake in New Royal Christmas Photo—and Kate Middleton's Face Says It All (PureWow)"
+     "'Black Panther' stars talk 'Avengers: Doomsday' (ABC News - Breaking News, Latest News and Videos)",
+     "Kate Middleton's Daughter Charlotte Dressed Just Like Mom in the New Royal Family Christmas Card (Good Housekeeping)"
     ]
    },
    {
@@ -54,8 +76,8 @@
     "desde": "2026-12-21T19:20:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Lakers vs. Pacers Player Grades: Luka Dončić, Walker Kessler lead the way (Silver Screen and Roll)",
-     "Luka Doncic delivers postgame pun: “I take a lot of stepbacks” (Eurohoops)"
+     "Luka Doncic sends strong message to Lakers teammates after fifth straight win (BasketNews.com)",
+     "Los Angeles Lakers vs. Indiana Pacers - 2nd Quarter Highlights (NBA.com)"
     ]
    },
    {
@@ -65,8 +87,8 @@
     "desde": "2026-12-21T18:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El Banco Central Europeo pide a los ciudadanos tener dinero en efectivo en caso de ciberataques (Primicias)",
-     "Anneli Tuominen, del BCE, sobre qué hacer ante la ola de ciberataques: \"Espero que no tengamos que sufrir primero un ataque sistémico transfronterizo\" (El Confidencial)"
+     "El Banco Central Europeo pide a los ciudadanos tomar recaudos en caso de ciberataques (Primicias)",
+     "Los ciberincidentes bancarios se duplican mientras el BCE alerta sobre Claude Mythos (CoinMarketCap)"
     ]
    },
    {
@@ -90,472 +112,453 @@
      "As Trump floats invading Cuba, caution flags go up — including from Rubio (CNN)",
      "Escalating US threats against Cuba raise fears of surprise attack (The Guardian)"
     ]
-   },
-   {
-    "tema": "ricardo adé",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-21T15:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Ricardo Adé deja Liga de Quito y apunta a la Libertadores (El Comercio)",
-     "Sigue la pasarela en LDU: el club se ha despedido formalmente de Ricardo Adé en sus medios (futbolecuador.com)"
-    ]
-   },
-   {
-    "tema": "hernán galíndez",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-21T15:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "\"No he firmado con nadie\". Hernán Galíndez aclara su situación contractual con Huracán y lo que quiere (futbolecuador.com)",
-     "“No he firmado con nadie”, desmiente Hernán Galíndez ante los rumores que lo vinculan con un club de Quito (El Universo)"
-    ]
    }
   ],
   "US": [
    {
-    "tema": "weather",
-    "volumen": "100000+",
-    "volumen_min": 100000,
-    "desde": "2026-12-22T04:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Christmas week storm timeline: A day-by-day look at when storms could disrupt your holiday plans (FOX Weather)",
-     "Christmas travel weather: Holiday storm means flight delays (The Weather Channel)"
-    ]
-   },
-   {
-    "tema": "clima",
-    "volumen": "20000+",
-    "volumen_min": 20000,
-    "desde": "2026-12-22T04:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Triple impacto meteorológico: Tormenta traerá lluvia, mareas vivas y nieve en las montañas (Telemundo 52)",
-     "Clima en Los Ángeles hoy: Condiciones invernales durante la semana de Navidad (Univision)"
-    ]
-   },
-   {
-    "tema": "bahama breeze",
+    "tema": "sam kerr",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-22T04:30:00-08:00",
+    "desde": "2026-12-22T09:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Why the Bahama Breeze Wind-Down Matters for Darden Restaurants (NYSE:DRI) (kalkine.com)",
-     "Olive Garden sister chain closing multiple restaurants in 2027 to make way for BJ’s rival - see exact dates (The Sun)"
+     "Sam Kerr transfer: Chelsea's record scorer returns on permanent deal (BBC)",
+     "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal (The Guardian)"
     ]
    },
    {
-    "tema": "manuel rocha",
+    "tema": "artificial intelligence financial institution hacks",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-22T04:30:00-08:00",
+    "desde": "2026-12-22T09:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship (AP News)",
-     "Former Ambassador Cuba Spying (WV News)"
+     "As AI creates a cybersecurity nightmare for companies, these stocks could make a fortune: BofA (Yahoo Finance)",
+     "Cybersecurity Stocks: AI Arms Hackers As Companies Face Bigger Bills (Investor's Business Daily)"
     ]
    },
    {
-    "tema": "newsweek",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-22T04:30:00-08:00",
-    "deporte_probable": false,
+    "tema": "brad idzik",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-22T08:50:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "Newsweek files class action against OpenAI over AI training (Reuters)",
-     "OpenAI and Microsoft are unleashing a doom-loop for news media (The Hill)"
+     "Panthers offensive coordinator Brad Idzik could become a sought-after NFL head coaching candidate (AP News)",
+     "Tomlin: Panthers' emergence is 'cultural' (NBC Sports)"
     ]
    },
    {
-    "tema": "thời tiết",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-22T04:20:00-08:00",
-    "deporte_probable": false,
+    "tema": "james vowles",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-22T08:50:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "Thời tiết đêm 22 ngày 23-12: Bắc Bộ giảm rét, Trung Bộ mưa to cục bộ, Nam Bộ ngày nắng (Báo Tuổi Trẻ)",
-     "Người dân Hà Nội chủ động giữ ấm, ứng phó với rét đậm (HTV)"
+     "Formula 1 team principal now has the ‘first five races of 2027’ to save his job (F1 Oversteer)",
+     "Williams team boss faces immediate dismissal (TheJudge13)"
     ]
    },
    {
-    "tema": "roller coaster",
+    "tema": "nolan wells",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-22T08:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Nolan Wells autopsy findings to be discussed at Tuesday news conference (WAPT)",
+     "1.3 million people have signed petition calling for new Nolan Wells investigation (Sun Herald)"
+    ]
+   },
+   {
+    "tema": "naman dhir",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-22T08:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "The trend continues! Naman Dhir strikes right after a six (BCCI)",
+     "Live Cricket Score, Schedule, Latest News, Stats & Videos (Cricbuzz)"
+    ]
+   },
+   {
+    "tema": "mario craver",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-22T08:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Texas A&M's Mario Craver latest Aggie to enter portal after 4-8 season (ESPN)",
+     "Texas A&M WR Mario Craver to enter transfer portal: Dynamic pass-catcher will be one of top players on market (CBS Sports)"
+    ]
+   },
+   {
+    "tema": "daniel jones",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-22T04:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Six Flags failed to notify regulators of injuries linked to its X2 roller coaster (CNN)",
-     "Six Flags kept regulators in the dark about X2 brain injuries (CNN)"
-    ]
-   },
-   {
-    "tema": "xbox.com/status",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-22T04:10:00-08:00",
+    "desde": "2026-12-22T08:30:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday (XBOX Wire)",
-     "Anniversary selection Xbox Game Pass Ultimate has amassed 21 major hits from Grabbed by the Ghoulies to Gears of War E-Day (GameGPU)"
+     "Sources: Falcons to start Daniel Jones vs. Bucs (ESPN)",
+     "Danny Dimes to start in Week 16 vs. Bucs (NBC Sports)"
     ]
    },
    {
-    "tema": "rob ezell",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-22T04:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "3R Report: Inside Rob Ezell’s Path to Michigan, the Gio Lopez Connection & Defensive Staff Intel (247Sports)",
-     "Michigan football tabs Scottie Hazelton as defensive coordinator (Detroit Free Press)"
-    ]
-   },
-   {
-    "tema": "adamari lópez",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-22T04:10:00-08:00",
+    "tema": "russian ukraine war",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-22T08:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Muere Daniel Betancourth, cantante ecuatoriano, a los 46 años (Billboard)",
-     "“Hoy duele y causa tristeza enterarnos de tu partida”: Adamari López lamenta muerte de artista con quien compartió “tantos momentos divertidos” (People en Español)"
+     "Ukraine war live: Fresh blow to Putin as tanks stall in deep mud (The Independent)",
+     "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire (Yahoo)"
+    ]
+   },
+   {
+    "tema": "nvidia news",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-22T08:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Congress passes AI chip export controls amid fallout from Nvidia scandal (Yahoo)",
+     "‘Unnecessary and unwise’: China, Europe and Japan blast U.S. chip curbs (The Seattle Times)"
     ]
    }
   ],
   "ES": [
    {
-    "tema": "sylvester stallone",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-22T04:30:00-08:00",
+    "tema": "jesús cintora",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-22T09:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Sylvester Stallone Biopic Removed From 1,772 Theaters (ScreenRant)",
-     "‘I Play Rocky’ The Best Boxing Film Of The Year? THE Best Film Of The Year, Period! (Boxing News 24/7)"
+     "RTVE recorta a Silvia Intxaurrondo y Jesús Cintora este miércoles (Diario AS)",
+     "Los Servicios Informativos toman este miércoles el control de la mañana de TVE, con Intxaurrondo y Cintora reducidos a la mínima expresión (El Confidencial)"
     ]
    },
    {
-    "tema": "médico",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-22T04:30:00-08:00",
+    "tema": "mohamed mounir",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-22T09:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El engaño que emocionó al médico más conocido de Cataluña: “¡Sufría por no colapsar!” (Diari ARA)",
-     "Un médico en el bolsillo 24/7 | La salud del futuro - Sanitas (EL PAÍS)"
+     "Legendary singer dies at 72 after nearly 50-year career (Cleveland.com)",
+     "Mohamed Mounir, renowned Egyptian singer who brought Nubian culture into the mainstream, dies at 72 (AP News)"
     ]
    },
    {
-    "tema": "spider-man: brand new day",
+    "tema": "botín",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-22T09:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Ana Botín aprovecha la volatilidad del sector y compra acciones del Santander por 2 millones días después de desvelarse el ataque a Redsys (El Mundo)",
+     "Ana Botín compra otras 100.000 acciones del Santander a 10,25 euros en su cuarta operación en dos meses (OkDiario)"
+    ]
+   },
+   {
+    "tema": "constitución",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-22T09:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "La elección de las Mesas de Congreso y Senado: 16 cargos y 2,3 millones de euros en juego (ABC)",
+     "Especiales informativos este miércoles en RTVE por la constitución de las Cortes Generales (RTVE.es)"
+    ]
+   },
+   {
+    "tema": "javier calvo",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-22T09:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Javier Calvo (35 años): “Justo el año antes de que muriera mi abuelo, le pregunté cómo fue la historia de amor con mi abuela. Descubres unas cosas preciosas. Hay que sentarse con los abuelos, con los papás y decir ‘cuéntame tu historia’” (InStyle)",
+     "Javier Calvo hizo historia en la ficción LGTBIQ+: así fue el primer beso de Fer y David en ‘Física o Química’ (Shangay)"
+    ]
+   },
+   {
+    "tema": "beşiktaş - fenerbahçe",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-22T09:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Fenerbahçe Tarfin: İki Oyuncu Daha Beşiktaş Fuzul Derbisinde Yok! (Eurohoops)",
+     "S Sport Plus, Beşiktaş Fenerbahçe basketbol maçı şifresiz yayın linki (Sporx.com)"
+    ]
+   },
+   {
+    "tema": "patricia pardo",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-22T08:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Patricia Pardo y Christian Gálvez celebran el cumpleaños de su hijo Luca: \"¡3 años ya, pequerrechín!\" (HOLA)",
+     "Patricia Pardo celebra los tres años de su hijo Luca (BeritaJejaring.co.id)"
+    ]
+   },
+   {
+    "tema": "volodímir zelenski",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-22T04:30:00-08:00",
+    "desde": "2026-12-22T08:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Threatening to Make the Movie ‘Horrendous’ (Variety)",
-     "Tom Holland Recalls \"Horrendous\" 'Spider-Man: Brand New Day' Edit After First Audience Test Screening (Deadline)"
+     "Zelenski anuncia el primer ataque ‘100% efectivo’ con el misil balístico ucraniano FP-7 (Demócrata)",
+     "Zelensky aprueba nuevas operaciones de las fuerzas de largo alcance ucranianas (Noticias de Ukrinform)"
     ]
    },
    {
-    "tema": "felipe y letizia",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-22T04:20:00-08:00",
+    "tema": "terremoto granada",
+    "volumen": "50000+",
+    "volumen_min": 50000,
+    "desde": "2026-12-22T08:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El manjar que la reina Letizia disfruta a cucharadas y que también conquista a Leonor (HOLA)",
-     "María José Gómez y Verdú, experta en protocolo: \"El comentario de Felipe VI al entusiasmo de Letizia por los oricios suena a conversación doméstica, a una broma que cobra su sentido entre ellos\" (Semana)"
+     "Granada registra un terremoto de magnitud 4,5 con epicentro en la Alhama (Onda Cero)",
+     "Un terremoto de 4,5 sacude gran parte de la provincia de Granada (EL PAÍS)"
     ]
    },
    {
-    "tema": "sorteig extraordinari de nadal",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-22T04:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": []
-   },
-   {
-    "tema": "diputación permanente del congreso de los diputados",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-22T04:20:00-08:00",
+    "tema": "ign",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-22T08:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El Congreso debate la traca final de medidas sociales de Sánchez antes de ceder el testigo a la mayoría de PP y Vox (elDiario.es)",
-     "Sánchez se pone en manos de sus socios por última vez para convalidar cinco decretos en el Congreso (El Periódico)"
-    ]
-   },
-   {
-    "tema": "rubiales",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-22T04:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "El Supremo ratifica la condena a Luis Rubiales por agresión sexual a Jenni Hermoso: \"Una mujer no está obligada a soportar que, por el solo hecho de sentirse contentos, la besen en la boca sin su consentimiento (El Mundo)",
-     "El Tribunal Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso (Onda Cero)"
-    ]
-   },
-   {
-    "tema": "móstoles",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-22T04:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Aena abre la puerta al nuevo aeropuerto cerca de Móstoles: descarta interferencias con Barajas (mostoleshoy.com)",
-     "Aena reconoce que el segundo aeropuerto de Madrid no interferiría con Barajas ni Cuatro Vientos (El Economista)"
-    ]
-   },
-   {
-    "tema": "soria",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-22T04:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Los vallisoletanos gastaron 90,56 euros en Lotería de Navidad, un 1,76% más que el año pasado (El Día de Valladolid)",
-     "Informativo Castilla-La Mancha Matinal - 22/12/26 (RTVE.es)"
-    ]
-   },
-   {
-    "tema": "ian mckellen",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-22T04:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Beautiful Way About Him’ (Variety)",
-     "Jamie Dornan touched by Sir Ian McKellen's 'generous and kind' gesture (Yahoo News UK)"
+     "El primer tráiler de la película de The Legend of Zelda es perfecto. Un cruce entre los juegos de Nintendo y El Señor de los Anillos (3DJuegos)",
+     "Los rumores eran ciertos: Sam Neill es el Rey Rhoam en ‘The Legend of Zelda’, la primera película de la saga (Diario AS)"
     ]
    }
   ],
   "AR": [
    {
-    "tema": "del sud",
+    "tema": "vestido tini",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-22T04:20:00-08:00",
+    "desde": "2026-12-22T09:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Novo e Viatris: una collaborazione per affrontare la sfida dell’obesità in Italia (Panorama della Sanità)",
-     "Zes, Meloni mantiene le promesse: \"Al Sud 10,8 miliardi di investimenti e nuovi posti di lavoro. Ora sia realtà anche nel Centro Nord\" (Affaritaliani)"
+     "Se filtró por error un video del vestido de novia de Tini Stoessel: cómo es el modelo que usó en su boda (TN)",
+     "Filtraron el vestido de novia de Tini Stoessel para la boda con Rodrigo de Paul: el video (Ciudad Magazine)"
     ]
    },
    {
-    "tema": "tormenta de nieve",
+    "tema": "temperatura tucuman",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-22T03:40:00-08:00",
+    "desde": "2026-12-22T09:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Alerta invernal por la tormenta con ola de frío polar que se acerca a EE.UU. en plena semana de Navidad 2026 (La Nación)",
-     "Una tormenta durante la semana de Navidad amenaza a millones de viajeros con nieve, ventiscas e incluso tornados (CNN en Español)"
+     "\"Pueden ser peligrosas\": Tucumán arranca el lunes bajo alerta por temperaturas extremas (el tucumano)",
+     "El martes puede ser todavía peor que el lunes en Tucumán: se esperan 40 grados (La Gaceta)"
     ]
    },
    {
-    "tema": "poder judicial",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-22T03:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Por qué la Suprema Corte busca frenar la reforma judicial y propone 119 dependencias (Diario El Día de La Plata)",
-     "Axel Kicillof, Máximo Kirchner y Sergio Massa abrieron otra disputa por el control de la Justicia bonaerense (Letra P)"
-    ]
-   },
-   {
-    "tema": "poder judicial santa fe",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-22T03:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "La Corte de Santa Fe inicia semana en Esperanza, con obras por $ 3.600 millones (El Litoral)",
-     "La Corte Suprema realizará la apertura de ofertas para las obras de modernización de los Tribunales de Esperanza (Rafaela Noticias)"
-    ]
-   },
-   {
-    "tema": "aire de santa fe",
+    "tema": "river vs inter de miami",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-22T03:10:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-22T09:00:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "Tormenta en Santa Fe: cayeron hasta 50 mm y rige una alerta naranja para la madrugada (El Litoral)",
-     "Temporal en Santa Fe: más de 40 mm de lluvia, árboles caídos y cortes (LT10)"
+     "Las entradas para River-Inter Miami serán hasta un 41% más baratas que las del último partido de la Selección en el Monumental (Infobae)",
+     "River, hoy EN VIVO: las vacaciones del plantel, los festejos por los dos títulos y últimas noticias del lunes 21 de diciembre (Olé)"
     ]
    },
    {
-    "tema": "taller",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-22T02:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Compró un taller mecánico por 150.000 dólares y todos sus empleados renunciaron el primer día: cuatro años después facturaba U$S1,4 millones y hoy tiene 37 sucursales (Canal26)",
-     "Compró un taller mecánico por 150.000 dólares, todos sus empleados renunciaron y hoy factura millones (LU9 | Mar del Plata)"
-    ]
-   },
-   {
-    "tema": "fuga de capitales",
+    "tema": "rodrigo de paul",
     "volumen": "1000+",
     "volumen_min": 1000,
-    "desde": "2026-12-22T02:10:00-08:00",
+    "desde": "2026-12-22T08:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "La AGN auditó la salida de US$86.198 millones entre 2016 y 2019: qué dice sobre el Banco Central, el cepo y el FMI (Diario Río Negro)",
-     "La AGN responsabiliza a Luis Caputo y Federico Sturzenegger por la fuga de capitales por u$s 86 mil millones (Editorial RN)"
+     "El álbum de la boda de Tini Stoessel y Rodrigo De Paul: “Fue la noche más hermosa de mi vida” (Infobae)",
+     "Qué fue lo que más impactó a Yanina Latorre del casamiento de Tini y Rodrigo De Paul (Ciudad Magazine)"
     ]
    },
    {
-    "tema": "decreto",
+    "tema": "fixture liga argentina",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-22T08:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Se sorteó el fixture de los torneos de Primera División de 2027: el Superclásico entre Boca y River será en la fecha 10 (Infobae)",
+     "El fixture del Torneo Apertura 2027: fechas, horarios y resultados de todos los partidos (ESPN Argentina)"
+    ]
+   },
+   {
+    "tema": "cristian medina",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-22T08:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Cristian Medina se aleja de River y se acerca a Inter Miami: así está la situación del ex Boca (ESPN Argentina)",
+     "Ni Estudiantes ni River: Cristian Medina quedó a un paso de llegar a su nuevo equipo (0221)"
+    ]
+   },
+   {
+    "tema": "entrevista milei rosemblat",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-22T08:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "La trastienda de la cena de Milei con los legisladores libertarios en la Quinta de Olivos: menú austero y una arenga final (Infobae)",
+     "Entre brindis y la cadena nacional, Javier Milei evita criticar al Senado, que esquivó la ratificación del acuerdo con Estados Unidos (Clarin.com)"
+    ]
+   },
+   {
+    "tema": "river id",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-22T08:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "How Santiago Espíndola, 18, turned River Plate's season around (ESPN)",
+     "Presale of Tickets - River vs. Inter Miami CF (www.riverplate.com)"
+    ]
+   },
+   {
+    "tema": "sorteo copa argentina 2027",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-22T08:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Este martes se realizará el sorteo de la decimoquinta edición de la Copa Argentina (AFA)",
+     "¡EN VIVO! El sorteo de la Copa Argentina 2027 (ESPN Argentina)"
+    ]
+   },
+   {
+    "tema": "clima salta",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-22T02:10:00-08:00",
+    "desde": "2026-12-22T08:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El Gobierno dispuso dos días de asueto por las Fiestas de fin de año: a quiénes alcanza (Página|12)",
-     "La Provincia de Córdoba oficializó el asueto administrativo para el 24 y el 31 (Cba24n)"
-    ]
-   },
-   {
-    "tema": "weather",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-22T02:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "First Warning Weather: Severe weather possible as a front arrives tonight (KXAN Austin)",
-     "Parts of Texas could see snow before Christmas. Here’s when. (MySA)"
-    ]
-   },
-   {
-    "tema": "clima",
-    "volumen": "100000+",
-    "volumen_min": 100000,
-    "desde": "2026-12-22T01:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "El AMBA enfrenta otra jornada con elevada ST y fuertes tormentas en la noche: qué pasará en Nochebuena y Navidad (Meteored Argentina)",
-     "A qué hora se esperan tormentas fuertes este martes 22 de diciembre en Buenos Aires, según el Servicio Meteorológico Nacional (TN)"
+     "Clima en ciudad de Salta hoy: cuál es el pronóstico del tiempo para el 22 de diciembre de 2026 (La Nación)",
+     "Clima en Salta hoy martes 22 de diciembre: lluvia de gran intensidad (TN)"
     ]
    }
   ],
   "MX": [
    {
-    "tema": "sasha sokol",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-22T03:20:00-08:00",
+    "tema": "rodrigo de paul",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-22T09:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Sasha Sökol reacciona a declaración de Luis de Llano sobre que no puede pagar porque “vive de asistencias sociales” (Univision)",
-     "¡Sasha Sokol LANZA mensaje a Luis de Llano tras ser captada en el AEROPUERTO! (Imagen Televisión)"
+     "Antonela Roccuzzo elige un vestido de invitada color morado berenjena para asistir a la boda de Tini Stoessel y Rodrigo De Paul (Vogue México)",
+     "Glamour entre estrellas: los looks de los famosos que marcaron la boda de Tini y Rodrigo de Paul (Telemundo)"
     ]
    },
    {
-    "tema": "xbox",
+    "tema": "pan",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-22T03:20:00-08:00",
+    "desde": "2026-12-22T08:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Xbox Live and Xbox Cloud Gaming hit by widespread outage (Notebookcheck)",
-     "Xbox servers down. Rainbox Six, Roblox, GTA6, and more not accessible due to outage. (Neowin)"
+     "Habían dicho que jamás se iban a volver a aliar, Sheinbaum sobre unión PRI-PAN rumbo al 2027 (La Jornada)",
+     "Van 200 mdp para las campañas a diputados de alianza PRIAN (Reforma)"
     ]
    },
    {
-    "tema": "accidente san jose",
+    "tema": "se cayó xbox hoy",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-22T08:00:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Xbox Live sufre una caída global (La Jornada)",
+     "Servicios de XBOX se caen a nivel mundial y millones de jugadores no pueden iniciar sesión ni disfrutar sus juegos en consolas, PC y móviles (Yahoo)"
+    ]
+   },
+   {
+    "tema": "clima cd juárez",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-22T02:30:00-08:00",
+    "desde": "2026-12-22T07:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Confirman detención de conductor tras accidente que dejó 5 muertos y 8 heridos en San José del Cabo (El Sol de México)",
-     "Accidentes viales dejan cinco muertos en Baja California Sur (El Universal)"
+     "Amaneció Juárez de 12°C, la máxima de hoy será de 20 (Puente Libre)",
+     "Temperatura máxima llegará a 20 grados centígrados (El Diario)"
     ]
    },
    {
-    "tema": "playstation",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-21T23:50:00-08:00",
+    "tema": "xbox live",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-22T07:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "PlayStation Network Account Hacks Continue, and Players Now Suspect Sony’s Own Support Team (LevelUp)",
-     "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day (Push Square)"
+     "Major Xbox outage stops some gamers from logging in and playing games (BBC)",
+     "Xbox Services Hit by Major Worldwide Outage, Locking Players Out of Games on Console, PC, and Mobile (levelup.com)"
     ]
    },
    {
-    "tema": "at&t",
+    "tema": "cadillac en fórmula 1",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-22T07:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "La desconexión estructural que Budkowski está abordando en Cadillac (Motorsport.com Latinoamérica | F1, MotoGP, Nascar, Rally)",
+     "Checo Pérez vs Bottas: el duelo que marcó a Cadillac en su debut F1 (Debate)"
+    ]
+   },
+   {
+    "tema": "jennifer hermoso",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-21T22:20:00-08:00",
+    "desde": "2026-12-22T07:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach (WSJ)",
-     "North Carolina getting millions in $59M settlement from AT&T data breaches (WRAL)"
+     "Confirman condena a Rubiales por el beso a Jenni Hermoso (Reforma)",
+     "Jenni Hermoso, tras la sentencia del Supremo: “Hoy, después de cuatro años, por fin puedo decirlo: Se acabó” (EL PAÍS)"
     ]
    },
    {
-    "tema": "sporting braga",
+    "tema": "la granja v i p",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-22T07:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "¿En qué LUGAR quedaron los FINALISTAS de La Granja VIP 2? LISTA de lugares (MILENIO)",
+     "Niurka Marcos se corona como la ganadora de \"La Granja VIP 2\"; ¿Cuál fue el premio que se llevó? (El Universal)"
+    ]
+   },
+   {
+    "tema": "zelda",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-21T22:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Preview: Braga vs Academico de Viseu - prediction, team news, lineups (Sports Mole)",
-     "Braga vs Academico Viseu prediction and betting tips 22 December 2026 (Dailysports)"
-    ]
-   },
-   {
-    "tema": "austin reaves",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-21T21:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Austin Reaves, Jayson Tatum named Week 9 NBA Players of the Week (NBA.com)",
-     "Boston Celtics: Jayson Tatum Earns Weekly Honors for Torrid Stretch (roundtable.io)"
-    ]
-   },
-   {
-    "tema": "kansas vs",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-21T21:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Indiana State vs Kansas Prediction, Pick, College Basketball Odds for Tuesday, Dec. 22 (Yahoo Sports)",
-     "Graves aims to see Sycamores affect tempo, make good decisions at KU (Kokomo Tribune)"
-    ]
-   },
-   {
-    "tema": "kuwait",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-21T21:00:00-08:00",
+    "desde": "2026-12-22T07:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Irán ataca sistema antiaéreo de EEUU en Kuwait (Aristegui Noticias)",
-     "Kuwait atacado con misiles; Irán afirma que bombardeó al sistema de defensa Patriot (El Economista)"
+     "The Legend of Zelda live-action: así luce el primer tráiler de la película (GQ México y Latinoamérica)",
+     "Nintendo lanza el primer avance de The Legend of Zelda; referencias, personajes y elementos principales (El Universal)"
     ]
    },
    {
-    "tema": "apuesta",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-21T21:00:00-08:00",
-    "deporte_probable": false,
+    "tema": "22 de diciembre",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-22T06:50:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "La apuesta de las casas de juego (Milenio)",
-     "Casinos buscan mejorar su percepción social con iniciativas culturales (Excélsior)"
+     "¿Qué movilizaciones hay HOY en CDMX? Cierres y alternativas viales este 22 de diciembre (La Jornada)",
+     "EN VIVO | Bloqueos, accidentes y manifestaciones hoy lunes 21 de diciembre: liberan Río Churubusco (Infobae)"
     ]
    }
   ]
