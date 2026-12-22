@@ -1,0 +1,15 @@
+{
+  "modelo": "4b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic lighting, rich saturated colors. No text, no letters, no numbers, no logos, no crests, no sponsors anywhere. No recognizable real people, no visible faces. Every person has exactly two arms and two legs, anatomically correct.",
+  "ancho": 1080,
+  "alto": 1920,
+  "escenas": [
+    {"id": "mexico-banco", "seed": 221, "referencias": [0], "prompt": "Vertical illustration: a lone football player in a plain white kit seen from behind, sitting on the bench of an empty stadium at night, head down, a smartphone glowing on the floor next to scattered paper betting tickets and coins, green and red stadium lights, dramatic shadows, face not visible."},
+    {"id": "mexico-mazo", "seed": 222, "referencias": [0], "prompt": "Vertical illustration: a wooden judge gavel striking a desk next to a football and a stack of official documents, dramatic spotlight, green desk lamp, dark background."},
+    {"id": "mena-capwell", "seed": 223, "referencias": [0], "prompt": "Vertical illustration: a veteran football forward in a plain blue and grey kit seen from behind, walking out of the tunnel into a packed stadium full of blue fans waving flags, golden evening light, face not visible."},
+    {"id": "celico-banco", "seed": 224, "referencias": [0], "prompt": "Vertical illustration: a bald football coach in a dark suit seen from behind, standing at the edge of the pitch of a modern stadium with red and white seats, holding a tactics clipboard, evening floodlights, face not visible."},
+    {"id": "galindez-maleta", "seed": 225, "referencias": [0], "prompt": "Vertical illustration: a goalkeeper with a beard in a green training jacket seen from behind, holding a suitcase at a large airport window, looking at green Andes mountains and a city at dusk, face not visible."},
+    {"id": "top-mercado", "seed": 226, "referencias": [0], "prompt": "Vertical illustration: five empty glowing picture frames hanging in a row on a dark wall of a football stadium corridor, each frame lit by a spotlight, a football on the floor, cinematic atmosphere, no people."}
+  ]
+}
