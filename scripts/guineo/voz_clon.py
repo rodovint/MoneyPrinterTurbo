@@ -10,7 +10,7 @@ import hashlib, json, os, sys, time
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 REF = os.path.join(AQUI, "voz", "mui-ref.wav")
-VERSION = "ec-v5"  # 07/12: 5 % más grave · 09/12: referencia nueva (audio 86, acento de la costa sur) + claridad y volumen
+VERSION = "ec-v6"  # 22/12 (Mui: "sigue muy robótica"): tono más grave por remuestreo (sin vocoder de fase), prosodia más libre y postproceso suave · 07/12: 5 % más grave · 09/12: referencia nueva (audio 86, acento de la costa sur) + claridad y volumen
 _VIEJA = "ec-v3"  # 01/12: menos "tonada argentina"; 04/12: ll/y sin "sh" (ver seseo())
 
 
@@ -185,7 +185,8 @@ def una_frase(m, t, dest, tomas_max=6, ref=REF):
                                      # 01/12 (Mui: "por momentos parece tonada argentina"): la exageracion 0.7 le daba un vaiven
                                      # cantado; 0.5 la deja mas plana y ecuatoriana, cfg 0.75 se pega mas a SU acento
                                      # y temperatura 0.6 evita los quiebres de entonacion raros.
-                                     exaggeration=0.5, cfg_weight=0.75, temperature=0.6), m.sr, habla)
+                                     # 22/12 (Mui: "muy robótica"): un poco mas de variacion natural (temp 0.75, cfg 0.6, exag 0.55)
+                                     exaggeration=0.55, cfg_weight=0.6, temperature=0.75), m.sr, habla)
         p, info = puntaje(w, m.sr, habla)
         c_, sim, oido = revisar_toma(w, m.sr, t)
         p += c_
@@ -196,7 +197,10 @@ def una_frase(m, t, dest, tomas_max=6, ref=REF):
     p, k, wav = min(tomas, key=lambda x: x[0])
     os.makedirs(os.path.dirname(dest) or ".", exist_ok=True)
     try:  # 07/12 (Mui): voz clonada 5 % mas grave en todos los reels (-0,89 semitonos, misma duracion)
-        wav = ta.functional.pitch_shift(wav, m.sr, n_steps=-0.89)
+        # 22/12: el pitch_shift de torchaudio (vocoder de fase) dejaba la voz metalica/robotica. Ahora se baja el tono
+        # remuestreando (como bajar las revoluciones de una cinta): 5 % mas grave y natural, dura 5 % mas.
+        f = 2 ** (0.89 / 12)
+        wav = ta.functional.resample(wav, m.sr, int(round(m.sr * f)))
     except Exception as e:
         print("pitch_shift fallo, voz sin cambio:", e, flush=True)
     ta.save(dest, wav, m.sr)
@@ -205,9 +209,9 @@ def una_frase(m, t, dest, tomas_max=6, ref=REF):
         import subprocess, shutil
         tmp = dest + ".tmp.wav"
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", dest, "-af",
-                        "highpass=f=75,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=3,"
-                        "deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,"
-                        "loudnorm=I=-16:TP=-1.5:LRA=7", "-ar", str(m.sr), tmp], check=True)
+                        "highpass=f=70,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=2800:t=q:w=1.4:g=1.5,"
+                        "deesser=i=0.25,acompressor=threshold=-22dB:ratio=2:attack=15:release=200,"
+                        "loudnorm=I=-16:TP=-1.5:LRA=9", "-ar", str(m.sr), tmp], check=True)
         shutil.move(tmp, dest)
     except Exception as e:
         print("postproceso de voz fallo, queda sin cambio:", e, flush=True)
