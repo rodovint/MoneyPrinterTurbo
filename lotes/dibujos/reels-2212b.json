@@ -1,0 +1,13 @@
+{
+  "modelo": "4b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic lighting, rich saturated colors. No text, no letters, no numbers, no logos, no crests, no sponsors anywhere. No recognizable real people, no visible faces. Every person has exactly two arms and two legs, anatomically correct.",
+  "ancho": 1080,
+  "alto": 1920,
+  "escenas": [
+    {"id": "bombonera-noche", "seed": 231, "referencias": [0], "prompt": "Vertical illustration: a steep three-tier football stadium at night with blue and yellow stands packed with fans, blue and yellow smoke and confetti, floodlights, a vertical tall side stand like a wall, from the pitch looking up, no players."},
+    {"id": "jugador-se-va", "seed": 232, "referencias": [0], "prompt": "Vertical illustration: a tall football defender with long dreadlocks in a plain white kit seen from behind, walking alone down a stadium tunnel towards the exit light, carrying a sports bag, melancholic mood, face not visible."},
+    {"id": "celular-mensaje", "seed": 233, "referencias": [0], "prompt": "Vertical illustration: a hand holding a smartphone glowing in a dark locker room, the screen shows only abstract blurred bubbles with no readable text, a football on the bench, dramatic blue light."},
+    {"id": "vitrina-trofeos", "seed": 234, "referencias": [0], "prompt": "Vertical illustration: a glass trophy cabinet in a football club museum with three shiny golden cups and medals lit by spotlights, white and red tones, no text, no people."}
+  ]
+}

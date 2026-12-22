@@ -1,7 +1,7 @@
 #!/bin/bash
-# 22/12: voces de patta-orense (clon ec-v6 de Mui + Andrea).
+# 22/12: voces de yamal-enner y deyverson-ade (clon ec-v6 de Mui + Andrea).
 set -e
-L="patta-orense"
+L="yamal-enner deyverson-ade"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
 guardar() { rm -rf scripts/guineo/remotion/node_modules; for i in $L; do mkdir -p cinecode/out/voces-$i/clon; cp /tmp/v/$i/audio/clon/*.wav cinecode/out/voces-$i/clon/ 2>/dev/null || true; done; }
