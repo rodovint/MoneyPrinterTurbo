@@ -1,143 +1,151 @@
 [
  {
-  "titulo": "Jordan Mohor, nuevo lateral izquierdo de Emelec para 2027",
-  "etiqueta": "EMELEC · MERCADO 2027",
-  "club": "emelec",
+  "titulo": "Maradona: seis condenados por su muerte y la pregunta por Matías Morla",
+  "etiqueta": "CASO MARADONA · EL FALLO",
   "franja": [
-   "EMELEC · MERCADO 2027",
-   "REFUERZO PARA LA BANDA IZQUIERDA",
+   "CASO MARADONA · FALLO DEL TRIBUNAL DE SAN ISIDRO",
+   "FUENTES: INFOBAE · MDZ · TOTAL NEWS · DIARIO EXTRA",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "Emelec buscaba dueño para la banda izquierda, y lo fue a buscar a Ambato.",
+    "texto": "6 condenados por la muerte de Maradona, pero en la lista falta un nombre.",
     "voz": "mui",
-    "foto": "img/2026-12-20/mohor-cara-vertical.jpg",
-    "foco": [
-     0.37,
-     0.38
-    ],
+    "foto_commons": "Maradona-Mundial 86 con la copa.JPG",
+    "movimiento": "zoom_in",
     "grafico": {
      "tipo": "titular",
-     "texto": "EL NUEVO DUEÑO DE LA IZQUIERDA",
-     "sobre": "EMELEC 2027"
+     "texto": "FALTA UN NOMBRE",
+     "sobre": "CASO MARADONA"
     },
-    "credito": "Imagen: Emelec (@CSEmelec)"
-   },
-   {
-    "texto": "Llega del subcampeón del país, el equipo que peleó el título en 2026.",
-    "dicho": "Llega del subcampeón del país, el equipo que peleó el título en dos mil veintiséis.",
-    "voz": "andrea",
-    "foto": "img/reels-1512/posse-gol.png",
-    "movimiento": "paneo_izq",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/macara.png",
-     "texto": "SUBCAMPEÓN 2026",
-     "sobre": "VIENE DE MACARÁ"
-    },
-    "transicion": "barrido",
+    "destello": true,
     "resaltar": [
-     "subcampeón"
-    ]
+     "falta"
+    ],
+    "dicho": "Seis condenados por la muerte de Maradona, pero en la lista falta un nombre."
    },
    {
-    "texto": "Allí sumó 30 partidos de LigaPro y 7 de Copa Sudamericana.",
-    "dicho": "Allí sumó treinta partidos de LigaPro y siete de Copa Sudamericana.",
+    "texto": "Luque recibió 10 años y Cosachov 9, pero hoy ninguno va preso.",
+    "dicho": "Luque recibió diez años y Cosachov nueve, pero hoy ninguno va preso.",
     "voz": "andrea",
-    "foto": "img/reels-1812/franco-lateral.png",
     "grafico": {
      "tipo": "cifra",
-     "valor": "37",
-     "texto": "PARTIDOS EN 2026",
+     "valor": "10",
+     "texto": "AÑOS PARA LUQUE",
      "fichas": [
       {
-       "num": "30",
-       "texto": "LigaPro"
+       "num": "10",
+       "texto": "Luque"
       },
       {
-       "num": "7",
-       "texto": "Sudamericana"
+       "num": "9",
+       "texto": "Cosachov"
       }
      ]
     },
-    "transicion": "zoom",
-    "sticker": "flecha",
+    "transicion": "barrido",
+    "sticker": "alerta",
     "resaltar": [
-     "30",
-     "7"
+     "10",
+     "9",
+     "preso"
     ]
    },
    {
-    "texto": "Se llama Jordan Mohor, tiene 26 años y juega con la zurda.",
-    "dicho": "Se llama Jordan Mohor, tiene veintiséis años y juega con la zurda.",
+    "texto": "¿Y Matías Morla, su apoderado de los últimos años?",
     "voz": "mui",
-    "foto": "img/2026-12-20/mohor-cara-vertical.jpg",
-    "foco": [
-     0.37,
-     0.38
-    ],
-    "movimiento": "zoom_out",
+    "foto": "img/reels-2212/celular-mensaje-recorte.png",
+    "movimiento": "zoom_in",
     "grafico": {
      "tipo": "titular",
-     "texto": "JORDAN MOHOR · 26 AÑOS",
-     "sobre": "EL REFUERZO"
+     "texto": "¿Y MATÍAS MORLA?",
+     "sobre": "SU APODERADO"
     },
-    "transicion": "flash",
-    "destello": true,
-    "credito": "Imagen: Emelec (@CSEmelec)",
+    "transicion": "glitch",
+    "sticker": "pregunta",
     "resaltar": [
-     "Mohor",
-     "zurda"
+     "Morla"
     ]
    },
    {
-    "texto": "Se formó en Independiente del Valle, y pasó por Aucas y Técnico Universitario.",
+    "texto": "No fue acusado en este juicio, solo declaró como testigo.",
     "voz": "andrea",
-    "foto": "img/reels-1812/franco-maleta.png",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SOLO TESTIGO",
+     "sobre": "NO FUE ACUSADO"
+    },
+    "transicion": "zoom",
+    "resaltar": [
+     "testigo"
+    ]
+   },
+   {
+    "texto": "Pero admitió que él llevó al psicólogo Carlos Díaz, condenado hoy a 4 años.",
+    "dicho": "Pero admitió que él llevó al psicólogo Carlos Díaz, condenado hoy a cuatro años.",
+    "voz": "andrea",
+    "foto": "img/reels-2212/mexico-mazo-recorte.png",
     "movimiento": "subir",
     "grafico": {
      "tipo": "titular",
-     "texto": "IDV · AUCAS · TÉCNICO · MACARÁ",
-     "sobre": "SU CAMINO"
+     "texto": "CARLOS DÍAZ · 4 AÑOS",
+     "sobre": "LO LLEVÓ MORLA"
     },
-    "transicion": "glitch",
-    "sticker": "check",
+    "transicion": "flash",
+    "destello": true,
+    "suspenso": true,
     "resaltar": [
-     "Independiente",
-     "Aucas",
-     "Técnico"
+     "Díaz",
+     "4"
     ]
    },
    {
-    "texto": "El club lo presentó con un afiche que lo resume todo: Jordan a la zurda.",
-    "voz": "andrea",
-    "foto": "img/2026-12-20/mohor-emelec-vertical.jpg",
-    "movimiento": "zoom_in",
+    "texto": "Al salir del tribunal, Dieguito avisó: vamos a llegar a la cabeza.",
+    "voz": "mui",
     "grafico": {
-     "tipo": "ninguno"
+     "tipo": "cita",
+     "texto": "“VAMOS A LLEGAR A LA CABEZA”",
+     "autor": "DIEGO MARADONA JR. · VÍA DIARIO EXTRA"
     },
     "transicion": "rota",
-    "credito": "Imagen: Emelec (@CSEmelec)",
     "resaltar": [
-     "zurda"
+     "cabeza"
     ]
    },
    {
-    "texto": "Síguenos para conocer de cerca a cada refuerzo azul.",
-    "voz": "mui",
-    "foto_commons": "Estadio George Capwell, hinchada de EMELEC.jpg",
+    "texto": "Su familia pide investigarlo, y aparte lo espera un juicio por las marcas de Diego.",
+    "voz": "andrea",
+    "foto_commons_categoria": "Diego Maradona",
+    "foto_n": 3,
     "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "JUICIO POR LAS MARCAS",
+     "sobre": "PIDEN INVESTIGAR A MORLA"
+    },
+    "transicion": "barrido",
+    "sticker": "flecha",
+    "resaltar": [
+     "investigarlo",
+     "marcas"
+    ]
+   },
+   {
+    "texto": "Para las historias detrás del fútbol, sigue a Guineo Comunicaciones.",
+    "voz": "mui",
+    "foto": "img/reels-2212/bombonera-noche.png",
+    "movimiento": "paneo_izq",
     "grafico": {
      "tipo": "ninguno"
     },
-    "transicion": "barrido",
+    "transicion": "zoom",
     "hinchada": true
    },
    {
-    "texto": "¿Se gana Mohor el puesto de titular desde el primer partido?",
+    "texto": "¿Ese nombre que falta terminará también en el banquillo?",
     "voz": "mui",
-    "foto": "img/2026-12-20/mohor-cara-vertical.jpg",
+    "foto": "img/correcciones-3011/argentina-sufre.png",
+    "movimiento": "zoom_out",
     "grafico": {
      "tipo": "ninguno"
     },
@@ -146,13 +154,8 @@
      "SÍ",
      "NO"
     ],
-    "credito": "Imagen: Emelec (@CSEmelec)",
     "resaltar": [
-     "titular"
-    ],
-    "foco": [
-     0.37,
-     0.38
+     "banquillo"
     ]
    }
   ]

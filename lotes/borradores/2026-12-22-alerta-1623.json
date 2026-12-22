@@ -1,0 +1,163 @@
+[
+ {
+  "titulo": "Maradona: seis condenados por su muerte y la pregunta por Matías Morla",
+  "etiqueta": "CASO MARADONA · EL FALLO",
+  "franja": [
+   "CASO MARADONA · FALLO DEL TRIBUNAL DE SAN ISIDRO",
+   "FUENTES: INFOBAE · MDZ · TOTAL NEWS · DIARIO EXTRA",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "6 condenados por la muerte de Maradona, pero en la lista falta un nombre.",
+    "voz": "mui",
+    "foto_commons": "Maradona-Mundial 86 con la copa.JPG",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "FALTA UN NOMBRE",
+     "sobre": "CASO MARADONA"
+    },
+    "destello": true,
+    "resaltar": [
+     "falta"
+    ],
+    "dicho": "Seis condenados por la muerte de Maradona, pero en la lista falta un nombre."
+   },
+   {
+    "texto": "Luque recibió 10 años y Cosachov 9, pero hoy ninguno va preso.",
+    "dicho": "Luque recibió diez años y Cosachov nueve, pero hoy ninguno va preso.",
+    "voz": "andrea",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "10",
+     "texto": "AÑOS PARA LUQUE",
+     "fichas": [
+      {
+       "num": "10",
+       "texto": "Luque"
+      },
+      {
+       "num": "9",
+       "texto": "Cosachov"
+      }
+     ]
+    },
+    "transicion": "barrido",
+    "sticker": "alerta",
+    "resaltar": [
+     "10",
+     "9",
+     "preso"
+    ]
+   },
+   {
+    "texto": "¿Y Matías Morla, su apoderado de los últimos años?",
+    "voz": "mui",
+    "foto": "img/reels-2212/celular-mensaje-recorte.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿Y MATÍAS MORLA?",
+     "sobre": "SU APODERADO"
+    },
+    "transicion": "glitch",
+    "sticker": "pregunta",
+    "resaltar": [
+     "Morla"
+    ]
+   },
+   {
+    "texto": "No fue acusado en este juicio, solo declaró como testigo.",
+    "voz": "andrea",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "SOLO TESTIGO",
+     "sobre": "NO FUE ACUSADO"
+    },
+    "transicion": "zoom",
+    "resaltar": [
+     "testigo"
+    ]
+   },
+   {
+    "texto": "Pero admitió que él llevó al psicólogo Carlos Díaz, condenado hoy a 4 años.",
+    "dicho": "Pero admitió que él llevó al psicólogo Carlos Díaz, condenado hoy a cuatro años.",
+    "voz": "andrea",
+    "foto": "img/reels-2212/mexico-mazo-recorte.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "CARLOS DÍAZ · 4 AÑOS",
+     "sobre": "LO LLEVÓ MORLA"
+    },
+    "transicion": "flash",
+    "destello": true,
+    "suspenso": true,
+    "resaltar": [
+     "Díaz",
+     "4"
+    ]
+   },
+   {
+    "texto": "Al salir del tribunal, Dieguito avisó: vamos a llegar a la cabeza.",
+    "voz": "mui",
+    "grafico": {
+     "tipo": "cita",
+     "texto": "“VAMOS A LLEGAR A LA CABEZA”",
+     "autor": "DIEGO MARADONA JR. · VÍA DIARIO EXTRA"
+    },
+    "transicion": "rota",
+    "resaltar": [
+     "cabeza"
+    ]
+   },
+   {
+    "texto": "Su familia pide investigarlo, y aparte lo espera un juicio por las marcas de Diego.",
+    "voz": "andrea",
+    "foto_commons_categoria": "Diego Maradona",
+    "foto_n": 3,
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "JUICIO POR LAS MARCAS",
+     "sobre": "PIDEN INVESTIGAR A MORLA"
+    },
+    "transicion": "barrido",
+    "sticker": "flecha",
+    "resaltar": [
+     "investigarlo",
+     "marcas"
+    ]
+   },
+   {
+    "texto": "Para las historias detrás del fútbol, sigue a Guineo Comunicaciones.",
+    "voz": "mui",
+    "foto": "img/reels-2212/bombonera-noche.png",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "zoom",
+    "hinchada": true
+   },
+   {
+    "texto": "¿Ese nombre que falta terminará también en el banquillo?",
+    "voz": "mui",
+    "foto": "img/correcciones-3011/argentina-sufre.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "resaltar": [
+     "banquillo"
+    ]
+   }
+  ]
+ }
+]
