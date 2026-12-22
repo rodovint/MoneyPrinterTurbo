@@ -6,7 +6,6 @@ Este radar corre cada hora y busca señales TEMPRANAS:
   2) Google Noticias (RSS de las últimas 6 h) para fútbol ecuatoriano y figuras:
      agrupa titulares parecidos y cuenta cuántos medios distintos lo publican
      (si 3+ medios lo sacan en pocas horas, está explotando).
-  3) Reddit (r/futbol, r/Ecuador, r/soccer): lo más comentado.
 Marca "brecha_temprana" cuando un tema está en X o en varios medios pero todavía
 NO aparece en Google Trends de Ecuador (rss-ultimo.json): esos son los que hay
 que trabajar primero.
@@ -38,7 +37,7 @@ CONSULTAS = [
     "fútbol ecuatoriano polémica", "árbitro LigaPro", "Segunda Categoría Ecuador", "Serie B Ecuador",
     "Boca Juniors", "Copa Libertadores", "Messi", "Cristiano Ronaldo", "Real Madrid", "Barcelona FC",
 ]
-SUBS = ["futbol", "Ecuador", "soccer"]
+ECU = set(CONSULTAS[:25])
 STOP = set("""de la el los las un una y en a al del por para con que se su sus es lo como mas más tras sobre ante
 vs ya no le les fue ser este esta esto son hay muy pero o u e the of and in to for on at is new""".split())
 
@@ -63,29 +62,32 @@ def tokens(t):
     return {w for w in norm(t).split() if len(w) > 2 and w not in STOP}
 
 
-def x_ecuador():
-    """Tendencias de X en Ecuador por hora (trends24.in). Devuelve la hora más reciente y cuáles son nuevas."""
-    try:
-        page = bajar("https://trends24.in/ecuador/")
-    except Exception as e:
-        return {"error": f"{type(e).__name__}: {e}"[:200]}
-    bloques = re.findall(r'<ol class="trend-card__list">(.*?)</ol>', page, re.S)
-    horas = []
-    for b in bloques[:6]:
-        items = []
-        for m in re.finditer(r'<a[^>]*class="trend-link"[^>]*>(.*?)</a>(?:.*?<span class="tweet-count"[^>]*data-count="(\d*)")?', b, re.S):
-            items.append({"tema": html.unescape(re.sub("<.*?>", "", m.group(1))).strip(), "tuits": int(m.group(2)) if m.group(2) else None})
-        if items:
-            horas.append(items)
-    if not horas:
-        return {"error": "sin datos (cambió el formato de trends24)"}
-    ahora_l = horas[0]
-    antes = {norm(i["tema"]) for h in horas[1:] for i in h}
-    for pos, i in enumerate(ahora_l, 1):
-        i["puesto"] = pos
-        i["nuevo_esta_hora"] = norm(i["tema"]) not in antes
-        i["horas_en_lista"] = sum(1 for h in horas if norm(i["tema"]) in {norm(j["tema"]) for j in h})
-    return {"fuente": "trends24.in/ecuador (X)", "ultima_hora": ahora_l[:40]}
+def _anclas_x(page):
+    nombres = []
+    for m in re.finditer(r'<a[^>]+href="(https?://(?:www\.)?(?:twitter|x)\.com/search\?q=[^"]+|/ecuador/trend/[^"]+)"[^>]*>(.*?)</a>', page, re.S):
+        t = html.unescape(re.sub("<.*?>", "", m.group(2))).strip()
+        if t and norm(t) not in {norm(n) for n in nombres}:
+            nombres.append(t)
+    return nombres
+
+
+def x_ecuador(previo):
+    """Tendencias de X en Ecuador (trends24.in, respaldo getdaytrends.com). 'nuevo' = no estaba en el radar anterior."""
+    for url in ("https://trends24.in/ecuador/", "https://getdaytrends.com/ecuador/"):
+        try:
+            nombres = _anclas_x(bajar(url))[:40]
+        except Exception as e:
+            print("x", url, type(e).__name__, e, file=sys.stderr)
+            continue
+        if len(nombres) >= 10:
+            antes = {norm(n): i for i, n in enumerate(previo)}
+            lista = []
+            for pos, n in enumerate(nombres, 1):
+                k = norm(n)
+                lista.append({"tema": n, "puesto": pos, "nuevo_desde_ultima_hora": k not in antes,
+                              "sube_puestos": (antes[k] + 1 - pos) if k in antes else None})
+            return {"fuente": url + " (X)", "ultima_hora": lista}
+    return {"error": "sin datos de tendencias de X"}
 
 
 def noticias():
@@ -94,7 +96,11 @@ def noticias():
     for q in CONSULTAS:
         url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": f"{q} when:6h", "hl": "es-419", "gl": "EC", "ceid": "EC:es-419"})
         try:
-            root = ET.fromstring(bajar(url))
+            try:
+                root = ET.fromstring(bajar(url))
+            except Exception:
+                time.sleep(6)
+                root = ET.fromstring(bajar(url))
         except Exception as e:
             print("noticias", q, type(e).__name__, e, file=sys.stderr)
             continue
@@ -108,7 +114,7 @@ def noticias():
             except Exception:
                 continue
             items.append({"titulo": tit.strip(), "medio": src.strip(), "fecha": fecha, "enlace": it.findtext("link"), "consulta": q})
-        time.sleep(1)
+        time.sleep(2)
     vistos, grupos = set(), []
     for it in sorted(items, key=lambda x: x["fecha"]):
         clave = (norm(it["titulo"]), it["medio"])
@@ -122,9 +128,8 @@ def noticias():
             s = inter / max(1, min(len(tk), len(g["tk"])))
             if inter >= 3 and s > ms:
                 mejor, ms = g, s
-        if mejor and ms >= 0.45:
+        if mejor and ms >= 0.5:
             mejor["items"].append(it)
-            mejor["tk"] |= tk
         else:
             grupos.append({"tk": set(tk), "items": [it]})
     salida = []
@@ -142,27 +147,12 @@ def noticias():
             "ultima_publicacion": ultimo.isoformat(timespec="minutes"),
             "velocidad_medios_por_hora": round(len(medios) / horas, 2),
             "consulta": g["items"][0]["consulta"],
+            "ecuador": g["items"][0]["consulta"] in ECU,
             "enlaces": [i["enlace"] for i in g["items"][:3]],
             "_tk": sorted(g["tk"]),
         })
-    salida.sort(key=lambda s: (s["medios"] >= 3, s["velocidad_medios_por_hora"], s["medios"]), reverse=True)
+    salida.sort(key=lambda s: (s["medios"] >= 3, s["velocidad_medios_por_hora"] * (1.6 if s["ecuador"] else 1), s["medios"]), reverse=True)
     return salida[:40]
-
-
-def reddit():
-    out = {}
-    for s in SUBS:
-        try:
-            d = json.loads(bajar(f"https://www.reddit.com/r/{s}/hot.json?limit=15&raw_json=1"))
-            out[s] = [
-                {"titulo": c["data"]["title"], "votos": c["data"]["score"], "comentarios": c["data"]["num_comments"],
-                 "hace_horas": round((time.time() - c["data"]["created_utc"]) / 3600, 1), "enlace": "https://reddit.com" + c["data"]["permalink"]}
-                for c in d["data"]["children"] if not c["data"].get("stickied")
-            ]
-        except Exception as e:
-            out[s] = {"error": f"{type(e).__name__}: {e}"[:200]}
-        time.sleep(1)
-    return out
 
 
 def en_trends():
@@ -177,7 +167,11 @@ def en_trends():
 def main():
     tr = en_trends()
     ya = lambda tk: any(len(tk & t) >= 2 or (len(tk) <= 2 and tk and tk <= t) for t in tr)
-    x = x_ecuador()
+    try:
+        previo = [i["tema"] for i in json.load(open(f"{OUT}/radar-ultimo.json", encoding="utf-8"))["x_ecuador"]["ultima_hora"]]
+    except Exception:
+        previo = []
+    x = x_ecuador(previo)
     news = noticias()
     for n in news:
         tk = set(n.pop("_tk"))
@@ -190,10 +184,9 @@ def main():
             i["brecha_temprana"] = not i["ya_en_google_trends"]
     datos = {
         "fecha": ahora().isoformat(timespec="minutes"),
-        "como_leerlo": "Prioridad: (1) noticias con medios>=3 y brecha_temprana; (2) temas de X nuevo_esta_hora o subiendo de puesto relacionados con deporte; (3) Reddit con muchos comentarios. Google Trends confirma, no descubre.",
+        "como_leerlo": "Prioridad: (1) noticias con medios>=3 y brecha_temprana; (2) temas de X nuevo_desde_ultima_hora o que suben puestos y son de deporte o de personajes del fútbol. Google Trends confirma, no descubre.",
         "x_ecuador": x,
         "noticias": news,
-        "reddit": reddit(),
     }
     os.makedirs(OUT, exist_ok=True)
     sello = ahora().strftime("%Y-%m-%d-%H%M")
