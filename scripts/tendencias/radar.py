@@ -35,7 +35,7 @@ CONSULTAS = [
     "Enner Valencia", "Moisés Caicedo", "Piero Hincapié", "Pervis Estupiñán", "Kendry Páez", "Willian Pacho",
     "Gonzalo Plata", "Jordy Caicedo", "Alan Minda", "futbolista ecuatoriano",
     "fútbol ecuatoriano polémica", "árbitro LigaPro", "Segunda Categoría Ecuador", "Serie B Ecuador",
-    "Boca Juniors", "Copa Libertadores", "Messi", "Cristiano Ronaldo", "Real Madrid", "Barcelona FC",
+    "Boca Juniors", "Real Madrid",
 ]
 ECU = set(CONSULTAS[:25])
 STOP = set("""de la el los las un una y en a al del por para con que se su sus es lo como mas más tras sobre ante
@@ -114,7 +114,7 @@ def noticias():
             except Exception:
                 continue
             items.append({"titulo": tit.strip(), "medio": src.strip(), "fecha": fecha, "enlace": it.findtext("link"), "consulta": q})
-        time.sleep(2)
+        time.sleep(3)
     vistos, grupos = set(), []
     for it in sorted(items, key=lambda x: x["fecha"]):
         clave = (norm(it["titulo"]), it["medio"])
