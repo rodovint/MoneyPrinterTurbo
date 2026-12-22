@@ -3,14 +3,25 @@
   "titulo": "Jordan Mohor, nuevo lateral izquierdo de Emelec para 2027",
   "etiqueta": "EMELEC · MERCADO 2027",
   "club": "emelec",
-  "franja": ["EMELEC · MERCADO 2027", "REFUERZO PARA LA BANDA IZQUIERDA", "@GUINEOCOMUNICACIONES"],
+  "franja": [
+   "EMELEC · MERCADO 2027",
+   "REFUERZO PARA LA BANDA IZQUIERDA",
+   "@GUINEOCOMUNICACIONES"
+  ],
   "escenas": [
    {
     "texto": "Emelec buscaba dueño para la banda izquierda, y lo fue a buscar a Ambato.",
     "voz": "mui",
-    "foto": "img/2026-12-20/mohor-cara.jpg",
-    "foco": [0.45, 0.32],
-    "grafico": {"tipo": "titular", "texto": "EL NUEVO DUEÑO DE LA IZQUIERDA", "sobre": "EMELEC 2027"},
+    "foto": "img/2026-12-20/mohor-cara-vertical.jpg",
+    "foco": [
+     0.37,
+     0.38
+    ],
+    "grafico": {
+     "tipo": "titular",
+     "texto": "EL NUEVO DUEÑO DE LA IZQUIERDA",
+     "sobre": "EMELEC 2027"
+    },
     "credito": "Imagen: Emelec (@CSEmelec)"
    },
    {
@@ -19,71 +30,130 @@
     "voz": "andrea",
     "foto": "img/reels-1512/posse-gol.png",
     "movimiento": "paneo_izq",
-    "grafico": {"tipo": "escudo", "escudo": "img/escudos/macara.png", "texto": "SUBCAMPEÓN 2026", "sobre": "VIENE DE MACARÁ"},
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/macara.png",
+     "texto": "SUBCAMPEÓN 2026",
+     "sobre": "VIENE DE MACARÁ"
+    },
     "transicion": "barrido",
-    "resaltar": ["subcampeón"]
+    "resaltar": [
+     "subcampeón"
+    ]
    },
    {
     "texto": "Allí sumó 30 partidos de LigaPro y 7 de Copa Sudamericana.",
     "dicho": "Allí sumó treinta partidos de LigaPro y siete de Copa Sudamericana.",
     "voz": "andrea",
     "foto": "img/reels-1812/franco-lateral.png",
-    "grafico": {"tipo": "cifra", "valor": "37", "texto": "PARTIDOS EN 2026", "fichas": [{"num": "30", "texto": "LigaPro"}, {"num": "7", "texto": "Sudamericana"}]},
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "37",
+     "texto": "PARTIDOS EN 2026",
+     "fichas": [
+      {
+       "num": "30",
+       "texto": "LigaPro"
+      },
+      {
+       "num": "7",
+       "texto": "Sudamericana"
+      }
+     ]
+    },
     "transicion": "zoom",
     "sticker": "flecha",
-    "resaltar": ["30", "7"]
+    "resaltar": [
+     "30",
+     "7"
+    ]
    },
    {
     "texto": "Se llama Jordan Mohor, tiene 26 años y juega con la zurda.",
     "dicho": "Se llama Jordan Mohor, tiene veintiséis años y juega con la zurda.",
     "voz": "mui",
-    "foto": "img/2026-12-20/mohor-cara.jpg",
-    "foco": [0.45, 0.32],
+    "foto": "img/2026-12-20/mohor-cara-vertical.jpg",
+    "foco": [
+     0.37,
+     0.38
+    ],
     "movimiento": "zoom_out",
-    "grafico": {"tipo": "titular", "texto": "JORDAN MOHOR · 26 AÑOS", "sobre": "EL REFUERZO"},
+    "grafico": {
+     "tipo": "titular",
+     "texto": "JORDAN MOHOR · 26 AÑOS",
+     "sobre": "EL REFUERZO"
+    },
     "transicion": "flash",
     "destello": true,
     "credito": "Imagen: Emelec (@CSEmelec)",
-    "resaltar": ["Mohor", "zurda"]
+    "resaltar": [
+     "Mohor",
+     "zurda"
+    ]
    },
    {
     "texto": "Se formó en Independiente del Valle, y pasó por Aucas y Técnico Universitario.",
     "voz": "andrea",
     "foto": "img/reels-1812/franco-maleta.png",
     "movimiento": "subir",
-    "grafico": {"tipo": "titular", "texto": "IDV · AUCAS · TÉCNICO · MACARÁ", "sobre": "SU CAMINO"},
+    "grafico": {
+     "tipo": "titular",
+     "texto": "IDV · AUCAS · TÉCNICO · MACARÁ",
+     "sobre": "SU CAMINO"
+    },
     "transicion": "glitch",
     "sticker": "check",
-    "resaltar": ["Independiente", "Aucas", "Técnico"]
+    "resaltar": [
+     "Independiente",
+     "Aucas",
+     "Técnico"
+    ]
    },
    {
     "texto": "El club lo presentó con un afiche que lo resume todo: Jordan a la zurda.",
     "voz": "andrea",
     "foto": "img/2026-12-20/mohor-emelec-vertical.jpg",
     "movimiento": "zoom_in",
-    "grafico": {"tipo": "ninguno"},
+    "grafico": {
+     "tipo": "ninguno"
+    },
     "transicion": "rota",
     "credito": "Imagen: Emelec (@CSEmelec)",
-    "resaltar": ["zurda"]
+    "resaltar": [
+     "zurda"
+    ]
    },
    {
     "texto": "Síguenos para conocer de cerca a cada refuerzo azul.",
     "voz": "mui",
     "foto_commons": "Estadio George Capwell, hinchada de EMELEC.jpg",
     "movimiento": "paneo_der",
-    "grafico": {"tipo": "ninguno"},
+    "grafico": {
+     "tipo": "ninguno"
+    },
     "transicion": "barrido",
     "hinchada": true
    },
    {
     "texto": "¿Se gana Mohor el puesto de titular desde el primer partido?",
     "voz": "mui",
-    "foto": "img/2026-12-20/mohor-cara.jpg",
-    "grafico": {"tipo": "ninguno"},
+    "foto": "img/2026-12-20/mohor-cara-vertical.jpg",
+    "grafico": {
+     "tipo": "ninguno"
+    },
     "transicion": "flash",
-    "opciones": ["SÍ", "NO"],
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
     "credito": "Imagen: Emelec (@CSEmelec)",
-    "resaltar": ["titular"]
+    "resaltar": [
+     "titular"
+    ],
+    "foco": [
+     0.37,
+     0.38
+    ]
    }
   ]
  }
