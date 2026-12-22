@@ -921,5 +921,309 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Lamine Yamal con la 10 de Boca: la foto que enloqueció a los hinchas",
+  "etiqueta": "BOCA · SUPERCLÁSICO 2027",
+  "club": "boca",
+  "franja": [
+   "LAMINE YAMAL · DUBÁI",
+   "SUPERCLÁSICOS 2027",
+   "DATOS: GOAL · DIARIO POPULAR · DIARIO UNO"
+  ],
+  "escenas": [
+   {
+    "texto": "Lamine Yamal apareció con una camiseta que nadie esperaba verle.",
+    "voz": "mui",
+    "foto": "privado/2026-12-22/portadas/p7-yamal-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "LA FOTO QUE|NADIE ESPERABA",
+     "sobre": "LAMINE YAMAL · DUBÁI",
+     "fecha": "22.12.2026",
+     "pie": "¿YAMAL CON LA 10 DE BOCA?"
+    },
+    "credito": "Foto: historia de Instagram de Lamine Yamal"
+   },
+   {
+    "texto": "Está de vacaciones en Dubái, y la foto ya revolucionó las redes.",
+    "voz": "andrea",
+    "foto": "img/reels-2212/bombonera-noche.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "DESDE DUBÁI",
+     "sobre": "VACACIONES"
+    },
+    "transicion": "glitch",
+    "resaltar": [
+     "redes"
+    ]
+   },
+   {
+    "texto": "Con la 10 en la espalda, los hinchas de Boca ya lo sueñan en Argentina.",
+    "voz": "andrea",
+    "dicho": "Con la diez en la espalda, los hinchas de Boca ya lo sueñan en Argentina.",
+    "foto": "img/fondos/bokeh-estadio.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/boca.png",
+     "sobre": "LA CAMISETA",
+     "texto": "LA 10 AZUL Y ORO"
+    },
+    "transicion": "barrido",
+    "sticker": "pregunta",
+    "resaltar": [
+     "10"
+    ]
+   },
+   {
+    "texto": "Pero quien sí la defiende es un ecuatoriano, y ya sabe cuándo le toca el partido más grande.",
+    "voz": "mui",
+    "video": "privado/2026-12-22/clips/enner-racing.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "resaltar": [
+     "ecuatoriano"
+    ]
+   },
+   {
+    "texto": "Enner Valencia recibirá a River en la fecha 10 del Apertura, en la Bombonera.",
+    "voz": "andrea",
+    "dicho": "Éner Valencia recibirá a River en la fecha diez del Apertura, en la Bombonera.",
+    "foto": "img/fondos/pizarra.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "BOCA",
+       "color": "#003DA5",
+       "escudo": "img/escudos/boca.png"
+      },
+      {
+       "nombre": "RIVER",
+       "color": "#D71920",
+       "escudo": "img/escudos/river-plate.png"
+      }
+     ],
+     "hora": "FDS 4/4",
+     "pie": "APERTURA 2027 · FECHA 10 · BOMBONERA"
+    },
+    "transicion": "flash",
+    "destello": true,
+    "hinchada": true,
+    "resaltar": [
+     "Bombonera"
+    ]
+   },
+   {
+    "texto": "El segundo superclásico será en el Monumental, el fin de semana del 12 de septiembre.",
+    "voz": "andrea",
+    "dicho": "El segundo superclásico será en el Monumental, el fin de semana del doce de septiembre.",
+    "video": "privado/2026-12-22/clips/enner-festejo.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "rota",
+    "resaltar": [
+     "Monumental"
+    ]
+   },
+   {
+    "texto": "Para no perderte lo que hacen los nuestros afuera, sigue a Guineo Comunicaciones.",
+    "voz": "andrea",
+    "foto": "img/reels-1712/tri-cordillera.png",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/fef.png",
+     "sobre": "SÍGUENOS",
+     "texto": "@GUINEOCOMUNICACIONES"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Te imaginas a Yamal y Enner con la misma camiseta?",
+    "voz": "mui",
+    "dicho": "¿Te imaginas a Iamal y Éner con la misma camiseta?",
+    "foto": "privado/2026-12-22/portadas/p7-yamal-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "resaltar": [
+     "Enner"
+    ],
+    "credito": "Foto: historia de Instagram de Lamine Yamal"
+   }
+  ]
+ },
+ {
+  "titulo": "Deyverson y su mensaje a Ricardo Adé: ¿indirecta para Liga de Quito?",
+  "etiqueta": "LIGA DE QUITO · POLÉMICA",
+  "club": "liga",
+  "franja": [
+   "DEYVERSON · RICARDO ADÉ",
+   "ADÉ, NUEVO JUGADOR DE UNIVERSITARIO",
+   "DATOS: PRIMICIAS · EL COMERCIO · EL UNIVERSO"
+  ],
+  "escenas": [
+   {
+    "texto": "Deyverson le dedicó un mensaje a Ricardo Adé, y en Liga más de uno lo leyó como indirecta.",
+    "voz": "mui",
+    "dicho": "Deiverson le dedicó un mensaje a Ricardo Adé, y en Liga más de uno lo leyó como indirecta.",
+    "foto": "privado/2026-12-22/portadas/p8-deyverson-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "UN MENSAJE|CON FILO",
+     "sobre": "LIGA DE QUITO · RICARDO ADÉ",
+     "fecha": "22.12.2026",
+     "pie": "¿FUE UNA INDIRECTA?"
+    },
+    "credito": "Foto: Primicias"
+   },
+   {
+    "texto": "Adé ya es jugador de Universitario de Lima: llega libre y firmó por 2027, con opción a un año más.",
+    "voz": "andrea",
+    "dicho": "Adé ya es jugador de Universitario de Lima: llega libre y firmó por dos mil veintisiete, con opción a un año más.",
+    "video": "privado/2026-12-22/clips/ade-liga.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "resaltar": [
+     "Universitario"
+    ]
+   },
+   {
+    "texto": "Se va de Liga con 3 títulos: la Sudamericana y 2 LigaPro.",
+    "voz": "andrea",
+    "dicho": "Se va de Liga con tres títulos: la Sudamericana y dos Liga Pro.",
+    "foto": "img/reels-2212/vitrina-trofeos.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "3",
+     "texto": "TÍTULOS CON LIGA",
+     "fichas": [
+      {
+       "num": "1",
+       "texto": "Sudamericana"
+      },
+      {
+       "num": "2",
+       "texto": "LigaPro"
+      }
+     ]
+    },
+    "transicion": "barrido",
+    "sticker": "confeti"
+   },
+   {
+    "texto": "Pero su último año fue duro, con menos minutos y un episodio que nunca se aclaró.",
+    "voz": "andrea",
+    "foto": "img/reels-2212/jugador-se-va.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "2 VERSIONES SIN CONFIRMAR",
+     "sobre": "13/12 · LIGA 2-1 CATÓLICA"
+    },
+    "transicion": "rota",
+    "suspenso": true,
+    "resaltar": [
+     "aclaró"
+    ]
+   },
+   {
+    "texto": "Y Deyverson le escribió: «Espero que seas valorado como te lo mereces en tu nuevo hogar».",
+    "voz": "mui",
+    "dicho": "Y Deiverson le escribió: espero que seas valorado como te lo mereces en tu nuevo hogar.",
+    "foto": "img/fondos/red-arco.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cita",
+     "texto": "Espero que seas valorado como te lo mereces en tu nuevo hogar.",
+     "autor": "Deyverson, en sus redes"
+    },
+    "transicion": "flash",
+    "destello": true
+   },
+   {
+    "texto": "Después remató: «A veces tenemos que callar para alcanzar lugares altos».",
+    "voz": "andrea",
+    "dicho": "Después remató: a veces tenemos que callar para alcanzar lugares altos.",
+    "foto": "img/reels-2212/celular-mensaje-recorte.png",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "A VECES TENEMOS QUE CALLAR",
+     "sobre": "EL REMATE DE DEYVERSON"
+    },
+    "transicion": "glitch",
+    "resaltar": [
+     "callar"
+    ],
+    "sticker": "alerta"
+   },
+   {
+    "texto": "Si te gustan las polémicas del fútbol ecuatoriano, sigue a Guineo Comunicaciones.",
+    "voz": "andrea",
+    "foto": "img/reels-1812/franco-maleta.png",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/liga.png",
+     "sobre": "SÍGUENOS",
+     "texto": "@GUINEOCOMUNICACIONES"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Fue una indirecta para Liga de Quito?",
+    "voz": "mui",
+    "foto": "privado/2026-12-22/portadas/p8-deyverson-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "resaltar": [
+     "indirecta"
+    ],
+    "credito": "Foto: Primicias"
+   }
+  ]
  }
 ]
