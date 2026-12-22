@@ -1,7 +1,7 @@
 #!/bin/bash
 # 22/12: voz clonada ec-v6 (Mui: "sigue muy robótica"). L = voces a clonar (solo frases "mui"; Andrea ya está hecha).
 set -e
-L="celico-atletico mexico-100 top5-mercado"
+L="galindez-silencio"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
 guardar() { rm -rf scripts/guineo/remotion/node_modules; for i in $L; do mkdir -p cinecode/out/voces6-$i/clon; cp /tmp/v/$i/audio/clon/*.wav cinecode/out/voces6-$i/clon/ 2>/dev/null || true; done; }
