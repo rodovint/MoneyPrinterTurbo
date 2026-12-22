@@ -1,328 +1,89 @@
 [
  {
-  "titulo": "Sebastián Rodríguez vuelve a Emelec para 2027",
+  "titulo": "Jordan Mohor, nuevo lateral izquierdo de Emelec para 2027",
   "etiqueta": "EMELEC · MERCADO 2027",
   "club": "emelec",
-  "franja": [
-   "EMELEC · MERCADO 2027",
-   "EL PEDIDO DE ALFREDO ARIAS",
-   "@GUINEOCOMUNICACIONES"
-  ],
+  "franja": ["EMELEC · MERCADO 2027", "REFUERZO PARA LA BANDA IZQUIERDA", "@GUINEOCOMUNICACIONES"],
   "escenas": [
    {
-    "texto": "Arias pidió jugadores uruguayos, y el primero sería un viejo conocido del Capwell.",
+    "texto": "Emelec buscaba dueño para la banda izquierda, y lo fue a buscar a Ambato.",
     "voz": "mui",
-    "foto": "img/2026-12-21/sebas-cara.png",
-    "foco": [
-     0.33,
-     0.19
-    ],
-    "grafico": {
-     "tipo": "titular",
-     "texto": "PEGA LA VUELTA",
-     "sobre": "EMELEC 2027"
-    },
-    "credito": "Foto: vía @Celestesxmundo"
+    "foto": "img/2026-12-20/mohor-cara.jpg",
+    "foco": [0.45, 0.32],
+    "grafico": {"tipo": "titular", "texto": "EL NUEVO DUEÑO DE LA IZQUIERDA", "sobre": "EMELEC 2027"},
+    "credito": "Imagen: Emelec (@CSEmelec)"
    },
    {
-    "texto": "Celestes por el mundo publicó que Sebastián Rodríguez vuelve a Emelec.",
-    "voz": "andrea",
-    "foto": "img/capturas/celestes-sebas-vertical.png",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "ninguno"
-    },
-    "credito": "Captura de X · Celestes por el mundo (@Celestesxmundo)",
-    "resaltar": [
-     "Sebastián",
-     "Rodríguez"
-    ]
-   },
-   {
-    "texto": "Llegó en 2020, y en 3 temporadas terminó con la cinta de capitán.",
-    "dicho": "Llegó en dos mil veinte, y en tres temporadas terminó con la cinta de capitán.",
-    "voz": "andrea",
-    "foto_commons": "Emelec 0 River 1 (9).jpg",
-    "grafico": {
-     "tipo": "escudo",
-     "escudo": "img/escudos/emelec.png",
-     "texto": "CAPITÁN 2020-2022",
-     "sobre": "SU PRIMERA ETAPA"
-    },
-    "resaltar": [
-     "capitán"
-    ]
-   },
-   {
-    "texto": "En la Libertadores 2022, le hizo 3 goles a Táchira en una sola noche.",
-    "dicho": "En la Libertadores dos mil veintidós, le hizo tres goles a Táchira en una sola noche.",
+    "texto": "Llega del subcampeón del país, el equipo que peleó el título en 2026.",
+    "dicho": "Llega del subcampeón del país, el equipo que peleó el título en dos mil veintiséis.",
     "voz": "andrea",
     "foto": "img/reels-1512/posse-gol.png",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "3",
-     "texto": "GOLES A TÁCHIRA"
-    },
-    "sticker": "confeti",
-    "resaltar": [
-     "3"
-    ]
-   },
-   {
-    "texto": "Pero su salida dejó una frase que en el Bombillo no se olvida.",
-    "voz": "mui",
-    "foto": "img/2026-12-21/sebas-emelec.png",
-    "foco": [
-     0.44,
-     0.27
-    ],
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "ninguno"
-    },
-    "suspenso": true,
-    "sticker": "pregunta",
-    "credito": "Foto: vía @Celestesxmundo"
-   },
-   {
-    "texto": "En 2023 dijo que el proyecto deportivo, para él, no era serio.",
-    "dicho": "En dos mil veintitrés dijo que el proyecto deportivo, para él, no era serio.",
-    "voz": "andrea",
-    "foto": "img/reels-1412/maleta.png",
-    "grafico": {
-     "tipo": "cita",
-     "texto": "El proyecto deportivo fue lo principal, no vi que fuera serio.",
-     "autor": "Sebastián Rodríguez, 2023"
-    },
-    "destello": true,
-    "resaltar": [
-     "serio"
-    ]
-   },
-   {
-    "texto": "Su contrato con Danubio vence el 31 de diciembre, y Emelec aún no lo anuncia.",
-    "dicho": "Su contrato con Danubio vence el treinta y uno de diciembre, y Emelec aún no lo anuncia.",
-    "voz": "andrea",
-    "foto": "img/reels-1812/franco-mesa.png",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "AÚN NO ES OFICIAL",
-     "sobre": "OJO"
-    },
-    "sticker": "alerta",
-    "resaltar": [
-     "aún"
-    ]
-   },
-   {
-    "texto": "Síguenos para no perderte ningún fichaje de los eléctricos.",
-    "voz": "andrea",
-    "foto_commons": "Emelec 0 River 1 (9).jpg",
-    "movimiento": "paneo_der",
-    "grafico": {
-     "tipo": "ninguno"
-    }
-   },
-   {
-    "texto": "¿Debe volver Sebastián Rodríguez a Emelec?",
-    "voz": "mui",
-    "foto": "img/2026-12-21/sebas-cara.png",
-    "grafico": {
-     "tipo": "ninguno"
-    },
-    "opciones": [
-     "SÍ",
-     "NO"
-    ],
-    "credito": "Foto: vía @Celestesxmundo",
-    "resaltar": [
-     "volver"
-    ]
-   }
-  ]
- },
- {
-  "titulo": "Emelec vs Barcelona 2014: la final del siglo, un día como hoy",
-  "etiqueta": "UN DÍA COMO HOY · 21.12.2014",
-  "club": "emelec",
-  "franja": [
-   "LA FINAL DEL SIGLO",
-   "CAMPEONATO ECUATORIANO 2014",
-   "@GUINEOCOMUNICACIONES"
-  ],
-  "escenas": [
-   {
-    "texto": "Un 21 de diciembre, Guayaquil se paralizó por la final que llamaron del siglo.",
-    "dicho": "Un veintiuno de diciembre, Guayaquil se paralizó por la final que llamaron del siglo.",
-    "voz": "mui",
-    "foto": "img/2026-12-21/capwell-explota.png",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "LA FINAL DEL SIGLO",
-     "sobre": "UN DÍA COMO HOY"
-    },
-    "tono": "recuerdo"
-   },
-   {
-    "texto": "Emelec y Barcelona jugaban una de sus únicas 2 finales oficiales.",
-    "dicho": "Emelec y Barcelona jugaban una de sus únicas dos finales oficiales.",
-    "voz": "andrea",
-    "foto": "img/2026-12-21/hermanos-frente.png",
-    "grafico": {
-     "tipo": "partido",
-     "equipos": [
-      {
-       "nombre": "EMELEC",
-       "color": "#0047AB",
-       "escudo": "img/escudos/emelec.png"
-      },
-      {
-       "nombre": "BARCELONA SC",
-       "color": "#1A1A1A",
-       "escudo": "img/escudos/Barcelonasc.png"
-      }
-     ],
-     "hora": "FINAL",
-     "pie": "CAMPEONATO ECUATORIANO 2014"
-    },
-    "resaltar": [
-     "finales"
-    ]
-   },
-   {
-    "texto": "En la ida, en el Monumental, Ismael Blanco empató sobre el final.",
-    "voz": "andrea",
-    "foto_commons": "Emelec 0 River 1 (9).jpg",
-    "grafico": {
-     "tipo": "marcador",
-     "equipos": [
-      {
-       "nombre": "BARCELONA SC",
-       "color": "#1A1A1A",
-       "escudo": "img/escudos/Barcelonasc.png",
-       "goles": 1
-      },
-      {
-       "nombre": "EMELEC",
-       "color": "#0047AB",
-       "escudo": "img/escudos/emelec.png",
-       "goles": 1
-      }
-     ],
-     "pie": "IDA · ESTADIO MONUMENTAL"
-    },
-    "resaltar": [
-     "Blanco"
-    ]
-   },
-   {
-    "texto": "3 días después, todo se definía en el Capwell.",
-    "voz": "mui",
-    "foto": "img/2026-12-21/capwell-explota.png",
-    "movimiento": "zoom_out",
-    "grafico": {
-     "tipo": "ninguno"
-    },
-    "suspenso": true,
-    "sticker": "pregunta",
-    "resaltar": [
-     "Capwell"
-    ],
-    "dicho": "Tres días después, todo se definía en el Capwell."
-   },
-   {
-    "texto": "Muy temprano, Barcelona se quedó con 10: expulsaron a Álex Bolaños.",
-    "dicho": "Muy temprano, Barcelona se quedó con diez: expulsaron a Álex Bolaños.",
-    "voz": "andrea",
     "movimiento": "paneo_izq",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "ROJA TEMPRANA",
-     "sobre": "LA VUELTA"
-    },
-    "sticker": "alerta",
-    "foto_commons": "Emelec 0 River 1 (9).jpg"
+    "grafico": {"tipo": "escudo", "escudo": "img/escudos/macara.png", "texto": "SUBCAMPEÓN 2026", "sobre": "VIENE DE MACARÁ"},
+    "transicion": "barrido",
+    "resaltar": ["subcampeón"]
    },
    {
-    "texto": "Y del otro lado estaba su hermano, Miler, con hambre de gol.",
-    "dicho": "Y del otro lado estaba su hermano, Míler, con hambre de gol.",
-    "voz": "mui",
-    "grafico": {
-     "tipo": "ninguno"
-    },
-    "resaltar": [
-     "hermano"
-    ],
-    "foto": "img/2026-12-21/hermanos-frente.png"
-   },
-   {
-    "texto": "Ángel Mena marcó 1, él hizo 2, y el Capwell estalló con un 3 a 0.",
-    "dicho": "Ángel Mena marcó uno, él hizo dos, y el Capwell estalló con un tres a cero.",
+    "texto": "Allí sumó 30 partidos de LigaPro y 7 de Copa Sudamericana.",
+    "dicho": "Allí sumó treinta partidos de LigaPro y siete de Copa Sudamericana.",
     "voz": "andrea",
-    "foto": "img/2026-12-21/copa-azul.png",
-    "grafico": {
-     "tipo": "marcador",
-     "equipos": [
-      {
-       "nombre": "EMELEC",
-       "color": "#0047AB",
-       "escudo": "img/escudos/emelec.png",
-       "goles": 3
-      },
-      {
-       "nombre": "BARCELONA SC",
-       "color": "#1A1A1A",
-       "escudo": "img/escudos/Barcelonasc.png",
-       "goles": 0
-      }
-     ],
-     "pie": "MENA · M. BOLAÑOS 2 · 21.12.2014"
-    },
+    "foto": "img/reels-1812/franco-lateral.png",
+    "grafico": {"tipo": "cifra", "valor": "37", "texto": "PARTIDOS EN 2026", "fichas": [{"num": "30", "texto": "LigaPro"}, {"num": "7", "texto": "Sudamericana"}]},
+    "transicion": "zoom",
+    "sticker": "flecha",
+    "resaltar": ["30", "7"]
+   },
+   {
+    "texto": "Se llama Jordan Mohor, tiene 26 años y juega con la zurda.",
+    "dicho": "Se llama Jordan Mohor, tiene veintiséis años y juega con la zurda.",
+    "voz": "mui",
+    "foto": "img/2026-12-20/mohor-cara.jpg",
+    "foco": [0.45, 0.32],
+    "movimiento": "zoom_out",
+    "grafico": {"tipo": "titular", "texto": "JORDAN MOHOR · 26 AÑOS", "sobre": "EL REFUERZO"},
+    "transicion": "flash",
     "destello": true,
-    "resaltar": [
-     "3",
-     "0"
-    ]
+    "credito": "Imagen: Emelec (@CSEmelec)",
+    "resaltar": ["Mohor", "zurda"]
    },
    {
-    "texto": "Fue la estrella 12 y el bicampeonato para el equipo de Gustavo Quinteros.",
-    "dicho": "Fue la estrella doce y el bicampeonato para el equipo de Gustavo Quinteros.",
+    "texto": "Se formó en Independiente del Valle, y pasó por Aucas y Técnico Universitario.",
     "voz": "andrea",
-    "foto": "img/2026-12-21/copa-azul.png",
+    "foto": "img/reels-1812/franco-maleta.png",
     "movimiento": "subir",
-    "grafico": {
-     "tipo": "cifra",
-     "valor": "12",
-     "texto": "ESTRELLAS · BICAMPEÓN"
-    },
-    "sticker": "confeti",
-    "resaltar": [
-     "bicampeonato"
-    ]
+    "grafico": {"tipo": "titular", "texto": "IDV · AUCAS · TÉCNICO · MACARÁ", "sobre": "SU CAMINO"},
+    "transicion": "glitch",
+    "sticker": "check",
+    "resaltar": ["Independiente", "Aucas", "Técnico"]
    },
    {
-    "texto": "Síguenos para recordar más clásicos como este.",
+    "texto": "El club lo presentó con un afiche que lo resume todo: Jordan a la zurda.",
     "voz": "andrea",
-    "foto_commons": "Emelec 0 River 1 (9).jpg",
-    "movimiento": "paneo_der",
-    "grafico": {
-     "tipo": "ninguno"
-    }
+    "foto": "img/2026-12-20/mohor-emelec-vertical.jpg",
+    "movimiento": "zoom_in",
+    "grafico": {"tipo": "ninguno"},
+    "transicion": "rota",
+    "credito": "Imagen: Emelec (@CSEmelec)",
+    "resaltar": ["zurda"]
    },
    {
-    "texto": "¿Fue la final del siglo la mejor noche del Bombillo?",
+    "texto": "Síguenos para conocer de cerca a cada refuerzo azul.",
     "voz": "mui",
-    "foto": "img/2026-12-21/capwell-explota.png",
-    "grafico": {
-     "tipo": "ninguno"
-    },
-    "opciones": [
-     "SÍ",
-     "NO"
-    ],
-    "resaltar": [
-     "noche"
-    ]
+    "foto_commons": "Estadio George Capwell, hinchada de EMELEC.jpg",
+    "movimiento": "paneo_der",
+    "grafico": {"tipo": "ninguno"},
+    "transicion": "barrido",
+    "hinchada": true
+   },
+   {
+    "texto": "¿Se gana Mohor el puesto de titular desde el primer partido?",
+    "voz": "mui",
+    "foto": "img/2026-12-20/mohor-cara.jpg",
+    "grafico": {"tipo": "ninguno"},
+    "transicion": "flash",
+    "opciones": ["SÍ", "NO"],
+    "credito": "Imagen: Emelec (@CSEmelec)",
+    "resaltar": ["titular"]
    }
   ]
  }
