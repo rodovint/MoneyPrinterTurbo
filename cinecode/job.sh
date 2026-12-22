@@ -1,7 +1,7 @@
 #!/bin/bash
-# 22/12 (1/2): voces de mena-38, celico-atletico y galindez-silencio (clon ec-v5 de Mui + Andrea). Los reels se arman en la sesion de Claude.
+# 22/12 (2/2): voces de mexico-100 y top5-mercado (clon ec-v5 de Mui + Andrea).
 set -e
-L="mena-38 celico-atletico galindez-silencio"
+L="mexico-100 top5-mercado"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
 guardar() { rm -rf scripts/guineo/remotion/node_modules; for i in $L; do mkdir -p cinecode/out/voces-$i/clon; cp /tmp/v/$i/audio/clon/*.wav cinecode/out/voces-$i/clon/ 2>/dev/null || true; done; }
