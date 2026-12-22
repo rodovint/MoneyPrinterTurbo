@@ -1,0 +1,766 @@
+[
+ {
+  "titulo": "Ángel Mena vuelve a Emelec a los 38: ¿todavía le alcanza?",
+  "etiqueta": "EMELEC · REFUERZO 2027",
+  "club": "emelec",
+  "franja": [
+   "ÁNGEL MENA · 38 AÑOS",
+   "TRICAMPEÓN 2013-2015",
+   "DATOS: VISTAZO · EL UNIVERSO · FOTMOB"
+  ],
+  "escenas": [
+   {
+    "texto": "Ángel Mena vuelve al Capwell, pero el hincha se hace otra pregunta.",
+    "voz": "mui",
+    "foto": "privado/2026-12-22/portadas/p1-mena-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "MENA|A LOS 38",
+     "sobre": "EMELEC · REFUERZO 2027",
+     "fecha": "22.12.2026",
+     "pie": "¿TODAVÍA LE ALCANZA?"
+    }
+   },
+   {
+    "texto": "Tiene 38 años, y hace 10 que no se pone la camiseta azul y plomo.",
+    "voz": "andrea",
+    "dicho": "Tiene treinta y ocho años, y hace diez que no se pone la camiseta azul y plomo.",
+    "foto": "img/reels-2212/mena-capwell.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "38",
+     "texto": "AÑOS · 10 FUERA DEL CLUB"
+    },
+    "transicion": "glitch",
+    "resaltar": [
+     "10"
+    ]
+   },
+   {
+    "texto": "Fue figura del tricampeonato, en 2013, 2014 y 2015.",
+    "voz": "andrea",
+    "dicho": "Fue figura del tricampeonato, en dos mil trece, dos mil catorce y dos mil quince.",
+    "video": "privado/2026-12-22/clips/mena-gol.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "resaltar": [
+     "tricampeonato"
+    ],
+    "hinchada": true
+   },
+   {
+    "texto": "En Machala, con Orense, marcó 5 goles en la LigaPro de este año.",
+    "voz": "andrea",
+    "dicho": "En Machala, con Orense, marcó cinco goles en la Liga Pro de este año.",
+    "foto": "img/2026-11-23/mena.jpg",
+    "foco": [
+     0.55,
+     0.36
+    ],
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "barrido",
+    "resaltar": [
+     "5",
+     "Machala"
+    ],
+    "sticker": "flecha"
+   },
+   {
+    "texto": "Pero el cuerpo ya le avisó: un desgarro lo frenó al empezar 2025.",
+    "voz": "andrea",
+    "dicho": "Pero el cuerpo ya le avisó: un desgarro lo frenó al empezar dos mil veinticinco.",
+    "foto": "img/mena-orense/lesion.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "UN DESGARRO LO FRENÓ",
+     "sobre": "INICIO DE 2025"
+    },
+    "transicion": "rota",
+    "suspenso": true,
+    "sticker": "alerta"
+   },
+   {
+    "texto": "La duda no es su calidad, es si las piernas aguantan 90 minutos.",
+    "voz": "mui",
+    "dicho": "La duda no es su calidad, es si las piernas aguantan noventa minutos.",
+    "video": "privado/2026-12-22/clips/mena-festejo.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "zoom",
+    "resaltar": [
+     "piernas"
+    ],
+    "destello": true
+   },
+   {
+    "texto": "Síguenos para no perderte cómo arranca este Emelec.",
+    "voz": "andrea",
+    "foto": "img/fondos/bokeh-estadio.png",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/emelec.png",
+     "sobre": "SÍGUENOS",
+     "texto": "@GUINEOCOMUNICACIONES"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Le alcanza a Mena para volver a ser figura en el Capwell?",
+    "voz": "mui",
+    "foto": "privado/2026-12-22/portadas/p1-mena-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "opciones": [
+     "SÍ",
+     "NO"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Jorge Célico, nuevo DT del Atlético FC del Atlético de Madrid",
+  "etiqueta": "ATLÉTICO FC · SERIE A 2027",
+  "paleta": {
+   "fondo": "#CB3524",
+   "texto": "#FFFFFF"
+  },
+  "franja": [
+   "JORGE CÉLICO · NUEVO DT",
+   "CAMPEÓN SUDAMERICANO SUB-20 2019",
+   "DATOS: EL DIARIO · EL UNIVERSO · PRIMICIAS"
+  ],
+  "escenas": [
+   {
+    "texto": "Jorge Célico ya tiene equipo, y detrás está un gigante de Europa.",
+    "voz": "mui",
+    "foto": "privado/2026-12-22/portadas/p2-celico-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "CÉLICO|Y SU NUEVO RETO",
+     "sobre": "ATLÉTICO FC · SERIE A 2027",
+     "fecha": "22.12.2026",
+     "pie": "¿LE SALDRÁ BIEN?"
+    }
+   },
+   {
+    "texto": "Dirigirá al Atlético FC, que debuta en la Serie A en 2027.",
+    "voz": "andrea",
+    "dicho": "Dirigirá al Atlético efe ce, que debuta en la Serie A en dos mil veintisiete.",
+    "foto": "img/reels-2212/celico-banco.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "DEBUTA EN LA SERIE A",
+     "sobre": "ATLÉTICO FC · 2027"
+    },
+    "transicion": "barrido",
+    "resaltar": [
+     "Serie A"
+    ]
+   },
+   {
+    "texto": "En noviembre, el Atlético de Madrid compró el 50 % del club.",
+    "voz": "andrea",
+    "dicho": "En noviembre, el Atlético de Madrid compró el cincuenta por ciento del club.",
+    "foto": "img/fondos/bokeh-estadio.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/atletico-madrid.png",
+     "sobre": "NOVIEMBRE 2026",
+     "texto": "COMPRÓ EL 50 % DEL CLUB"
+    },
+    "transicion": "glitch",
+    "resaltar": [
+     "50"
+    ]
+   },
+   {
+    "texto": "Subió como campeón de la Serie B, en su primera temporada.",
+    "voz": "andrea",
+    "foto": "img/fondos/rayos-amarillos.png",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "CAMPEÓN DE LA SERIE B",
+     "sobre": "EN SU PRIMERA TEMPORADA"
+    },
+    "transicion": "flash",
+    "sticker": "check"
+   },
+   {
+    "texto": "Y eligieron al técnico que le dio a Ecuador su primer Sudamericano Sub-20.",
+    "voz": "mui",
+    "dicho": "Y eligieron al técnico que le dio a Ecuador su primer Sudamericano sub veinte.",
+    "video": "privado/2026-12-22/clips/sub20-festejo.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "zoom",
+    "resaltar": [
+     "Sudamericano"
+    ],
+    "hinchada": true
+   },
+   {
+    "texto": "Con esa generación, después fue tercero en el Mundial de Polonia.",
+    "voz": "andrea",
+    "video": "privado/2026-12-22/clips/celico-2019.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "rota",
+    "resaltar": [
+     "tercero"
+    ],
+    "destello": true
+   },
+   {
+    "texto": "Será su club número 7 en Ecuador, con Barcelona y Emelec en la lista.",
+    "voz": "andrea",
+    "dicho": "Será su club número siete en Ecuador, con Barcelona y Emelec en la lista.",
+    "foto": "img/fondos/pizarra.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "7",
+     "texto": "SU CLUB EN ECUADOR"
+    },
+    "transicion": "barrido",
+    "resaltar": [
+     "7"
+    ]
+   },
+   {
+    "texto": "Síguenos para enterarte de cada movimiento del mercado.",
+    "voz": "andrea",
+    "foto": "img/fondos/flujo-verde.png",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/LigaPro .png",
+     "sobre": "SÍGUENOS",
+     "texto": "@GUINEOCOMUNICACIONES"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "¿Puede el nuevo equipo de Célico pelear entre los grandes en su primer año?",
+    "voz": "mui",
+    "foto": "privado/2026-12-22/portadas/p2-celico-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "resaltar": [
+     "grandes"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "México castiga con 100 años a 10 futbolistas por apuestas",
+  "etiqueta": "FÚTBOL MEXICANO · APUESTAS",
+  "franja": [
+   "FEDERACIÓN MEXICANA DE FÚTBOL",
+   "LIGA PREMIER Y LIGA DE EXPANSIÓN",
+   "DATOS: SI MÉXICO · RÉCORD · LA JORNADA"
+  ],
+  "escenas": [
+   {
+    "texto": "En México, 10 futbolistas recibieron un castigo que suena a cadena perpetua.",
+    "voz": "mui",
+    "dicho": "En México, diez futbolistas recibieron un castigo que suena a cadena perpetua.",
+    "foto": "privado/2026-12-22/portadas/p4-mexico-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "CASTIGO|HISTÓRICO",
+     "sobre": "FÚTBOL MEXICANO · APUESTAS",
+     "fecha": "22.12.2026",
+     "pie": "¿CUÁNTOS AÑOS?"
+    }
+   },
+   {
+    "texto": "La Federación Mexicana los sancionó por arreglar partidos para apuestas.",
+    "voz": "andrea",
+    "foto": "img/fondos/flujo-verde.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/mexico.png",
+     "sobre": "FEDERACIÓN MEXICANA",
+     "texto": "SANCIÓN POR AMAÑOS"
+    },
+    "transicion": "glitch",
+    "resaltar": [
+     "apuestas"
+    ]
+   },
+   {
+    "texto": "Investigó partidos de las temporadas 2025-26 y 2026-27.",
+    "voz": "andrea",
+    "dicho": "Investigó partidos de las temporadas dos mil veinticinco veintiséis y dos mil veintiséis veintisiete.",
+    "foto": "img/fondos/pizarra.png",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "2 TEMPORADAS BAJO LUPA",
+     "sobre": "LA INVESTIGACIÓN"
+    },
+    "transicion": "barrido",
+    "sticker": "alerta"
+   },
+   {
+    "texto": "Sumadas, las suspensiones llegan a 100 años.",
+    "voz": "mui",
+    "dicho": "Sumadas, las suspensiones llegan a cien años.",
+    "foto": "img/fondos/red-arco.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "100",
+     "texto": "AÑOS DE SUSPENSIÓN"
+    },
+    "transicion": "flash",
+    "destello": true,
+    "resaltar": [
+     "100"
+    ]
+   },
+   {
+    "texto": "La más dura: 18 años para un jugador del Montañeses, de la Liga Premier.",
+    "voz": "andrea",
+    "dicho": "La más dura: dieciocho años para un jugador del Montañeses, de la Liga Premier.",
+    "foto": "img/fondos/rayos-amarillos.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "18",
+     "texto": "AÑOS · EL MÁS LARGO"
+    },
+    "transicion": "rota",
+    "resaltar": [
+     "Montañeses"
+    ]
+   },
+   {
+    "texto": "Otros 4 recibieron 16 años, de Ciervos, Real Apodaca y Neza.",
+    "voz": "andrea",
+    "dicho": "Otros cuatro recibieron dieciséis años, de Ciervos, Real Apodaca y Neza.",
+    "video": "privado/2026-12-22/clips/ciervos.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "zoom",
+    "resaltar": [
+     "16"
+    ]
+   },
+   {
+    "texto": "En la Liga de Expansión cayeron 2 del Tepatitlán, con 4 y 2 años.",
+    "voz": "andrea",
+    "dicho": "En la Liga de Expansión cayeron dos del Tepatitlán, con cuatro y dos años.",
+    "video": "privado/2026-12-22/clips/tepa.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "resaltar": [
+     "Tepatitlán"
+    ]
+   },
+   {
+    "texto": "No podrán jugar, dirigir ni representar a nadie en el fútbol.",
+    "voz": "andrea",
+    "foto": "img/reels-2212/mexico-mazo-recorte.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "FUERA DEL FÚTBOL",
+     "sobre": "NI JUGAR NI DIRIGIR"
+    },
+    "transicion": "glitch",
+    "suspenso": true,
+    "sticker": "equis"
+   },
+   {
+    "texto": "Síguenos para enterarte de polémicas como esta.",
+    "voz": "andrea",
+    "foto": "img/fondos/bokeh-estadio.png",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/mexico.png",
+     "sobre": "SÍGUENOS",
+     "texto": "@GUINEOCOMUNICACIONES"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Debería el fútbol ecuatoriano castigar así los arreglos de partidos?",
+    "voz": "mui",
+    "foto": "privado/2026-12-22/portadas/p4-mexico-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "resaltar": [
+     "ecuatoriano"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Top 5 del mercado ecuatoriano: Mena, Adé, Célico, Galíndez e Intriago",
+  "etiqueta": "LIGAPRO · MERCADO 2027",
+  "franja": [
+   "TOP 5 · SEMANA DEL 15 AL 21/12",
+   "MERCADO DE PASES 2027",
+   "DATOS: VISTAZO · PRIMICIAS · EL UNIVERSO · EL DIARIO"
+  ],
+  "escenas": [
+   {
+    "texto": "En 7 días, el mercado ecuatoriano se movió como nunca, y aquí va el top 5.",
+    "voz": "mui",
+    "dicho": "En siete días, el mercado ecuatoriano se movió como nunca, y aquí va el top cinco.",
+    "foto": "privado/2026-12-22/portadas/p5-top-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "TOP 5|DEL MERCADO",
+     "sobre": "LIGAPRO · SEMANA DEL 15 AL 21/12",
+     "fecha": "22.12.2026",
+     "pie": "¿CUÁL FUE EL BOMBAZO?"
+    }
+   },
+   {
+    "texto": "5. Jefferson Intriago habló con Emelec y Liga, pero su prioridad es Barcelona.",
+    "voz": "andrea",
+    "dicho": "Cinco. Yéferson Intriago habló con Emelec y Liga, pero su prioridad es Barcelona.",
+    "foto": "img/fondos/bokeh-estadio.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/Barcelonasc.png",
+     "sobre": "N.º 5 · JEFFERSON INTRIAGO",
+     "texto": "PRIORIDAD: BARCELONA"
+    },
+    "transicion": "glitch",
+    "resaltar": [
+     "Barcelona"
+    ]
+   },
+   {
+    "texto": "4. Hernán Galíndez negó haber firmado con un club de Quito.",
+    "voz": "andrea",
+    "dicho": "Cuatro. Hernán Galíndez negó haber firmado con un club de Quito.",
+    "video": "privado/2026-12-22/clips/gal-b.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "barrido",
+    "resaltar": [
+     "Galíndez"
+    ]
+   },
+   {
+    "texto": "3. Jorge Célico dirigirá al Atlético FC, el club del Atlético de Madrid en Ecuador.",
+    "voz": "andrea",
+    "dicho": "Tres. Jorge Célico dirigirá al Atlético efe ce, el club del Atlético de Madrid en Ecuador.",
+    "video": "privado/2026-12-22/clips/celico-2019.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "zoom",
+    "resaltar": [
+     "Célico"
+    ]
+   },
+   {
+    "texto": "2. Ricardo Adé, campeón de la Sudamericana con Liga, se va a Universitario de Perú.",
+    "voz": "andrea",
+    "dicho": "Dos. Ricardo Adé, campeón de la Sudamericana con Liga, se va a Universitario de Perú.",
+    "video": "privado/2026-12-22/clips/ade-liga.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "resaltar": [
+     "Universitario"
+    ]
+   },
+   {
+    "texto": "Y el número 1 es un regreso con olor a tricampeonato.",
+    "voz": "mui",
+    "dicho": "Y el número uno es un regreso con olor a tricampeonato.",
+    "foto": "img/reels-2212/top-mercado.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "EL N.º 1",
+     "sobre": "EL BOMBAZO DE LA SEMANA"
+    },
+    "transicion": "rota",
+    "suspenso": true,
+    "sticker": "pregunta"
+   },
+   {
+    "texto": "Ángel Mena vuelve a Emelec a los 38 años, 10 después de irse.",
+    "voz": "andrea",
+    "dicho": "Ángel Mena vuelve a Emelec a los treinta y ocho años, diez después de irse.",
+    "video": "privado/2026-12-22/clips/mena-gol.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "destello": true,
+    "resaltar": [
+     "Emelec"
+    ]
+   },
+   {
+    "texto": "Síguenos para no perderte ningún fichaje de la LigaPro.",
+    "voz": "andrea",
+    "dicho": "Síguenos para no perderte ningún fichaje de la Liga Pro.",
+    "foto": "img/fondos/flujo-verde.png",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/LigaPro .png",
+     "sobre": "SÍGUENOS",
+     "texto": "@GUINEOCOMUNICACIONES"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Fue Mena el bombazo de la semana?",
+    "voz": "mui",
+    "video": "privado/2026-12-22/clips/mena-festejo.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "zoom",
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "resaltar": [
+     "bombazo"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Hernán Galíndez: “No he firmado con nadie”",
+  "etiqueta": "HURACÁN · MERCADO 2027",
+  "club": "huracan",
+  "franja": [
+   "HERNÁN GALÍNDEZ · ARQUERO",
+   "CONTRATO CON HURACÁN HASTA 2027",
+   "VIDEO: DE UNA · STUDIOFÚTBOL · EL UNIVERSO"
+  ],
+  "escenas": [
+   {
+    "texto": "Hernán Galíndez se enteró de su propio fichaje, por las redes.",
+    "voz": "mui",
+    "foto": "privado/2026-12-22/portadas/p3-galindez-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "GALÍNDEZ|ROMPE EL SILENCIO",
+     "sobre": "HURACÁN · MERCADO 2027",
+     "fecha": "22.12.2026",
+     "pie": "¿VUELVE A ECUADOR?"
+    }
+   },
+   {
+    "texto": "«Ayer me enteré que había firmado yo para un equipo de Quito… no sé quién habrá firmado por mí, porque yo no fui.»",
+    "audio_clip": "privado/2026-12-22/clips/gal-a.wav",
+    "video": "privado/2026-12-22/clips/gal-a.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "resaltar": [
+     "Quito"
+    ]
+   },
+   {
+    "texto": "Desde el domingo, lo ubicaban en Independiente del Valle.",
+    "voz": "andrea",
+    "foto": "img/fondos/pizarra.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/idv.png",
+     "sobre": "EL RUMOR DESDE EL 20/12",
+     "texto": "INDEPENDIENTE DEL VALLE"
+    },
+    "transicion": "glitch",
+    "sticker": "pregunta"
+   },
+   {
+    "texto": "«…eso es mentira, que yo no firmé con nadie.»",
+    "audio_clip": "privado/2026-12-22/clips/gal-b.wav",
+    "video": "privado/2026-12-22/clips/gal-b.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "zoom",
+    "destello": true,
+    "resaltar": [
+     "mentira"
+    ]
+   },
+   {
+    "texto": "El arquero tiene contrato con Huracán hasta diciembre de 2027.",
+    "voz": "andrea",
+    "dicho": "El arquero tiene contrato con Huracán hasta diciembre de dos mil veintisiete.",
+    "foto": "img/fondos/flujo-verde.png",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/huracan.png",
+     "sobre": "HURACÁN",
+     "texto": "CONTRATO HASTA DIC. 2027"
+    },
+    "transicion": "barrido",
+    "resaltar": [
+     "2027"
+    ]
+   },
+   {
+    "texto": "Pero quiere volver, y no es por dinero.",
+    "voz": "mui",
+    "foto": "img/reels-2212/galindez-maleta.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "NO ES POR DINERO",
+     "sobre": "LA RAZÓN"
+    },
+    "transicion": "rota",
+    "resaltar": [
+     "dinero"
+    ],
+    "suspenso": true
+   },
+   {
+    "texto": "«Tanto mi esposa como mis 2 hijos decidieron volverse a vivir a Quito, y a mí eso me cambia la situación completamente.»",
+    "audio_clip": "privado/2026-12-22/clips/gal-c.wav",
+    "video": "privado/2026-12-22/clips/gal-c.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "resaltar": [
+     "Quito"
+    ]
+   },
+   {
+    "texto": "Su agente ya negocia la salida, y Huracán está abierto a escuchar.",
+    "voz": "andrea",
+    "foto": "img/fondos/red-arco.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "HURACÁN, ABIERTO A ESCUCHAR",
+     "sobre": "LA NEGOCIACIÓN"
+    },
+    "transicion": "barrido",
+    "sticker": "flecha"
+   },
+   {
+    "texto": "Síguenos para saber dónde ataja el arquero mundialista.",
+    "voz": "andrea",
+    "foto": "img/fondos/bokeh-estadio.png",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/fef.png",
+     "sobre": "SÍGUENOS",
+     "texto": "@GUINEOCOMUNICACIONES"
+    },
+    "transicion": "glitch",
+    "resaltar": [
+     "Síguenos"
+    ]
+   },
+   {
+    "texto": "¿Te gustaría ver a Galíndez de vuelta en el fútbol ecuatoriano?",
+    "voz": "mui",
+    "foto": "privado/2026-12-22/portadas/p3-galindez-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "opciones": [
+     "SÍ",
+     "NO"
+    ]
+   }
+  ]
+ }
+]
