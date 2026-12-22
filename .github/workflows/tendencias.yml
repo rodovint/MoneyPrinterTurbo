@@ -1,4 +1,4 @@
-name: Tendencias Guineo (Google Trends)
+name: Tendencias Guineo (Google Trends + radar social)
 
 on:
   workflow_dispatch:
@@ -40,6 +40,9 @@ jobs:
           MODO: ${{ (github.event.schedule == '45 17 * * *' || github.event.schedule == '10 11 * * *') && 'explore' || inputs.modo || 'rss' }}
           TEMAS: ${{ inputs.temas }}
         run: python scripts/tendencias/tendencias.py "$MODO" "$TEMAS"
+      - name: Radar social (X Ecuador, Google Noticias, Reddit)
+        continue-on-error: true
+        run: python scripts/tendencias/radar.py
       - name: Guardar en el repo
         run: |
           git config user.name "github-actions[bot]"
