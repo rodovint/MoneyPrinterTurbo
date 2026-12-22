@@ -1,26 +1,30 @@
 #!/bin/bash
-# 22/12: fotos de Commons para la portada del Top 5 del mercado (Adé o Intriago) y de respaldo Mena/Célico/Galíndez.
+# 22/12 (1/2): voces de mena-38, celico-atletico y galindez-silencio (clon ec-v5 de Mui + Andrea). Los reels se arman en la sesion de Claude.
 set -e
-O=cinecode/out/fotos-2212; mkdir -p $O
+L="mena-38 celico-atletico galindez-silencio"
+mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
-rm -rf $O/*
-uv run python - <<'PY'
-import json,sys,os,urllib.parse
+guardar() { rm -rf scripts/guineo/remotion/node_modules; for i in $L; do mkdir -p cinecode/out/voces-$i/clon; cp /tmp/v/$i/audio/clon/*.wav cinecode/out/voces-$i/clon/ 2>/dev/null || true; done; }
+trap guardar EXIT
+uv venv -q --python 3.11 /tmp/cb
+uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81" faster-whisper
+for i in $L; do
+  mkdir -p /tmp/v/$i cinecode/out/voces-$i && cp lotes/voces/$i.json /tmp/v/$i/
+  uv run python - $i <<'PY'
+import json,sys
 sys.path.insert(0,'scripts/guineo')
 import generar
-O='cinecode/out/fotos-2212'
-fotos=[]
-for q in ['Ricardo Adé','Ricardo Ade LDU','Jefferson Intriago','Ángel Mena Emelec','Jorge Célico','Hernán Galíndez']:
-    url="https://commons.wikimedia.org/w/api.php?"+urllib.parse.urlencode({"action":"query","format":"json","list":"search","srsearch":q,"srnamespace":6,"srlimit":12})
-    try:
-        with generar.abrir(url,30) as r: tit=[m["title"][5:] for m in json.load(r)["query"]["search"]]
-    except Exception as e: print("busqueda",q,e); tit=[]
-    print(q,tit,flush=True)
-    for t in tit[:6]:
-        if not t.lower().endswith(('.jpg','.jpeg','.png')): continue
-        ruta,cred=generar.foto_commons(t,O)
-        if ruta: fotos.append({"q":q,"titulo":t,"archivo":os.path.basename(ruta),"credito":cred})
-json.dump(fotos,open(f'{O}/fotos.json','w'),ensure_ascii=False,indent=1)
+i=sys.argv[1]; d={}
+for k,e in enumerate(json.load(open(f'lotes/voces/{i}.json'))[0]['escenas']):
+    if e['voz']=='andrea':
+        w,dur,m=generar.voz(e.get('dicho',e['texto']),f'cinecode/out/voces-{i}/andrea{k}',generar.VOCES['andrea'])
+        d[e.get('dicho',e['texto'])]={'wav':f'andrea{k}.wav','dur':dur,'marcas':m}
+json.dump(d,open(f'cinecode/out/voces-{i}/andrea.json','w'),ensure_ascii=False)
 PY
-rm -rf scripts/guineo/remotion/node_modules
-ls $O | head -60
+  rm -f cinecode/out/voces-$i/*.mp3
+done
+for i in $L; do
+  /tmp/cb/bin/python scripts/guineo/voz_clon.py /tmp/v/$i/$i.json 2>&1 | grep -v Sampling
+  guardar
+done
+ls -R cinecode/out | grep -A3 voces- | head -60
