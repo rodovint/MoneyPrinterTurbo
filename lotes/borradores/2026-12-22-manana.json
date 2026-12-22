@@ -762,5 +762,164 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Elvis Patta, nuevo lateral de Orense: el récord que trae a Machala",
+  "etiqueta": "ORENSE SC · REFUERZO 2027",
+  "club": "orense",
+  "franja": [
+   "ELVIS PATTA · LATERAL",
+   "460 PARTIDOS EN SERIE A",
+   "DATOS: DIARIO CORREO · PRIMICIAS"
+  ],
+  "escenas": [
+   {
+    "texto": "Orense ya tiene lateral, y llega con un récord que pocos tienen.",
+    "voz": "mui",
+    "foto": "privado/2026-12-22/portadas/p6-patta-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "PATTA|AL BANANERO",
+     "sobre": "ORENSE SC · REFUERZO 2027",
+     "fecha": "22.12.2026",
+     "pie": "¿EL LATERAL QUE FALTABA?"
+    }
+   },
+   {
+    "texto": "Elvis Patta tiene 36 años, y jugará en Machala la temporada 2027.",
+    "voz": "andrea",
+    "dicho": "Elvis Patta tiene treinta y seis años, y jugará en Machala la temporada dos mil veintisiete.",
+    "foto": "img/fondos/bokeh-estadio.png",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/orense.png",
+     "sobre": "TEMPORADA 2027",
+     "texto": "ELVIS PATTA · 36 AÑOS"
+    },
+    "transicion": "glitch",
+    "resaltar": [
+     "Machala"
+    ]
+   },
+   {
+    "texto": "Lo pidió Juan Pablo Buch, que ya lo dirigió en Técnico Universitario.",
+    "voz": "andrea",
+    "dicho": "Lo pidió Juan Pablo Buch, que ya lo dirigió en Técnico Universitario.",
+    "video": "privado/2026-12-22/clips/tecnico.mp4",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "resaltar": [
+     "Buch"
+    ]
+   },
+   {
+    "texto": "Llega desde Libertad, y ocupa el lugar de Carlos Barrio, que se fue a Mushuc Runa.",
+    "voz": "andrea",
+    "dicho": "Llega desde Libertad, y ocupa el lugar de Carlos Barrio, que se fue al Múshuc Runa.",
+    "foto": "img/fondos/flujo-verde.png",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "REEMPLAZA A CARLOS BARRIO",
+     "sobre": "LLEGA DESDE LIBERTAD"
+    },
+    "transicion": "barrido",
+    "sticker": "flecha",
+    "resaltar": [
+     "Barrio"
+    ]
+   },
+   {
+    "texto": "Y el récord es este: 460 partidos en la Serie A.",
+    "voz": "mui",
+    "dicho": "Y el récord es este: cuatrocientos sesenta partidos en la Serie A.",
+    "foto": "img/fondos/rayos-amarillos.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "460",
+     "texto": "PARTIDOS EN LA SERIE A"
+    },
+    "transicion": "flash",
+    "destello": true,
+    "sticker": "confeti",
+    "resaltar": [
+     "460"
+    ]
+   },
+   {
+    "texto": "Solo 3 futbolistas en actividad suman más que él.",
+    "voz": "andrea",
+    "dicho": "Solo tres futbolistas en actividad suman más que él.",
+    "foto": "img/fondos/pizarra.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "4.º EN ACTIVIDAD",
+     "sobre": "RANKING DE PRIMICIAS"
+    },
+    "transicion": "rota",
+    "resaltar": [
+     "3"
+    ]
+   },
+   {
+    "texto": "Pasó por Católica, Macará, Olmedo, Técnico y Libertad.",
+    "voz": "andrea",
+    "foto": "img/fondos/red-arco.png",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "DE CATÓLICA A LIBERTAD",
+     "sobre": "SU RECORRIDO"
+    },
+    "transicion": "zoom",
+    "resaltar": [
+     "Macará"
+    ]
+   },
+   {
+    "texto": "Síguenos para no perderte cada refuerzo del Bananero.",
+    "voz": "andrea",
+    "foto": "img/fondos/bokeh-estadio.png",
+    "movimiento": "bajar",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/orense.png",
+     "sobre": "SÍGUENOS",
+     "texto": "@GUINEOCOMUNICACIONES"
+    },
+    "transicion": "glitch"
+   },
+   {
+    "texto": "¿Es Patta el lateral que le faltaba a Orense?",
+    "voz": "mui",
+    "foto": "privado/2026-12-22/portadas/p6-patta-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "resaltar": [
+     "Orense"
+    ]
+   }
+  ]
  }
 ]
