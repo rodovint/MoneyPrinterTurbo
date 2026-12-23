@@ -1,49 +1,94 @@
 {
- "fecha": "2026-12-23T06:35-05:00",
+ "fecha": "2026-12-23T12:24-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
    {
-    "tema": "pensión",
+    "tema": "supercopa de arabia saudita",
     "volumen": "200+",
     "volumen_min": 200,
+    "desde": "2026-12-23T08:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Al Ahli - Al Nassr, en directo: Supercopa de Arabia Saudí, en vivo hoy (Diario AS)",
+     "Cristiano Ronaldo busca nuevo título y llegar a los 1.000 goles: ¿cuándo juega el Al Nassr? (Diario Extra)"
+    ]
+   },
+   {
+    "tema": "al-ahli saudi - al-nassr",
+    "volumen": "10000+",
+    "volumen_min": 10000,
+    "desde": "2026-12-23T07:30:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Live Blog: Al-Ahli vs. Al-Nassr | Saudi Super Cup (beIN SPORTS)",
+     "Postecoglou: Cristiano Ronaldo is ready, he's not like us ordinary people (懂球帝)"
+    ]
+   },
+   {
+    "tema": "josé luis rodríguez",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-23T04:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Liliana Rodríguez y Lilibeth Morillo, rotas de dolor ante inesperada muerte (People en Español)",
+     "Esposa e hijas de José Luis Rodríguez 'el Puma' de luto: Anuncian devastadora muerte de su \"hermana\" | VIDEO (TVNotas)"
+    ]
+   },
+   {
+    "tema": "ecuador",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-23T03:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "El Gobierno Nacional moviliza más de 19,7 millones de unidades de medicamentos e insumos para sostener los tratamientos en cuatro provincias afectadas por las lluvias – Ministerio de Salud Pública (Ministerio de Salud Pública)",
+     "El pos-El Niño (El Universo)"
+    ]
+   },
+   {
+    "tema": "pensión",
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2026-12-23T01:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
      "Aumento del 10,1 % del salarío mínimo y mayores costos | Auditoría | Impuestos | Consultoría | Finanzas Corporativas (Crowe)",
-     "Ganar más de tres salarios mínimos sería muy difícil con la Ley de Rescate del Gobierno De la Espriella, según experto: “Nos vamos a seguir estancando” (Infobae)"
+     "Contratar a un trabajador con el salario mínimo costará más de $40 millones al año | El Colombiano (El Colombiano)"
     ]
    },
    {
     "tema": "christmas 2026",
-    "volumen": "100+",
-    "volumen_min": 100,
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-22T23:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Storm chaos for American holiday travelers likely to reveal the weaknesses of agentic bookings (Breaking Travel News)",
-     "FORECAST: Heavy rains bring flood risks ahead of Christmas (WSOC TV)"
+     "Tornado hits Jasper County: 1 dead, hundreds of homes damaged (FOX 26 Houston)",
+     "Deadly Texas tornado damages up to 150 homes as storms threaten Christmas travel (WCIV)"
     ]
    },
    {
     "tema": "cooperativa",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-22T21:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Dos sujetos armados asaltan a pasajero de la cooperativa Guabo y lo dejan herido (Machala Móvil)"
+     "Tres de cada diez cooperativas de Ecuador no tiene suficientes reservas para cubrir créditos en riesgo en medio del fenómeno de El Niño (Diario La Hora)",
+     "Crédito en Ecuador: El Oro, Los Ríos y Esmeraldas tienen más riesgo de caer en mora por El Niño (Primicias)"
     ]
    },
    {
     "tema": "navidad",
-    "volumen": "5000+",
-    "volumen_min": 5000,
+    "volumen": "20000+",
+    "volumen_min": 20000,
     "desde": "2026-12-22T21:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Cómo disfrutar de las comidas navideñas sin sentirnos culpables (Diario de Gastronomía)",
-     "«Las Navidades son un paréntesis en nuestra rutina saludable y los excesos puntuales son para disfrutarlos» (Quirónsalud)"
+     "Navidad y Año Nuevo: así atenderán los bancos privados durante los feriados en Ecuador (Primicias)",
+     "¿El 24 y 31 de diciembre son feriados en Ecuador? Esto establece el Código del Trabajo (Teleamazonas)"
     ]
    },
    {
@@ -51,10 +96,10 @@
     "volumen": "2000+",
     "volumen_min": 2000,
     "desde": "2026-12-22T20:40:00-08:00",
-    "deporte_probable": false,
+    "deporte_probable": true,
     "titulares": [
-     "¡Sale humo blanco en LDU con la llegada de un entrenador jovencito para su primer equipo! (futbolecuador.com)",
-     "(VIDEO) LDU evalúa a dos entrenadores argentinos tras la salida de Gustavo Álvarez (Studiofutbol)"
+     "¿Quién es Martín Varini, el nuevo director técnico de Liga de Quito? (Primicias)",
+     "¡Sale humo blanco en LDU con la llegada de un entrenador jovencito para su primer equipo! (futbolecuador.com)"
     ]
    },
    {
@@ -64,497 +109,451 @@
     "desde": "2026-12-22T19:30:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "NBA Best Bets: Top Mavericks vs. Warriors prop bets for Tuesday 12/22/26 (DraftKings Network)",
-     "Mavs make season-best 18 treys, sink Stephen Curry-less Warriors (Reuters)"
-    ]
-   },
-   {
-    "tema": "aduana",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-22T18:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Aduana aprehende casi 5.000 celulares valorados en cerca de $ 5 millones, “el hallazgo es histórico en el país” (El Universo)",
-     "Aduana detecta 4.993 celulares que pretendían ingresar a Ecuador por contrabando (El Mercurio)"
-    ]
-   },
-   {
-    "tema": "thunder - pistons",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-22T18:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Detroit Pistons score: The Pistons set a season high for made 3-pointers with 20 in a win over the Thunder. 📰 Story by Omari Sankofa II, Detroit Free Press 📸 Photo by William Purnell, Imagn Images Check link in bio to read more. (Instagram)",
-     "Postgame Media Availability with Coach Daigneault, KRich, and Shai | OKC Thunder | December 22, 2026 (BVM Sports)"
-    ]
-   },
-   {
-    "tema": "clint eastwood",
-    "volumen": "5000+",
-    "volumen_min": 5000,
-    "desde": "2026-12-22T18:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Live updates: Clint Eastwood dies at 96, Hollywood tributes pour in (CNN)",
-     "Morgan Freeman and Hilary Swank remember 'legendary filmmaker' Clint Eastwood (Yahoo)"
-    ]
-   },
-   {
-    "tema": "scale ai lucy guo",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-22T17:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Billionaire Lucy Guo is paying for strangers' Christmas wishes, from rent money to Botox (Fortune)",
-     "Lucy Guo Funds Daily Holiday Wishes Through GiveSpree (cwibc.co.id)"
+     "Licensable picture: NBA: Dallas Mavericks vs Golden State Warriors in San Francisco (Reuters Connect)",
+     "Steve Kerr dug deep into his playbook, but the Warriors still fell short without Steph (Blue Man Hoop)"
     ]
    }
   ],
   "US": [
    {
-    "tema": "christmas eve eve",
+    "tema": "olympiacos vs aek",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-23T03:20:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-23T09:10:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "Christmas Eve storm: Flood watch, strong winds for NYC area | Live updates (ABC7 New York)",
-     "Video: Rain and wind Thursday, colder for Christmas (WCVB)"
+     "Will Armando Gonzalez Play for Olympiacos Against AEK Athens Today? (roundtable.io)",
+     "Olympiakos Piraeus: matches, results and players (Tu Futbolero)"
     ]
    },
    {
-    "tema": "météo",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-23T03:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Météo de Noël 2026 : un réveillon au calme, jusqu'à 18 °C le 25 décembre (La Chaîne Météo)",
-     "Vers le Noël le plus chaud de l'histoire ? Jusqu'à 24 degrés annoncés vendredi dans les Pyrénées-Orientales (ici.fr)"
-    ]
-   },
-   {
-    "tema": "cyberattack",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T03:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Why Canada is asking citizens to keep cash on hand (BBC)",
-     "Top Banking Official Warns People to Keep a Cash Supply as Cyberattacks Worsen Amid AI (Yahoo Finance)"
-    ]
-   },
-   {
-    "tema": "olivia nelson-ododa",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T03:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Who is Olivia Nelson-Ododa, the basketball player Brittney Griner could be in a relationship with? (MARCA)",
-     "Brittney Griner, WNBA teammate Olivia Nelson-Ododa spark dating rumors in viral IG photo (The Big Lead)"
-    ]
-   },
-   {
-    "tema": "flightaware",
+    "tema": "david benedict",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-23T03:10:00-08:00",
+    "desde": "2026-12-23T09:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Dozens of flight delays reported Monday after Sunday’s high winds at Reno-Tahoe Airport (KRXI2)",
-     "Reno-Tahoe airport delays taper off Monday after weekend high wind (Reno Gazette Journal)"
+     "Texas A&M to hire UConn AD David Benedict as next athletic director (Yahoo Sports)",
+     "Texas A&M Aggies Set To Hire UConn Huskies AD David Benedict, Per Report (Dallas Hoops Journal)"
     ]
    },
    {
-    "tema": "jonas brothers",
+    "tema": "wage",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-23T03:10:00-08:00",
+    "desde": "2026-12-23T08:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "How Frankie Valli and ‘Jersey Boys’ Hit a High Note on Broadway (The New York Times)",
-     "Frankie Valli’s Four Seasons Bandmate Bob Gaudio Mourns Singer’s Death (Exclusive) (People.com)"
+     "Turkey Increases Monthly Minimum Wage by 30% for Next Year (Bloomberg.com)",
+     "10,900 is the first key support point in BIST 100 (Borsatek)"
     ]
    },
    {
-    "tema": "self-deportation",
+    "tema": "al nassar",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-23T03:00:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-23T08:40:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "US homeland security orders Somali refugees to leave country or be deported | Trump administration (The Guardian)",
-     "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees (The Hill)"
+     "Manchester United considering Saudi Pro League options in January transfer window amid relegation battle (CBS Sports)",
+     "Football gossip: Simakan, Mateta, Kovacic, Raum, Nusa (BBC)"
     ]
    },
    {
-    "tema": "steelers news",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T03:00:00-08:00",
+    "tema": "ivan toney",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T08:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Steelers worked out QBs Mark Gronowski, Seth Henigan (NBC Sports)",
-     "Steelers work out two QBs following Mason Rudolph injury (Behind the Steel Curtain)"
+     "Ivan Toney: Man Utd consider move for Al-Ahli's England striker (BBC)",
+     "Man Utd transfer news: Ivan Toney among striker targets as United consider January move for Al Ahli forward (Sky Sports)"
     ]
    },
    {
-    "tema": "jake paul next fight",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T03:00:00-08:00",
+    "tema": "michelle yeoh",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T08:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Floyd Mayweather, amid bankruptcy case, bets $1M on Jake Paul to lose next fight (ESPN)",
-     "Jake Paul's boxing road map includes more than French kickboxer (USA Today)"
+     "‘The Lady’: The movie that got Michelle Yeoh blacklisted by Myanmar’s government (Far Out Magazine)",
+     "Long-Simmering Racial Tensions Rise After Murder of Liang Jiecai (The New York Times)"
     ]
    },
    {
-    "tema": "philadelphia weather",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T02:50:00-08:00",
+    "tema": "supercopa de arabia saudita",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T08:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Al Ahli - Al Nassr, en directo: Supercopa de Arabia Saudí, en vivo hoy (Diario AS)",
+     "Cristiano da asistencia y Al Nassr llega a la Final de la Supercopa (ESPN Deportes)"
+    ]
+   },
+   {
+    "tema": "bobby shantz",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-23T08:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "First Alert: Wednesday to Friday for a holiday storm and strong winds (NBC10 Philadelphia)",
-     "Christmas Eve storm to bring heavy rain, gusty winds to Philadelphia region | Live updates (6abc Philadelphia)"
+     "Bobby Shantz, the 1952 AL MVP and last living member of the Philadelphia Athletics, dies at 101 (The New York Times)",
+     "Former MVP, Yankees’ World Series champion, dies at 101 (Yahoo Sports)"
+    ]
+   },
+   {
+    "tema": "megyn kelly",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T08:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "The Obama Sisters Had a Conversation With Michelle That Made Many People Cringe. I Think They’re On to Something. (Slate)",
+     "Nick Cannon on Michelle Obama Talking About Vibrators: ‘I Just Don't Want to Hear That’ (Complex)"
+    ]
+   },
+   {
+    "tema": "walb",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T08:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Atlanta and North Georgia weather blog for Wednesday, Dec. 23, 2026 (FOX 5 Atlanta)",
+     "Multiple rounds of heavy rain with flood watch in effect; risk for severe weather today (WSB-TV)"
     ]
    }
   ],
   "ES": [
    {
-    "tema": "ignacio gonzález gonzález",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T03:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "La Audiencia Nacional absuelve al expresidente madrileño Ignacio González y a otros cuatro acusados por el caso Lezo (Onda Cero)",
-     "Absueltos Ignacio González y el resto de acusados por los campos de golf del ‘caso Lezo’ (EL PAÍS)"
-    ]
-   },
-   {
-    "tema": "jensen huang",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T03:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees (CNBC)",
-     "Nvidia CEO Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling (WSJ)"
-    ]
-   },
-   {
-    "tema": "ana boyer preysler",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T03:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Paloma Ferrero, estilista, sobre el look de Ana Boyer en la fiesta de Navidad de Iñigo Onieva y Tamara Falcó: \"Hay una sofisticación especial en saber cuándo parar\" (HOLA)",
-     "Tamara Falcó y Ana Boyer presumen de elegancia con unos looks negros perfectos para las cenas de Navidad (ELLE)"
-    ]
-   },
-   {
-    "tema": "el diario vasco",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T02:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Una conductora de 82 años circula en sentido contrario por la autopista en Oiartzun y provoca un accidente: «Estamos vivos de milagro» (El Diario Vasco)",
-     "Una vaca del vecino acaba dentro de su piscina en Gipuzkoa y provoca una factura de 7.113 euros (El Diario Vasco)"
-    ]
-   },
-   {
-    "tema": "congreso diputados hoy",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-23T02:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Última hora de la actualidad política, en directo | El Congreso y el Senado inauguran la nueva legislatura (EL PAÍS)",
-     "Las nuevas Cortes Generales, en imágenes: los protagonistas de la jornada (Diario AS)"
-    ]
-   },
-   {
-    "tema": "anne hathaway",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T02:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "What happened next: the Anne Hathaway baby bump conspiracy theory (The Guardian)",
-     "What happened next: the Anne Hathaway baby bump conspiracy theory (inkl)"
-    ]
-   },
-   {
-    "tema": "alejandro sanz",
+    "tema": "eneka maiz ulaiar",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-23T02:50:00-08:00",
+    "desde": "2026-12-23T09:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Alejandro Sanz pone límites a la fama a sus 58 años: «No quiero que ninguno de los dos se coma al otro» (ABC)",
-     "El diseñador Andrés Acosta desvela cómo creó el vestido dorado de Stephanie Cayo para Alejandro Sanz: \"Quisimos evocar la magia de Las mil y una noches\" (HOLA)"
+     "Eneka Maiz, 56 años y diputada por Navarra de EH Bildu: la exalcaldesa de Echarri-Aranaz que pidió liberar a un jefe de ETA (Navarra.com)",
+     "Francisco Pérez y Eva Gorri toman posesión como parlamentarios forales (Cadena SER)"
     ]
    },
    {
-    "tema": "desalojo",
+    "tema": "supercopa de arabia saudita",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-23T08:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Al Ahli - Al Nassr, en directo: Supercopa de Arabia Saudí, en vivo hoy (Diario AS)",
+     "Postecoglou: \"Cristiano no es como tú y como yo, nosotros somos personas normales, él es especial\" (MARCA)"
+    ]
+   },
+   {
+    "tema": "el desmarque",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T08:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "16 despidos en Mediaset en vísperas de Navidad: la redacción de ‘El Desmarque’, la más afectada (Confidencial Digital)",
+     "Mediaset ejecuta una reestructuración en Megamedia con 16 despidos y concentra el impacto en El Desmarque (Merca2.es)"
+    ]
+   },
+   {
+    "tema": "pension",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T08:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Sánchez leaves with a triumph in Congress: saves all the decree laws approved during the campaign (Diari ARA)",
+     "Congress votes on five decrees: pension revaluation and free transport in the Canary Islands (La Voz de Lanzarote)"
+    ]
+   },
+   {
+    "tema": "alberto núñez feijóo",
+    "volumen": "10000+",
+    "volumen_min": 10000,
+    "desde": "2026-12-23T08:30:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido (EL PAÍS)",
+     "Abascal confirma que Vox no entrará a un Gobierno de coalición sin estar él (El Mundo)"
+    ]
+   },
+   {
+    "tema": "letrado mayor de las cortes generales",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-23T08:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso (El Mundo)",
+     "La nueva mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los partidos en el Congreso (20 Minutos)"
+    ]
+   },
+   {
+    "tema": "bnei herzliya - joventut",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-23T08:30:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Bnei Herzliya vs Joventut Prediction: FIBA Champions League, December 23, 2026 (basketballsphere.com)"
+    ]
+   },
+   {
+    "tema": "al nassr",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-23T08:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Silverware and goals on the line for Cristiano in Saudi Super Cup final (Diario AS)",
+     "LIVE: Al-Ahli SFC vs Al Nassr FC (AllFootball)"
+    ]
+   },
+   {
+    "tema": "cortes de castilla y león",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T08:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "El presidente de las Cortes de Castilla y León, del PP, obliga al PSOE a retirar una hucha de cerdo que evocaba a la Trama Eólica (elDiario.es)",
+     "Mañueco da por demostrado que no tiene «nada que ver» con la trama eólica: «Mi honestidad y honorabilidad están fuera de duda» (ABC)"
+    ]
+   },
+   {
+    "tema": "javier ambrossi",
     "volumen": "1000+",
     "volumen_min": 1000,
-    "desde": "2026-12-23T02:40:00-08:00",
+    "desde": "2026-12-23T08:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Desalojo de madrugada en una discoteca del centro de Madrid tras varios altercados y denuncias por exceso de aforo (Telemadrid)",
-     "Desalojada de madrugada la sala But por exceso de aforo (Europa Press)"
-    ]
-   },
-   {
-    "tema": "pepa millan",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-23T02:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Pepa Millán deja de ser portavoz de Vox en el Congreso para convertirse en vicepresidenta con Álvarez de Toledo (El Debate)",
-     "Pepa Millán deja la portavocía de Vox y pasa a ser vicepresidenta del Congreso (El Independiente)"
-    ]
-   },
-   {
-    "tema": "fátima báñez",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-23T02:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Alberto Núñez Feijóo, Susanna Griso y Joaquín Torres asisten en Madrid al funeral en recuerdo de Fátima Báñez: \"Era una persona muy querida\" (HOLA)",
-     "Susanna Griso recuerda con cariño a Fátima Báñez en su misa funeral: \"Una amiga que se dejaba la piel\" (Semana)"
+     "Javier Bardem, 57 años, sobre los Javis y 'La bola negra': «Son gente sin ningún tipo de pudor, muy valientes» (Mujerhoy)",
+     "Javier Bardem (57 años): 'Me hubiera gustado trabajar con los Javis desde antes de 'La bola negra'. No tienen pudor, son muy valientes. Tienen una calidad artística maravillosa' (Woman Madame Figaro)"
     ]
    }
   ],
   "AR": [
    {
-    "tema": "aldo osorio",
+    "tema": "clima salta",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-23T03:10:00-08:00",
+    "desde": "2026-12-23T09:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Un exfutbolista reveló que mantuvo un romance con Victoria Villarruel: “Linda relación” (La Nación)",
-     "Aldo Osorio reconoció que tuvo una relación \"muy linda\" con Victoria Villarruel (La Capital)"
+     "Clima en Salta. Sensación térmica de 50º en el norte y más de 40º en Capital: por qué el calor extremo y hasta (El Tribuno)",
+     "Tras el récord de 40,2°C, la Municipalidad refuerza las recomendaciones por el calor – Noticias (Municipalidad de Salta)"
     ]
    },
    {
-    "tema": "jorge bocacci",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T02:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Murió a los 81 años Jorge Bocacci, la voz que presentó a los Titanes en el Ring y defendió el tango en la radio argentina (Infobae)",
-     "Murió Jorge Bocacci, el histórico presentador de Titanes en el Ring y referente del tango en la radio (Clarin.com)"
-    ]
-   },
-   {
-    "tema": "estado de inundación cerca de río paraná",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T02:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": []
-   },
-   {
-    "tema": "domingo cavallo",
+    "tema": "premios olimpia",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-23T02:20:00-08:00",
+    "desde": "2026-12-23T09:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "La Corte dejó firme el sobreseimiento de Domingo Cavallo por la venta del predio a la Sociedad Rural Argentina (La Nación)",
-     "La Corte Suprema dejó firme el sobreseimiento de Domingo Cavallo por la venta del predio de La Rural (Infobae)"
+     "\"¡Falta un Oro!\": la increíble y polémica subtrama de los Premios Olimpia que dejó sin el máximo galardón a Faustino Oro (Clarin.com)",
+     "El Olimpia de Oro que le quitaron de las manos a Faustino, una paradoja que también es un escándalo (La Nación)"
     ]
    },
    {
-    "tema": "paro de colectivos en córdoba",
+    "tema": "iván delfino",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T09:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "El DT de Colón fue categórico sobre la roja de Peinipil y reveló que tuvieron una charla en el vestuario: “Entré yo primero y dije…” (TyC Sports)",
+     "Delfino contó qué pasó en el vestuario de Colón durante el entretiempo en Puerto Madryn (Diario Uno Santa Fe)"
+    ]
+   },
+   {
+    "tema": "evangelina anderson",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-23T01:50:00-08:00",
+    "desde": "2026-12-23T08:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "UTA lanzó un paro que afectará a todas las líneas de Coniferal: los motivos de la medida de fuerza (eldoce)",
-     "Levantaron las asambleas y comenzó a normalizarse el servicio de Coniferal en Córdoba (Cadena 3 Argentina)"
+     "Evangelina Anderson habló del enojo de Wanda Nara y del embarazo de la China Suárez con Mauro Icardi (Ciudad Magazine)",
+     "“Con Mauro charlamos de las nenas”: Evangelina Anderson habló de su vínculo con Icardi y de su relación con Wanda Nara (Infobae)"
     ]
    },
    {
-    "tema": "tiempo en rosario",
+    "tema": "marco materazzi",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T08:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "La confesión de Materazzi sobre Boca: “Quiero ir a la Bombonera a buscar la camiseta de Paredes” (Olé)",
+     "El campeón del mundo enamorado de Boca que quiere volver a La Bombonera por Paredes (TyC Sports)"
+    ]
+   },
+   {
+    "tema": "la página millonaria",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T08:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Juan Sayago, la joya de 19 años que estuvo a préstamo en Flamengo y volverá a River (La Página Millonaria)",
+     "Flamengo no ejecutará una opción de un millón de dólares y River recuperará a una joya de 19 años (El Intransigente)"
+    ]
+   },
+   {
+    "tema": "nazareno casero",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T08:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Wanda Nara y Nazareno Casero desafiaron al jurado de MasterChef Celebrity con un inesperado diálogo en italiano (Infobae)",
+     "El ida y vuelta de Wanda Nara y Nazareno Casero en italiano que levantó temperatura en MasterChef Celebrity: “Qué calor” (La 100)"
+    ]
+   },
+   {
+    "tema": "acf fiorentina",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-23T00:50:00-08:00",
+    "desde": "2026-12-23T08:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El tiempo en Rosario: alerta amarillo para el miércoles y también el jueves (La Capital)",
-     "Santa Fe: rige una alerta amarilla por tormentas y el SMN anticipa cómo seguirá el tiempo (El Litoral)"
+     "“Un secolo Viola, i cento nomi che hanno fatto la storia” (Firenze e dintorni)",
+     "Più che una fede la Fiorentina è una passione... RIDIAMOCI SU (Viola News)"
     ]
    },
    {
-    "tema": "pronostico",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T00:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Clima en Mendoza Observatorio hoy: cuál es el pronóstico del tiempo para el 23 de diciembre de 2026 (La Nación)",
-     "Mendoza tendrá jornadas de calor, viento Zonda y posibles tormentas antes de Navidad: el pronóstico (Los Andes)"
-    ]
-   },
-   {
-    "tema": "clima hoy",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T00:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Clima en San Miguel de Tucumán hoy: cuál es el pronóstico del tiempo para el 23 de diciembre de 2026 (La Nación)",
-     "Clima hoy en Tucumán, el pronóstico del tiempo para este 23 diciembre 2026 (Infocampo)"
-    ]
-   },
-   {
-    "tema": "pronostico del tiempo",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T00:40:00-08:00",
+    "tema": "supercopa de arabia saudita",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T08:30:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Clima en Buenos Aires hoy: pronóstico del tiempo en vivo (El Destape)",
-     "Clima en Buenos Aires: el pronóstico del tiempo para este miércoles 23 de diciembre (Página|12)"
+     "Al Ahli - Al Nassr, en directo: Supercopa de Arabia Saudí, en vivo hoy (Diario AS)",
+     "Cristiano da asistencia y Al Nassr llega a la Final de la Supercopa (ESPN Argentina)"
     ]
    },
    {
-    "tema": "clima de hoy",
+    "tema": "clima jujuy",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-23T00:40:00-08:00",
+    "desde": "2026-12-23T08:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Autoridades mexicanas alertan por segunda tormenta invernal en el norte del país (Infobae)",
-     "Alerta por tormenta invernal en Navidad: temperaturas de hasta -15°C, nevadas y heladas hasta el 25 de diciembre (Ambito)"
+     "Clima en San Salvador de Jujuy hoy: cuál es el pronóstico del tiempo para el 23 de diciembre de 2026 (La Nación)",
+     "Calor en San Salvador: máxima de 38 °C (El Tribuno de Jujuy)"
     ]
    }
   ],
   "MX": [
    {
-    "tema": "demi moore",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-22T23:10:00-08:00",
+    "tema": "viva aerobus volaris",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-23T09:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Who Is Demi Moore? 1982 Video of Her Kissing 15-Year-Old Co-Star Is Falsely Linked to Epstein Files (inkl)",
-     "Rumer Willis Challenges Further Costs in Custody Dispute (cwibc.co.id)"
+     "Suben Viva-Volaris precios hasta 21% antes de fusión (Reforma)",
+     "Comisión Nacional Antimonopolio condiciona fusión de Viva y Volaris: ¿Qué requisitos puso a las aerolíneas? (El Financiero)"
     ]
    },
    {
-    "tema": "flores",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-22T23:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Procesan a suegra de ex reina de belleza por feminicidio (Reforma)",
-     "Suegra de la exreina de belleza Carolina Flores, ya se encuentra en una cárcel de México (Univision)"
-    ]
-   },
-   {
-    "tema": "coronavirus mers cov",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-22T22:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Qué debes sobre el coronavirus MERS en China (Reforma)",
-     "¿Una nueva pandemia? Doctor Alejandro Macías analiza casos de MERS en China (El Universal)"
-    ]
-   },
-   {
-    "tema": "sorteos lotería nacional",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-22T22:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Resultados Melate Retro 1697: Números ganadores del martes 22 de diciembre 2026 (MARCA)",
-     "Resultados del sorteo Melate Retro de Pronósticos, hoy 22 de diciembre (Debate)"
-    ]
-   },
-   {
-    "tema": "navidad",
-    "volumen": "50000+",
-    "volumen_min": 50000,
-    "desde": "2026-12-22T22:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Comprobar Lotería de Navidad 2026: los números premiados del sorteo, la pedrea y la última hora en directo (La Vanguardia)",
-     "“El Gordo” de la Lotería española reparte 2,900 millones de euros en comienzo de fiestas navideñas (Yahoo)"
-    ]
-   },
-   {
-    "tema": "max christie",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-22T22:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Max Christie scores season-high 22 points (NBC Sports)",
-     "Mavericks’ Max Christie Burns Warriors’ Plan To Limit Cooper Flagg (Yardbarker)"
-    ]
-   },
-   {
-    "tema": "morez johnson jr.",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-22T22:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Morez Johnson rises to finish the alley-oop (NBA.com)",
-     "Morez Johnson Jr. knows exactly what he must fix to become even better for the Mavericks (The Smoking Cuban)"
-    ]
-   },
-   {
-    "tema": "christmas 2026",
-    "volumen": "5000+",
-    "volumen_min": 5000,
-    "desde": "2026-12-22T21:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Christmas week storm brings South threat of strong tornadoes (The Weather Channel)",
-     "Storms could stall holiday travel. Here are the rights consumers have when delayed (NPR)"
-    ]
-   },
-   {
-    "tema": "charles bassey",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-22T21:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Davion Mitchell, Cedric Coward and the top Most Improved Player candidates (FanSided)",
-     "The Most Improved Player race is missing Charles Bassey (Blue Man Hoop)"
-    ]
-   },
-   {
-    "tema": "daniel gafford",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-22T21:30:00-08:00",
+    "tema": "al nassar",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T08:50:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Daniel Gafford Takes Dallas News on Mavericks Game Commute (Limapagi)",
-     "Mavericks Center Daniel Gafford Shares His Dallas Commute (Peradaban.id)"
+     "Vídeo: Angelo se marcha entre lágrimas y se suma a la enfermería del Al Nassr antes del derbi ante el Al Hilal (Goal.com)",
+     "Video: Walid Al-Faraj criticises Saudi federation over 'Ronaldo referee' as expert responds with Demiral case (Goal.com)"
+    ]
+   },
+   {
+    "tema": "xerox",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T08:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Retail traders flock to Xerox, Kodak as cyberattacks revive analog bets (Reuters)",
+     "Retail Traders Flock To Xerox, Kodak As Cyberattack Fears Revive Analog Bets (HuffPost)"
+    ]
+   },
+   {
+    "tema": "jason momoa",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T08:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Jason Momoa Calls \"Back to the Beginning\" One of the Greatest Moments of His Life (Consequence of Sound)",
+     "Jason Momoa Opens Up About Black Sabbath’s Farewell Concert (95.7 BEN FM)"
+    ]
+   },
+   {
+    "tema": "supercopa de arabia saudita",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-23T08:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Cristiano da asistencia y Al Nassr llega a la Final de la Supercopa (ESPN México)",
+     "Al-Ahli vs. Al-Nassr por la Supercopa de Arabia EN VIVO: ¡Comienza la final! (0-0) (Bolavip México)"
+    ]
+   },
+   {
+    "tema": "alanyaspor - 1461 trabzon fk",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T08:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": []
+   },
+   {
+    "tema": "olympiacos vs aek athens",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-23T08:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Sí hay fútbol hoy 23 de diciembre, así puedes ver a la Hormiga González en el Olympiacos vs AEK: Horario y can (AS México)",
+     "Olympiacos vs. AEK: ¿A qué hora y dónde ver la Hormiga Gonzalez EN VIVO? Partido J13 Superliga de Grecia (Mediotiempo)"
+    ]
+   },
+   {
+    "tema": "bayern vs america",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T08:00:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Visita de lujo: El Bayern Múnich contempla jugar un partido amistoso contra América en el Estadio Banorte (Radio Fórmula)"
+    ]
+   },
+   {
+    "tema": "kevin durant",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T07:50:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Kevin Durant's attorney rips Nike for 'improperly terminating a legend' (ESPN)",
+     "Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league (The Guardian)"
+    ]
+   },
+   {
+    "tema": "descubrimiento",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T07:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "6 revelaciones científicas de 2026 que podrían transformar la comprensión sobre la evolución humana (Infobae)",
+     "Los 26 logros científicos más asombrosos de 2026 (El Diario)"
     ]
    }
   ]
