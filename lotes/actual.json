@@ -1,161 +1,164 @@
 [
  {
-  "titulo": "Maradona: seis condenados por su muerte y la pregunta por Matías Morla",
-  "etiqueta": "CASO MARADONA · EL FALLO",
+  "titulo": "Bryan Carabalí deja Barcelona SC: ¿se va a Independiente del Valle?",
+  "etiqueta": "MERCADO LIGAPRO · FICHAJES",
+  "club": "idv",
   "franja": [
-   "CASO MARADONA · FALLO DEL TRIBUNAL DE SAN ISIDRO",
-   "FUENTES: INFOBAE · MDZ · TOTAL NEWS · DIARIO EXTRA",
+   "MERCADO DE FICHAJES · LIGAPRO 2027",
+   "FUENTES: KCH · STUDIO FÚTBOL · EL FUTBOLERO",
    "@GUINEOCOMUNICACIONES"
   ],
   "escenas": [
    {
-    "texto": "6 condenados por la muerte de Maradona, pero en la lista falta un nombre.",
+    "texto": "Bryan Carabalí no seguiría en Barcelona, y su destino es un rival directo.",
     "voz": "mui",
-    "foto_commons": "Maradona-Mundial 86 con la copa.JPG",
-    "movimiento": "zoom_in",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "FALTA UN NOMBRE",
-     "sobre": "CASO MARADONA"
-    },
-    "destello": true,
-    "resaltar": [
-     "falta"
+    "foto": "img/2026-12-23/carabali-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
     ],
-    "dicho": "Seis condenados por la muerte de Maradona, pero en la lista falta un nombre."
-   },
-   {
-    "texto": "Luque recibió 10 años y Cosachov 9, pero hoy ninguno va preso.",
-    "dicho": "Luque recibió diez años y Cosachov nueve, pero hoy ninguno va preso.",
-    "voz": "andrea",
     "grafico": {
-     "tipo": "cifra",
-     "valor": "10",
-     "texto": "AÑOS PARA LUQUE",
-     "fichas": [
-      {
-       "num": "10",
-       "texto": "Luque"
-      },
-      {
-       "num": "9",
-       "texto": "Cosachov"
-      }
-     ]
+     "tipo": "portada",
+     "texto": "CARABALÍ|CAMBIA DE CAMISETA",
+     "sobre": "MERCADO LIGAPRO",
+     "fecha": "23.12.2026",
+     "pie": "¿A dónde va?"
     },
-    "transicion": "barrido",
-    "sticker": "alerta",
+    "credito": "Foto: vía @drdomenica2",
     "resaltar": [
-     "10",
-     "9",
-     "preso"
+     "destino"
     ]
    },
    {
-    "texto": "¿Y Matías Morla, su apoderado de los últimos años?",
+    "texto": "El lateral derecho, de 29 años, fue de lo más firme de la defensa amarilla.",
+    "dicho": "El lateral derecho, de veintinueve años, fue de lo más firme de la defensa amarilla.",
+    "voz": "andrea",
+    "foto": "img/reels-1812/bsc-hincha.png",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "LATERAL DERECHO",
+     "sobre": "29 AÑOS"
+    },
+    "transicion": "barrido",
+    "resaltar": [
+     "firme"
+    ]
+   },
+   {
+    "texto": "Su contrato con los toreros vence en junio de 2027.",
+    "dicho": "Su contrato con los toreros vence en junio de dos mil veintisiete.",
+    "voz": "andrea",
+    "foto": "img/reels-1812/bsc-tienda.png",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/Barcelonasc.png",
+     "texto": "HASTA JUNIO 2027",
+     "sobre": "SU CONTRATO"
+    },
+    "transicion": "zoom",
+    "resaltar": [
+     "junio"
+    ]
+   },
+   {
+    "texto": "Pero según la periodista Doménica Rodríguez, hay una deuda fuerte con el jugador.",
     "voz": "mui",
     "foto": "img/reels-2212/celular-mensaje-recorte.png",
-    "movimiento": "zoom_in",
     "grafico": {
      "tipo": "titular",
-     "texto": "¿Y MATÍAS MORLA?",
-     "sobre": "SU APODERADO"
+     "texto": "UNA DEUDA FUERTE",
+     "sobre": "SEGÚN DOMÉNICA RODRÍGUEZ"
     },
     "transicion": "glitch",
-    "sticker": "pregunta",
+    "sticker": "alerta",
     "resaltar": [
-     "Morla"
+     "deuda"
     ]
    },
    {
-    "texto": "No fue acusado en este juicio, solo declaró como testigo.",
+    "texto": "Y Juan Francisco Rueda asegura que el pase ya está cerrado.",
     "voz": "andrea",
+    "foto": "img/reels-2212/jugador-se-va.png",
     "grafico": {
      "tipo": "titular",
-     "texto": "SOLO TESTIGO",
-     "sobre": "NO FUE ACUSADO"
-    },
-    "transicion": "zoom",
-    "resaltar": [
-     "testigo"
-    ]
-   },
-   {
-    "texto": "Pero admitió que él llevó al psicólogo Carlos Díaz, condenado hoy a 4 años.",
-    "dicho": "Pero admitió que él llevó al psicólogo Carlos Díaz, condenado hoy a cuatro años.",
-    "voz": "andrea",
-    "foto": "img/reels-2212/mexico-mazo-recorte.png",
-    "movimiento": "subir",
-    "grafico": {
-     "tipo": "titular",
-     "texto": "CARLOS DÍAZ · 4 AÑOS",
-     "sobre": "LO LLEVÓ MORLA"
+     "texto": "PASE CERRADO",
+     "sobre": "SEGÚN JUAN FRANCISCO RUEDA"
     },
     "transicion": "flash",
-    "destello": true,
-    "suspenso": true,
     "resaltar": [
-     "Díaz",
-     "4"
+     "cerrado"
     ]
    },
    {
-    "texto": "Al salir del tribunal, Dieguito avisó: vamos a llegar a la cabeza.",
+    "texto": "Su próximo club sería Independiente del Valle, para la temporada 2027.",
+    "dicho": "Su próximo club sería Independiente del Valle, para la temporada dos mil veintisiete.",
     "voz": "mui",
+    "foto": "img/reels-2212/galindez-maleta.png",
     "grafico": {
-     "tipo": "cita",
-     "texto": "“VAMOS A LLEGAR A LA CABEZA”",
-     "autor": "DIEGO MARADONA JR. · VÍA DIARIO EXTRA"
+     "tipo": "escudo",
+     "escudo": "img/escudos/idv.png",
+     "texto": "TEMPORADA 2027",
+     "sobre": "SU PRÓXIMO CLUB"
     },
     "transicion": "rota",
+    "destello": true,
+    "tono": "urgente",
     "resaltar": [
-     "cabeza"
+     "Independiente",
+     "Valle"
     ]
    },
    {
-    "texto": "Su familia pide investigarlo, y aparte lo espera un juicio por las marcas de Diego.",
+    "texto": "Ojo: el 21 de diciembre, su representante dijo que aún no había firmado.",
+    "dicho": "Ojo: el veintiuno de diciembre, su representante dijo que aún no había firmado.",
     "voz": "andrea",
-    "foto_commons_categoria": "Diego Maradona",
-    "foto_n": 3,
-    "movimiento": "paneo_der",
+    "foto": "img/reels-1412/tension.png",
     "grafico": {
      "tipo": "titular",
-     "texto": "JUICIO POR LAS MARCAS",
-     "sobre": "PIDEN INVESTIGAR A MORLA"
+     "texto": "NO HA FIRMADO",
+     "sobre": "SU REPRESENTANTE · 21/12"
     },
     "transicion": "barrido",
-    "sticker": "flecha",
+    "sticker": "equis",
     "resaltar": [
-     "investigarlo",
-     "marcas"
+     "ofertas"
     ]
    },
    {
-    "texto": "Para las historias detrás del fútbol, sigue a Guineo Comunicaciones.",
-    "voz": "mui",
-    "foto": "img/reels-2212/bombonera-noche.png",
-    "movimiento": "paneo_izq",
+    "texto": "Para enterarte primero de cada fichaje, sigue a Guineo Comunicaciones.",
+    "voz": "andrea",
+    "foto": "img/reels-2212/top-mercado.png",
     "grafico": {
-     "tipo": "ninguno"
+     "tipo": "titular",
+     "texto": "MERCADO LIGAPRO",
+     "sobre": "FICHAJES 2027"
     },
     "transicion": "zoom",
-    "hinchada": true
+    "resaltar": [
+     "fichaje"
+    ]
    },
    {
-    "texto": "¿Ese nombre que falta terminará también en el banquillo?",
+    "texto": "¿Le conviene a Barcelona dejar ir a Carabalí?",
     "voz": "mui",
-    "foto": "img/correcciones-3011/argentina-sufre.png",
+    "foto": "img/2026-12-23/carabali-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
     "movimiento": "zoom_out",
     "grafico": {
      "tipo": "ninguno"
     },
+    "credito": "Foto: vía @drdomenica2",
     "transicion": "flash",
     "opciones": [
      "SÍ",
      "NO"
     ],
+    "sticker": "pregunta",
     "resaltar": [
-     "banquillo"
+     "conviene"
     ]
    }
   ]
