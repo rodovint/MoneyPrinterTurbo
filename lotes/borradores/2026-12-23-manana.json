@@ -504,5 +504,190 @@
     ]
    }
   ]
+ },
+ {
+  "titulo": "Piero Hincapié renueva con el Arsenal hasta 2032",
+  "etiqueta": "ARSENAL · RENOVACIÓN",
+  "paleta": {
+   "fondo": "#EF0107",
+   "texto": "#FFFFFF"
+  },
+  "audio": "privado/hincapie-2032/dichos",
+  "franja": [
+   "PIERO HINCAPIÉ · ARSENAL HASTA 2032",
+   "FUENTES: ARSENAL FC · PRIMICIAS",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Piero Hincapié volvió a firmar con el Arsenal, y esta vez mira mucho más lejos.",
+    "voz": "mui",
+    "foto": "img/2026-12-23/hincapie-selfie-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "grafico": {
+     "tipo": "portada",
+     "texto": "PIERO|FIRMA OTRA VEZ",
+     "sobre": "ARSENAL · PREMIER LEAGUE",
+     "fecha": "23.12.2026",
+     "pie": "Y mira más lejos"
+    },
+    "credito": "Foto: Arsenal FC (@Arsenal)",
+    "resaltar": [
+     "lejos"
+    ]
+   },
+   {
+    "texto": "En su primera temporada en Londres ganó la Premier y jugó la final de Champions.",
+    "voz": "andrea",
+    "foto": "img/2026-12-23/hincapie-firma.jpg",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "CAMPEÓN DE LA PREMIER",
+     "sobre": "SU PRIMERA TEMPORADA"
+    },
+    "credito": "Foto: Arsenal FC vía @brfootball",
+    "transicion": "barrido",
+    "sticker": "check",
+    "resaltar": [
+     "Premier",
+     "Champions"
+    ],
+    "foco": [
+     0.47,
+     0.35
+    ]
+   },
+   {
+    "texto": "Suma 54 partidos, y el domingo le marcó de cabeza al United.",
+    "voz": "andrea",
+    "dicho": "Suma cincuenta y cuatro partidos, y el domingo le marcó de cabeza al United.",
+    "video": "privado/hincapie-2032/clip-gol.mp4",
+    "video_inicio": 0,
+    "video_dur": 3.6,
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "credito": "Video: grabación de un hincha (YouTube)",
+    "transicion": "flash",
+    "resaltar": [
+     "cabeza",
+     "United"
+    ]
+   },
+   {
+    "texto": "Ahora su contrato va hasta 2032, y en el video de la firma dejó este mensaje.",
+    "voz": "mui",
+    "dicho": "Ahora su contrato va hasta dos mil treinta y dos, y en el video de la firma dejó este mensaje.",
+    "foto": "img/fondos/bokeh-estadio.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "2032",
+     "texto": "CONTRATO HASTA"
+    },
+    "transicion": "zoom",
+    "destello": true,
+    "suspenso": true,
+    "resaltar": [
+     "2032"
+    ]
+   },
+   {
+    "texto": "«Quiero ganar todo con esta camiseta y hacer sentir orgullosos a los ecuatorianos…»",
+    "video": "privado/hincapie-2032/dice1.mp4",
+    "video_inicio": 0,
+    "video_dur": 4.98,
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "credito": "Video: Arsenal FC (@Arsenal)",
+    "inicio": 0.0,
+    "fin": 4.98,
+    "transicion": "glitch",
+    "resaltar": [
+     "orgullosos"
+    ]
+   },
+   {
+    "texto": "Lo dijo en una cena con ecuatorianos que viven en Londres.",
+    "voz": "andrea",
+    "foto": "img/2026-12-23/hincapie-firma-arteta.jpg",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "CENA CON ECUATORIANOS",
+     "sobre": "EN LONDRES"
+    },
+    "credito": "Foto: Arsenal FC (@Arsenal)",
+    "transicion": "barrido",
+    "resaltar": [
+     "Londres"
+    ],
+    "foco": [
+     0.51,
+     0.5
+    ]
+   },
+   {
+    "texto": "«…me alegra que tengan muchas camisetas del Arsenal con el 5 en Ecuador.»",
+    "video": "privado/hincapie-2032/dice2.mp4",
+    "video_inicio": 0,
+    "video_dur": 5.0,
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "credito": "Video: Arsenal FC (@Arsenal)",
+    "inicio": 5.58,
+    "fin": 10.58,
+    "transicion": "flash",
+    "sticker": "confeti_ecuador",
+    "resaltar": [
+     "5",
+     "Ecuador"
+    ]
+   },
+   {
+    "texto": "Si quieres seguir a cada ecuatoriano en Europa, síguenos en Guineo Comunicaciones.",
+    "voz": "andrea",
+    "foto": "img/fondos/flujo-verde.png",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/arsenal.png",
+     "texto": "PIERO HINCAPIÉ",
+     "sobre": "ECUATORIANOS EN EUROPA"
+    },
+    "transicion": "rota",
+    "resaltar": [
+     "Europa"
+    ]
+   },
+   {
+    "texto": "¿Ganará Piero todo con el Arsenal hasta 2032?",
+    "voz": "mui",
+    "dicho": "¿Ganará Piero todo con el Arsenal hasta dos mil treinta y dos?",
+    "foto": "img/2026-12-23/hincapie-selfie-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "credito": "Foto: Arsenal FC (@Arsenal)",
+    "transicion": "zoom",
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "sticker": "pregunta",
+    "resaltar": [
+     "todo"
+    ]
+   }
+  ]
  }
 ]
