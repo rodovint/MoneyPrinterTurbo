@@ -1,7 +1,7 @@
 #!/bin/bash
-# 23/12: voces de atletico-2030 (clon ec-v6 de Mui + Andrea).
+# 23/12: voces de hincapie-2032 (clon ec-v6 de Mui + Andrea).
 set -e
-L="atletico-2030"
+L="hincapie-2032"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
 guardar() { rm -rf scripts/guineo/remotion/node_modules; for i in $L; do mkdir -p cinecode/out/voces-$i/clon; cp /tmp/v/$i/audio/clon/*.wav cinecode/out/voces-$i/clon/ 2>/dev/null || true; done; }
