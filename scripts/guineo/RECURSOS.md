@@ -847,3 +847,9 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 - Motor de tomas: scripts/guineo/informe-piramide/shots.py (tv, full, crest, wall, big, img, ybig) + timeline.py (segundo a segundo) + render2.py + final.py.
 - Escudos nuevos en lotes/img/escudos/: patria, rio-aguarico, deportivo-quito, el-nacional, olmedo, mineros-sc-ecuador, america-de-quito, dunamis-04, insutec, cumbaya y segunda-ec-*.png.
 - YouTube sigue bloqueando la laptop aun con cookies y Deno (22/12, 14:50). X y TikTok SÍ bajan: buscar ahí primero. "corte" y "final" sirven para sacar pedazos de partidos ya bajados.
+
+## Portadas con IA externa + cortos del informe (23/12, Mui)
+- Portada de YouTube de los informes: Claude le escribe a Mui un "súper prompt" para otra IA (ChatGPT/Gemini), SIN texto ni escudos, con el tercio izquierdo vacío y la esquina inferior derecha libre; ella genera la imagen y Claude le pone encima texto (máx. 4–5 palabras), escudos reales y logo. Salió muy bien con "La pirámide rota": usar siempre ese camino.
+- Revisar los colores de camisetas de la imagen de IA: que no contradigan la historia (los que suben no pueden llevar los colores del que se quedó) ni parezcan otro club; se recolorea en Python y se pone el escudo al lado.
+- lotes/img/2026-12-23/piramide-rota-ia.jpg: imagen de la pirámide partida que generó Mui con IA. Miniaturas en scripts/guineo/miniaturas/piramide-rota-A.png y -B.png.
+- Cortos verticales de un informe: scripts/guineo/informe-piramide/cortos.py (tomas) + cortos_final.py (audio, subtítulos y montaje). Se cortan de la voz real de Mui por marcas de palabra; 35–41 s; primer cuadro = portada; cierre SÍ/NO + "Informe completo en nuestro YouTube".
