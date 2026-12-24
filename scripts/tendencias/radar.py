@@ -3,7 +3,7 @@
 Google Trends llega tarde: cuando un tema aparece ahí, ya lleva horas en redes.
 Este radar corre cada hora y busca señales TEMPRANAS:
   1) Tendencias de X en Ecuador (trends24.in): qué temas están entrando AHORA.
-  2) Google Noticias (RSS de las últimas 6 h) para fútbol ecuatoriano y figuras:
+  2) Google Noticias (RSS de las últimas 8 h; 15 h en la mañana) para fútbol ecuatoriano y figuras:
      agrupa titulares parecidos y cuenta cuántos medios distintos lo publican
      (si 3+ medios lo sacan en pocas horas, está explotando).
 Marca "brecha_temprana" cuando un tema está en X o en varios medios pero todavía
@@ -30,14 +30,20 @@ TZ = ZoneInfo("America/Guayaquil")
 OUT = "lotes/tendencias/auto"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 GuineoRadar/1.0"}
 CONSULTAS = [
-    "Barcelona SC", "Emelec", "Liga de Quito", "Independiente del Valle", "LigaPro Ecuador",
-    "Selección de Ecuador fútbol", "Aucas", "Deportivo Cuenca", "Orense SC", "Macará", "Universidad Católica Ecuador",
-    "Enner Valencia", "Moisés Caicedo", "Piero Hincapié", "Pervis Estupiñán", "Kendry Páez", "Willian Pacho",
-    "Gonzalo Plata", "Jordy Caicedo", "Alan Minda", "futbolista ecuatoriano",
-    "fútbol ecuatoriano polémica", "árbitro LigaPro", "Segunda Categoría Ecuador", "Serie B Ecuador",
-    "Boca Juniors", "Real Madrid",
+    # Ecuador (24/12: más mercado, legionarios, virales y medios locales; antes se perdían)
+    "\"Barcelona SC\"", "Emelec", "\"Liga de Quito\"", "\"Independiente del Valle\"", "LigaPro", "\"El Nacional\" fútbol Quito",
+    "Selección de Ecuador fútbol", "Aucas", "\"Deportivo Cuenca\"", "\"Orense SC\"", "Macará", "\"Universidad Católica\" Ecuador fútbol",
+    "fichajes LigaPro 2027", "refuerzo Emelec OR Barcelona SC OR Liga", "Enner Valencia", "\"Moisés Caicedo\"", "Hincapié Arsenal", "Pervis Estupiñán",
+    "\"Kendry Páez\"", "\"Willian Pacho\"", "\"Gonzalo Plata\"", "\"Jordy Caicedo\"", "\"Alan Minda\"", "futbolista ecuatoriano", "ecuatoriano gol OR fichaje OR debut",
+    "jugador ecuatoriano viral", "polémica fútbol ecuatoriano", "árbitro LigaPro", "Segunda Categoría Ecuador", "Machala fútbol OR deporte",
+    "site:studiofutbol.com.ec", "site:elfutbolero.com.ec", "site:primicias.ec deportes", "site:ecuavisa.com deportes", "site:bolavip.com ecuador", "site:eluniverso.com deportes", "site:extra.ec deportes", "site:teleamazonas.com deportes",
+    # Mundo
+    "Boca Juniors", "\"Real Madrid\"", "Messi", "\"Cristiano Ronaldo\"", "fútbol viral video", "futbolista polémica declaraciones",
 ]
-ECU = set(CONSULTAS[:25])
+MED_EC = re.compile(r"primicias|ecuavisa|teleamazonas|el universo|el comercio|diario extra|portal extra|^extra|expreso|studio ?f[uú]tbol|futbolero ecuador|elfutbolero|bolavip ecuador|vistazo|el mercurio|el diario ecuador|la hora|metro ecuador|ecuagol|tc televisi|gamavisi|oromar|kch|tel[eé]grafo|diario correo|machala", re.I)
+TEMA_EC = re.compile(r"ecuador|ecuatorian|ligapro|barcelona sc|barcelona de guayaquil|[ií]dolo|emelec|bombillo|liga de quito|\bldu\b|independiente del valle|\bidv\b|aucas|orense|macar[aá]|deportivo cuenca|t[eé]cnico universitario|mushuc|delf[ií]n sc|libertad fc|guayaquil city|deportivo quito|machala|\bla tri\b|enner|mois[eé]s caicedo|hincapi[eé]|estupi[nñ][aá]n|kendry|pacho|gonzalo plata|jordy caicedo|alan minda|yeboah|gal[ií]ndez|becc?acece|preciado|sarmiento|franco posse|carabal[ií]|var[ií]ni|\begas\b", re.I)
+MEDIOS_BASURA = re.compile(r"gainblers|karlobag|tu futbolero|radio centro|apuestas|pron[oó]stico|futbolred apuestas", re.I)
+RUIDO = re.compile(r"apuestas|pron[oó]stico|cuotas|cu[aá]ndo juega|d[oó]nde ver|en vivo online|hor[oó]scopo|loter[ií]a", re.I)
 STOP = set("""de la el los las un una y en a al del por para con que se su sus es lo como mas más tras sobre ante
 vs ya no le les fue ser este esta esto son hay muy pero o u e the of and in to for on at is new""".split())
 
@@ -91,10 +97,11 @@ def x_ecuador(previo):
 
 
 def noticias():
-    """Google Noticias, últimas 6 h, agrupado por historia."""
+    """Google Noticias agrupado por historia. De madrugada/mañana mira 15 h (para no perder la noche anterior), el resto del día 8 h."""
+    ventana = 15 if ahora().hour < 11 else 8
     items = []
     for q in CONSULTAS:
-        url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": f"{q} when:6h", "hl": "es-419", "gl": "EC", "ceid": "EC:es-419"})
+        url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": f"{q} when:{ventana}h", "hl": "es-419", "gl": "EC", "ceid": "EC:es-419"})
         try:
             try:
                 root = ET.fromstring(bajar(url))
@@ -113,8 +120,10 @@ def noticias():
                 fecha = email.utils.parsedate_to_datetime(it.findtext("pubDate")).astimezone(TZ)
             except Exception:
                 continue
+            if MEDIOS_BASURA.search(src) or RUIDO.search(tit) or (ahora() - fecha).total_seconds() > ventana * 3600 + 900:
+                continue
             items.append({"titulo": tit.strip(), "medio": src.strip(), "fecha": fecha, "enlace": it.findtext("link"), "consulta": q})
-        time.sleep(3)
+        time.sleep(2)
     vistos, grupos = set(), []
     for it in sorted(items, key=lambda x: x["fecha"]):
         clave = (norm(it["titulo"]), it["medio"])
@@ -139,20 +148,41 @@ def noticias():
         primero = min(i["fecha"] for i in g["items"])
         ultimo = max(i["fecha"] for i in g["items"])
         horas = max(0.25, (t0 - primero).total_seconds() / 3600)
+        titulos = " ".join(i["titulo"] for i in g["items"])
+        med_ec = sum(1 for m in medios if MED_EC.search(m))
+        tema_ec = bool(TEMA_EC.search(titulos))
+        edad = (t0 - ultimo).total_seconds() / 3600
+        # puntaje: cuántos medios lo publican manda; ser tema de Ecuador suma; la velocidad ya no infla a 1 solo medio
+        punt = 2 * len(medios) + (4 if tema_ec else 0) + 1.5 * med_ec + (min(4, len(medios) / horas) if len(medios) >= 2 else 0) - 0.25 * edad
         salida.append({
-            "historia": g["items"][-1]["titulo"],
+            "historia": max((i["titulo"] for i in g["items"]), key=lambda t: (bool(TEMA_EC.search(t)), len(t))),
+            "puntaje": round(punt, 1),
             "medios": len(medios),
+            "medios_ecuador": med_ec,
             "medios_lista": sorted(medios)[:8],
             "primera_publicacion": primero.isoformat(timespec="minutes"),
             "ultima_publicacion": ultimo.isoformat(timespec="minutes"),
             "velocidad_medios_por_hora": round(len(medios) / horas, 2),
-            "consulta": g["items"][0]["consulta"],
-            "ecuador": g["items"][0]["consulta"] in ECU,
+            "ecuador": tema_ec,
             "enlaces": [i["enlace"] for i in g["items"][:3]],
             "_tk": sorted(g["tk"]),
         })
-    salida.sort(key=lambda s: (s["medios"] >= 3, s["velocidad_medios_por_hora"] * (1.6 if s["ecuador"] else 1), s["medios"]), reverse=True)
-    return salida[:40]
+    salida.sort(key=lambda s: s["puntaje"], reverse=True)
+    return [x for x in salida if x["ecuador"]][:35] + [x for x in salida if not x["ecuador"]][:20]
+
+
+def ya_propuestos():
+    """Títulos de los borradores de los últimos 3 días, para marcar lo que Mui ya vio."""
+    import glob
+    out = []
+    for d in range(0, 4):
+        dia = (ahora() - dt.timedelta(days=d)).strftime("%Y-%m-%d")
+        for f in glob.glob(f"lotes/borradores/{dia}*.md"):
+            for l in open(f, encoding="utf-8", errors="replace"):
+                m = re.match(r"\s*\d+\.\s.*?\*\*(.+?)\*\*", l)
+                if m:
+                    out.append((dia, tokens(m.group(1))))
+    return out
 
 
 def en_trends():
@@ -173,8 +203,10 @@ def main():
         previo = []
     x = x_ecuador(previo)
     news = noticias()
+    prop = ya_propuestos()
     for n in news:
         tk = set(n.pop("_tk"))
+        n["ya_propuesto"] = next((d for d, t in prop if len(tk & t) >= 3), None)
         n["ya_en_google_trends"] = ya(tk)
         n["brecha_temprana"] = (not n["ya_en_google_trends"]) and n["medios"] >= 2
     if isinstance(x, dict) and "ultima_hora" in x:
@@ -184,9 +216,10 @@ def main():
             i["brecha_temprana"] = not i["ya_en_google_trends"]
     datos = {
         "fecha": ahora().isoformat(timespec="minutes"),
-        "como_leerlo": "Prioridad: (1) noticias con medios>=3 y brecha_temprana; (2) temas de X nuevo_desde_ultima_hora o que suben puestos y son de deporte o de personajes del fútbol. Google Trends confirma, no descubre.",
+        "como_leerlo": "noticias_ecuador va primero SIEMPRE, por puntaje; noticias_mundo solo figuras o historias enormes. ya_propuesto = fecha en que Mui ya lo vio (no repetir salvo novedad). Prioridad: (1) noticias con medios>=2 y brecha_temprana; (2) temas de X nuevo_desde_ultima_hora o que suben puestos y son de deporte o de personajes del fútbol. Google Trends confirma, no descubre.",
         "x_ecuador": x,
-        "noticias": news,
+        "noticias_ecuador": [n for n in news if n["ecuador"]],
+        "noticias_mundo": [n for n in news if not n["ecuador"]],
     }
     os.makedirs(OUT, exist_ok=True)
     sello = ahora().strftime("%Y-%m-%d-%H%M")
