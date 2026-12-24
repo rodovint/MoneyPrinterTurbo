@@ -1,5 +1,5 @@
 #!/bin/bash
-# 24/12: voces del reel de Orense (clon ec-v6 de Mui + Andrea).
+# 24/12: voces del reel de Orense, 2.ª pasada (Orense y Emelec sonaban deformados en el clon).
 set -e
 L="orense-escoba"
 mkdir -p cinecode/out
