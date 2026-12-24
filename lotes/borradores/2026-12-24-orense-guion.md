@@ -1,4 +1,4 @@
-# Reel · La escoba pasó por Orense (24/12/2026, elegido por Mui 07:28) — ESPERANDO OK de guion y portada
+# Reel · La escoba pasó por Orense (24/12/2026, elegido por Mui 07:28) — HECHO 24/12 con portada B y voz clonada; frases 1, 3 y 9 ajustadas porque el clon deformaba 'Orense'
 1. (mui) Orense se salvó en la última fecha… y 11 días después llegó la escoba.
 2. (andrea) Había goleado 4-0 a Manta en el 9 de Mayo para seguir en la Serie A.
 3. (mui) Esa tarde Ángel Mena llevaba la cinta de capitán; hoy ya es de Emelec.

@@ -884,3 +884,10 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 - Parados: espalda recta, piernas estiradas y paralelas, brazos relajados; nunca jorobados. La inclinación hacia adelante es solo para correr (la carrera actual está aprobada).
 - Bíceps y mangas en proporción con el resto del cuerpo: nunca brazos más gruesos que la pantorrilla.
 - La cabeza estilo anime ya está aprobada: no se cambia. A las figuras se les ponen rasgos propios (peinado, barba, tono).
+
+## Reel de Orense y muestra de la tregua de 1914 (24/12/2026)
+- La voz clonada deforma "Orense" ("Orenza") y a veces "hoy ya es": usar "el Bananero" o "el equipo de Machala" en frases con "voz": "mui"; "Orense" va en pantalla o con Andrea.
+- Si la pregunta final del clon no sube al final, corregir solo la entonación de los últimos 0,4 s con praat-parselmouth (+32 %), sin tocar la voz.
+- En la nube, la capa Remotion necesita REMOTION_CHROME=/opt/pw-browsers/chromium_headless_shell (si no, el reel sale sin subtítulos animados).
+- Enumeraciones: los nombres se apilan de abajo hacia arriba, así ninguno pasa por encima de otro al caer.
+- Soldados de 1914 en mundo3d/heroe.js: opciones `abrigo`, `gorro` ('plato' británico, 'aleman'), `manga` y `pantalon`. Historia: historias/tregua-1914.js.
