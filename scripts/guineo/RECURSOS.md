@@ -870,3 +870,7 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 ## Revisar y corregir ANTES de entregar (Mui, 24/12/2026 — TODOS los proyectos y agentes)
 - Claude revisa su propio trabajo antes de entregarlo y corrige lo que encuentre; Mui no tiene que ser quien descubra el error. Se prueba con datos reales, se mira el resultado final (video, imagen, código corriendo, lista de temas) y recién ahí se entrega.
 - Si algo no se pudo probar, se dice claramente en la entrega.
+
+## Recordatorio de Mui (24/12/2026): todos los recursos y cero redundancia
+- Al aprobar los temas del 24/12 (Preciado, Josué Caicedo, Johvani Ibarra + posible once de Emelec 2027) Mui repitió: "usar todos los recursos que hemos incorporado y en el guion no redundar en ciertas palabras". Se aplica a TODO reel: antes de mandar el guion, releerlo entero (Mui + Andrea + textos de gráficos) y cambiar cada palabra o familia repetida (ej. "vuelve/regreso/volver", "Emelec" frase tras frase, "campeón/campeonato"); y cada reel lleva la lista "Recursos:" con la capa Remotion, `resaltar`, 2–3 stickers, 1 momento de cine, cifra/fichas o gráfico de datos, clip o foto real y fondo propio.
+- Posible once (pedido de Mui, 24/12): si el club aún no tiene todos los puestos cubiertos, el once se arma con lo CONFIRMADO por fuentes (refuerzos oficiales + jugadores con contrato o continuidad publicada) y los huecos van como "?" en la tarjeta `alineacion`, con el rótulo "POSIBLE ONCE · ARMADO POR GUINEO"; nunca se rellenan con rumores como si fueran fichajes.
