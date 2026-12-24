@@ -875,3 +875,9 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 ## Recordatorio de Mui (24/12/2026): todos los recursos y cero redundancia
 - Al aprobar los temas del 24/12 (Preciado, Josué Caicedo, Johvani Ibarra + posible once de Emelec 2027) Mui repitió: "usar todos los recursos que hemos incorporado y en el guion no redundar en ciertas palabras". Se aplica a TODO reel: antes de mandar el guion, releerlo entero (Mui + Andrea + textos de gráficos) y cambiar cada palabra o familia repetida (ej. "vuelve/regreso/volver", "Emelec" frase tras frase, "campeón/campeonato"); y cada reel lleva la lista "Recursos:" con la capa Remotion, `resaltar`, 2–3 stickers, 1 momento de cine, cifra/fichas o gráfico de datos, clip o foto real y fondo propio.
 - Posible once (pedido de Mui, 24/12): si el club aún no tiene todos los puestos cubiertos, el once se arma con lo CONFIRMADO por fuentes (refuerzos oficiales + jugadores con contrato o continuidad publicada) y los huecos van como "?" en la tarjeta `alineacion`, con el rótulo "POSIBLE ONCE · ARMADO POR GUINEO"; nunca se rellenan con rumores como si fueran fichajes.
+
+### Regla de Mui: cuerpos de los futbolistas 3D (24/12/2026)
+- Cuerpos siempre simétricos (lado izquierdo = lado derecho) y con las proporciones de pierna del modelo original: muslos nunca gruesos.
+- Camiseta y short sueltos, "puestos y no pintados": tela lisa, sin músculos marcados, con mangas anchas y pliegues.
+- Cada cuerpo se ajusta a la talla y al peso reales del jugador; si no hay dato, se avisa que es estimado.
+- La cabeza estilo anime ya está aprobada: no se cambia. A las figuras se les ponen rasgos propios (peinado, barba, tono).
