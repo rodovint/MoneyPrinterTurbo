@@ -1,0 +1,630 @@
+[
+ {
+  "titulo": "Ayrton Preciado vuelve a Emelec",
+  "etiqueta": "EMELEC · MERCADO 2027",
+  "club": "emelec",
+  "franja": [
+   "EMELEC · MERCADO 2027",
+   "EXÁMENES MÉDICOS",
+   "LIGAPRO 2027"
+  ],
+  "escenas": [
+   {
+    "texto": "Ya firmó con el Bombillo, pero hoy le falta un último paso para ser oficial.",
+    "voz": "mui",
+    "foto": "img/2026-12-24/preciado-2015-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "grafico": {
+     "tipo": "portada",
+     "texto": "CUENTA|REGRESIVA",
+     "sobre": "EMELEC 2027",
+     "fecha": "24.12.2026",
+     "pie": "JUEVES 24 · EXÁMENES"
+    },
+    "resaltar": [
+     "último",
+     "paso"
+    ]
+   },
+   {
+    "texto": "Este jueves 24 de diciembre, Ayrton Preciado pasa los exámenes médicos.",
+    "voz": "andrea",
+    "dicho": "Este jueves veinticuatro de diciembre, Áirton Preciado pasa los exámenes médicos.",
+    "foto": "img/2026-12-24/capwell.jpg",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "EXÁMENES MÉDICOS",
+     "sobre": "JUEVES 24/12"
+    },
+    "sticker": "check",
+    "resaltar": [
+     "exámenes"
+    ],
+    "transicion": "flash"
+   },
+   {
+    "texto": "Y el esmeraldeño no es ningún extraño en el Capwell.",
+    "voz": "mui",
+    "foto": "img/2026-12-24/emelec14-plantel.jpg",
+    "movimiento": "zoom_out",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "NO ES UN EXTRAÑO",
+     "sobre": "ESMERALDEÑO"
+    },
+    "suspenso": true,
+    "transicion": "glitch",
+    "resaltar": [
+     "Capwell"
+    ]
+   },
+   {
+    "texto": "Vistió la camiseta eléctrica entre 2017 y 2018, antes de irse a Santos Laguna.",
+    "voz": "andrea",
+    "dicho": "Vistió la camiseta eléctrica entre dos mil diecisiete y dos mil dieciocho, antes de irse a Santos Laguna.",
+    "foto": "img/2026-12-24/emelec14-salto.jpg",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "2017",
+     "texto": "LLEGÓ AL BOMBILLO",
+     "fichas": [
+      {
+       "num": "2018",
+       "texto": "A SANTOS LAGUNA"
+      }
+     ]
+    },
+    "tono": "recuerdo",
+    "transicion": "zoom",
+    "movimiento": "paneo_der"
+   },
+   {
+    "texto": "En aquella final ante Delfín, le marcó en la ida y en la vuelta para la estrella 14.",
+    "voz": "mui",
+    "dicho": "En aquella final ante Delfín, le marcó en la ida y en la vuelta para la estrella catorce.",
+    "destello": true,
+    "sticker": "confeti_guineo",
+    "transicion": "flash",
+    "resaltar": [
+     "ida",
+     "vuelta"
+    ],
+    "video": "privado/2412/clip-preciado.mp4",
+    "video_dur": 3.65,
+    "credito": "Imágenes: DirecTV Sports · grabación de Mui",
+    "grafico": {
+     "tipo": "ninguno"
+    }
+   },
+   {
+    "texto": "Hoy tiene 32 años, jugó el Mundial 2022 y se suma a Ángel Mena en el mercado azul.",
+    "voz": "andrea",
+    "dicho": "Hoy tiene treinta y dos años, jugó el Mundial dos mil veintidós y se suma a Ángel Mena en el mercado azul.",
+    "foto": "img/fondos/bokeh-estadio.png",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "32",
+     "texto": "AÑOS DE AYRTON",
+     "fichas": [
+      {
+       "num": "2022",
+       "texto": "MUNDIAL"
+      }
+     ]
+    },
+    "sticker": "flecha",
+    "transicion": "rota",
+    "resaltar": [
+     "Mundial"
+    ],
+    "movimiento": "zoom_in"
+   },
+   {
+    "texto": "Sigue a Guineo Comunicaciones para enterarte de cada fichaje de nuestro fútbol.",
+    "voz": "andrea",
+    "foto": "img/2026-12-24/emelec14-hinchas.jpg",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/emelec.png",
+     "texto": "CADA FICHAJE",
+     "sobre": "GUINEO COMUNICACIONES"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Le alcanza a Preciado para que Emelec vuelva a gritar campeón?",
+    "voz": "mui",
+    "foto": "img/2026-12-24/preciado-2015-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿OTRA ESTRELLA?",
+     "sobre": "EMELEC 2027"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "transicion": "zoom",
+    "resaltar": [
+     "campeón"
+    ]
+   }
+  ]
+ },
+ {
+  "titulo": "Josué Caicedo y el FC Barcelona",
+  "etiqueta": "LEGIONARIOS · FC BARCELONA",
+  "club": "fc barcelona",
+  "franja": [
+   "JOSUÉ CAICEDO · BARÇA ATLÈTIC",
+   "LEGIONARIOS ECUATORIANOS",
+   "OPCIÓN DE COMPRA"
+  ],
+  "escenas": [
+   {
+    "texto": "Un ecuatoriano tiene al gigante catalán haciendo cuentas, y su futuro se define pronto.",
+    "voz": "mui",
+    "foto": "privado/2412/caicedo-portada-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "grafico": {
+     "tipo": "portada",
+     "texto": "UN CHICO|DE LIGA|EN EL BARÇA",
+     "sobre": "FC BARCELONA",
+     "fecha": "24.12.2026",
+     "pie": "EN LA MIRA",
+     "equipos": [
+      {
+       "escudo": "img/escudos/liga-de-quito.png"
+      },
+      {
+       "escudo": "img/escudos/fc-barcelona.png"
+      }
+     ]
+    },
+    "resaltar": [
+     "cuentas"
+    ]
+   },
+   {
+    "texto": "Josué Caicedo, de 19 años, juega cedido en el Barça Atlètic.",
+    "voz": "andrea",
+    "dicho": "Josué Caicedo, de diecinueve años, juega cedido en el Barsa Atlétic.",
+    "video": "privado/2412/clip-caicedo.mp4",
+    "video_dur": 3.9,
+    "credito": "Video: ED-Football (YouTube)",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "flash",
+    "resaltar": [
+     "19"
+    ]
+   },
+   {
+    "texto": "Allí lo dirige Juliano Belletti, campeón del mundo con Brasil en 2002.",
+    "voz": "andrea",
+    "dicho": "Allí lo dirige Yuliano Beléti, campeón del mundo con Brasil en dos mil dos.",
+    "foto": "img/fondos/pizarra.png",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "JULIANO BELLETTI",
+     "sobre": "CAMPEÓN DEL MUNDO 2002"
+    },
+    "sticker": "flecha",
+    "transicion": "glitch",
+    "resaltar": [
+     "campeón"
+    ]
+   },
+   {
+    "texto": "Y ahora, en el club azulgrana analizan si se lo quedan para siempre.",
+    "voz": "mui",
+    "foto": "img/2026-12-24/johan-cruyff.jpg",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿PARA SIEMPRE?",
+     "sobre": "FC BARCELONA"
+    },
+    "sticker": "pregunta",
+    "suspenso": true,
+    "transicion": "zoom",
+    "movimiento": "zoom_in"
+   },
+   {
+    "texto": "La opción de compra ronda los 2,5 millones de euros.",
+    "voz": "mui",
+    "dicho": "La opción de compra ronda los dos millones y medio de euros.",
+    "foto": "img/fondos/rayos-amarillos.png",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "2,5",
+     "texto": "MILLONES DE EUROS"
+    },
+    "destello": true,
+    "tono": "urgente",
+    "transicion": "flash",
+    "resaltar": [
+     "millones"
+    ]
+   },
+   {
+    "texto": "La cláusula va atada a los partidos que juegue, y hasta ahora suma 5.",
+    "voz": "andrea",
+    "dicho": "La cláusula va atada a los partidos que juegue, y hasta ahora suma cinco.",
+    "foto": "img/fondos/bokeh-estadio.png",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "CLÁUSULA POR PARTIDOS",
+     "sobre": "HASTA HOY: 5"
+    },
+    "sticker": "alerta",
+    "transicion": "rota",
+    "resaltar": [
+     "5"
+    ]
+   },
+   {
+    "texto": "La respuesta llegaría al arrancar la temporada 2027, según El Diario.",
+    "voz": "andrea",
+    "dicho": "La respuesta llegaría al arrancar la temporada dos mil veintisiete, según El Diario.",
+    "foto": "privado/2412/caicedo-verde-vertical.jpg",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/fc-barcelona.png",
+     "texto": "RESPUESTA EN 2027",
+     "sobre": "SEGÚN EL DIARIO"
+    },
+    "transicion": "barrido",
+    "resaltar": [
+     "2027"
+    ]
+   },
+   {
+    "texto": "Síguenos en Guineo Comunicaciones para no perderte lo que hacen los nuestros afuera.",
+    "voz": "andrea",
+    "foto": "img/fondos/flujo-verde.png",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/ecuador.png",
+     "texto": "LOS NUESTROS AFUERA",
+     "sobre": "GUINEO COMUNICACIONES"
+    },
+    "transicion": "zoom"
+   },
+   {
+    "texto": "¿Se queda Josué Caicedo en el Barça?",
+    "voz": "mui",
+    "dicho": "¿Se queda Josué Caicedo en el Barsa?",
+    "foto": "privado/2412/caicedo-portada-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿SE LO QUEDAN?",
+     "sobre": "FC BARCELONA"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "transicion": "flash"
+   }
+  ]
+ },
+ {
+  "titulo": "La Navidad de Johvani Ibarra",
+  "etiqueta": "HISTORIAS · NAVIDAD",
+  "franja": [
+   "JOHVANI IBARRA",
+   "EL JUNCAL · VALLE DEL CHOTA",
+   "FELIZ NAVIDAD"
+  ],
+  "escenas": [
+   {
+    "texto": "Jugó más de 600 partidos en la Serie A, pero su mejor atajada llega cada Navidad.",
+    "voz": "mui",
+    "dicho": "Jugó más de seiscientos partidos en la Serie A, pero su mejor atajada llega cada Navidad.",
+    "foto": "privado/2412/ibarra-portada-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "grafico": {
+     "tipo": "portada",
+     "texto": "LO QUE HACE|CADA|24/12",
+     "sobre": "NAVIDAD 2026",
+     "fecha": "24.12.2026",
+     "pie": "JOHVANI IBARRA"
+    },
+    "resaltar": [
+     "Navidad"
+    ]
+   },
+   {
+    "texto": "Johvani Ibarra, exarquero de la Tri, pasa la Nochebuena en El Juncal, en el Valle del Chota.",
+    "voz": "andrea",
+    "dicho": "Yovani Ibarra, exarquero de la Trí, pasa la Nochebuena en El Juncal, en el Valle del Chota.",
+    "foto": "img/2026-12-24/el-juncal.jpg",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "EL JUNCAL",
+     "sobre": "VALLE DEL CHOTA · IMBABURA"
+    },
+    "transicion": "flash",
+    "resaltar": [
+     "Nochebuena"
+    ]
+   },
+   {
+    "texto": "Pero antes de la cena, sale de casa con una misión.",
+    "voz": "mui",
+    "video": "privado/2412/clip-ibarra.mp4",
+    "video_dur": 3.7,
+    "credito": "Video: El Show del Balón · G-Sports (YouTube)",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "suspenso": true,
+    "transicion": "glitch",
+    "resaltar": [
+     "misión"
+    ]
+   },
+   {
+    "texto": "Con su familia, recorre los caseríos cercanos regalando caramelos, canastas y un balón.",
+    "voz": "mui",
+    "foto": "img/2026-12-24/valle-chota.jpg",
+    "movimiento": "paneo_izq",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "CARAMELOS · CANASTAS · UN BALÓN",
+     "sobre": "CASERÍOS DEL CHOTA"
+    },
+    "destello": true,
+    "tono": "celebracion",
+    "sticker": "check",
+    "transicion": "flash",
+    "resaltar": [
+     "caramelos",
+     "balón"
+    ]
+   },
+   {
+    "texto": "La sonrisa de los niños es lo que más le gusta, le contó a El Universo.",
+    "voz": "andrea",
+    "foto": "img/2026-12-24/tambor-bomba.jpg",
+    "grafico": {
+     "tipo": "cita",
+     "texto": "La sonrisa de los niños es lo que más me gusta.",
+     "autor": "Johvani Ibarra, a El Universo"
+    },
+    "transicion": "zoom",
+    "movimiento": "zoom_out"
+   },
+   {
+    "texto": "Tiene 57 años, ganó 6 títulos nacionales y en estos días abre su propia academia.",
+    "voz": "andrea",
+    "dicho": "Tiene cincuenta y siete años, ganó seis títulos nacionales y en estos días abre su propia academia.",
+    "foto": "img/fondos/flujo-verde.png",
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "6",
+     "texto": "TÍTULOS NACIONALES"
+    },
+    "sticker": "confeti_ecuador",
+    "transicion": "rota",
+    "resaltar": [
+     "academia"
+    ]
+   },
+   {
+    "texto": "Si te gustan las historias que no salen en la tabla, sigue a Guineo Comunicaciones.",
+    "voz": "andrea",
+    "foto": "img/2026-12-24/baile-bomba.jpg",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "HISTORIAS FUERA DE LA TABLA",
+     "sobre": "GUINEO COMUNICACIONES"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Es esta la mejor atajada de Johvani Ibarra?",
+    "voz": "mui",
+    "dicho": "¿Es esta la mejor atajada de Yovani Ibarra?",
+    "foto": "privado/2412/ibarra-portada-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿LA MEJOR?",
+     "sobre": "JOHVANI IBARRA"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "transicion": "zoom"
+   }
+  ]
+ },
+ {
+  "titulo": "El posible once de Emelec 2027",
+  "etiqueta": "EMELEC · POSIBLE ONCE 2027",
+  "club": "emelec",
+  "franja": [
+   "EMELEC 2027",
+   "POSIBLE ONCE",
+   "ALFREDO ARIAS · DT"
+  ],
+  "escenas": [
+   {
+    "texto": "Armamos el posible 11 de Emelec para 2027, y hay un puesto que todavía asusta.",
+    "voz": "mui",
+    "dicho": "Armamos el posible once de Emelec para dos mil veintisiete, y hay un puesto que todavía asusta.",
+    "foto": "img/2026-12-24/mena-emelec-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "grafico": {
+     "tipo": "portada",
+     "texto": "MEDIO|EQUIPO|ARMADO",
+     "sobre": "MERCADO AZUL",
+     "fecha": "24.12.2026",
+     "pie": "HAY UN PUESTO VACÍO"
+    },
+    "resaltar": [
+     "asusta"
+    ]
+   },
+   {
+    "texto": "Atrás, los refuerzos Gregori Anangonó y Jordan Mohor se adueñan de las bandas.",
+    "voz": "andrea",
+    "dicho": "Atrás, los refuerzos Gregori Anangonó y Yórdan Mohor se adueñan de las bandas.",
+    "foto": "img/fondos/pizarra.png",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "ANANGONÓ · MOHOR",
+     "sobre": "REFUERZOS EN LAS BANDAS"
+    },
+    "sticker": "flecha",
+    "transicion": "flash",
+    "resaltar": [
+     "bandas"
+    ]
+   },
+   {
+    "texto": "En la mitad manda José Francisco Cevallos, y Ángel Mena es el enganche a los 38 años.",
+    "voz": "mui",
+    "dicho": "En la mitad manda José Francisco Cevallos, y Ángel Mena es el enganche a los treinta y ocho años.",
+    "video": "privado/2412/clip-mena.mp4",
+    "video_dur": 3.8,
+    "credito": "Imágenes: Ecuavisa (Estadio EC)",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "transicion": "glitch",
+    "resaltar": [
+     "38"
+    ]
+   },
+   {
+    "texto": "Pero el hueco que da miedo es el arco: Pedro Ortiz se va y todavía no hay reemplazo.",
+    "voz": "mui",
+    "foto": "img/2026-12-24/capwell.jpg",
+    "grafico": {
+     "tipo": "alineacion",
+     "equipo": "EMELEC",
+     "color": "#0047AB",
+     "escudo": "img/escudos/emelec.png",
+     "sobre": "POSIBLE ONCE · ARMADO POR GUINEO",
+     "esquema": "4-2-3-1",
+     "lineas": [
+      [
+       "?"
+      ],
+      [
+       "Anangonó",
+       "León",
+       "Leguizamón",
+       "Mohor"
+      ],
+      [
+       "Cevallos",
+       "?"
+      ],
+      [
+       "Preciado",
+       "Mena",
+       "?"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "dt": "Alfredo Arias"
+    },
+    "destello": true,
+    "tono": "urgente",
+    "transicion": "flash",
+    "resaltar": [
+     "arco"
+    ],
+    "movimiento": "zoom_in"
+   },
+   {
+    "texto": "Y faltan un volante, otro extremo y el 9, con el delantero argentino de salida.",
+    "voz": "andrea",
+    "dicho": "Y faltan un volante, otro extremo y el nueve, con el delantero argentino de salida.",
+    "foto": "img/2026-12-24/emelec14-copa-hinchas.jpg",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "FALTAN 4 PIEZAS",
+     "sobre": "ARCO · VOLANTE · EXTREMO · 9"
+    },
+    "sticker": "alerta",
+    "transicion": "zoom",
+    "resaltar": [
+     "9"
+    ],
+    "movimiento": "paneo_der"
+   },
+   {
+    "texto": "Síguenos en Guineo Comunicaciones para no perderte ningún movimiento del mercado.",
+    "voz": "andrea",
+    "foto": "img/2026-12-24/emelec14-hinchas.jpg",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/emelec.png",
+     "texto": "TODO EL MERCADO",
+     "sobre": "GUINEO COMUNICACIONES"
+    },
+    "transicion": "barrido"
+   },
+   {
+    "texto": "¿Con este 11, el Bombillo pelea el título?",
+    "voz": "mui",
+    "foto": "img/2026-12-24/mena-emelec-vertical.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿ALCANZA?",
+     "sobre": "EMELEC 2027"
+    },
+    "opciones": [
+     "SÍ",
+     "NO"
+    ],
+    "sticker": "pregunta",
+    "transicion": "flash",
+    "resaltar": [
+     "título"
+    ],
+    "dicho": "¿Con este once, el Bombillo pelea el título?"
+   }
+  ]
+ }
+]
