@@ -1,0 +1,24 @@
+# Mundo 3D · un solo motor para animaciones complejas (Mui, 23/12/2026)
+Junta 3 técnicas: **diorama** (`barrio.js`), **personajes con huesos que hablan** (`persona.js`) y **estadio que se construye solo** (`estadio.js`). Código propio con three.js (MIT); inspirado en los métodos de diorama, Rigby2D y threejs-architecture-effects, sin usar su código.
+
+## Usar
+```
+cd scripts/guineo/animacion/mundo3d && npm ci --ignore-scripts && pip install playwright numpy scipy
+python3 grabar.py barrio-estadio --cuadros 1,5,9     # revisar SIEMPRE antes de grabar
+python3 grabar.py barrio-estadio --voz voz.wav       # salida/barrio-estadio.mp4, 1080x1920, -14 LUFS
+```
+Medido: 21 s de video = 3 min 30 s en 2 núcleos sin GPU. `--tramo i/n` reparte en varias máquinas.
+
+## Hacer una historia nueva
+Copiar `historias/barrio-estadio.js` con otro nombre y cambiar: tiempos `t`, `tomas` (cámara), poses por tramo, textos y `sonidos`.
+- **Personaje:** `persona({camiseta,banda,num,short,media,piel,pelo,peinado:'corto|rulos|cola|cresta',gorra})`. Genérico, nunca la cara de una persona real.
+- **Poses:** quieto, correr, patear, festejar, hablar, senalar, reir, aplaudir, asombro. Se unen con `mezcla(a,b,k)`. Cara: `boca, risa, ceja (-1 enojo, 1 sorpresa), parp, gui, mx, my`.
+- **Estadio:** `estadio(s,{t0,c1,c2,publico})`, tarda 4,6 s en armarse; `luz` y `euforia` van de 0 a 1.
+- **Voz:** una sola pista con cada frase ya puesta en su segundo. La boca sigue el volumen de esa pista: una sola persona habla a la vez. Sin voz, la boca sigue las sílabas y suenan balbuceos (solo para muestras).
+- **Sonidos:** toque, paso, golpe, trueno, bloque, tic, pop, barrido, subida, campana, risa, hinchada:segundos.
+
+## Cuidados aprendidos
+- La cámara no puede quedar entre x=±9 y z=±11 mientras cae el estadio: una columna la tapa. Primero la toma cercana, luego un corte a vista alta.
+- El arco cercano (`B.redes[1].n.parent.visible=false`) se esconde cuando la cámara mira desde atrás.
+- Todo depende del segundo `q`, sin azar por cuadro; el azar sale de `rng(semilla)`.
+- Título arriba (y 150–240), globo o SÍ/NO abajo (y 1545–1600); la cabeza empieza debajo del título.

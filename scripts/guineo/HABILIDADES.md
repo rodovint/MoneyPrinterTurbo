@@ -22,7 +22,7 @@ Al proponer el guion, una línea: "Recursos: principal … · apoyo … · por q
 | Datos del partido | `estadisticas` | `cifra` con `fichas`, `marcador` | más de 5 filas |
 | Resumen de año, torneo o jugador | receta A "Tu año en el fútbol" | `cifra`, `tabla`, confeti | colores o nombre de Spotify |
 | Efeméride (Rebobina) | jugada `retro` o `tv` | foto de Commons | estética de noticia |
-| Guineo Animación | Cine 3D (three.js) + receta C | receta D, efectos Lottie | tarjetas sobre escena fija |
+| Guineo Animación | Cine 3D (three.js) + receta C, o receta I (Mundo 3D) | receta D, efectos Lottie | tarjetas sobre escena fija |
 | Informe especial 16:9 | clips + escudos | Manim, apertura 3D, recetas D y E | fondo negro, misma pantalla > 2,5 s |
 | Personajes virales | motor 2D o Blender del repo | Rigby2D si hay dibujo por capas | caras o frases ofensivas |
 | Legionarios | foto del jugador + `cifra` | `tabla`, ruta en mapa | escudo del club equivocado |
@@ -110,5 +110,9 @@ Menos de 8 en algo: corregir eso, 1 sola ronda, y contarle a Mui lo que quede. N
 ### H. Dibujo con huesos (Rigby2D)
 Cuándo: personaje 2D que se repite (canal de personajes virales). Exige un PNG transparente por parte (cabeza, ojos, boca, brazos, manos, piernas), todos del mismo tamaño y con las uniones sobrepuestas. Con un dibujo plano NO se puede: pedir las capas. Puede mover los labios con el audio. Instalarlo solo con permiso de Mui.
 
+### I. Mundo 3D: diorama + huesos + arquitectura en una sola animación
+Cuándo: una historia con personaje, lugar y transformación (barrio que se vuelve estadio, club que nace, ascenso, sueño cumplido). Motor en `scripts/guineo/animacion/mundo3d/` (leer su LEEME.md). Fórmula: gancho con el personaje en acción → dice su frase → conflicto → acción que dispara el cambio → el lugar se transforma → revelación → pregunta. No usar en noticias del día.
+
 ## 6. Estado
-- 23/12: recetas A–H escritas, sin probar. La primera vez que se use una, anotar aquí fecha, video y resultado (retención y "se quedaron para mirar"). Si baja la retención frente a reels parecidos, se quita.
+- 23/12: receta I probada con "Del barrio al estadio" (21 s, muestra sin publicar); recetas A, C y D con muestras cortas. Faltan datos de retención.
+- Recetas B, E, F, G y H: escritas, sin probar en un reel. La primera vez que se use una, anotar aquí fecha, video y resultado (retención y "se quedaron para mirar"). Si baja la retención frente a reels parecidos, se quita.
