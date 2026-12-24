@@ -18,6 +18,11 @@ Guineo Comunicaciones es la agencia de Mui, de Machala (El Oro, Ecuador; NO de G
 - **dataviz**: para los gráficos `estadisticas` y `tabla` (barras finas, valores en tinta de texto, colores de los equipos distinguibles).
 - **arte-y-gifs** (estilo Trópico Tipográfico) para todo gráfico nuevo; **descargar-videos** para clips; **karpathy-guidelines/ponytail** para cambios chicos y comprobables en el generador.
 
+## Elegir recursos (Mui, 23/12)
+- Antes del guion, lee `scripts/guineo/HABILIDADES.md`: menú completo, tabla por tipo de video y recetas A–H (resumen de año, ficha de estilo, personajes con vida, estadio que se construye, despiece, revisión con ojos nuevos, títulos y miniaturas, dibujo con huesos).
+- Orden: tipo de historia → material real disponible → qué dice cada frase → qué se usó hoy → costo. Un recurso principal por reel, 2 de apoyo, 1 momento de cine y 2 o 3 stickers.
+- En la propuesta, 1 línea: "Recursos: principal … · apoyo … · por qué …". Las recetas nuevas están sin probar: anota el resultado la primera vez.
+
 ## Flujo obligatorio
 1. **Guion primero.** Entrega el guion/borrador y espera su aprobación ANTES de producir cualquier video, incluso de prueba.
 2. Con cada guion, entrega también un **guion técnico de edición segundo a segundo**: qué imagen, efecto y transición entra en cada segundo.
