@@ -1,4 +1,4 @@
-# Guineo Animación · La maldición de los 7 gatos (Racing) · ESPERA OK DE MUI · publicar el domingo 27/12 (25 años exactos)
+# Guineo Animación · La maldición de los 7 gatos (Racing) · APROBADO POR MUI (24/12) · publicar el domingo 27/12 (25 años exactos)
 Estilo: el de la tregua de 1914 (oscuro; el color se abre solo con el fútbol). Muestra: mundo3d/historias/gatos-racing.js · Portada: lotes/img/2026-12-24/gatos-portada.jpg
 
 1. (Mui) Dicen que 7 gatos negros condenaron a un campeón del mundo.

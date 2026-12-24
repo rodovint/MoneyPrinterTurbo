@@ -1,7 +1,7 @@
 #!/bin/bash
-# 24/12: voces del reel de Emelec y la urna (decreto 572).
+# 24/12: voces de Guineo Animación, los 7 gatos de Racing.
 set -e
-L="emelec-urna"
+L="gatos-racing"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
 guardar() { rm -rf scripts/guineo/remotion/node_modules; for i in $L; do mkdir -p cinecode/out/voces-$i/clon; cp /tmp/v/$i/audio/clon/*.wav cinecode/out/voces-$i/clon/ 2>/dev/null || true; done; }
