@@ -3,5 +3,5 @@
 <script type=module>
 import{fonts}from'./lienzo.js';await fonts();const q=new URLSearchParams(location.search);
 let boca=null;try{const r=await fetch('/voz/boca.json');if(r.ok)boca=await r.json()}catch{}
-const h=await import(`./historias/${q.get('h')||'barrio-estadio'}.js`);const H=await h.default({boca});window.D=H.dur;window.sonidos=H.sonidos||[];window.draw=H.dibujar;window.ok=1;
+const h=await import(`./historias/${q.get('h')||'barrio-estadio'}.js`);const H=await h.default({boca});window.D=H.dur;window.sonidos=H.sonidos||[];window.tomas=H.tomas||[0];window.draw=H.dibujar;window.ok=1;
 if(!q.has('grabar')){const t0=performance.now();(function f(){H.dibujar(((performance.now()-t0)/1000)%H.dur);requestAnimationFrame(f)})()}</script>

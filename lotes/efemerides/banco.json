@@ -1,20 +1,139 @@
 {
  "como_usarlo": "Clave MM-DD. estado: verificada = fecha confirmada con la fuente indicada (antes del guion se busca una 2.ª fuente para goles y detalles); revisar = fuentes en conflicto, NO usar hasta aclarar. usada = año(s) en que ya se propuso. Cada ronda de la mañana mira hoy y mañana; si falta el día, el agente busca y AGREGA lo que verifique.",
- "12-25": [{"hecho": "1914: la Tregua de Navidad. Soldados alemanes y británicos dejaron las armas y patearon una pelota en tierra de nadie", "estado": "verificada", "ojo": "La tregua empezó la noche del 24; el fútbol fue el 25. El historiador citado por la BBC dice que hay poca evidencia directa de los partidos y el 3-2 alemán sale de relatos: decirlo así, no como resultado oficial", "fuente": "BBC Mundo (teletica.com), El Gráfico"}],
- "12-26": [{"hecho": "1982: Barcelona SC le ganó 4-2 a El Nacional la ida de la final en Guayaquil... y terminó perdiendo el título (0-3 en Quito el 2/1/1983 y 0-3 en Ambato el 5/1/1983)", "estado": "verificada", "fuente": "elyex.com (finales 1957-2020, de mifutbolecuador)"}],
- "12-27": [{"hecho": "1998: Liga de Quito 7-0 Emelec en la final, primer título en Casa Blanca (la ida la había ganado Emelec 1-0)", "estado": "verificada", "fuente": "Primicias, Teleamazonas"}, {"hecho": "Barcelona campeón ante Deportivo Quito con 0-0 en Quito", "estado": "revisar", "ojo": "El Universo lo ubica un 27/12 al hablar de 1985; Wikipedia cierra 1985 el 22/12; el borrador del 10/12/2026 dice que la final de 1989 se repitió el 27/12", "fuente": "El Universo 13/4/2007"}],
- "12-29": [{"hecho": "2020: Barcelona SC campeón en Casa Blanca por penales (3-1 tras 0-0; ida 1-1). Burrai atajó 2 penales; estrella 16", "estado": "verificada", "fuente": "Primicias, El Mercurio, Teleamazonas"}],
- "01-02": [{"hecho": "1983: El Nacional 3-0 Barcelona SC en el Atahualpa, vuelta de la final de 1982", "estado": "verificada", "fuente": "elyex.com"}],
- "01-05": [{"hecho": "1983: El Nacional 3-0 Barcelona SC en Ambato (Bellavista), tercer partido: campeón de 1982", "estado": "verificada", "fuente": "elyex.com"}],
- "01-09": [{"hecho": "1980: el 'camisetazo' de Manta. Emelec se corona campeón de 1979 y Universidad Católica pierde la que podía ser su primera estrella", "estado": "verificada", "fuente": "Primicias"}],
- "01-11": [{"hecho": "1981: Barcelona SC 3-0 Técnico Universitario en Guayaquil, final de 1980", "estado": "verificada", "fuente": "elyex.com"}],
- "01-14": [{"hecho": "1981: ¡EN MACHALA! Barcelona SC 3-0 Técnico Universitario en el estadio Nueve de Mayo y campeón de 1980", "estado": "verificada", "prioridad": "El Oro primero: es la más nuestra del mes, prepararla con tiempo", "fuente": "elyex.com"}],
- "08-04": [{"hecho": "1985: nace Antonio Valencia en Lago Agrio", "estado": "verificada", "fuente": "El Comercio"}],
- "11-07": [{"hecho": "2001: Ecuador clasifica a su primer Mundial con el gol de Kaviedes", "estado": "verificada", "fuente": "Primicias"}],
- "11-25": [{"hecho": "1992: El Nacional campeón en el Monumental, 1-1 con Barcelona SC", "estado": "verificada", "fuente": "El Comercio"}],
- "12-16": [{"hecho": "1970: Barcelona SC 2-0 Deportivo Quito y campeón con 4 fechas de sobra", "estado": "verificada", "fuente": "El Universo"}],
- "12-17": [{"hecho": "1967 El Nacional (3-0 al América, primer título), 2000 Olmedo, 2011 Deportivo Quito y 2017 Emelec: 4 campeones el mismo día", "estado": "verificada", "usada": [2026], "fuente": "El Comercio"}],
- "12-20": [{"hecho": "2015: Emelec tricampeón en Casa Blanca, 0-0 con Liga", "estado": "verificada", "usada": [2026], "fuente": "El Comercio"}],
- "12-22": [{"hecho": "1995: Barcelona SC campeón, 1-0 a Espoli en el Atahualpa", "estado": "verificada", "fuente": "elyex.com, Wikipedia"}],
- "12-23": [{"hecho": "Cumpleaños de Agustín 'Tin' Delgado (1974)", "estado": "verificada", "fuente": "El Comercio"}]
+ "12-25": [
+  {
+   "hecho": "1914: la Tregua de Navidad. Soldados alemanes y británicos dejaron las armas y patearon una pelota en tierra de nadie",
+   "estado": "verificada",
+   "ojo": "La tregua empezó la noche del 24; el fútbol fue el 25. El historiador citado por la BBC dice que hay poca evidencia directa de los partidos y el 3-2 alemán sale de relatos: decirlo así, no como resultado oficial",
+   "fuente": "BBC Mundo (teletica.com), El Gráfico",
+   "usada": [
+    2026
+   ]
+  }
+ ],
+ "12-26": [
+  {
+   "hecho": "1982: Barcelona SC le ganó 4-2 a El Nacional la ida de la final en Guayaquil... y terminó perdiendo el título (0-3 en Quito el 2/1/1983 y 0-3 en Ambato el 5/1/1983)",
+   "estado": "verificada",
+   "fuente": "elyex.com (finales 1957-2020, de mifutbolecuador)"
+  }
+ ],
+ "12-27": [
+  {
+   "hecho": "1998: Liga de Quito 7-0 Emelec en la final, primer título en Casa Blanca (la ida la había ganado Emelec 1-0)",
+   "estado": "verificada",
+   "fuente": "Primicias, Teleamazonas"
+  },
+  {
+   "hecho": "Barcelona campeón ante Deportivo Quito con 0-0 en Quito",
+   "estado": "revisar",
+   "ojo": "El Universo lo ubica un 27/12 al hablar de 1985; Wikipedia cierra 1985 el 22/12; el borrador del 10/12/2026 dice que la final de 1989 se repitió el 27/12",
+   "fuente": "El Universo 13/4/2007"
+  }
+ ],
+ "12-29": [
+  {
+   "hecho": "2020: Barcelona SC campeón en Casa Blanca por penales (3-1 tras 0-0; ida 1-1). Burrai atajó 2 penales; estrella 16",
+   "estado": "verificada",
+   "fuente": "Primicias, El Mercurio, Teleamazonas"
+  }
+ ],
+ "01-02": [
+  {
+   "hecho": "1983: El Nacional 3-0 Barcelona SC en el Atahualpa, vuelta de la final de 1982",
+   "estado": "verificada",
+   "fuente": "elyex.com"
+  }
+ ],
+ "01-05": [
+  {
+   "hecho": "1983: El Nacional 3-0 Barcelona SC en Ambato (Bellavista), tercer partido: campeón de 1982",
+   "estado": "verificada",
+   "fuente": "elyex.com"
+  }
+ ],
+ "01-09": [
+  {
+   "hecho": "1980: el 'camisetazo' de Manta. Emelec se corona campeón de 1979 y Universidad Católica pierde la que podía ser su primera estrella",
+   "estado": "verificada",
+   "fuente": "Primicias"
+  }
+ ],
+ "01-11": [
+  {
+   "hecho": "1981: Barcelona SC 3-0 Técnico Universitario en Guayaquil, final de 1980",
+   "estado": "verificada",
+   "fuente": "elyex.com"
+  }
+ ],
+ "01-14": [
+  {
+   "hecho": "1981: ¡EN MACHALA! Barcelona SC 3-0 Técnico Universitario en el estadio Nueve de Mayo y campeón de 1980",
+   "estado": "verificada",
+   "prioridad": "El Oro primero: es la más nuestra del mes, prepararla con tiempo",
+   "fuente": "elyex.com"
+  }
+ ],
+ "08-04": [
+  {
+   "hecho": "1985: nace Antonio Valencia en Lago Agrio",
+   "estado": "verificada",
+   "fuente": "El Comercio"
+  }
+ ],
+ "11-07": [
+  {
+   "hecho": "2001: Ecuador clasifica a su primer Mundial con el gol de Kaviedes",
+   "estado": "verificada",
+   "fuente": "Primicias"
+  }
+ ],
+ "11-25": [
+  {
+   "hecho": "1992: El Nacional campeón en el Monumental, 1-1 con Barcelona SC",
+   "estado": "verificada",
+   "fuente": "El Comercio"
+  }
+ ],
+ "12-16": [
+  {
+   "hecho": "1970: Barcelona SC 2-0 Deportivo Quito y campeón con 4 fechas de sobra",
+   "estado": "verificada",
+   "fuente": "El Universo"
+  }
+ ],
+ "12-17": [
+  {
+   "hecho": "1967 El Nacional (3-0 al América, primer título), 2000 Olmedo, 2011 Deportivo Quito y 2017 Emelec: 4 campeones el mismo día",
+   "estado": "verificada",
+   "usada": [
+    2026
+   ],
+   "fuente": "El Comercio"
+  }
+ ],
+ "12-20": [
+  {
+   "hecho": "2015: Emelec tricampeón en Casa Blanca, 0-0 con Liga",
+   "estado": "verificada",
+   "usada": [
+    2026
+   ],
+   "fuente": "El Comercio"
+  }
+ ],
+ "12-22": [
+  {
+   "hecho": "1995: Barcelona SC campeón, 1-0 a Espoli en el Atahualpa",
+   "estado": "verificada",
+   "fuente": "elyex.com, Wikipedia"
+  }
+ ],
+ "12-23": [
+  {
+   "hecho": "Cumpleaños de Agustín 'Tin' Delgado (1974)",
+   "estado": "verificada",
+   "fuente": "El Comercio"
+  }
+ ]
 }
