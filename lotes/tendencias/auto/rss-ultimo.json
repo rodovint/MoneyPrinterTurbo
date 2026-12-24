@@ -1,12 +1,45 @@
 {
- "fecha": "2026-12-23T17:49-05:00",
+ "fecha": "2026-12-23T20:24-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
    {
-    "tema": "olympiacos",
+    "tema": "lluvia",
     "volumen": "500+",
     "volumen_min": 500,
+    "desde": "2026-12-23T16:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Pronóstico del clima en Ecuador: Los Ríos y Cotopaxi tendrán las lluvias de mayor intensidad este 23 de diciembre (El Universo)",
+     "Guayas y El Oro tienen alerta roja por lluvias hasta la madrugada del 23 de diciembre (Primicias)"
+    ]
+   },
+   {
+    "tema": "san vicente",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-23T15:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Dos vías cerradas y otras parcialmente habilitadas en Manabí por las lluvias, según el ECU911 (El Universo)",
+     "La FAE despliega drones de carga para llevar ayuda humanitaria a comunidades aisladas en San Vicente (La República EC)"
+    ]
+   },
+   {
+    "tema": "olympiacos",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T10:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Olympiacos vs AEK Athens: Total Goals (Coinbase)",
+     "BRI Super League Final Score - Persepam Madura Utd 1-1 Persita, 23 December 2026 (Aktualita.co)"
+    ]
+   },
+   {
+    "tema": "olympiacos - aek",
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2026-12-23T10:40:00-08:00",
     "deporte_probable": true,
     "titulares": [
@@ -16,13 +49,13 @@
    },
    {
     "tema": "ley",
-    "volumen": "1000+",
-    "volumen_min": 1000,
+    "volumen": "2000+",
+    "volumen_min": 2000,
     "desde": "2026-12-23T10:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
      "¿Desde cuándo comenzarán a descontarse aportes al IESS de los décimos? (Primicias)",
-     "Asamblea aprueba alivio financiero para los afectados por el fenómeno El Niño (Asamblea Nacional del Ecuador)"
+     "¿Cuánto te descontarán de tus décimos desde 2027 tras la aprobación de la Ley de Alivio Financiero? (Teleamazonas)"
     ]
    },
    {
@@ -32,8 +65,8 @@
     "desde": "2026-12-23T09:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Muşspor hangi ligde, kaçıncı sırada? Galatasaray - Muşspor maçı neden Esenler'de oynanıyor? (Sporx.com)",
-     "Fatih Çardak, Galatasaray ile aralarındaki kalite farkına değindi (NTVSpor)"
+     "Berat Luş ve Renato Nhaga şov yaptı: 7-0 (Kıbrıs Gazetesi)",
+     "Galatasaray ve Muşspor’dan Filistin’e anlamlı destek (Radyo Durak 92.0)"
     ]
    },
    {
@@ -44,7 +77,7 @@
     "deporte_probable": false,
     "titulares": [
      "Robinho sale por primera vez de prisión y pasará las fiestas navideñas fuera de la cárcel (Ecuavisa)",
-     "Robinho sale por primera vez de prisión casi tres años después (SPORT)"
+     "La razón por la que Robinho saldrá de prisión (TUDN)"
     ]
    },
    {
@@ -65,8 +98,8 @@
     "desde": "2026-12-23T08:10:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Cristiano Ronaldo sigue haciendo historia: campeón de la Supercopa Saudí, gol 992... pero sale 'tocado' (MARCA)",
-     "Al Ahli 1-3 Al Nassr: goles, resumen y resultado (Diario AS)"
+     "Gloria para Cristiano (Diario AS)",
+     "El Madrid felicita a su \"leyenda\" Cristiano Ronaldo por su triunfo en la Supercopa árabe (MARCA)"
     ]
    },
    {
@@ -76,161 +109,205 @@
     "desde": "2026-12-23T07:30:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Al Nassr beat Al Ahli to win the Saudi Super Cup (Video) (صوت الإمارات)",
-     "Once a Madridista, always a legend! - Real Madrid pay special tribute to Cristiano Ronaldo after Saudi Super Cup triumph with Al-Nassr (Goal.com)"
-    ]
-   },
-   {
-    "tema": "josé luis rodríguez",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-23T04:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Liliana Rodríguez y Lilibeth Morillo, rotas de dolor ante inesperada muerte (People en Español)",
-     "Esposa e hijas de José Luis Rodríguez 'el Puma' de luto: Anuncian devastadora muerte de su \"hermana\" | VIDEO (TVNotas)"
-    ]
-   },
-   {
-    "tema": "ecuador",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-23T03:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Crece la cifra de damnificados por El Niño en Ecuador: ya supera las 180.000 personas (El Universo)",
-     "El Gobierno Nacional moviliza más de 19,7 millones de unidades de medicamentos e insumos para sostener los tratamientos en cuatro provincias afectadas por las lluvias – Ministerio de Salud Pública (Ministerio de Salud Pública)"
-    ]
-   },
-   {
-    "tema": "pensión",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T01:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "“Con esta reforma tributaria, muy poca gente ganará por encima de tres salarios mínimos”: Observatorio Laboral de la Javeriana | El Colombiano (El Colombiano)",
-     "La central CGT firmó un alza salarial de 10,1% y calculó que no alcanza el salario vital en Colombia (Latam Gremial)"
+     "Did Cristiano Ronaldo play injured? Inside the tense 77th minute exit that cast a shadow over Al Nassr’s trophy win (Foot-Africa.com)",
+     "Al Nassr beat Al Ahli to win the Saudi Super Cup (Video) (صوت الإمارات)"
     ]
    }
   ],
   "US": [
    {
-    "tema": "davante adams",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T14:30:00-08:00",
-    "deporte_probable": false,
+    "tema": "pacers vs suns",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-23T17:10:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "Davante Adams (hamstring) limited Tuesday (NBC Sports)",
-     "Rams' Davante Adams: Another limited practice on tap (CBS Sports)"
+     "Indiana Pacers vs Phoenix Suns Prediction, Picks & Odds | NBA Wednesday (Sportsgambler)",
+     "Pacers get (mostly) good news on the injury report ahead of Suns (Yahoo Sports)"
     ]
    },
    {
-    "tema": "liberty football",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T14:20:00-08:00",
+    "tema": "macaulay culkin",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-23T17:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Macaulay Culkin ‘Had to’ Memorize His ‘SNL’ Lines as a Kid Rather Than Use Cue Cards ‘Because of My Father’ (People.com)",
+     "Macaulay Culkin reveals why he hosted ‘Saturday Night Live’ at 11 without cue cards (Entertainment Weekly)"
+    ]
+   },
+   {
+    "tema": "top 5 news",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-23T17:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Top 5 feel-good stories that brought Kansas City together in 2026 (KSHB 41 Kansas City)",
+     "Top 5 Multifamily Transactions in Chicago (Multifamily Housing News)"
+    ]
+   },
+   {
+    "tema": "liberty vs new mexico",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-23T17:00:00-08:00",
     "deporte_probable": true,
     "titulares": [
      "New Mexico, Liberty will play at facility smaller than (nearly) every college football stadium (USA Today)",
-     "Liberty vs. New Mexico Prediction, Odds and Key Players for College Football Frisco Bowl (Sports Illustrated)"
+     "How to watch Liberty vs. New Mexico: Live stream Frisco Bowl, TV channel (Yahoo Sports)"
     ]
    },
    {
-    "tema": "butler basketball",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T14:20:00-08:00",
+    "tema": "seton hall basketball",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-23T17:00:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Marquette vs Butler Prediction, Picks & Odds | 23 Dec 2026 (Sportsgambler)",
-     "Marquette Men’s Basketball Big East Preview Primer: at Butler (Anonymous Eagle)"
+     "Rick Pitino says Big East coaches ‘make a mistake on Seton Hall every year’ (NJ.com)",
+     "St. John's vs. Seton Hall Prediction, Picks & Odds [12/23/2026] (Dimers)"
     ]
    },
    {
-    "tema": "ratcliffe confronts pulte mar-a-lago",
+    "tema": "joe brady",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-23T14:10:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-23T17:00:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "How a small Mar-a-Lago gathering erupted into a clash between Trump officials: ‘I will destroy you’ (Politico)",
-     "CIA Chief Reportedly Erupts at Fellow Trump Official in Fiery Mar-a-Lago Clash: ‘I Will Destroy You’ (Yahoo)"
+     "Joe Brady explains why the Bills are not practicing fully this week (Yahoo Sports)",
+     "‘Are You Trying To Win a Super Bowl or Not?’ — 2-Time Super Bowl Champ Shuts Down Noise Around Bills’ Josh Allen vs. James Cook Call (Yahoo Sports)"
     ]
    },
    {
-    "tema": "nasdaq composite",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T14:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended (CNBC)",
-     "U.S. Stocks Rise as AI Optimism Returns (WSJ)"
-    ]
-   },
-   {
-    "tema": "mers virus",
-    "volumen": "10000+",
-    "volumen_min": 10000,
-    "desde": "2026-12-23T14:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "What to Know About the Mysterious New MERS Cases in China (The New York Times)",
-     "Source of Mers virus cases in China remains unexplained (BBC)"
-    ]
-   },
-   {
-    "tema": "sophia wilson",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T14:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Portland Thorns MVP leaves the team. Where will Sophia Wilson go next? (OregonLive.com)",
-     "NWSL free agent Sophia Wilson will not return to the Portland Thorns - The Athletic (The New York Times)"
-    ]
-   },
-   {
-    "tema": "christmas dog foster shelter plea",
+    "tema": "bing crosby",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-23T14:00:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-23T17:00:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "Local animal shelter makes final holiday plea after 24 dogs arrive in one day (WKRC)",
-     "Cincinnati shelter makes plea for holiday fosters after taking in 24 dogs (WLWT)"
+     "We can thank Bing Crosby for recording Game 7 of the 1960 World Series (MLB.com)",
+     "How Bing Crosby saved the broadcast of the Yankees’ 1960 World Series loss (Fingerlakes1.com)"
     ]
    },
    {
-    "tema": "carl edwards declines racing return",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T13:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Retired NASCAR Driver Turns Down Multiple Comeback Offers, Including Trackhouse (Yahoo Sports)",
-     "Carl Edwards Reveals How He Talked His Way Into His First NASCAR Truck Test (Heavy.com)"
-    ]
-   },
-   {
-    "tema": "netflix original dramas 2026",
+    "tema": "missing cash portsmouth east main",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-23T13:40:00-08:00",
+    "desde": "2026-12-23T17:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "The 6 Best New Netflix Drama Series of 2026 (What's on Netflix)",
-     "Netflix Drama Series Explore Family and Political Conflict (Demokratis.co.id)"
+     "Police search for ‘large amount of cash’ lost in Portsmouth (WPRI.com)",
+     "Portsmouth police urge people to return cash picked up from roadway (WJAR)"
+    ]
+   },
+   {
+    "tema": "oregon football",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T17:00:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Why Oregon's quarterback transfer portal plans are more complicated than you might think (247Sports)",
+     "Quarterback Transfer Portal Market Puts Dylan Raiola's Oregon Future in Focus (Sports Illustrated)"
+    ]
+   },
+   {
+    "tema": "jalen suggs",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T17:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Suggs finding another gear offensively (Yahoo Sports)",
+     "The Magic Epiphany: How High Level Complementary Basketball Destroyed LeBron's 76ers (Sports Illustrated)"
     ]
    }
   ],
   "ES": [
    {
-    "tema": "jordi turull",
+    "tema": "celtics - trail blazers",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T17:10:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Licensable picture: NBA: Portland Trail Blazers at Boston Celtics (Reuters Connect)",
+     "Kalshi Promo Code “OREGONLIVE55” launches $55 bonus for Trail Blazers tonight (OregonLive.com)"
+    ]
+   },
+   {
+    "tema": "wizards - cavaliers",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T17:00:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Preview: Wizards host Cavs on second night of back-to-back (Bullets Forever)",
+     "Cavs vs. Wizards game thread (Yahoo Sports)"
+    ]
+   },
+   {
+    "tema": "tiktok",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-23T16:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Michigan AG Nessel alleges TikTok misled parents, children about app's safety in new lawsuit (CBS News)",
+     "TikTok accused of enabling child grooming, deceiving parents (The Detroit News)"
+    ]
+   },
+   {
+    "tema": "alana s portero",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-23T15:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Los libros más leídos de 2026 (elDiario.es)",
+     "Las mejores novelas del año, según los críticos de ABC Cultural (ABC)"
+    ]
+   },
+   {
+    "tema": "nasdaq-100",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T15:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Nasdaq's Latest Bull Trap Is Looking Awfully Convincing (SPY) (Seeking Alpha)",
+     "Nasdaq 100 Rebounds as Gold, Bitcoin and Currencies Struggle (Daily Forex)"
+    ]
+   },
+   {
+    "tema": "sabrina carpenter",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T15:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Sabrina Carpenter Upgrades Micro Minidress & Fur-Trimmed Coat With Louboutins (Yahoo)",
+     "Carlos González confiesa el momento fan de Ambrossi con Sabrina Carpenter: \"Parecía la del pueblo, pero tienes la foto\" (LaSexta)"
+    ]
+   },
+   {
+    "tema": "borja cifras y letras",
     "volumen": "200+",
     "volumen_min": 200,
+    "desde": "2026-12-23T15:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Quién es Borja Penalba, el nuevo concursante de 'Cifras y letras': de dónde es, edad, profesión, qué haría con el premio y curiosidades (El Confidencial)",
+     "La insólita historia de Borja Penalba, el 'giróvago' que concursa en 'Cifras y letras': nominado al Goya con Lluís Llach y un pasado con la 'Banda del capitán canalla' (El Economista)"
+    ]
+   },
+   {
+    "tema": "jordi turull",
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-23T14:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
@@ -245,8 +322,8 @@
     "desde": "2026-12-23T14:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Kira Miró sobre su posible boda con Salva Reina: “¿Por qué no?” (Diez Minutos ES)",
-     "Kira Miró (46 años) reacciona a la posibilidad de una boda con Salva Reina (48 años): 'De momento no hay nada a la vista, pero... ¿Por qué no?' (Woman Madame Figaro)"
+     "Prado Núñez de Arenas, peluquera: \"El semirrecogido de Kira Miró es un peinado perfecto para cambiar completamente de imagen sin renunciar al pelo largo\" (HOLA)",
+     "Kira Miró combina sus hábitos saludables con un estilo inspirado en los años 60 (BeritaJejaring.co.id)"
     ]
    },
    {
@@ -259,303 +336,229 @@
      "Michael Burry exits Nvidia position, reopens Palantir short (NVDA) (Seeking Alpha)",
      "Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning? (The Motley Fool)"
     ]
-   },
-   {
-    "tema": "jorge ventosa deja el hormiguero",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-23T14:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "La emotiva despedida de Pablo Motos a Jorge Ventosa en El Hormiguero: \"Ha sido un honor trabajar contigo\" (Antena 3)",
-     "Pablo Motos se emociona al decir adiós a Jorge Ventosa en 'El Hormiguero': \"Ha sido un honor trabajar contigo\" (La Razón)"
-    ]
-   },
-   {
-    "tema": "campeones",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T14:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Finaliza el rodaje de \"Campeones 3\", que llegará a los cines el 30 de julio - decine21.com (Decine21)",
-     "Finaliza el rodaje de Campeones 3, con Javier Cámara y Pepe Lorente, que ya tiene fecha de estreno (CulturaOcio)"
-    ]
-   },
-   {
-    "tema": "cindy crawford",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T14:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Cindy Crawford's double family tragedy: 'Breaking down constantly' (Daily Mail)",
-     "Cindy Crawford is leaning on 'very few people' after Presley Gerber's death, friend says (Yahoo)"
-    ]
-   },
-   {
-    "tema": "perfectos conocidos",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T13:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "2027 se estrena con la nueva película de Javier Fesser, la secuela de uno de los grandes éxito del cine español de los últimos años (SensaCine.com)",
-     "Escena exclusiva | Así es el regreso al universo de 'Perfectos desconocidos' con el estreno de 'Perfectos conocidos' el 1 de enero (Mundo Deportivo)"
-    ]
-   },
-   {
-    "tema": "erc congreso diputados",
-    "volumen": "5000+",
-    "volumen_min": 5000,
-    "desde": "2026-12-23T13:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Del “bajo la mirada de Isabel y Fernando” del presidente de la mesa de edad a la camiseta independentista del secretario (La Vanguardia)",
-     "Los momentos más llamativos de la constitución de las nuevas Cortes: del chándal de ERC a la corbata de Labordeta (Cadena SER)"
-    ]
-   },
-   {
-    "tema": "wojciech szczęsny",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T13:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Odchodzi z Barcelony? Szczęsny wreszcie zabrał głos (SportoweFakty)",
-     "Szczęsny jasno o przyszłości. Nie owijał w bawełnę (Meczyki.pl)"
-    ]
-   },
-   {
-    "tema": "vincent cassel",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T13:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Deva Cassel, actriz e hija de Monica Bellucci y Vicent Cassel, sobre su infancia: \"He tenido tantas habitaciones de adolescente que aprendí a sentirme en casa en cualquier lugar\" (El Mundo)",
-     "Deva Cassel cuenta cómo fue su retiro de silencio en Marruecos: una semana sola, sin móvil y sin hablar con nadie (atresplayer)"
-    ]
    }
   ],
   "AR": [
    {
-    "tema": "vix index",
+    "tema": "76ers - rockets",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-23T14:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "The Market’s Return to Low Volatility May Be a Holiday Illusion (Mott Capital Management)",
-     "Wall Street Strategists See 2027 Rally as AI Fears Fade and Fed Turns Less Hawkish (BigGo Finance)"
-    ]
-   },
-   {
-    "tema": "sebastián ortega",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T14:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Luego de su destacado paso por la televisión, Dante Ortega celebró un esperado logro personal (Infobae)",
-     "\"Oficialmente astrólogo\": Dante Ortega, el hijo de Guillermina Valdés y Sebastián Ortega, se recibió y mostró el título (Clarin.com)"
-    ]
-   },
-   {
-    "tema": "s&p 500",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T14:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "S&P 500 On Track For Grim Milestone Last Seen In 1941. 98 Years Of Market History Says Here's What Happens Next (24/7 Wall St.)",
-     "The Stock Market Is Doing Something Right Now That Hasn't Been Witnessed in 85 Years, and History Says a Big Move Is Imminent (The Motley Fool)"
-    ]
-   },
-   {
-    "tema": "mauro icardi a river",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T14:20:00-08:00",
+    "desde": "2026-12-23T17:10:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Impacto en el mercado de pases: Mauro Icardi fue ofrecido a un grande del fútbol argentino (Infobae)",
-     "El mercado de pases de Independiente: qué dijo Luciano Nakis sobre las posibles llegadas de Mauro Icardi y Nicolás Tagliafico (TN)"
+     "Tyrese Maxey Player Props vs. Rockets: Points, Rebounds, Assists, More (bet365)",
+     "Skip Bayless Says LeBron James Is Avoiding Kevin Durant Amid Nike Controversy After Latest 76ers Report (Yahoo Sports)"
     ]
    },
    {
-    "tema": "el destape",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T14:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Milei se lavó las manos en la causa $LIBRA y dijo que el tuit fue “un error” (Página|12)",
-     "Milei, con Rosemblat: \"Fue un error el tuit de LIBRA, pero no recibí plata para hacerlo\" (Cadena 3 Argentina)"
-    ]
-   },
-   {
-    "tema": "christian horner",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T14:00:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "La negociación que mantiene en vilo a la Fórmula 1: la condición que Christian Horner le puso a Ferrari para asumir como nuevo jefe (Infobae)",
-     "El bombazo que prepara Ferrari: inició contactos con un histórico de Red Bull en la Fórmula 1 (TyC Sports)"
-    ]
-   },
-   {
-    "tema": "autopista córdoba - rosario",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T13:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Accidente fatal en Córdoba: se descompensó, chocó contra un peaje y murió (Clarin.com)",
-     "Un docente universitario chocó contra un peaje en la autopista Córdoba-Rosario y murió: otras dos personas resultaron heridas (Infobae)"
-    ]
-   },
-   {
-    "tema": "mauricio pochettino",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T13:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Paul Scholes tells Man United to make shock move for striker, 38, as Ivan Toney deal ruled out (talkSPORT)",
-     "“They need to look at…”: Man Utd legend urges shock move for 11-goal veteran in January (CaughtOffside)"
-    ]
-   },
-   {
-    "tema": "santilli",
+    "tema": "quini 6 de hoy",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-23T13:10:00-08:00",
+    "desde": "2026-12-23T17:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Javier Milei reconoció que fue un error su crítica a Diego Santilli: “No tengo funcionarios sucios” (Clarin.com)",
-     "Patricia define entre marzo y abril si va de vice o rompe con Milei (La Política Online)"
+     "Quini 6: resultados y los números ganadores del sorteo 3.437 del miércoles 23 de diciembre (La Voz del Interior)",
+     "Quini 6 antes de Navidad: a qué hora cierra la apuesta y cuánto cuesta jugar este miércoles (Diario Río Negro)"
     ]
    },
    {
-    "tema": "miguel ángel pichetto",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T13:00:00-08:00",
+    "tema": "brad pitt",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T16:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Un proyecto de ley busca prohibir la importación de autos eléctricos e híbridos chinos: qué impacto puede tener en el mercado (Infobae)",
-     "Pichetto presentó un proyecto para prohibir los autos chinos en la Argentina y se cruzó con importadores: “no tiene conocimiento” (La Nación)"
+     "The Most Important Details in ‘Cliff Booth’ Are the Ones You Can’t See (IndieWire)",
+     "All Dressed Up for Trouble: Costume Designer Trish Summerville on Brad Pitt's Return as Cliff Booth (Motion Picture Association)"
+    ]
+   },
+   {
+    "tema": "quiniela nocturna",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-23T16:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Quiniela nocturna (El Esquiu)",
+     "Quiniela nocturna: conocé los números ganadores de hoy miércoles 23 de diciembre. (Cadena 3 Argentina)"
+    ]
+   },
+   {
+    "tema": "celtics - trail blazers",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T16:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Blazers vs. Celtics: Odds, Start Time & How to Watch (bet365)",
+     "Licensable picture: NBA: Portland Trail Blazers at Boston Celtics (Reuters Connect)"
+    ]
+   },
+   {
+    "tema": "heat - bulls",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T16:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Bulls vs. Heat Preview: How to Watch, Injury Report & Odds (Yahoo Sports)",
+     "Norman Powell News: Erupts for season-high 40 points (RotoWire)"
+    ]
+   },
+   {
+    "tema": "hawks - pistons",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T16:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Pistons and Hawks Rule Out Nine Players for Atlanta Matchup (cwibc.co.id)",
+     "NBA Matchups: December 23 (Establish The Run)"
+    ]
+   },
+   {
+    "tema": "quiniela mendoza",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T16:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Quiniela de Mendoza: estos son los resultados del sorteo del miércoles 23 de diciembre (Los Andes)",
+     "Quiniela de Mendoza hoy, 16 de diciembre: los números ganadores de todos los sorteos (Sitio Andino)"
+    ]
+   },
+   {
+    "tema": "quiniela",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-23T16:30:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Quiniela Nacional: resultado del sorteo de la Vespertina de hoy, miércoles 23 de diciembre (Clarin.com)",
+     "Quiniela de HOY: los resultados de la Nacional de este jueves 24 de diciembre (TyC Sports)"
+    ]
+   },
+   {
+    "tema": "quinielas de hoy",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T16:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Resultados de las quinielas de hoy 22 de diciembre de 2026 (Lmneuquen.com)",
+     "Resultados de las quinielas del 22 de diciembre de 2026: Córdoba, Santa Fe, Buenos Aires, LOTBA y Entre Ríos (El Periódico - San Francisco)"
     ]
    }
   ],
   "MX": [
    {
-    "tema": "s&p 500",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T14:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Trump says chip export control bill could ignite a trade war (Yahoo Finance)",
-     "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down (WSJ)"
-    ]
-   },
-   {
-    "tema": "america vs venados",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T14:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Dónde ver Venados vs América: Hora y transmisión del partido amistoso rumbo al Clausura 2027 (MARCA)",
-     "El América causa furor (Diario de Yucatán)"
-    ]
-   },
-   {
-    "tema": "norovirus",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T14:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": []
-   },
-   {
-    "tema": "adria arjona",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T14:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Ricardo Arjona paga su deuda con México a través de canciones en el Estadio Azteca; sorprende con Mijares de invitado (El Universal)",
-     "Adria Arjona sorprende a su papá, Ricardo Arjona, en concierto de CDMX; así fue el emotivo momento (Excélsior)"
-    ]
-   },
-   {
-    "tema": "juez",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T14:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Un juez bloquea temporalmente el plan del Gobierno de Trump para expulsar a refugiados somalíes de EE.UU. (CNN en Español)",
-     "Juez federal detiene plan del Gobierno para deportar a miles de refugiados somalíes (Telemundo)"
-    ]
-   },
-   {
-    "tema": "cuesta de enero",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T14:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Ni el aguinaldo te alcanzará: ¿Por qué se espera una cuesta de enero complicada en 2027? (El Financiero)",
-     "Inflación sorprende y llega a 4.7% en primera mitad de diciembre; es la peor en más de 2 años (El Universal)"
-    ]
-   },
-   {
-    "tema": "joe russo",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T14:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "The Russo Brothers on ‘Avengers: Doomsday’ (The New York Times)",
-     "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him (IndieWire)"
-    ]
-   },
-   {
-    "tema": "alexis vega",
+    "tema": "explosion auto con pirotecnia",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-23T13:40:00-08:00",
+    "desde": "2026-12-23T17:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Alexis Vega y un posible regreso a Chivas: el rumor que sacude al Rebaño (MARCA)",
-     "Comienza a sonar el nombre del ‘pez gordo’ por el que Chivas iría para el Clausura 2027 (Juanfutbol)"
+     "Nace la bebé de Sofía, la joven de 17 años herida tras explosión de auto con pirotecnia; su mascota murió (La Silla Rota)",
+     "Joven herida en estallido ya dio a luz; dicen que perrito le salvó la vida (Aristegui Noticias)"
     ]
    },
    {
-    "tema": "metrobús",
+    "tema": "pelicans - thunder",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-23T13:30:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-23T17:10:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "¿PLANEAS TRASLADARTE DURANTE LAS FIESTAS NAVIDEÑAS? ESTOS SON LOS HORARIOS DEL METRO PARA EL 24 Y 25 DE DICIEMBRE (CDMX)",
-     "Metrobús de la CDMX modifica servicio en Nochebuena y Navidad: Horarios del 24 y 25 de diciembre 2026 (La Jornada)"
+     "New Orleans hosts Oklahoma City on 8-game home slide (ABC News - Breaking News, Latest News and Videos)",
+     "OKC Thunder Looking to Overcome Back-to-Back Woes This Season (Sports Illustrated)"
     ]
    },
    {
-    "tema": "sebastian stan",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T13:20:00-08:00",
+    "tema": "voyager 1",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T17:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Avengers: Doomsday: reportan pausas caras y guion sin terminar (Anmo Sugoi)",
-     "Los hermanos Russo, dos voces en el set de Avengers: Doomsday (Anmo Sugoi)"
+     "Voyager 1 is sending science data again, thanks to a 45-year-old fix (CNN)",
+     "NASA’s Voyager 1 Returns Science Data to Earth Again (NASA Science (.gov))"
+    ]
+   },
+   {
+    "tema": "horóscopo",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T17:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Horóscopo de HOY 23 de diciembre: Combinaciones matemáticas para ganar loterías, triunfar en el amor y más (Reporte Indigo)",
+     "Horóscopos de hoy, miércoles 23 de diciembre de 2026, según el Tarot: ¿qué le espera a tu signo? (El Imparcial)"
+    ]
+   },
+   {
+    "tema": "bucks - timberwolves",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T16:50:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Licensable picture: NBA: Minnesota Timberwolves at Milwaukee Bucks (Reuters Connect)",
+     "Wolves Visit Bucks Without Edwards, Beringer | Daily Howl (twolvesblog.com)"
+    ]
+   },
+   {
+    "tema": "grizzlies - raptors",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T16:50:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "NBA Moneyline Parlay: +730 Prediction for Wednesday, December 23 (Action Network)",
+     "Memphis hosts Toronto after Quickley's 40-point game (ABC News - Breaking News, Latest News and Videos)"
+    ]
+   },
+   {
+    "tema": "santa",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T16:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "NORAD continues decades-long tradition of tracking Santa's trip around the world (ABC13 Houston)",
+     "Why the US military tracks Santa (Vox)"
+    ]
+   },
+   {
+    "tema": "katia itzel garcía",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T16:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Katia Itzel García fuera: Sólo dos árbitros mexicanos para la Copa de Campeones Femenina 2027 (MARCA)",
+     "Sin Katia Itzel, FIFA dio a conocer a los árbitros mexicanos que participarán en la Copa de Campeones Femenil 2027 (Mediotiempo)"
+    ]
+   },
+   {
+    "tema": "matías fernández",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T16:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "América sondea a mediocampista argentino rumbo al Clausura 2027 (Récord)",
+     "Matías Fernández continuará como entrenador de Tokio en el Federal 2027 (Canal Doce Misiones)"
+    ]
+   },
+   {
+    "tema": "selección de fútbol de méxico",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T16:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "México y el Mundial (Foto Galería) (Proceso)",
+     "2026. El año del derecho a la Ciudad (Diario Basta!)"
     ]
    }
   ]
