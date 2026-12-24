@@ -881,4 +881,5 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 - Camiseta y short sueltos, "puestos y no pintados": tela lisa, sin músculos marcados, con mangas anchas y pliegues.
 - Cada cuerpo se ajusta a la talla y al peso reales del jugador; si no hay dato, se avisa que es estimado.
 - Cuello corto y natural, nunca largo: el mentón queda justo sobre el cuello de la camiseta, también en los altos y de cara alargada (ej. Haaland).
+- Parados: espalda recta, piernas estiradas y paralelas, brazos relajados; nunca jorobados. La inclinación hacia adelante es solo para correr (la carrera actual está aprobada).
 - La cabeza estilo anime ya está aprobada: no se cambia. A las figuras se les ponen rasgos propios (peinado, barba, tono).
