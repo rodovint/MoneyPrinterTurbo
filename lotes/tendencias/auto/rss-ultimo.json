@@ -1,17 +1,47 @@
 {
- "fecha": "2026-12-23T22:08-05:00",
+ "fecha": "2026-12-24T06:39-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
    {
-    "tema": "jorge glas",
+    "tema": "submarino nuclear",
     "volumen": "100+",
     "volumen_min": 100,
+    "desde": "2026-12-23T20:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": []
+   },
+   {
+    "tema": "clippers - warriors",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T20:00:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Warriors vs. Clippers player grades: Steph Curry and Brandin Podziemski star, everyone else struggles (Golden State Of Mind)",
+     "NBA: Golden State Warriors at Los Angeles Clippers (Reuters Connect)"
+    ]
+   },
+   {
+    "tema": "lakers - nuggets",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-23T19:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Nikola Jokic applauds ‘partner in crime’ Jamal Murray: “Really high level” (Eurohoops)",
+     "TST Images: Nuggets defeat Lakers, 132-110, at Crypto.com Arena (The Sporting Tribune)"
+    ]
+   },
+   {
+    "tema": "jorge glas",
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-23T18:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Muerte de Jorge Glas es desmentida por el Gobierno, pero su defensa pide pruebas (Diario La Hora)",
-     "SNAI desmiente rumores sobre la muerte de Jorge Glas (La República EC)"
+     "SNAI desmiente la muerte de Jorge Glas y asegura que está estable (Ecuavisa)",
+     "¿Cómo entró la tuberculosis a la cárcel de El Encuentro? (Diario La Hora)"
     ]
    },
    {
@@ -21,20 +51,28 @@
     "desde": "2026-12-23T16:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Conozca el pronóstico de lluvias en Ecuador, previo a la Nochebuena del 24 de diciembre (Primicias)",
-     "Pronóstico del clima en Ecuador: Los Ríos y Cotopaxi tendrán las lluvias de mayor intensidad este 23 de diciembre (El Universo)"
+     "Pronóstico del clima en Ecuador: Los Ríos y Cotopaxi tendrán las lluvias de mayor intensidad este 23 de diciembre (El Universo)",
+     "Inamhi advierte fuertes lluvias en Loja, El Oro y Guayaquil (Teleamazonas)"
     ]
    },
    {
     "tema": "san vicente",
-    "volumen": "2000+",
-    "volumen_min": 2000,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2026-12-23T15:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Más de 6.000 militares atendieron la emergencias por el fenómeno de El Niño (El Universo)",
-     "La FAE despliega drones de carga para llevar ayuda humanitaria a comunidades aisladas en San Vicente (La República EC)"
+     "La FAE despliega drones de carga para llevar ayuda humanitaria a comunidades aisladas en San Vicente (La República EC)",
+     "FAE despliega drones FlyCart con alimentos y agua tras los aluviones en San Vicente, Manabí (Primicias)"
     ]
+   },
+   {
+    "tema": "finanzas",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T11:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": []
    },
    {
     "tema": "olympiacos",
@@ -44,7 +82,7 @@
     "deporte_probable": true,
     "titulares": [
      "Olympiacos vs AEK Athens: Total Goals (Coinbase)",
-     "BRI Super League Final Score - Persepam Madura Utd 1-1 Persita, 23 December 2026 (Aktualita.co)"
+     "Madura United vs Persita 1-1 – Standings: #6 / #3 | All Football (懂球帝)"
     ]
    },
    {
@@ -54,8 +92,8 @@
     "desde": "2026-12-23T10:40:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head (BBC)",
-     "Gonzalez Presses Yaremchuk for Olympiacos Starting Spot (BeritaJejaring.co.id)"
+     "Nair Tiknizyan among the best players in Olympiacos vs AEK derby (Sportaran)",
+     "Olympiakos Piraeus: matches, results and players (Tu Futbolero)"
     ]
    },
    {
@@ -66,496 +104,455 @@
     "deporte_probable": false,
     "titulares": [
      "Asamblea aprueba alivio financiero para los afectados por el fenómeno El Niño (Asamblea Nacional del Ecuador)",
-     "Diferimiento de créditos en Ecuador: guía para acceder al alivio de 3 a 6 meses (El Comercio)"
-    ]
-   },
-   {
-    "tema": "galatasaray - muş 1984 muşspor",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T09:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Berat Luş ve Renato Nhaga şov yaptı: 7-0 (Kıbrıs Gazetesi)",
-     "Haberi Yapay Zeka ile Özetinden Okuyun - Jankat Yılmaz: Tüm Kupalara Talibiz (Habokado)"
-    ]
-   },
-   {
-    "tema": "prisión",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T09:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Robinho sale por primera vez de prisión y pasará las fiestas navideñas fuera de la cárcel (Ecuavisa)",
-     "Robinho abandona temporalmente la cárcel tras más de dos años de reclusión (Studiofutbol)"
-    ]
-   },
-   {
-    "tema": "al-ahli saudi vs. al-nassr",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T09:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Licensable picture: The moon rises behind the Galata Tower in Istanbul (Reuters Connect)",
-     "Licensable picture: Saudi Super Cup - Final - Al Ahli v Al Nassr (Reuters Connect)"
-    ]
-   },
-   {
-    "tema": "supercopa de arabia saudita",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T08:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Gloria para Cristiano (Diario AS)",
-     "Cristiano Ronaldo llega a 992 goles y le da a Al Nassr la Supercopa saudí (Primicias)"
+     "¿Cuánto te descontarán de tus décimos desde 2027 tras la aprobación de la Ley de Alivio Financiero? (Teleamazonas)"
     ]
    }
   ],
   "US": [
    {
-    "tema": "mustafa ali",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T18:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "MJF & Worlds End Final 3 Added to Dynamite: Holiday Bash (All Elite Wrestling)",
-     "AEW Dynamite Holiday Bash 2026 Results, Winners, Live Grades, Reaction, Highlights (Bleacher Report)"
-    ]
-   },
-   {
-    "tema": "sonny cumbie",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T18:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Side by side: Comparing Luke Olson's Louisiana Tech contract with Sonny Cumbie's deal at New Mexico (FootballScoop.com)",
-     "Luke Olson: “It’s always been about people for me.” (Lincoln Parish Journal)"
-    ]
-   },
-   {
-    "tema": "celtics score",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T18:50:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Celtics Cut Ties With 6’6″ Wing Fearing Locker Room Implosion With Jayson Tatum (Yahoo Sports)",
-     "NBA Insider Says Quiet Part Out Loud About Why Celtics Traded Jaylen Brown (NESN)"
-    ]
-   },
-   {
-    "tema": "donald trump",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-23T18:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed (The New York Times)",
-     "The New York Times. . President Trump signed a sweeping bipartisan farm bill into law on Wednesday after a lengthy standoff in Congress. https://nytimes.visitlink.me/LSXgk4 (Facebook)"
-    ]
-   },
-   {
-    "tema": "warriors vs clippers",
-    "volumen": "10000+",
-    "volumen_min": 10000,
-    "desde": "2026-12-23T18:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Warriors Announce Stephen Curry Injury News Before Clippers Game (Yahoo Sports)",
-     "Is Steph Curry playing tonight? Latest NBA injury update for Warriors vs. Clippers (FanSided)"
-    ]
-   },
-   {
-    "tema": "vince vaughn",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T18:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Vince Vaughn Shares Daughter's Plans for Her First Car (Limapagi)",
-     "Vince Vaughn Makes Rare Comment About His 16-Year-Old Daughter Locklyn Ahead of This Major Teen Milestone (InStyle)"
-    ]
-   },
-   {
-    "tema": "hugh grant",
+    "tema": "météo",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-23T18:20:00-08:00",
+    "desde": "2026-12-24T03:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "OPINION: 'Love Actually' is actually good (Ball State Daily News)",
-     "Do you cringe at 'Love Actually'? Roll your eyes at 'The Family Stone'? Why you can't quit these holiday hate-watches. (Yahoo)"
+     "Liban : redoux et rafales jusqu’à 70 km/h pour le réveillon de Noël (Libnanews)",
+     "Météo au Liban : jusqu’à 28 °C au réveillon, neige dès samedi en altitude (Libnanews)"
     ]
    },
    {
-    "tema": "mavericks vs kings",
-    "volumen": "5000+",
-    "volumen_min": 5000,
-    "desde": "2026-12-23T18:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Mavericks vs. Kings Injury Report: 8 Players Ruled Out (Yahoo Sports)",
-     "Kings vs. Mavericks Preview: Shootout at the Not-So-OK Corral (The Kings Herald)"
-    ]
-   },
-   {
-    "tema": "jude law",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T18:10:00-08:00",
+    "tema": "lindsay clancy",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T03:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Andrew Garfield Reveals the Unusual Routine That Made Jude Law His ‘Brother Forever’ (Yahoo)",
-     "Jude Law and Andrew Garfield are as ‘intimate as can be’ after filming Wild Things (The Independent)"
+     "Prosecutors in Lindsay Clancy trial want to ban livestreaming, limit pink clothing (ABC News - Breaking News, Latest News and Videos)",
+     "Lindsay Clancy Was Handcuffed to Hospital Bed After Suicide Attempt, Lawyer Alleges, as He Seeks Police Records (People.com)"
     ]
    },
    {
-    "tema": "artificial intelligence labor market data",
+    "tema": "truck accident lawyer",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-23T18:10:00-08:00",
+    "desde": "2026-12-24T03:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Is A.I. Affecting the Job Market? More Evidence Points to Yes. (The New York Times)",
-     "AI Is Killing Jobs, Just Not in the Way We Expected (WSJ)"
+     "Truck Accident Lawyer Outlines Who Can Share Blame for a Truck Crash (The Detroit News)",
+     "T. Madden & Associates, P.C.: Decatur Car Accident Lawyer Explains Punitive Damages in DUI Collisions During National Impaired Driving Prevention Month (FinancialContent)"
+    ]
+   },
+   {
+    "tema": "mta",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T03:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Man punches 70-year-old man with brass knuckles multiple times, police say (Yahoo)",
+     "Man with brass knuckles punches rider, 70, in face on MTA bus in NYC (New York Daily News)"
+    ]
+   },
+   {
+    "tema": "weather chicago",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-24T03:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Chicago weather forecast: Mild weather gives Chicago a holiday reprieve, temperatures drop ahead of Christmas amid travel rush (ABC7 Chicago)",
+     "Chicago weather: Snow showers, temperatures in the 20s for Christmas Eve (FOX 32 Chicago)"
+    ]
+   },
+   {
+    "tema": "joe montana",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T02:50:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Joe Montana's passing yard mark surpassed by unsuspecting NFL veteran (Fox News)",
+     "Ex-Bengal Dalton passes QB legend on all-time yardage list (Cincinnati Enquirer)"
+    ]
+   },
+   {
+    "tema": "florida",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T02:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "LIVE RADAR: Weather Authority Alert Day has ended, cold front to bring rain and chilly temperatures (News4JAX)",
+     "Strong to severe thunderstorms possible on Christmas Eve in Central Florida (WESH)"
+    ]
+   },
+   {
+    "tema": "to",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T02:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Superintelligence is here, and we're not ready (Axios)",
+     "Society Isn’t Ready for a Large-Scale AI Rollout (The University of Chicago Booth School of Business)"
+    ]
+   },
+   {
+    "tema": "pittsburgh weather",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-24T02:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "A cross-country storm could snarl Christmas travel. How will Pittsburgh be affected? (Pittsburgh Post-Gazette)",
+     "Impact Day: Rain today, windy through Christmas Day (WTAE)"
+    ]
+   },
+   {
+    "tema": "police",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T02:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Utah woman traveling home for Christmas fatally shot by Oregon police officer (ABC News - Breaking News, Latest News and Videos)",
+     "Family of woman killed by Burns police say they’re ‘kept in the dark’ about details of shooting (Oregon Public Broadcasting - OPB)"
     ]
    }
   ],
   "ES": [
    {
-    "tema": "pelicans - thunder",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T18:00:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Pelicans - Thunder LIVE. NBA latest updates (MARCA)",
-     "New Orleans hosts Oklahoma City on 8-game home slide (ABC News - Breaking News, Latest News and Videos)"
-    ]
-   },
-   {
-    "tema": "a",
+    "tema": "calafiori",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-23T17:50:00-08:00",
+    "desde": "2026-12-24T03:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed (The New York Times)",
-     "The New York Times. . President Trump signed a sweeping bipartisan farm bill into law on Wednesday after a lengthy standoff in Congress. https://nytimes.visitlink.me/LSXgk4 (Facebook)"
+     "Riccardo Calafiori, nuovo amore dopo Benedetta Boeme? Chi è Manuela Gomez Moreno, la modella paparazzata con il calciatore (Il Messaggero)",
+     "Riccardo Calafiori e fidanzata Manuela Gomez Moreno: prime foto (Chi Magazine)"
     ]
    },
    {
-    "tema": "nets - spurs",
+    "tema": "tubería",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-23T17:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Nets vs. Spurs preview: A tall task before Christmas (NetsDaily)",
-     "Licensable picture: NBA: San Antonio Spurs at Brooklyn Nets (Reuters Connect)"
-    ]
-   },
-   {
-    "tema": "76ers - rockets",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T17:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "76ers - Rockets LIVE. NBA latest updates (MARCA)",
-     "Polymarket referral code DIMERS sets up $70 bonus for Nuggets vs. Lakers (Dimers)"
-    ]
-   },
-   {
-    "tema": "sam altman",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T17:20:00-08:00",
+    "desde": "2026-12-24T03:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "OpenAI CEO Sam Altman calls for new federal AI agency, warns of 'urgent moment' (Fox News)",
-     "Open AI AI Safety (WV News)"
+     "En fotos | Así ha sido el socavón que se ha tragado un coche por filtraciones de una tubería en Zaragoza (Heraldo de Aragón)",
+     "El reventón de una tubería en Delicias provoca un socavón que ha engullido a un coche (Aragón Play)"
     ]
    },
    {
-    "tema": "celtics - trail blazers",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T17:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Trail Blazers at Celtics preview: Jayson Tatum has an opportunity to set a Celtics’ record (The Boston Globe)",
-     "Licensable picture: NBA: Portland Trail Blazers at Boston Celtics (Reuters Connect)"
-    ]
-   },
-   {
-    "tema": "wizards - cavaliers",
+    "tema": "reial club deportiu espanyol de barcelona",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-23T17:00:00-08:00",
-    "deporte_probable": true,
+    "desde": "2026-12-24T03:10:00-08:00",
+    "deporte_probable": false,
     "titulares": [
-     "Licensable picture: NBA: Cleveland Cavaliers at Washington Wizards (Reuters Connect)",
-     "Washington Wizards vs Cleveland Cavaliers Prediction on 12/23/2026 - NBA Betting Tips & Pick (knup.com)"
+     "Monchi le cierra la puerta a Roberto Fernández en el Espanyol, pero su cláusula es la ganga del mercado (El Confidencial)",
+     "Un balance que mira al futuro (RCD Espanyol)"
     ]
    },
    {
-    "tema": "tiktok",
+    "tema": "xavier garcía albiol",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-24T03:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Una jueza de Badalona investiga a Albiol por sus declaraciones contra los migrantes del B9 (elDiario.es)",
+     "Un juzgado de Badalona pone la lupa sobre Albiol y sus ataques a los migrantes (Elplural.com)"
+    ]
+   },
+   {
+    "tema": "bria hartley",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T03:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "BRIA HARTLEY REFUERZA A CASADEMONT ZARAGOZA (Basket Zaragoza |)",
+     "El Casademont Zaragoza ficha a la sustituta de Mariona Ortiz: una base con una amplia experiencia en la WNBA (Heraldo de Aragón)"
+    ]
+   },
+   {
+    "tema": "vicente vallés",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T03:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Vicente Vallés, 63 años: «Tenemos la costumbre de hacer dos viajes fuera de España. Uno en verano y otro en Navidad, que solemos ir a Alemania, Bélgica, Holanda o Suiza» (ABC)",
+     "Vicente Vallés revela sus viajes navideños y comenta la investidura (BeritaJejaring.co.id)"
+    ]
+   },
+   {
+    "tema": "misa del gallo",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T03:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "¿Por qué se llama misa del gallo a la que se celebra en Nochebuena? (El Mundo)",
+     "Misas del Gallo en Sevilla 2026: iglesias y horarios de Nochebuena (ABC)"
+    ]
+   },
+   {
+    "tema": "partido popular",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-23T16:20:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-24T02:50:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "Michigan AG Nessel alleges TikTok misled parents, children about app's safety in new lawsuit (CBS News)",
-     "TikTok accused of enabling child grooming, deceiving parents (The Detroit News)"
+     "El PP admite que no sabe si Vox entrará en el Gobierno tras tantearle varias veces sin éxito y aleja el pacto hasta después de Reyes (20 Minutos)",
+     "Santiago Carbó, economista (COPE)"
     ]
    },
    {
-    "tema": "alana s portero",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T15:40:00-08:00",
+    "tema": "mozo de espadas",
+    "volumen": "10000+",
+    "volumen_min": 10000,
+    "desde": "2026-12-24T02:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Los libros más leídos de 2026 (elDiario.es)",
-     "Las mejores novelas del año, según los críticos de ABC Cultural (ABC)"
+     "El Supremo da la razón a un torero que reclamó el desahucio de una casa que cedió a su mozo de espadas en 1971 y ocupaban los hijos (El Mundo)",
+     "Un torero cede una casa a su mozo de espadas en 1971 y, más de 50 años después, el Supremo obliga a los hijos a dejarla: “Está acreditado que es titular” (La Vanguardia)"
     ]
    },
    {
-    "tema": "nasdaq-100",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T15:30:00-08:00",
+    "tema": "charlie sheen",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-24T02:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027 (MarketWatch)",
-     "Anthropic shares suffer worst two days since IPO after joining the Nasdaq 100 (Arageek)"
+     "Jennifer Grey admits she got ‘so sick’ of being asked about this famous costar (Entertainment Weekly)",
+     "Jennifer Grey reveals which of her A-list co-stars she’s ‘so sick’ of being asked about (Page Six)"
     ]
    }
   ],
   "AR": [
    {
-    "tema": "maru botana",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T18:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "La receta de Maru Botana para hacer un matambre arrollado irresistible en estas fiestas (La Gaceta)",
-     "\"La reina es la de pistacho\": qué sabores ganan lugar en la mesa navideña (Cadena 3 Argentina)"
-    ]
-   },
-   {
-    "tema": "lakers - nuggets",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T18:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Nuggets vs. Lakers Predictions, Player Props & Best Bets (bet365)",
-     "Los Angeles Lakers vs Denver Nuggets: How to watch, Live Stream, TV Channel and Time for 2026-27 NBA regula... (Bolavip US)"
-    ]
-   },
-   {
-    "tema": "leandro bolmaro",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T18:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "La impactante caída del argentino Leandro Bolmaro en la Euroliga: sufrió una conmoción cerebral y fue retirado en camilla (Infobae)",
-     "Preocupación por Leandro Bolmaro, el basquetbolista argentino que sufrió un duro golpe y fue trasladado a un hospital (La Nación)"
-    ]
-   },
-   {
-    "tema": "lotería de santa fe",
+    "tema": "24 de diciembre",
     "volumen": "1000+",
     "volumen_min": 1000,
-    "desde": "2026-12-23T18:30:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-24T02:40:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "QUINI 6 de HOY: sorteo, controlar cartón y los resultados del miércoles 23 de diciembre (TyC Sports)",
-     "Quini 6 antes de Navidad: a qué hora cierra la apuesta y cuánto cuesta jugar este miércoles (Diario Río Negro)"
+     "Dólar blue, dólar hoy: a cuánto cotizan el miércoles 23 de diciembre de 2026 (Página|12)",
+     "🔴 Cotización dólar oficial hoy, EN VIVO: los precios en el Banco Nación y a cuánto se vendió el dólar blue este miércoles 23 de diciembre (TN)"
     ]
    },
    {
-    "tema": "suns - pacers",
+    "tema": "quini 6 tu jugada",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-24T02:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Un ganador del Quini 6 festeja Navidad con tres mil millones de pesos (La Capital)",
+     "De dónde es el afortunado apostador que ganó más $3.050 millones en el Quini 6 (El Litoral)"
+    ]
+   },
+   {
+    "tema": "tomás aranda",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T02:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Boca podría empezar el Torneo Apertura 2027 sin Tomás Aranda ni Leonel Flores por el Sudamericano Sub-20 (Bolavip Argentina)",
+     "Boca podría perder a los Sub 20 para el arranque del Torneo Apertura: quiénes serían (Planeta Boca Juniors)"
+    ]
+   },
+   {
+    "tema": "automovilismo",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-24T01:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Dolor en el automovilismo: murió a los 27 años Ricardo Degoumois, expiloto de TC Pista y TC Mouras (Infobae)",
+     "Automovilismo: murió Ricardo Degoumois, expiloto de TC Pista, a los 27 años (La Nación)"
+    ]
+   },
+   {
+    "tema": "clima tandil",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-23T18:20:00-08:00",
-    "deporte_probable": true,
+    "desde": "2026-12-24T01:10:00-08:00",
+    "deporte_probable": false,
     "titulares": [
-     "Dejounte Murray, Suns carry 5-game win streak into Pacers’ visit (KNBR)",
-     "‍‍‍⊕[ＷＡＴＣＨ ＬＩＶＥ ＮＯＷ]⊕ Denver Nuggets vs LA Lakers Live Basketball 24 December 2026 (The Enterprise Journal)"
+     "Clima en Tandil hoy: cuál es el pronóstico del tiempo para el 24 de diciembre de 2026 (La Nación)",
+     "¿Se podrá brindar al aire libre?: el pronóstico del SMN para Nochebuena y Navidad en Tandil (El Eco)"
     ]
    },
    {
-    "tema": "el tiempo en san miguel de tucumán",
+    "tema": "china coronavirus mers",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-23T18:00:00-08:00",
+    "desde": "2026-12-24T01:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Clima en San Miguel de Tucumán hoy: cuál es el pronóstico del tiempo para el 24 de diciembre de 2026 (La Nación)",
-     "Clima hoy en Tucumán, el pronóstico del tiempo para este 23 diciembre 2026 (Infocampo)"
+     "Coronavirus MERS en China: Qué hay que saber sobre los misteriosos nuevos casos (Clarin.com)",
+     "Alerta sanitaria en China por tres casos de coronavirus MERS: murió uno de los pacientes (La 4x4 Radio)"
     ]
    },
    {
-    "tema": "quiniela de tucumán de hoy",
+    "tema": "angel de brito lam",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T01:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Ángel de Brito se va de LAM: anunció su salida y reveló qué pasará con su futuro laboral (Ciudad Magazine)",
+     "El mensaje de Ángel de Brito para sus seguidores luego de su sorpresiva salida de LAM (Infobae)"
+    ]
+   },
+   {
+    "tema": "clima concordia",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-23T18:00:00-08:00",
+    "desde": "2026-12-24T00:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Entró a robar a una agencia de quiniela en Tucumán y quedó colgado de un ventiluz cuando intentaba escapar (TN)",
-     "Los Pocitos: quedó colgado de un ventiluz cuando intentaba escapar tras robar una quiniela (Contexto Tucumán)"
+     "Clima en Concordia hoy: cuál es el pronóstico del tiempo para el 24 de diciembre de 2026 (La Nación)",
+     "¿Navidad pasada por agua? El SMN anticipa tormentas para Nochebuena y Navidad en Concordia (Despertar Entrerriano)"
     ]
    },
    {
-    "tema": "nicolás otamendi",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T17:50:00-08:00",
+    "tema": "google",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T00:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Víctor Hugo Morales sobre la polémica entre \"Chiqui\" Tapia y River: \"Destrato\" (Revista Noticias)",
-     "El backstage del quiebre Otamendi-Tapia (Olé)"
+     "Google admits AI search is making ‘far fewer people’ visit websites (The Verge)",
+     "Google Just Admitted It Broke the Internet. Then It Deleted the Blog Post (Inc.com)"
     ]
    },
    {
-    "tema": "luck ra",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T17:50:00-08:00",
+    "tema": "bet365",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-23T23:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Luck Ra habría iniciado un romance con una exparticipante de Gran Hermano: la reacción del cantante (Infobae)",
-     "¿Luck Ra está de novio con Titi Tcherkaski? Qué dijeron sobre el romance (Ciudad Magazine)"
+     "Doumbe charges Paul at chaotic weigh-in (BBC)",
+     "Jake Paul returns to boxing after broken jaw. Is he ready? (USA Today)"
     ]
-   },
-   {
-    "tema": "quiniela de tucuman",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T17:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": []
    }
   ],
   "MX": [
    {
-    "tema": "weather tomorrow",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-23T19:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "A Windy Night and Thursday, Then a Green Christmas Morning for Most of CNY (WSTM)",
-     "High winds, heavy rain, severe weather, and lake effect snow are all on the way (WWNY)"
-    ]
-   },
-   {
-    "tema": "kings - mavericks",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T19:00:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Mavericks vs Kings LIVE, Score Updates, Stats and NBA Play-by-Play (VAVEL.com)",
-     "Mavs At Kings Preview: Is Kyrie Irving's Backup Healthy Enough For Comeback? (Yahoo Sports)"
-    ]
-   },
-   {
-    "tema": "clippers - warriors",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T18:40:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Warriors vs Clippers LIVE, Score Updates, Stats and NBA Play-by-Play (VAVEL.com)",
-     "Los Angeles faces Golden State, aims to break home losing streak (AP News)"
-    ]
-   },
-   {
-    "tema": "mi pobre angelito",
+    "tema": "clima para hoy",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-23T18:30:00-08:00",
+    "desde": "2026-12-24T03:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El “pobre angelito” ofrece volver al cine (Diario de Yucatán)",
-     "Preparan secuela de 'Mi pobre angelito' con Macaulay Culkin: ¿qué ha sido del elenco original? (Yahoo en Español Vida y Estilo)"
+     "Pronóstico del clima en Los Mochis hoy 24 de diciembre de 2026 (Debate)",
+     "Clima en Los Mochis: pronostican lluvias ligeras y fuertes rachas de viento para este martes 22 de diciembre (Luz Noticias)"
     ]
    },
    {
-    "tema": "lda - cartaginés",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T18:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Pronóstico Liga Deportiva Alajuelense CS Cartagines - Liga Promerica 23/12/26 (SportyTrader)",
-     "🟠 FUTV EN VIVO GRATIS — mirar partido LDA Alajuelense -Cartaginés EN DIRECTO por TDMAX streaming (El Comercio Perú)"
-    ]
-   },
-   {
-    "tema": "lakers - nuggets",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-23T18:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Lakers vs Nuggets LIVE, Score Updates, Stats and NBA Play-by-Play (VAVEL.com)",
-     "Los Angeles Lakers vs Denver Nuggets: How to watch, Live Stream, TV Channel and Time for 2026-27 NBA regula... (Bolavip US)"
-    ]
-   },
-   {
-    "tema": "accidente pirotecnia",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T18:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "EXPLOSIÓN POR PIROTECNIA DURANTE CORTEJO FÚNEBRE DEJA A CUATRO PERSONAS HERIDAS EN LA GAM (CDMX)",
-     "Noticiero completo de Jaime Núñez del 23 de diciembre de 2026 (MILENIO)"
-    ]
-   },
-   {
-    "tema": "celtics",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T18:00:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Trail Blazers vs. Celtics Discussion Starts Now! (Blazer's Edge)",
-     "Licensable picture: NBA: Portland Trail Blazers at Boston Celtics (Reuters Connect)"
-    ]
-   },
-   {
-    "tema": "alianza",
+    "tema": "lluvia",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-23T18:00:00-08:00",
+    "desde": "2026-12-24T03:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "\"PAN decía que no necesitaban al PRI\", recuerda Morena sobre alianza rumbo a 2027 (La Jornada)",
-     "Sheinbaum reacciona a alianza del PRI y PAN rumbo a elecciones del 2027 (El Universal)"
+     "Hasta -15 °C: 7 estados del Norte de México tendrán heladas en la madrugada del jueves 24 y viernes 25 (Meteored México)",
+     "México se congela antes de Nochebuena: ¿Qué estados tendrán temperaturas de hasta a -15 grados? (El Financiero)"
     ]
    },
    {
-    "tema": "suns - pacers",
+    "tema": "iphone 16",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T01:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "How to claim a share of Apple’s $250M Siri settlement (Fox Business)",
+     "Today’s the last day to collect Apple’s Siri AI cash (Macworld)"
+    ]
+   },
+   {
+    "tema": "clima mexicali",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-23T17:50:00-08:00",
+    "desde": "2026-12-24T00:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Sensación térmica llegará a los 0 grados centígrados en Mexicali, advierte Protección Civil (El Sol de México)",
+     "Pronóstico del clima en Mexicali hoy 23 de diciembre de 2026 (Debate)"
+    ]
+   },
+   {
+    "tema": "combustible",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T23:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "CNE busca ampliar la trazabilidad de los combustibles (El Economista)",
+     "¿Tienes tanque de gasolina para tu empresa? Este es el trámite que debes hacer antes de 2027 (El Financiero)"
+    ]
+   },
+   {
+    "tema": "24 de diciembre",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T22:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Tormenta de Nochebuena llega a 4 estados de México hoy, jueves 24 de diciembre 2026: en qué entidades habrá lluvias intensas con granizo (Ambito)",
+     "Así estará el clima hoy en CDMX (El Universal)"
+    ]
+   },
+   {
+    "tema": "louis tomlinson",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T22:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Louis Tomlinson Brings ‘Away From Home Festival’ To Portugal’s Beaches In 2027 (That Eric Alper)",
+     "Louis Tomlinson’s Sister Daisy Is Pregnant, Expecting Her First Baby with Partner Ryan Viggars (People.com)"
+    ]
+   },
+   {
+    "tema": "que se celebra el 24 de diciembre",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T22:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Nochebuena y Navidad: ¿Por qué celebramos el 24 y 25 de diciembre y qué significa cada fecha? (ViveUSA.mx)",
+     "Nochebuena: el origen y las tradiciones de esta fiesta (El Horizonte)"
+    ]
+   },
+   {
+    "tema": "super luna llena",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-23T22:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "La “luna fría” despide el año: así se ha visto la superluna más grande de 2026 (CNN en Español)",
+     "¿Cómo tomar la mejor foto de la Superluna con tu celular?; trucos clave para iPhone, Samsung y Xiaomi (El Universal)"
+    ]
+   },
+   {
+    "tema": "estadísticas de jugadores de partidos de clippers contra golden state warriors",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T22:00:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Pacers vs Suns LIVE, Score Updates, Stats and NBA Play-by-Play (25-41) (VAVEL.com)",
-     "‍‍‍⊕[ＷＡＴＣＨ ＬＩＶＥ ＮＯＷ]⊕ Denver Nuggets vs LA Lakers Live Basketball 24 December 2026 (The Enterprise Journal)"
+     "Clippers 114-109 Warriors (Dec 23, 2026) Game Recap (ESPN)",
+     "Stephen Curry reaches 27,000 points in his NBA career (KarloBag.eu)"
     ]
    }
   ]
