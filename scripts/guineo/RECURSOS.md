@@ -858,6 +858,7 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 ## Futbolistas 3D estilo anime y goles recreados (Mui, 23/12/2026)
 - Mui pidió caras más estéticas y detalles pequeños, y mandó la referencia lotes/img/referencias/futbolista-anime-mui.jpg: ese es el estilo de los personajes 3D de Guineo (antes: muñecos redondos).
 - Idea suya: combinar imágenes 2D con 3D para mostrar goles de los que no hay clip. Motor en scripts/guineo/animacion/mundo3d (LEEME.md, historias/gol-chilena.js). Siempre con el rótulo RECREACIÓN.
+- Acabado de cine para mundo3d (24/12, a prueba hasta que Mui lo apruebe): `grabar.py <historia> --cine 1`. Césped con detalle, fondo desenfocado y luces con brillo. Solo escenas 3D, no fotos ni clips. Detalle en LEEME.md.
 
 ## UN SOLO agente: temas + tendencias + reels (Mui, 24/12/2026, corrección)
 - Error de Claude: el agente de tendencias del 22/12 callaba si no veía "señal fuerte", hacía 1 sola búsqueda y no buscaba efemérides. El 24/12, a la misma hora y con el mismo radar, dijo "sin novedad" y el de noticias propuso 8 temas.

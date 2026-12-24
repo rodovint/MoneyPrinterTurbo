@@ -8,7 +8,7 @@ import argparse,base64,functools,http.server,json,os,shutil,subprocess,sys,threa
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 A=Path(__file__).resolve().parent;F=A.parents[1]/'fonts';S=A/'salida';S.mkdir(exist_ok=True)
-a=argparse.ArgumentParser();a.add_argument('historia');a.add_argument('--cuadros');a.add_argument('--voz');a.add_argument('--tramo');a.add_argument('--desde',type=float);a.add_argument('--ancho',type=int,default=330);a.add_argument('--hilos',type=int,default=2);a=a.parse_args()
+a=argparse.ArgumentParser();a.add_argument('historia');a.add_argument('--cuadros');a.add_argument('--voz');a.add_argument('--tramo');a.add_argument('--desde',type=float);a.add_argument('--cine',choices=['0','1'],help='prende o apaga el acabado de cine, para comparar');a.add_argument('--ancho',type=int,default=330);a.add_argument('--hilos',type=int,default=2);a=a.parse_args()
 bocas=None
 if a.voz:
     import numpy as np
@@ -25,7 +25,7 @@ class M(http.server.SimpleHTTPRequestHandler):
             b=bocas or b'null';self.send_response(200);self.send_header('Content-Length',str(len(b)));self.end_headers();self.wfile.write(b)
         else:super().do_GET()
 srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(M,directory=str(A)));threading.Thread(target=srv.serve_forever,daemon=True).start()
-URL=f'http://127.0.0.1:{srv.server_port}/index.html?grabar&h={a.historia}'
+URL=f'http://127.0.0.1:{srv.server_port}/index.html?grabar&h={a.historia}'+(f'&cine={a.cine}' if a.cine else '')
 def pagina(pw):
     ex=shutil.which('google-chrome') or shutil.which('chromium')
     b=pw.chromium.launch(**({'executable_path':ex} if ex else {}),args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--no-sandbox'])

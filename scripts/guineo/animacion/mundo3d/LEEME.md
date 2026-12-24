@@ -35,3 +35,12 @@ Modelo: `historias/gol-chilena.js` (14 s; 5 min de proceso en 2 núcleos). 2D: t
 - El arco cercano (`B.redes[1].n.parent.visible=false`) se esconde cuando la cámara mira desde atrás.
 - Todo depende del segundo `q`, sin azar por cuadro; el azar sale de `rng(semilla)`.
 - Título arriba (y 150–240), globo o SÍ/NO abajo (y 1545–1600); la cabeza empieza debajo del título.
+
+## Acabado de cine (`cine.js`, 24/12/2026) — a prueba, falta el OK de Mui
+Viene del partido 3D de El Profe: césped con briznas, sombra de contacto, brillo en las luces, fondo desenfocado, color y viñeta. Apagado por defecto: las historias ya hechas salen igual.
+- Probar o comparar: `python3 grabar.py <historia> --cuadros 1,5 --cine 1` (y `--cine 0`). Para grabar así: `--cine 1`, o en la historia `escena({cine:{}})`. Ajustes sueltos: `cine:{lente:0}` quita el desenfoque, `brillo`, `contraste`, `vineta`.
+- Césped: `E.pasto(malla.material)`; no hace nada si el acabado está apagado.
+- El foco sale del punto que mira la cámara; si lo importante está más lejos, poner `foco:metros` en la toma.
+- Con niebla clara de día (toma del 1-1 en `gatos-racing`) lava los colores: ahí ajustar la niebla o dejarlo apagado.
+- Costo: `gol-chilena` (14 s) tardó 8 min 16 s en 2 núcleos.
+- No sirve para reels de noticias con foto o clip real: solo actúa sobre escenas 3D.
