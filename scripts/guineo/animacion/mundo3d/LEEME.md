@@ -17,6 +17,19 @@ Copiar `historias/barrio-estadio.js` con otro nombre y cambiar: tiempos `t`, `to
 - **Voz:** una sola pista con cada frase ya puesta en su segundo. La boca sigue el volumen de esa pista: una sola persona habla a la vez. Sin voz, la boca sigue las sílabas y suenan balbuceos (solo para muestras).
 - **Sonidos:** toque, paso, golpe, trueno, bloque, tic, pop, barrido, subida, campana, risa, hinchada:segundos.
 
+## Futbolistas estilo anime (Mui, 23/12) — el personaje por defecto
+Referencia que mandó Mui: `lotes/img/referencias/futbolista-anime-mui.jpg` (pelo en puntas, cejas marcadas, ojos de dibujo, contorno negro, sombras planas, piernas largas). El niño redondo de `persona.js` queda solo para barrio e infancia.
+- Antes de grabar: `python3 -I esculpir.py && python3 -I esculpir.py leve` (segundos; crea `modelos/`, que no va al repo). Necesita `scikit-image`.
+- `heroe({c1,c2,num,short,raya,media,bota,piel,pelo,mecha,iris,peinado:'puas|corto|cresta|lacio',franjas,leve,guantes,capitan,nombre})`, tras `await cargarHeroe()`. Usa las mismas poses; `plantado` es la de la referencia. `leve:true` para los de fondo.
+- Cara, uniforme y número se dibujan en 2D y se pegan al cuerpo 3D: cambiar de club es cambiar colores. Sin marcas ni caras reales.
+- `contorno(.003)` en primeros planos y `.0046` en tomas abiertas.
+
+## Gol recreado (2D + 3D) para jugadas SIN clip
+Modelo: `historias/gol-chilena.js` (14 s; 5 min de proceso en 2 núcleos). 2D: tribuna ilustrada, vallas, césped, líneas de cómic, estela y pizarra. 3D: jugadores, balón, arco y red.
+- Se cambia: `balon(s)` (recorrido), posiciones de cada jugador, `tj` (cámara lenta), colores, números y pizarra.
+- Siempre con el rótulo RECREACIÓN y en la descripción ("Recreación animada de la jugada"). Primero mirar la jugada real o una crónica con fuente: quién centra, con qué pie, a qué palo. Lo que no se sepa no se inventa.
+- Si existe clip que se pueda usar, manda el clip.
+
 ## Cuidados aprendidos
 - La cámara no puede quedar entre x=±9 y z=±11 mientras cae el estadio: una columna la tapa. Primero la toma cercana, luego un corte a vista alta.
 - El arco cercano (`B.redes[1].n.parent.visible=false`) se esconde cuando la cámara mira desde atrás.

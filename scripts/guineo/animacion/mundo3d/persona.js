@@ -1,10 +1,11 @@
 // Personaje con huesos: cadera, columna, cuello, hombro, codo, cadera de pierna y rodilla + cara que habla.
 import{T,M}from'./escena.js';import{lerp,cl,p,io}from'./lienzo.js';
 export const REPOSO={y:0,inc:0,giro:0,lado:0,pI:0,pD:0,rI:.05,rD:.05,bIx:0,bIz:.12,cI:.2,bDx:0,bDz:.12,cD:.2,cx:0,cy:0,cz:0,ap:0,
- boca:0,risa:.5,ceja:0,parp:1,gui:0,mx:0,my:0};
+ zI:0,zD:0,ab:.04,boca:0,risa:.5,ceja:0,parp:1,gui:0,mx:0,my:0};
 export const mezcla=(a,b,k)=>{const o={};for(const i in REPOSO)o[i]=lerp(a[i]??REPOSO[i],b[i]??REPOSO[i],k);return o};
 const P=o=>({...REPOSO,...o});
 export const POSES={
+ plantado:t=>P({y:.006*Math.sin(t*2.6),ab:.16,inc:.02*Math.sin(t*1.7),bIz:.95,bIx:.12,cI:.25,zI:1.75,bDz:.62,bDx:.12,cD:.5,zD:.55,cy:-.32+.12*Math.sin(t*.9),cz:.05,ceja:-.75,risa:.75}),
  quieto:(t,f=0)=>P({y:.012*Math.sin(t*3+f),inc:.02*Math.sin(t*1.5+f),cy:.18*Math.sin(t*.9+f),cz:.04*Math.sin(t*1.3+f),bIz:.14+.03*Math.sin(t*3+f),bDz:.14+.03*Math.sin(t*3+f)}),
  correr:f=>{const s=Math.sin(f),c=Math.cos(f);return P({y:Math.abs(c)*.1,inc:.2,giro:s*.14,pI:-s*.95,pD:s*.95,rI:.25+1.1*Math.max(0,-c),rD:.25+1.1*Math.max(0,c),bIx:s*.95,bDx:-s*.95,cI:1.35,cD:1.35,cx:-.12})},
  patear:k=>{const a=io(p(k,0,.35)),b=io(p(k,.35,.5)),c=io(p(k,.55,1));const e=v=>v*(1-c);return P({inc:e(lerp(.12*a,-.28,b)),giro:e(lerp(.3*a,-.35,b)),pD:e(lerp(lerp(0,.95,a),-1.5,b)),rD:e(lerp(1.3*a,.05,b))+.05,rI:e(.25*a)+.05,bIx:e(-1.1*b),bDx:e(.9*b),bIz:.12+e(.8*a),bDz:.12+e(.6*a),cI:.4,cD:.4,cx:e(.15)})},

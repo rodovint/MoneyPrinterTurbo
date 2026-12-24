@@ -854,3 +854,7 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 - Revisar los colores de camisetas de la imagen de IA: que no contradigan la historia (los que suben no pueden llevar los colores del que se quedó) ni parezcan otro club; se recolorea en Python y se pone el escudo al lado.
 - lotes/img/2026-12-23/piramide-rota-ia.jpg: imagen de la pirámide partida que generó Mui con IA. Miniaturas en scripts/guineo/miniaturas/piramide-rota-A.png y -B.png.
 - Cortos verticales de un informe: scripts/guineo/informe-piramide/cortos.py (tomas) + cortos_final.py (audio, subtítulos y montaje). Se cortan de la voz real de Mui por marcas de palabra; 35–41 s; primer cuadro = portada; cierre SÍ/NO + "Informe completo en nuestro YouTube".
+
+## Futbolistas 3D estilo anime y goles recreados (Mui, 23/12/2026)
+- Mui pidió caras más estéticas y detalles pequeños, y mandó la referencia lotes/img/referencias/futbolista-anime-mui.jpg: ese es el estilo de los personajes 3D de Guineo (antes: muñecos redondos).
+- Idea suya: combinar imágenes 2D con 3D para mostrar goles de los que no hay clip. Motor en scripts/guineo/animacion/mundo3d (LEEME.md, historias/gol-chilena.js). Siempre con el rótulo RECREACIÓN.

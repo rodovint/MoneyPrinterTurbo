@@ -8,7 +8,7 @@ import argparse,base64,functools,http.server,json,os,shutil,subprocess,sys,threa
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 A=Path(__file__).resolve().parent;F=A.parents[1]/'fonts';S=A/'salida';S.mkdir(exist_ok=True)
-a=argparse.ArgumentParser();a.add_argument('historia');a.add_argument('--cuadros');a.add_argument('--voz');a.add_argument('--tramo');a.add_argument('--hilos',type=int,default=2);a=a.parse_args()
+a=argparse.ArgumentParser();a.add_argument('historia');a.add_argument('--cuadros');a.add_argument('--voz');a.add_argument('--tramo');a.add_argument('--ancho',type=int,default=330);a.add_argument('--hilos',type=int,default=2);a=a.parse_args()
 bocas=None
 if a.voz:
     import numpy as np
@@ -43,7 +43,7 @@ if a.cuadros:
     with sync_playwright() as pw:
         g=pagina(pw);T=[float(z) for z in a.cuadros.split(',')]
         for i,t in enumerate(T):(S/f'c{i:02d}.jpg').write_bytes(foto(g,t))
-    c=min(6,len(T));subprocess.run(['ffmpeg','-v','error','-y','-framerate','1','-i',str(S/'c%02d.jpg'),'-frames:v','1','-vf',f'scale=330:-1,tile={c}x{-(-len(T)//c)}',str(S/'cuadros.jpg')],check=True)
+    c=min(6,len(T));subprocess.run(['ffmpeg','-v','error','-y','-framerate','1','-i',str(S/'c%02d.jpg'),'-frames:v','1','-vf',f'scale={a.ancho}:-1,tile={c}x{-(-len(T)//c)}',str(S/'cuadros.jpg')],check=True)
     for i in range(len(T)):(S/f'c{i:02d}.jpg').unlink()
 elif a.tramo:
     i,n=map(int,a.tramo.split('/'));so,d=tramo(i,n,S/f'tramo-{i}.mp4');(S/'sonidos.json').write_text(json.dumps([so,d]))

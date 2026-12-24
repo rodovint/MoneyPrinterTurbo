@@ -17,7 +17,7 @@ Al proponer el guion, una línea: "Recursos: principal … · apoyo … · por q
 | Video | Principal | Apoyo | No usar |
 |---|---|---|---|
 | Noticia o polémica | foto o clip + `portada` | `titular`, `cita`, sticker | 3D |
-| Gol o jugada | clip en ventana TV | `marcador`, cámara lenta | reel sin clip |
+| Gol o jugada | clip en ventana TV; sin clip, receta J avisando antes a Mui | `marcador`, cámara lenta | recreación sin rótulo |
 | Previa | `partido` con hora | `tabla`, alineación | cifras sin fuente |
 | Datos del partido | `estadisticas` | `cifra` con `fichas`, `marcador` | más de 5 filas |
 | Resumen de año, torneo o jugador | receta A "Tu año en el fútbol" | `cifra`, `tabla`, confeti | colores o nombre de Spotify |
@@ -112,6 +112,9 @@ Cuándo: personaje 2D que se repite (canal de personajes virales). Exige un PNG 
 
 ### I. Mundo 3D: diorama + huesos + arquitectura en una sola animación
 Cuándo: una historia con personaje, lugar y transformación (barrio que se vuelve estadio, club que nace, ascenso, sueño cumplido). Motor en `scripts/guineo/animacion/mundo3d/` (leer su LEEME.md). Fórmula: gancho con el personaje en acción → dice su frase → conflicto → acción que dispara el cambio → el lugar se transforma → revelación → pregunta. No usar en noticias del día.
+
+### J. Gol recreado 2D + 3D
+Cuándo: gol o jugada importante sin clip disponible, o gol antiguo. Jugadores 3D estilo anime + tribuna, efectos y pizarra 2D. Modelo y reglas en `scripts/guineo/animacion/mundo3d/LEEME.md`. Rótulo RECREACIÓN obligatorio. Usar 3–6 s dentro del reel, no el video entero.
 
 ## 6. Estado
 - 23/12: receta I probada con "Del barrio al estadio" (21 s, muestra sin publicar); recetas A, C y D con muestras cortas. Faltan datos de retención.
