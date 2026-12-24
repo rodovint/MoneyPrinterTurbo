@@ -41,11 +41,14 @@ CONSULTAS = [
     "Boca Juniors", "\"Real Madrid\"", "Messi", "\"Cristiano Ronaldo\"", "fútbol viral video", "futbolista polémica declaraciones",
 ]
 MED_EC = re.compile(r"primicias|ecuavisa|teleamazonas|el universo|el comercio|diario extra|portal extra|^extra|expreso|studio ?f[uú]tbol|futbolero ecuador|elfutbolero|bolavip ecuador|vistazo|el mercurio|el diario ecuador|la hora|metro ecuador|ecuagol|tc televisi|gamavisi|oromar|kch|tel[eé]grafo|diario correo|machala", re.I)
-TEMA_EC = re.compile(r"ecuador|ecuatorian|ligapro|barcelona sc|barcelona de guayaquil|[ií]dolo|emelec|bombillo|liga de quito|\bldu\b|independiente del valle|\bidv\b|aucas|orense|macar[aá]|deportivo cuenca|t[eé]cnico universitario|mushuc|delf[ií]n sc|libertad fc|guayaquil city|deportivo quito|machala|\bla tri\b|enner|mois[eé]s caicedo|hincapi[eé]|estupi[nñ][aá]n|kendry|pacho|gonzalo plata|jordy caicedo|alan minda|yeboah|gal[ií]ndez|becc?acece|preciado|sarmiento|franco posse|carabal[ií]|var[ií]ni|\begas\b", re.I)
+TEMA_EC = re.compile(r"ecuador|ecuatorian|ligapro|barcelona sc|barcelona de guayaquil|[ií]dolo del astillero|torero|emelec|bombillo|liga de quito|\bldu\b|independiente del valle|\bidv\b|aucas|orense|macar[aá]|deportivo cuenca|t[eé]cnico universitario|mushuc|delf[ií]n sc|libertad fc|guayaquil city|deportivo quito|machala|\bla tri\b|enner|mois[eé]s caicedo|hincapi[eé]|estupi[nñ][aá]n|kendry|pacho|gonzalo plata|jordy caicedo|alan minda|yeboah|gal[ií]ndez|becc?acece|preciado|sarmiento|franco posse|carabal[ií]|varini|galo rodr|\begas\b|portoviejo|felipe caicedo|joao plata|arboleda", re.I)
 MEDIOS_BASURA = re.compile(r"gainblers|karlobag|tu futbolero|radio centro|apuestas|pron[oó]stico|futbolred apuestas", re.I)
-RUIDO = re.compile(r"apuestas|pron[oó]stico|cuotas|cu[aá]ndo juega|d[oó]nde ver|en vivo online|hor[oó]scopo|loter[ií]a", re.I)
+RUIDO = re.compile(r"resultados en vivo|estad[ií]sticas y h2h|apuestas|pron[oó]stico|cuotas|cu[aá]ndo juega|d[oó]nde ver|en vivo online|hor[oó]scopo|loter[ií]a", re.I)
 STOP = set("""de la el los las un una y en a al del por para con que se su sus es lo como mas más tras sobre ante
 vs ya no le les fue ser este esta esto son hay muy pero o u e the of and in to for on at is new""".split())
+
+
+DEPORTE = re.compile(r"f[uú]tbol|futbol|ligapro|gol|arquero|delantero|defens|volante|\bdt\b|t[eé]cnico|entrenador|fichaj|fich[aó]|refuerzo|plantilla|plantel|partido|estadio|hincha|\bfef\b|selecci[oó]n|la tri|barcelona|emelec|liga de|\bldu\b|\bidv\b|independiente|aucas|orense|macar[aá]|cuenca|mushuc|delf[ií]n|caicedo|hincapi|enner|pacho|kendry|estupi|plata|preciado|minda|gaibor|arsenal|chelsea|psg|boca|premier|libertadores|sudamericana|mundial|[aá]rbitro|deport|olimp|marat[oó]n|ciclis|carapaz|tenis|ufc", re.I)
 
 
 def ahora():
@@ -164,11 +167,12 @@ def noticias():
             "ultima_publicacion": ultimo.isoformat(timespec="minutes"),
             "velocidad_medios_por_hora": round(len(medios) / horas, 2),
             "ecuador": tema_ec,
+            "deporte": bool(DEPORTE.search(titulos)),
             "enlaces": [i["enlace"] for i in g["items"][:3]],
             "_tk": sorted(g["tk"]),
         })
     salida.sort(key=lambda s: s["puntaje"], reverse=True)
-    return [x for x in salida if x["ecuador"]][:35] + [x for x in salida if not x["ecuador"]][:20]
+    return [x for x in salida if x["ecuador"] and x["deporte"]][:35] + [x for x in salida if x["ecuador"] and not x["deporte"]][:6] + [x for x in salida if not x["ecuador"] and x["deporte"]][:20]
 
 
 def ya_propuestos():
@@ -218,7 +222,8 @@ def main():
         "fecha": ahora().isoformat(timespec="minutes"),
         "como_leerlo": "noticias_ecuador va primero SIEMPRE, por puntaje; noticias_mundo solo figuras o historias enormes. ya_propuesto = fecha en que Mui ya lo vio (no repetir salvo novedad). Prioridad: (1) noticias con medios>=2 y brecha_temprana; (2) temas de X nuevo_desde_ultima_hora o que suben puestos y son de deporte o de personajes del fútbol. Google Trends confirma, no descubre.",
         "x_ecuador": x,
-        "noticias_ecuador": [n for n in news if n["ecuador"]],
+        "noticias_ecuador": [n for n in news if n["ecuador"] and n["deporte"]],
+        "otros_ecuador": [n for n in news if n["ecuador"] and not n["deporte"]],
         "noticias_mundo": [n for n in news if not n["ecuador"]],
     }
     os.makedirs(OUT, exist_ok=True)
