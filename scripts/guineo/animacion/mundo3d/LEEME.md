@@ -53,3 +53,10 @@ Toda recreación lleva el ambiente de SU partido: la mayoría de la gente con lo
 - En otra historia: `const A=await ambiente(E,{local,visita,hora,parteVisita})` y en cada cuadro `A.actuar(t,{local:0..1,visita:0..1})`. `lugarVisita` (grados) mueve el sector visitante; `trapos` cambia los textos.
 - ANTES de recrear, comprobar con fuente: quién fue local, día u hora, si hubo hinchas visitantes (si no, `visitantes:0`), y el uniforme de ese año. El uniforme automático es liso con los 2 colores: el real se pone a mano en `uni`. Cancha neutral: `visitantes:.5`.
 - El estadio es genérico; para uno real hacen falta fotos.
+
+## Primer gol real: `historias/mena-2014.js` (24/12/2026)
+Mena, Barcelona SC 1-1 Emelec, final de ida, 17/12/2014. Es la plantilla para goles reales (la chilena es inventada).
+- La jugada se copió de la transmisión: se buscó el partido en YouTube con Chrome y se miró cuadro a cuadro solo para sacar posiciones, dorsales y uniformes. Hacerlo siempre: las crónicas no dicen por dónde entró el balón.
+- `cancha.js` trae césped, vallas, arco con red y balón listos. Cada jugador lleva su recorrido en `pista([[segundo,x,z],...])` y el balón va con quien lo tiene.
+- Dos estadios en una historia: 2 `ambiente()` y se prende uno u otro con `.grupo.visible` (Monumental mudo y Capwell festejando).
+- No se vio en el video quién perdió el balón ante Lastra: ese jugador va sin número. Lo que no se sabe no se inventa.
