@@ -1,7 +1,7 @@
 #!/bin/bash
-# 24/12: voces del reel de Orense, 2.ª pasada (Orense y Emelec sonaban deformados en el clon).
+# 24/12: voces de Guineo Animación, la tregua de 1914.
 set -e
-L="orense-escoba"
+L="tregua-1914"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
 guardar() { rm -rf scripts/guineo/remotion/node_modules; for i in $L; do mkdir -p cinecode/out/voces-$i/clon; cp /tmp/v/$i/audio/clon/*.wav cinecode/out/voces-$i/clon/ 2>/dev/null || true; done; }
