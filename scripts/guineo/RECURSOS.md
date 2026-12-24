@@ -901,3 +901,9 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 - `sonido.py` tiene modo `lugubre` (evento `['lugubre',0,0]`): apaga la música alegre y suma dron, lluvia, viento, canon, bala, choque, pala, calida y final; el fondo baja unos 10 dB cuando hay voz. REVISAR siempre voz contra fondo: la primera mezcla tenía los cañones tan fuertes como la voz.
 - Tarda unos 20 min en 2 núcleos (humo y lluvia). Subtítulos en y=1610: la pelota y los pies van por encima de y=1500.
 - **Aprobado por Mui (24/12): "Me encanta el reel así".** La tregua de 1914 es el modelo de Guineo Animación para historias dramáticas: tomas de 1 a 3,5 s, luz que cambia con la historia, silencio antes del giro, títulos grandes arriba y subtítulos abajo.
+
+## Cierre sin botones de SÍ / NO (corrección de Mui, 24/12/2026 — todos los reels y agentes)
+- La pregunta final sigue siendo CERRADA, pero ya NO se ponen en pantalla las opciones SÍ / NO: se sobreentienden. Tampoco "👍 SÍ / 👎 NO" ni "¿SÍ o NO?" en los textos de las redes (Meta reduce el alcance de lo que pide votos, etiquetas o reacciones: transparency.meta.com, "Engagement bait").
+- En su lugar, una forma natural de invitar a comentar, distinta en cada video y ligada al tema: globo de comentario a medio escribir para completar ("Hoy le doy tregua a…"), una duda real o una anécdota propia. Función `comenta()` en `historias/tregua-1914.js`. Dejarla al menos 3 s en pantalla.
+- Las opciones A/B con nombres (dos jugadores, dos equipos) sí pueden mostrarse cuando la pregunta las necesita.
+- `grabar.py <historia> --desde N --voz voz.wav` regraba solo desde el segundo N y reutiliza el resto (6 min en vez de 20).
