@@ -1,0 +1,48 @@
+name: Plantillas para El Profe (API-Football)
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "estado (revisa el plan) o bajar"
+        default: "estado"
+      max:
+        description: "Máximo de consultas a gastar"
+        default: "400"
+      ligas:
+        description: "Códigos separados por coma; vacío = todas"
+        default: ""
+      previo:
+        description: "Número de la corrida anterior para continuar donde quedó"
+        default: ""
+permissions:
+  contents: read
+  actions: read
+jobs:
+  plantillas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/profe
+      - if: inputs.previo != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: plantillas
+          path: previo
+          run-id: ${{ inputs.previo }}
+          github-token: ${{ github.token }}
+      - env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          MODO: ${{ inputs.modo }}
+          MAX: ${{ inputs.max }}
+          LIGAS: ${{ inputs.ligas }}
+        run: |
+          [ -n "$API_FOOTBALL_KEY" ] || { echo "::error::Falta el secreto API_FOOTBALL_KEY"; exit 1; }
+          python3 scripts/profe/plantillas.py "$MODO" --max "$MAX" --ligas "$LIGAS" --previo previo/plantillas.json
+      - if: always() && inputs.modo == 'bajar'
+        uses: actions/upload-artifact@v4
+        with:
+          name: plantillas
+          path: plantillas.json
+          retention-days: 14
