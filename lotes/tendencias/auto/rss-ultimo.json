@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-24T06:39-05:00",
+ "fecha": "2026-12-24T06:55-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
@@ -110,117 +110,139 @@
   ],
   "US": [
    {
-    "tema": "météo",
+    "tema": "thời tiết",
     "volumen": "200+",
     "volumen_min": 200,
+    "desde": "2026-12-24T03:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Miền Bắc rét đậm từ đêm mai, Hà Nội dưới 10 độ C (VnExpress)",
+     "Dự báo khu vực sắp chuyển rét đậm, rét hại, có mưa lớn do không khí lạnh mạnh (Tổng Liên Đoàn Lao Động Việt Nam)"
+    ]
+   },
+   {
+    "tema": "snow totals mn",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-24T03:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Minnesota weather: Snow emergencies, road conditions, blizzard warning (FOX 9 Minneapolis-St. Paul)",
+     "Minnesota's 1st major winter storm underway: Latest forecast, travel impacts and more (CBS News)"
+    ]
+   },
+   {
+    "tema": "天气",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T03:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "澳洲聖誕天氣反差大 東南寒涼西部炎熱 (大紀元)",
+     "悉尼强风暴雨造成破坏！树木倒塌砸中住宅及巴士 (澳洲)"
+    ]
+   },
+   {
+    "tema": "погода",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T03:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "На Святвечер и Рождество в Украине будет тепло, но дождливо: прогноз синоптика (РБК-Україна)",
+     "Зима и морозы возвращаются? : в Украину суют новое похолодание и опасность — синоптики назвали даты и города (карта) (ТСН)"
+    ]
+   },
+   {
+    "tema": "sec struggles against big ten",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T03:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Despite loss, Curt Cignetti and Indiana are here to stay (ESPN)",
+     "'They're 2-7': Joel Klatt torches Paul Finebaum’s Big Ten rant with brutal SEC playoff stat (Yahoo Sports)"
+    ]
+   },
+   {
+    "tema": "iowa road conditions",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-24T03:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Iowa weather: Snow totals from Wednesday's winter storm (KCCI)",
+     "Winter weather travel: I-35 closing south of Albert Lea due to potential blizzard conditions (MPR News)"
+    ]
+   },
+   {
+    "tema": "zohran mamdani",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T03:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Queens Rep. Grace Meng unveils plan to combat subway violence and hate crimes in NYC (ABC7 New York)",
+     "Mamdani-backed plan to tackle NYC subway crime does not include more cops (PIX11)"
+    ]
+   },
+   {
+    "tema": "gmc typhoon",
+    "volumen": "10000+",
+    "volumen_min": 10000,
+    "desde": "2026-12-24T03:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "The six best Clint Eastwood films (The Economist)",
+     "Clint Eastwood’s net worth as Hollywood legend leaves behind vast fortune (The Independent)"
+    ]
+   },
+   {
+    "tema": "الطقس",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-24T03:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "More than 2,300 without power in Southeast Texas after Tuesday night storms, deadly Jasper County tornado (12newsnow.com)",
+     "Deadly Texas tornado damages up to 150 homes as storms threaten Christmas travel (WKRC)"
+    ]
+   },
+   {
+    "tema": "météo",
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2026-12-24T03:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Liban : redoux et rafales jusqu’à 70 km/h pour le réveillon de Noël (Libnanews)",
-     "Météo au Liban : jusqu’à 28 °C au réveillon, neige dès samedi en altitude (Libnanews)"
-    ]
-   },
-   {
-    "tema": "lindsay clancy",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T03:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Prosecutors in Lindsay Clancy trial want to ban livestreaming, limit pink clothing (ABC News - Breaking News, Latest News and Videos)",
-     "Lindsay Clancy Was Handcuffed to Hospital Bed After Suicide Attempt, Lawyer Alleges, as He Seeks Police Records (People.com)"
-    ]
-   },
-   {
-    "tema": "truck accident lawyer",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T03:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Truck Accident Lawyer Outlines Who Can Share Blame for a Truck Crash (The Detroit News)",
-     "T. Madden & Associates, P.C.: Decatur Car Accident Lawyer Explains Punitive Damages in DUI Collisions During National Impaired Driving Prevention Month (FinancialContent)"
-    ]
-   },
-   {
-    "tema": "mta",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T03:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Man punches 70-year-old man with brass knuckles multiple times, police say (Yahoo)",
-     "Man with brass knuckles punches rider, 70, in face on MTA bus in NYC (New York Daily News)"
-    ]
-   },
-   {
-    "tema": "weather chicago",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-24T03:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Chicago weather forecast: Mild weather gives Chicago a holiday reprieve, temperatures drop ahead of Christmas amid travel rush (ABC7 Chicago)",
-     "Chicago weather: Snow showers, temperatures in the 20s for Christmas Eve (FOX 32 Chicago)"
-    ]
-   },
-   {
-    "tema": "joe montana",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T02:50:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Joe Montana's passing yard mark surpassed by unsuspecting NFL veteran (Fox News)",
-     "Ex-Bengal Dalton passes QB legend on all-time yardage list (Cincinnati Enquirer)"
-    ]
-   },
-   {
-    "tema": "florida",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T02:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "LIVE RADAR: Weather Authority Alert Day has ended, cold front to bring rain and chilly temperatures (News4JAX)",
-     "Strong to severe thunderstorms possible on Christmas Eve in Central Florida (WESH)"
-    ]
-   },
-   {
-    "tema": "to",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T02:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Superintelligence is here, and we're not ready (Axios)",
-     "Society Isn’t Ready for a Large-Scale AI Rollout (The University of Chicago Booth School of Business)"
-    ]
-   },
-   {
-    "tema": "pittsburgh weather",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-24T02:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "A cross-country storm could snarl Christmas travel. How will Pittsburgh be affected? (Pittsburgh Post-Gazette)",
-     "Impact Day: Rain today, windy through Christmas Day (WTAE)"
-    ]
-   },
-   {
-    "tema": "police",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T02:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Utah woman traveling home for Christmas fatally shot by Oregon police officer (ABC News - Breaking News, Latest News and Videos)",
-     "Family of woman killed by Burns police say they’re ‘kept in the dark’ about details of shooting (Oregon Public Broadcasting - OPB)"
+     "\"Un nouveau chapitre s'ouvre\" : Ilyes Ghouil, créateur de Météo Franc-Comtoise, lance une application mobile pour suivre la météo régionale (France 3 Régions)",
+     "\"Un rêve qui se réalise\" : après dix ans sur Facebook, le fondateur de Météo Franc-Comtoise lance son application mobile (ici.fr)"
     ]
    }
   ],
   "ES": [
+   {
+    "tema": "manu fajardo",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-24T03:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Matteo Moretto: \"El Liverpool va muy en serio a por Manu Fajardo\" (MARCA)",
+     "El Liverpool quiere llevarse a Manu Fajardo del Betis (Diario de Sevilla)"
+    ]
+   },
+   {
+    "tema": "canarias",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T03:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Repsol supera a Moeve en Canarias con la compra de 14 gasolineras al fondo JZI por más de 50 millones (El Economista)",
+     "Repsol compra dos gasolineras en Lanzarote (La Voz de Lanzarote)"
+    ]
+   },
    {
     "tema": "calafiori",
     "volumen": "100+",
@@ -239,8 +261,8 @@
     "desde": "2026-12-24T03:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "En fotos | Así ha sido el socavón que se ha tragado un coche por filtraciones de una tubería en Zaragoza (Heraldo de Aragón)",
-     "El reventón de una tubería en Delicias provoca un socavón que ha engullido a un coche (Aragón Play)"
+     "El reventón de una tubería en Delicias provoca un socavón que ha engullido a un coche (Aragón Play)",
+     "Un socavón por un suceso \"extremadamente extraordinario\" se traga un coche y deja sin agua varias calles de las Delicias (Zaragoza) (Heraldo de Aragón)"
     ]
    },
    {
@@ -250,8 +272,8 @@
     "desde": "2026-12-24T03:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Monchi le cierra la puerta a Roberto Fernández en el Espanyol, pero su cláusula es la ganga del mercado (El Confidencial)",
-     "Un balance que mira al futuro (RCD Espanyol)"
+     "El gran temor de Monchi: \"Si se va el 30 de enero, será traumático... no, lo siguiente\" (MARCA)",
+     "Monchi avisa: \"En invierno he fichado a Alves, Rakitic, En-Nesyri, Morgan Rogers... No son malos jugadores\" (Mundo Deportivo)"
     ]
    },
    {
@@ -308,51 +330,40 @@
      "El PP admite que no sabe si Vox entrará en el Gobierno tras tantearle varias veces sin éxito y aleja el pacto hasta después de Reyes (20 Minutos)",
      "Santiago Carbó, economista (COPE)"
     ]
-   },
-   {
-    "tema": "mozo de espadas",
-    "volumen": "10000+",
-    "volumen_min": 10000,
-    "desde": "2026-12-24T02:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "El Supremo da la razón a un torero que reclamó el desahucio de una casa que cedió a su mozo de espadas en 1971 y ocupaban los hijos (El Mundo)",
-     "Un torero cede una casa a su mozo de espadas en 1971 y, más de 50 años después, el Supremo obliga a los hijos a dejarla: “Está acreditado que es titular” (La Vanguardia)"
-    ]
-   },
-   {
-    "tema": "charlie sheen",
-    "volumen": "5000+",
-    "volumen_min": 5000,
-    "desde": "2026-12-24T02:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Jennifer Grey admits she got ‘so sick’ of being asked about this famous costar (Entertainment Weekly)",
-     "Jennifer Grey reveals which of her A-list co-stars she’s ‘so sick’ of being asked about (Page Six)"
-    ]
    }
   ],
   "AR": [
    {
-    "tema": "24 de diciembre",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-24T02:40:00-08:00",
+    "tema": "murió georgina melatini",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-24T03:30:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Dólar blue, dólar hoy: a cuánto cotizan el miércoles 23 de diciembre de 2026 (Página|12)",
-     "🔴 Cotización dólar oficial hoy, EN VIVO: los precios en el Banco Nación y a cuánto se vendió el dólar blue este miércoles 23 de diciembre (TN)"
+     "Conmoción en el deporte argentino: murió a los 27 años Georgina Melatini, medallista en el Mundial de surf adaptado (TN)",
+     "Enorme tristeza por el fallecimiento de Georgina Melatini (0223.com.ar)"
     ]
    },
    {
-    "tema": "quini 6 tu jugada",
+    "tema": "sorteo lotería",
     "volumen": "1000+",
     "volumen_min": 1000,
-    "desde": "2026-12-24T02:40:00-08:00",
+    "desde": "2026-12-24T03:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
      "Un ganador del Quini 6 festeja Navidad con tres mil millones de pesos (La Capital)",
      "De dónde es el afortunado apostador que ganó más $3.050 millones en el Quini 6 (El Litoral)"
+    ]
+   },
+   {
+    "tema": "24 de diciembre",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T02:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "🟠 Hay alerta naranja y amarilla por tormentas en 10 provincias para este jueves 24 de diciembre (TN)",
+     "Alertas roja, naranja y amarilla por tormentas, lluvias y calor extremo en gran parte del país (Cadena 3 Argentina)"
     ]
    },
    {
@@ -428,34 +439,12 @@
     "desde": "2026-12-24T00:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Google admits AI search is making ‘far fewer people’ visit websites (The Verge)",
-     "Google Just Admitted It Broke the Internet. Then It Deleted the Blog Post (Inc.com)"
-    ]
-   },
-   {
-    "tema": "bet365",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-23T23:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Doumbe charges Paul at chaotic weigh-in (BBC)",
-     "Jake Paul returns to boxing after broken jaw. Is he ready? (USA Today)"
+     "Pixel Now Playing app rolling out ‘Tap to explore this song’ (9to5Google)",
+     "Your Pixel's Now Playing is quietly turning into a music discovery app (Android Police)"
     ]
    }
   ],
   "MX": [
-   {
-    "tema": "clima para hoy",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T03:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Pronóstico del clima en Los Mochis hoy 24 de diciembre de 2026 (Debate)",
-     "Clima en Los Mochis: pronostican lluvias ligeras y fuertes rachas de viento para este martes 22 de diciembre (Luz Noticias)"
-    ]
-   },
    {
     "tema": "lluvia",
     "volumen": "100+",
@@ -464,7 +453,7 @@
     "deporte_probable": false,
     "titulares": [
      "Hasta -15 °C: 7 estados del Norte de México tendrán heladas en la madrugada del jueves 24 y viernes 25 (Meteored México)",
-     "México se congela antes de Nochebuena: ¿Qué estados tendrán temperaturas de hasta a -15 grados? (El Financiero)"
+     "¡Hasta -15 grados! SMN pronostica un miércoles frío, con lluvias y posibles nevadas (UnoTV)"
     ]
    },
    {
@@ -486,29 +475,18 @@
     "deporte_probable": false,
     "titulares": [
      "Sensación térmica llegará a los 0 grados centígrados en Mexicali, advierte Protección Civil (El Sol de México)",
-     "Pronóstico del clima en Mexicali hoy 23 de diciembre de 2026 (Debate)"
+     "Pronóstico del clima en Mexicali hoy 24 de diciembre de 2026 (Debate)"
     ]
    },
    {
     "tema": "combustible",
-    "volumen": "100+",
-    "volumen_min": 100,
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2026-12-23T23:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
      "CNE busca ampliar la trazabilidad de los combustibles (El Economista)",
      "¿Tienes tanque de gasolina para tu empresa? Este es el trámite que debes hacer antes de 2027 (El Financiero)"
-    ]
-   },
-   {
-    "tema": "24 de diciembre",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T22:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Tormenta de Nochebuena llega a 4 estados de México hoy, jueves 24 de diciembre 2026: en qué entidades habrá lluvias intensas con granizo (Ambito)",
-     "Así estará el clima hoy en CDMX (El Universal)"
     ]
    },
    {
@@ -520,6 +498,17 @@
     "titulares": [
      "Louis Tomlinson Brings ‘Away From Home Festival’ To Portugal’s Beaches In 2027 (That Eric Alper)",
      "Louis Tomlinson’s Sister Daisy Is Pregnant, Expecting Her First Baby with Partner Ryan Viggars (People.com)"
+    ]
+   },
+   {
+    "tema": "stephen curry",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T22:30:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Game 29 wrap: Warriors punt DAL game, rest Steph / Dray / Horford; Podz 29 not enough (Dub Nation HQ)",
+     "Stephen Curry Ruled Out Against Mavericks With Right Elbow Injury (Fanatik)"
     ]
    },
    {
@@ -535,8 +524,8 @@
    },
    {
     "tema": "super luna llena",
-    "volumen": "5000+",
-    "volumen_min": 5000,
+    "volumen": "2000+",
+    "volumen_min": 2000,
     "desde": "2026-12-23T22:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
@@ -545,14 +534,25 @@
     ]
    },
    {
-    "tema": "estadísticas de jugadores de partidos de clippers contra golden state warriors",
+    "tema": "clima los mochis",
     "volumen": "200+",
     "volumen_min": 200,
+    "desde": "2026-12-23T22:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Pronóstico del clima en Los Mochis hoy 24 de diciembre de 2026 (Debate)",
+     "Clima en Los Mochis: pronostican lluvias ligeras y fuertes rachas de viento para este martes 22 de diciembre (Luz Noticias)"
+    ]
+   },
+   {
+    "tema": "estadísticas de jugadores de partidos de clippers contra golden state warriors",
+    "volumen": "100+",
+    "volumen_min": 100,
     "desde": "2026-12-23T22:00:00-08:00",
     "deporte_probable": true,
     "titulares": [
      "Clippers 114-109 Warriors (Dec 23, 2026) Game Recap (ESPN)",
-     "Stephen Curry reaches 27,000 points in his NBA career (KarloBag.eu)"
+     "Stephen Curry passes Hakeem Olajuwon, DeMar DeRozan on all-time scoring list (NBA.com)"
     ]
    }
   ]
