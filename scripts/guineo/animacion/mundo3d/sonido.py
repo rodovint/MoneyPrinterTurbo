@@ -48,7 +48,16 @@ def risas(z):
     n=float(z);o=hinchada(max(1.6,n))[:int(n*S)]*.5;o=o*env(len(o),.2,.4)
     for b in np.arange(.3,n-1.8,1.5):q=risa()*.35;j=int(b*S);q=q[:len(o)-j];o[j:j+len(q)]+=q
     return o
-FX.update(dron=dron,lluvia=lluvia,viento=viento,canon=canon,bala=bala,choque=choque,pala=pala,calida=calida,final=final,risas=risas)
+def maullido(z):
+    d=.75*float(z);t=T(d);u=t/d;f=430+390*np.sin(np.pi*np.minimum(1,u*1.25))**1.3-150*u;ph=2*np.pi*np.cumsum(f)/S;w=sum(np.sin(k*ph)/k**.8 for k in range(1,14));m=u.clip(0,1)
+    return (bp(w,700,1500)*(1-m*.6)+.8*bp(w,1800,3200)*np.sin(np.pi*m)+.4*w*.3)*np.minimum(1,t/.06)*np.minimum(1,(d-t)/.18)*.55
+def grillos(z):n=float(z);t=T(n);return np.sin(2*np.pi*4300*t)*(np.sin(2*np.pi*31*t).clip(0)**2)*((t*1.7)%1<.45)*.5*env(len(t),.3,.3)
+def fuegos(z):
+    n=float(z);o=bp(nz(n),120,900)*.5*env(len(T(n)),.3,.2)
+    for _ in range(int(n*16)):j=int(R.uniform(0,n-.05)*S);q=bp(nz(.03),1500,8000)*np.exp(-T(.03)*180)*R.uniform(.5,2.2);o[j:j+len(q)]+=q[:len(o)-j]
+    return o
+def ollas(_):t=T(.3);b=R.uniform(.92,1.1);return sum(np.sin(2*np.pi*f*b*t)*np.exp(-t*q)/k for f,q,k in((740,16,1.6),(1390,20,2),(2210,26,2.4),(3380,34,3)))*.8+bp(nz(.3),1200,5000)*np.exp(-t*90)*.6
+FX.update(maullido=maullido,grillos=grillos,fuegos=fuegos,ollas=ollas,dron=dron,lluvia=lluvia,viento=viento,canon=canon,bala=bala,choque=choque,pala=pala,calida=calida,final=final,risas=risas)
 LUG=any(e[0]=='lugubre' for e in ev);ev=[e for e in ev if e[0]!='lugubre']
 o=np.zeros(int(D*S)+3*S);add=lambda a,t,g:o.__setitem__(slice(int(t*S),int(t*S)+len(a)),o[int(t*S):int(t*S)+len(a)]+a[:max(0,len(o)-int(t*S))]*g)
 n=[262,330,392,440,392,330,294,392];b=60/112/2
