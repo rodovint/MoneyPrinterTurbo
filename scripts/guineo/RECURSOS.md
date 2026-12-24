@@ -858,3 +858,15 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 ## Futbolistas 3D estilo anime y goles recreados (Mui, 23/12/2026)
 - Mui pidió caras más estéticas y detalles pequeños, y mandó la referencia lotes/img/referencias/futbolista-anime-mui.jpg: ese es el estilo de los personajes 3D de Guineo (antes: muñecos redondos).
 - Idea suya: combinar imágenes 2D con 3D para mostrar goles de los que no hay clip. Motor en scripts/guineo/animacion/mundo3d (LEEME.md, historias/gol-chilena.js). Siempre con el rótulo RECREACIÓN.
+
+## UN SOLO agente: temas + tendencias + reels (Mui, 24/12/2026, corrección)
+- Error de Claude: el agente de tendencias del 22/12 callaba si no veía "señal fuerte", hacía 1 sola búsqueda y no buscaba efemérides. El 24/12, a la misma hora y con el mismo radar, dijo "sin novedad" y el de noticias propuso 8 temas.
+- Desde el 24/12 hay UN solo agente ("Guineo · Temas, tendencias y reels") a las 6:28, 12:28, 16:28 y 20:28. NUNCA termina en silencio: mañana hasta 10 temas + 1–2 formatos + efeméride; las demás rondas, los 3–5 mejores temas NUEVOS y la 🔥 ALERTA si la hay.
+- No se descarta un tema por no tener ecuatorianos si es enorme (el 24/12 los dos agentes se perdieron el título de Cristiano y sus 992 goles, con 34 medios).
+- Lo que queda en "vigilar" se vuelve a revisar en la ronda siguiente.
+- El radar (radar.py) trae ahora noticias_ecuador primero, noticias_mundo y otros_ecuador, mira 15 h en la mañana y 8 h el resto del día, y marca "ya_propuesto". GitHub se salta horas de la Action: cada ronda la lanza ella misma.
+- Efemérides: lotes/efemerides/banco.json (por MM-DD, con fuente y estado). Mirar hoy Y mañana, para producir con un día de anticipación. Lo que se verifique se agrega al banco.
+
+## Revisar y corregir ANTES de entregar (Mui, 24/12/2026 — TODOS los proyectos y agentes)
+- Claude revisa su propio trabajo antes de entregarlo y corrige lo que encuentre; Mui no tiene que ser quien descubra el error. Se prueba con datos reales, se mira el resultado final (video, imagen, código corriendo, lista de temas) y recién ahí se entrega.
+- Si algo no se pudo probar, se dice claramente en la entrega.
