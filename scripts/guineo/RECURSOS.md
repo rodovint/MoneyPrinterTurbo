@@ -891,3 +891,9 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 - En la nube, la capa Remotion necesita REMOTION_CHROME=/opt/pw-browsers/chromium_headless_shell (si no, el reel sale sin subtítulos animados).
 - Enumeraciones: los nombres se apilan de abajo hacia arriba, así ninguno pasa por encima de otro al caer.
 - Soldados de 1914 en mundo3d/heroe.js: opciones `abrigo`, `gorro` ('plato' británico, 'aleman'), `manga` y `pantalon`. Historia: historias/tregua-1914.js.
+
+## Tono de Guineo Animación según la historia (corrección de Mui, 24/12/2026)
+- La estética sigue el PESO de la historia: una guerra, tragedia o drama nunca va alegre, limpia ni con adornos (nada de árboles de Navidad, nieve de postal, cielos celestes ni caras sonrientes). Barro, humo, lluvia, ruina, colores apagados, caras tensas y sucias.
+- El contraste cuenta la historia: todo lúgubre y el color, la luz y las sonrisas se abren SOLO en el momento del fútbol; después vuelve lo oscuro. La portada lleva el mismo tono (en dramas, a pantalla completa y oscura, sin bloques amarillo y verde).
+- Sin sangre ni cadáveres en pantalla. En historias de 1914 no hay gas ni máscaras (el gas llegó en abril de 1915): el humo es de artillería.
+- Motor 3D: `heroe.js` acepta `barro` (0 a 1: tiznes, ojeras, abrigo sucio) y `gorro.tipo:'pico'` (casco prusiano). Arreglados los puntos de la mandíbula en el infinito (barra negra de perfil) y el hueco negro de las axilas.
