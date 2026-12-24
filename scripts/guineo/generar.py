@@ -27,6 +27,7 @@ PALETAS = {
     "barcelona": {"fondo": "#FFD100", "texto": "#111111"},       # amarillo y negro
     "liga": {"fondo": "#FFFFFF", "texto": "#C8102E"},            # blanco y rojo (LDU)
     "ldu": {"fondo": "#FFFFFF", "texto": "#C8102E"},
+    "liga de quito": {"fondo": "#FFFFFF", "texto": "#C8102E"},
     "idv": {"fondo": "#1F6FC5", "texto": "#0A0A0A"},             # azul y negro (rayados)
     "independiente del valle": {"fondo": "#1F6FC5", "texto": "#0A0A0A"},
     "aucas": {"fondo": "#D71920", "texto": "#FFD200"},           # rojo y amarillo

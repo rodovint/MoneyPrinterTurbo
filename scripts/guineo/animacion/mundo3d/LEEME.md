@@ -44,3 +44,12 @@ Viene del partido 3D de El Profe: césped con briznas, sombra de contacto, brill
 - Con niebla clara de día (toma del 1-1 en `gatos-racing`) lava los colores: ahí ajustar la niebla o dejarlo apagado.
 - Costo: `gol-chilena` (14 s) tardó 8 min 16 s en 2 núcleos.
 - No sirve para reels de noticias con foto o clip real: solo actúa sobre escenas 3D.
+
+## Ambiente según el partido (`ambiente.js`, regla de Mui 24/12/2026)
+Toda recreación lleva el ambiente de SU partido: la mayoría de la gente con los colores del local y un sector con los de la visita. Nunca una tribuna genérica.
+- En `historias/gol-chilena.js` se cambia solo `PARTIDO={local,visita,hora:'noche|tarde|dia',gol:'local|visita',visitantes:.12}`. Para probar otro cruce sin tocar nada: `grabar.py gol-chilena --partido "orense|emelec|tarde|visita"`.
+- De ahí salen gente, banderas, trapos, humo, luz, uniformes, papelitos y pizarra. Al gol salta solo la hinchada que lo hizo; la otra queda quieta.
+- Los colores vienen de `PALETAS` en `generar.py`. Club que no está: agregarlo ahí (si falta, el motor avisa y para).
+- En otra historia: `const A=await ambiente(E,{local,visita,hora,parteVisita})` y en cada cuadro `A.actuar(t,{local:0..1,visita:0..1})`. `lugarVisita` (grados) mueve el sector visitante; `trapos` cambia los textos.
+- ANTES de recrear, comprobar con fuente: quién fue local, día u hora, si hubo hinchas visitantes (si no, `visitantes:0`), y el uniforme de ese año. El uniforme automático es liso con los 2 colores: el real se pone a mano en `uni`. Cancha neutral: `visitantes:.5`.
+- El estadio es genérico; para uno real hacen falta fotos.
