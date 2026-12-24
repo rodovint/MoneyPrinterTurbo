@@ -19,10 +19,15 @@ for i,g in enumerate(G):
     T+=g.get('pausa',.32) if i else 0;d=len(v)/S;j=int(T*S);pista[j:j+len(v)]+=v
     # palabras: peso por letras (cifras por su lectura) y las comas y puntos se anclan a los silencios reales
     P=g['texto'].split();D=g.get('dicho',g['texto']).split();L=[]
-    q=0
-    for w in P:
+    q=0;lim=lambda z:re.sub(r'[^\wáéíóúñü]','',z.lower())
+    for m,w in enumerate(P): # cada cifra dura lo que tarda en leerse: se toman las palabras de 'dicho' hasta la siguiente palabra comun
         n=1
-        if re.search(r'\d',w) and len(D)!=len(P):n=1+len(D)-len(P) if sum(bool(re.search(r'\d',z)) for z in P)==1 else 1
+        if re.search(r'\d',w):
+            sig=next((lim(z) for z in P[m+1:] if not re.search(r'\d',z)),None);dig=sum(bool(re.search(r'\d',z)) for z in P[m+1:m+2])
+            fin=next((k for k in range(q+1,len(D)) if lim(D[k])==sig),len(D)) if sig else len(D)
+            if dig: # dos cifras seguidas: corta en la coma
+                fin=next((k+1 for k in range(q,fin) if D[k].endswith(',')),fin)
+            n=max(1,fin-q)
         L.append(sum(len(z) for z in D[q:q+n])+1.5);q+=n
     on=tramos(v);sil=[];z=0
     for m,o in enumerate(np.append(on,True)):
@@ -31,9 +36,11 @@ for i,g in enumerate(G):
             z=m+1
     cor=[m for m,w in enumerate(P[:-1]) if re.search(r'[.,:;?!]$',w)];tot=sum(L);ac=np.cumsum(L)
     ini,fin=.03,d-.08;an=[(-1,ini,ini)]
-    for m in cor:
-        esp=ini+(fin-ini)*ac[m]/tot;s=[y for y in sil if abs((y[0]+y[1])/2-esp)<.75 and y[0]>an[-1][2]+.1]
-        if s:y=min(s,key=lambda y:abs((y[0]+y[1])/2-esp)-(y[1]-y[0]));an.append((m,y[0],y[1]))
+    esp={m:ini+(fin-ini)*ac[m]/tot for m in cor};usa={}
+    for y in sorted(sil,key=lambda y:y[0]-y[1]): # la pausa mas larga elige primero su signo mas cercano, sin cruzar el orden
+        ce=(y[0]+y[1])/2;op=[m for m in cor if m not in usa and abs(esp[m]-ce)<.8 and all((m<k)==(ce<sum(z)/2) for k,z in usa.items())]
+        if op:usa[min(op,key=lambda m:abs(esp[m]-ce))]=y
+    an+=[(m,*usa[m]) for m in sorted(usa)]
     an.append((len(P)-1,fin,fin));W=[]
     for (m0,_,t0),(m1,t1,_) in zip(an,an[1:]):
         l=np.array(L[m0+1:m1+1]);e=t0+(t1-t0)*np.concatenate([[0],np.cumsum(l)/l.sum()]);W+=[[round(float(T+x),3),round(float(T+y),3)] for x,y in zip(e,e[1:])]

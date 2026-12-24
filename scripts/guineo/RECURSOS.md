@@ -907,3 +907,7 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 - En su lugar, una forma natural de invitar a comentar, distinta en cada video y ligada al tema: globo de comentario a medio escribir para completar ("Hoy le doy tregua a…"), una duda real o una anécdota propia. Función `comenta()` en `historias/tregua-1914.js`. Dejarla al menos 3 s en pantalla.
 - Las opciones A/B con nombres (dos jugadores, dos equipos) sí pueden mostrarse cuando la pregunta las necesita.
 - `grabar.py <historia> --desde N --voz voz.wav` regraba solo desde el segundo N y reutiliza el resto (6 min en vez de 20).
+- **Los 7 gatos de Racing (24/12/2026, sale el 27/12):** `historias/gatos-racing.js`, 24 tomas en 46 s. Reutilizable: `relato.js` (subtítulos, títulos, sello, globo de comentario, cierre), gato negro, luna, arco, tribuna con hinchas, antorchas, hoguera, copa, sillón y papelitos. Sonidos nuevos: maullido, grillos, fuegos, ollas.
+- Leyendas: sello LEYENDA en pantalla y "dicen" o "cuenta la leyenda" en la voz. Animales siempre vivos. Crisis políticas: humo, fuego y cacerolas; nunca represión ni caras de políticos.
+- `voces.py`: las cifras se miden por cómo se leen ("dicho") y la pausa más larga elige su signo; revisar en su salida que cada ancla caiga donde se respira.
+- Regrabar con `--desde` siempre en segundo plano: 18 s de video tardan unos 11 min.

@@ -76,7 +76,7 @@ export default async function(){await cargarHeroe();const F0=(await(await fetch(
  [7,.52,'d',(q,d,t)=>{cancha.visible=gr.visible=true;lun(1.6,4.6,6.5);GA[6].pone(0,0,.4,.15,1,t);cama(q,d,[-.4,.75,4.8,0,.6,.2,38],[.15,.7,3.4,0,.52,.3,36])},{a:['d','n',.35,1]}],
  [8,0,'n',(q,d,t)=>{gr.visible=true;GA[6].pone(-.3,0,.6,.3,.72,t);bal.visible=true;bal.position.set(.32,.13,.7);bal.rotation.set(.4,t*.3,.2);cama(q,d,[.4,.6,4.6,.0,.8,0,40],[-.3,.62,4.3,.0,.8,0,40])},{cta:1}],
  [9,0,'n',(q,d,t)=>{gr.visible=true;pos(F[2],-.5,-.05,.85,P({cx:.38,cy:-.1,ceja:.8+.1*Math.sin(t*3),parp:.95,risa:-.35,boca:.12,inc:.1,bIx:-.2,bDx:-.3,y:.01*Math.sin(t*3)}));GA[6].pone(.55,0,.35,-.75,.95,t);cama(q,d,[.25,.8,5.3,0,.8,0,40],[-.15,.85,5.0,0,.8,0,40])}]];
- const T0=inicio(S),FIN=F0.fin+1.1,DUR=FIN+.5,en=(X,Yy,Z)=>{const v=new T.Vector3(X,Yy,Z).project(cam);return[(v.x+1)*W/2,(1-v.y)*H/2]};
+ const T0=inicio(S),FIN=F0.fin+.9,DUR=FIN+.5,en=(X,Yy,Z)=>{const v=new T.Vector3(X,Yy,Z).project(cam);return[(v.x+1)*W/2,(1-v.y)*H/2]};
  function dibujar(t){if(t>=FIN){x.drawImage(portada,0,0,W,H);return}let n=0;while(n<S.length-1&&t>=T0[n+1])n++;const[fr,,lu,fn,o={}]=S[n],q=t-T0[n],d=(T0[n+1]??FIN)-T0[n];let l=L[lu];if(o.a)l=mix(L[o.a[0]],L[o.a[1]],io(p(q/d,o.a[2],o.a[3])));TO.forEach(z=>z.visible=false);[...GA,...PL,...ant,olla,bal,cancha,gr,pc,pk,fosa,luna,ca,copa,si,...pap,...fg].forEach(z=>z.visible=false);luz.forEach(z=>z.intensity=0);fi=0;PA.visible=lu!='f'&&lu!='t';CA.visible=!PA.visible;contorno(lu=='d'?.0044:.0036);
   cielo(l.c);E.amb.color.set(l.ac);E.amb.groundColor.set(l.ag);E.amb.intensity=l.amb;E.sol.color.set(l.sc);E.sol.intensity=l.sol;E.sol.position.set(...l.sp);E.rell.intensity=l.rel;s.fog=new T.Fog(l.nie,l.n0,l.n1);if(o.gr)gr.visible=true;fn(q,d,t);
   humo.forEach(m=>{const[X,h,z,k,f,v]=m.u;m.position.set(((X+t*v*2+8)%16+16)%16-8,h+(lu=='f'?1.2:0)+.2*Math.sin(t*.5+f),z);m.scale.setScalar(k*(1+.1*Math.sin(t*.4+f)));m.material.opacity=l.hum;m.material.color.set(l.hc)});
@@ -93,7 +93,7 @@ export default async function(){await cargarHeroe();const F0=(await(await fetch(
   if(fr==4&&n<12){tit('1998',165,t-T_(4)-.1,'golpe',210,C);tit('15.000 HINCHAS',325,t-pal(4,/^15/),'cae',122)}if(n==12)tit('NI ASÍ',240,t-pal(4,/^Ni/),'golpe',230);
   if(n==13||n==14){tit('DICIEMBRE',200,t-T_(5)-.2,'letras',150,C);tit('2001',385,t-pal(5,/^2001/)+.1,'golpe',250)}
   if(o.pres){const k=Math.min(5,1+Math.floor(q/d*5.4));tit(''+k,250,q-(k-1)*d/5.4,'golpe',320);tit(k==1?'PRESIDENTE':'PRESIDENTES',465,q,'abre',130,C)}
-  if(n==16)tit('27 DE DICIEMBRE',230,t-pal(6,/^día/),'cae',170,C);if(n==17)tit('¡CABEZAZO!',215,q-.8,'golpe',200);if(n==18){const u=t-pal(6,/^1-1/);if(u>0)tit('1-1',250,u,'golpe',320);else tit('¡GOL!',250,q,'golpe',280)}
+  if(n==17){if(q<.8)tit('27 DE DICIEMBRE',215,q+.12,'golpe',170,C);else tit('¡CABEZAZO!',215,q-.8,'golpe',200)}if(n==18){const u=t-pal(6,/^1-1/);if(u>0)tit('1-1',250,u,'golpe',320);else tit('¡GOL!',250,q,'golpe',280)}
   if(n==19||n==20){const u=t-pal(7,/camp/);if(u<0)tit('35 AÑOS DESPUÉS',230,q,'abre',170,C);else tit('¡CAMPEÓN!',235,u,'golpe',240)}if(n==21)tit('¿Y EL 7.º GATO?',240,q-.25,'cae',180);
   if(o.cta)sigue(q,t-pal(8,/^sigue/));
   if(fr==9){tit('¿CREES EN',200,t-T_(9)+.05,'cae',150,C);tit('LAS MALDICIONES?',370,t-T_(9)-.4,'cae',170);comenta('La maldición de mi equipo es…',1590,t-T_(9)-D_(9)*.62)}

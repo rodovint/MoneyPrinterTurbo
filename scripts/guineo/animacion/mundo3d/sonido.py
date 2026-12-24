@@ -70,7 +70,7 @@ for k,t,g in ev:
 if len(sys.argv)>3:
     v=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',sys.argv[3],'-ac','1','-ar',str(S),'-f','f32le','-'],stdout=subprocess.PIPE,check=True).stdout,'f4');o*=.45
     if LUG: # el fondo se agacha con la voz: unos 10 dB por debajo; en los huecos vuelve la guerra
-        o=np.tanh(o*1.1)*.5;w=np.sqrt(np.convolve((v/np.abs(v).max())**2,np.ones(4800)/4800,'same'));h=np.convolve((w>.03).astype(float),np.ones(9600)/9600,'same').clip(0,1);n0=min(len(o),len(h));o[:n0]*=1-.48*h[:n0]
+        o=np.tanh(o*1.1)*.5;w=np.sqrt(np.convolve((v/np.abs(v).max())**2,np.ones(4800)/4800,'same'));h=np.convolve((w>.03).astype(float),np.ones(9600)/9600,'same').clip(0,1);n0=min(len(o),len(h));o[:n0]*=1-.3*h[:n0]
         v=np.tanh(v/np.abs(v).max()*1.5)
     add(v/np.abs(v).max(),0,1)
 o=o[:int(D*S)];o[-S//4:]*=np.linspace(1,0,S//4);o/=np.abs(o).max()/.85;wavfile.write(C+'/mezcla.wav',S,(o*32767).astype('int16'))
