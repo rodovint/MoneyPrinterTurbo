@@ -1,7 +1,7 @@
 #!/bin/bash
-# 24/12: voces de preciado-emelec y once-emelec-2027 (clon ec-v6 de Mui + Andrea).
+# 24/12: voces de caicedo-barca e ibarra-navidad (clon ec-v6 de Mui + Andrea).
 set -e
-L="preciado-emelec once-emelec-2027"
+L="caicedo-barca ibarra-navidad"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
 guardar() { rm -rf scripts/guineo/remotion/node_modules; for i in $L; do mkdir -p cinecode/out/voces-$i/clon; cp /tmp/v/$i/audio/clon/*.wav cinecode/out/voces-$i/clon/ 2>/dev/null || true; done; }
