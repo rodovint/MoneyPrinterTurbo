@@ -1,0 +1,131 @@
+[
+ {
+  "titulo": "Emelec y la urna del sábado",
+  "etiqueta": "EMELEC · ASAMBLEA SAD",
+  "club": "emelec",
+  "franja": [
+   "SÁBADO 26 · 09:00",
+   "ESTADIO CAPWELL",
+   "DECRETO 572"
+  ],
+  "escenas": [
+   {
+    "texto": "El futuro de Emelec cabe este sábado, dentro de una urna.",
+    "voz": "mui",
+    "foto": "img/2026-12-24/emelec-urna-portada.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "EMELEC|VA A LA URNA",
+     "sobre": "ASAMBLEA DE SOCIOS",
+     "fecha": "26.12.2026",
+     "pie": "SÁBADO · 09:00"
+    },
+    "resaltar": [
+     "urna"
+    ]
+   },
+   {
+    "texto": "Los socios votarán si el club se convierte en Sociedad Anónima Deportiva.",
+    "voz": "andrea",
+    "foto": "img/2026-12-24/capwell.jpg",
+    "credito": "Foto: ANDES · Wikimedia Commons (CC BY-SA)",
+    "movimiento": "paneo_der",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "¿DE CLUB A SAD?",
+     "sobre": "LA PREGUNTA"
+    },
+    "sticker": "pregunta",
+    "transicion": "barrido",
+    "resaltar": [
+     "Anónima"
+    ],
+    "hora": "SÁB 26 · 09:00"
+   },
+   {
+    "texto": "El 4 de diciembre fueron apenas 107 de 2.727, y la asamblea no se instaló.",
+    "voz": "andrea",
+    "dicho": "El cuatro de diciembre fueron apenas ciento siete de dos mil setecientos veintisiete, y la asamblea no se instaló.",
+    "video": "privado/puntos-a.mp4",
+    "transicion": "zoom"
+   },
+   {
+    "texto": "Pero ayer se firmó un decreto, y la cuenta ya no es la misma.",
+    "voz": "mui",
+    "foto": "img/emelec-contrato.png",
+    "movimiento": "subir",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "DECRETO 572",
+     "sobre": "FIRMADO EL 23/12"
+    },
+    "destello": true,
+    "transicion": "flash",
+    "resaltar": [
+     "decreto"
+    ]
+   },
+   {
+    "texto": "El 572 calcula el respaldo sobre los votos de quienes asistan, y no sobre todo el padrón.",
+    "voz": "andrea",
+    "dicho": "El quinientos setenta y dos calcula el respaldo sobre los votos de quienes asistan, y no sobre todo el padrón.",
+    "video": "privado/puntos-b.mp4",
+    "transicion": "barrido",
+    "resaltar": [
+     "asistan"
+    ]
+   },
+   {
+    "texto": "Dicho en fácil, el que se queda en casa no pesa.",
+    "voz": "mui",
+    "foto": "img/2026-12-24/emelec-urna-sillas.png",
+    "movimiento": "zoom_out",
+    "suspenso": true,
+    "transicion": "glitch",
+    "resaltar": [
+     "casa"
+    ],
+    "sticker": "equis"
+   },
+   {
+    "texto": "Ojo: el porcentaje lo pone el estatuto, y la norma rige al publicarse en el Registro Oficial.",
+    "voz": "andrea",
+    "transicion": "rota",
+    "resaltar": [
+     "estatuto",
+     "Registro"
+    ],
+    "video": "privado/letra.mp4"
+   },
+   {
+    "texto": "Sigue a Guineo Comunicaciones para entender lo que se juega fuera de la cancha.",
+    "voz": "andrea",
+    "foto": "img/2026-12-24/emelec14-hinchas.jpg",
+    "credito": "Foto: ANDES · Wikimedia Commons (CC BY-SA)",
+    "movimiento": "paneo_der",
+    "hinchada": true,
+    "transicion": "flash",
+    "resaltar": [
+     "Guineo",
+     "Comunicaciones"
+    ]
+   },
+   {
+    "texto": "Si fueras socio, ¿le dirías que sí a este cambio?",
+    "voz": "mui",
+    "foto": "img/2026-12-24/emelec-urna.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "titular",
+     "texto": "MI EMELEC NECESITA…",
+     "sobre": "COMPLETA LA FRASE"
+    },
+    "transicion": "barrido",
+    "resaltar": [
+     "socio"
+    ]
+   }
+  ]
+ }
+]
