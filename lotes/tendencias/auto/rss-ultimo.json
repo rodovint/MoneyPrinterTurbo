@@ -1,8 +1,19 @@
 {
- "fecha": "2026-12-24T06:55-05:00",
+ "fecha": "2026-12-24T06:59-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
+   {
+    "tema": "justicia",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-23T20:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "El Ministerio de Justicia aporta un Manual de Prevención LA/FT/FP al informe argentino ante el GAFI (Argentina.gob.ar)",
+     "¿Un libro de vampiros inspiró un feminicidio? Escritor mexicano es detenido por apología del delito (Diario Extra)"
+    ]
+   },
    {
     "tema": "submarino nuclear",
     "volumen": "100+",
@@ -18,8 +29,8 @@
     "desde": "2026-12-23T20:00:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Warriors vs. Clippers player grades: Steph Curry and Brandin Podziemski star, everyone else struggles (Golden State Of Mind)",
-     "NBA: Golden State Warriors at Los Angeles Clippers (Reuters Connect)"
+     "NBA: Golden State Warriors at Los Angeles Clippers (Reuters Connect)",
+     "Steph Curry, Draymond Green WILL play for Warriors against Clippers (Golden State Of Mind)"
     ]
    },
    {
@@ -94,17 +105,6 @@
     "titulares": [
      "Nair Tiknizyan among the best players in Olympiacos vs AEK derby (Sportaran)",
      "Olympiakos Piraeus: matches, results and players (Tu Futbolero)"
-    ]
-   },
-   {
-    "tema": "ley",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-23T10:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Asamblea aprueba alivio financiero para los afectados por el fenómeno El Niño (Asamblea Nacional del Ecuador)",
-     "¿Cuánto te descontarán de tus décimos desde 2027 tras la aprobación de la Ley de Alivio Financiero? (Teleamazonas)"
     ]
    }
   ],
@@ -194,7 +194,7 @@
     "deporte_probable": false,
     "titulares": [
      "The six best Clint Eastwood films (The Economist)",
-     "Clint Eastwood’s net worth as Hollywood legend leaves behind vast fortune (The Independent)"
+     "Clint Eastwood’s cause of death at 96 confirmed by coroner (The Independent)"
     ]
    },
    {
@@ -239,8 +239,8 @@
     "desde": "2026-12-24T03:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Repsol supera a Moeve en Canarias con la compra de 14 gasolineras al fondo JZI por más de 50 millones (El Economista)",
-     "Repsol compra dos gasolineras en Lanzarote (La Voz de Lanzarote)"
+     "Detenidos dos hombres por apuñalar presuntamente a otro para robarle una caja fuerte en Lanzarote (Canarias7)",
+     "Dos detenidos por acuchillar a un hombre en la calle en Teguise (Lanzarote) y robarle una caja fuerte con dinero (El Confidencial)"
     ]
    },
    {
@@ -278,13 +278,13 @@
    },
    {
     "tema": "xavier garcía albiol",
-    "volumen": "1000+",
-    "volumen_min": 1000,
+    "volumen": "2000+",
+    "volumen_min": 2000,
     "desde": "2026-12-24T03:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Una jueza de Badalona investiga a Albiol por sus declaraciones contra los migrantes del B9 (elDiario.es)",
-     "Un juzgado de Badalona pone la lupa sobre Albiol y sus ataques a los migrantes (Elplural.com)"
+     "La basura se acumula en las calles de Badalona por la huelga del servicio de limpieza (EL PAÍS)",
+     "La huelga de limpieza en Badalona provoca la acumulación de basura en contenedores a las puertas de Navidad (20 Minutos)"
     ]
    },
    {
@@ -322,13 +322,13 @@
    },
    {
     "tema": "partido popular",
-    "volumen": "500+",
-    "volumen_min": 500,
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-24T02:50:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "El PP admite que no sabe si Vox entrará en el Gobierno tras tantearle varias veces sin éxito y aleja el pacto hasta después de Reyes (20 Minutos)",
-     "Santiago Carbó, economista (COPE)"
+     "Última hora de la actualidad política, en directo: inicio de la legislatura, constitución de las Cortes y n... (ABC)",
+     "Un nuevo viejo Congreso (elDiario.es)"
     ]
    }
   ],
@@ -446,9 +446,31 @@
   ],
   "MX": [
    {
-    "tema": "lluvia",
+    "tema": "novena de aguinaldos 2026",
     "volumen": "100+",
     "volumen_min": 100,
+    "desde": "2026-12-24T03:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Día 9 de Novena de Navidad 2026: oraciones, gozos y villancicos para este 24 de diciembre (MARCA)",
+     "Día 8 de la Novena de Aguinaldos 2026: guía de oraciones, consideración, gozos y villancicos para el 23 de diciembre (El Tiempo)"
+    ]
+   },
+   {
+    "tema": "tiempo de hoy",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T03:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Temperaturas congelantes golpean Tucson y el sureste en Navidad; autoridades emiten recomendaciones (Univision)",
+     "Mount Lemmon amanece cubierto de nieve tras la segunda tormenta invernal en Tucson; acceso sigue restringido este 23 de diciembre solo para vehículos 4x4 o con cadenas (El Imparcial)"
+    ]
+   },
+   {
+    "tema": "lluvia",
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2026-12-24T03:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
@@ -490,6 +512,17 @@
     ]
    },
    {
+    "tema": "24 de diciembre",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-23T22:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Pronóstico del clima en Los Mochis hoy 24 de diciembre de 2026 (Debate)",
+     "Clima en Los Mochis: pronostican lluvias ligeras y fuertes rachas de viento para este martes 22 de diciembre (Luz Noticias)"
+    ]
+   },
+   {
     "tema": "louis tomlinson",
     "volumen": "100+",
     "volumen_min": 100,
@@ -520,39 +553,6 @@
     "titulares": [
      "Nochebuena y Navidad: ¿Por qué celebramos el 24 y 25 de diciembre y qué significa cada fecha? (ViveUSA.mx)",
      "Nochebuena: el origen y las tradiciones de esta fiesta (El Horizonte)"
-    ]
-   },
-   {
-    "tema": "super luna llena",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-23T22:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "La “luna fría” despide el año: así se ha visto la superluna más grande de 2026 (CNN en Español)",
-     "¿Cómo tomar la mejor foto de la Superluna con tu celular?; trucos clave para iPhone, Samsung y Xiaomi (El Universal)"
-    ]
-   },
-   {
-    "tema": "clima los mochis",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-23T22:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Pronóstico del clima en Los Mochis hoy 24 de diciembre de 2026 (Debate)",
-     "Clima en Los Mochis: pronostican lluvias ligeras y fuertes rachas de viento para este martes 22 de diciembre (Luz Noticias)"
-    ]
-   },
-   {
-    "tema": "estadísticas de jugadores de partidos de clippers contra golden state warriors",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-23T22:00:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Clippers 114-109 Warriors (Dec 23, 2026) Game Recap (ESPN)",
-     "Stephen Curry passes Hakeem Olajuwon, DeMar DeRozan on all-time scoring list (NBA.com)"
     ]
    }
   ]
