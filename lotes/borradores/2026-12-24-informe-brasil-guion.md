@@ -119,7 +119,7 @@ La lección es clara: el dinero te sube, pero no te sostiene si lo gastas mal. F
 ## 7. ¿Quién lo frena?
 Entonces, ¿quién frena a Brasil? Te dejamos 3 caminos.
 
-El primero es repartir mejor. Mientras la diferencia de ingresos sea de 25 a 1, el batacazo será la excepción.
+El primero es repartir mejor. Mientras la distancia económica sea de 25 a 1, el batacazo será la excepción.
 
 El segundo son reglas iguales para todos. En Brasil ya funciona una agencia de control financiero que revisa quién se atrasa con los pagos. Algo parecido en todo el continente evitaría que se gane a crédito.
 
