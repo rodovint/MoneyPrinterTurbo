@@ -128,7 +128,7 @@ Y el tercero es cuidar lo que ya funciona en casa: formar, vender bien y volver 
 No se trata de gastar como Flamengo, porque es imposible. Se trata de equivocarse menos.
 
 ## Cierre
-Volvamos a aquella noche de septiembre. 1 penal. Eso le faltó a un equipo de 12 millones para seguir con vida ante el campeón de América.
+Volvamos a aquella noche de septiembre. 1 penal. Esa fue toda la distancia entre un equipo de 12 millones y el campeón de América.
 
 Brasil tiene la billetera, los cupos y las copas. Pero cuando a uno de sus gigantes le toca un ecuatoriano en el sorteo, ya no sonríe.
 
@@ -143,8 +143,8 @@ Porque la historia, y esa noche en Quito, dicen otra cosa.
 ## Fuentes (verificadas 24/12/2026)
 - Liga 3-2 Palmeiras (16/9/2026), global 3-3, penales 4-3, 2 goles de Estrada en el descuento: Primicias, Expreso, Metro Ecuador, Teleamazonas. Final 28/11/2026, Sosa a pase de Arias: Claro Sports, VAVEL.
 - 8 seguidas, 26 a 25, 58 años: El Nacional, Yahoo. Ingresos, TV, ventas y deudas 2025: Sports Value. Ordenamiento de Flamengo: La Nación.
-- Presupuestos LigaPro 2026 (75,3 M en total; Liga 12 M; IDV 30 % a formativas): El Diario, Primicias. Boca 95-105 M: Crónica (el texto no nombra al club en el extracto: volver a mirar antes de ponerlo en pantalla).
-- Los 2 más caros de Palmeiras valen más que el plantel de Estudiantes: Planeta Grandt (blog; respaldar con Transfermarkt antes de la pantalla).
+- Presupuestos LigaPro 2026 (75,3 M en total; Liga 12 M; IDV 30 % a formativas): El Diario, Primicias. Boca 95-105 M: Crónica (confirmado: es Boca).
+- Los 2 más caros de Palmeiras valen más que el plantel de Estudiantes: CNN en Español con datos de Transfermarkt (41,6 + 32,9 M contra 59,9 M de dólares).
 - 10 ecuatorianos al inicio del Brasileirão 2026: El Diario, Radio Pichincha.
 - Sudamericana 2019-2026: La Nación, Conmebol, Wikipedia. Maracaná 2008 y 2009, Recopa 2009: El Comercio, ESPN.
 - Barcelona a Corinthians (3-2 global, 2025) y a Botafogo (2-1 global, 2026): Primicias, ESPN, El Gráfico. Liga a Botafogo y São Paulo (2025) y a Mirassol (2026): Primicias.
