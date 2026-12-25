@@ -118,7 +118,17 @@ Cuándo: gol o jugada importante sin clip disponible, o gol antiguo. Plantilla: 
 Estructura que funcionó: estadio lleno → recuperación → pase visto desde atrás → carrera de frente → remate en cámara lenta → red → reacción de las 2 hinchadas → pizarra en 3 pasos → por qué importa hoy.
 Reglas en RECURSOS.md ("Goles recreados en 3D"). Se graba sin laptop: Action `mundo3d.yml`; el mp4 y la hoja quedan en el Release `mundo3d`.
 
+### K. Mirar, corregir lo más falso y volver a mirar (idea de motion-studio, seeconever, MIT)
+Cuándo: Guineo Animación, Mundo 3D, goles recreados y aperturas de informes. No en noticias del día.
+1. Primero figuras grises con la cámara y los tiempos finales: si 6 cuadros no cuentan la historia, se cambia la cámara antes de decorar.
+2. Mirar 6 cuadros y anotar las 3 cosas MÁS FALSAS, en este orden: luz, contacto con el piso, tamaño, material, cámara, efectos. Corregir UNA por ronda, comparar antes y después, y deshacer si no mejora. Mínimo 3 rondas.
+3. Movimiento: el pie que pisa no se desliza; nada salta de un cuadro a otro salvo un golpe; tras un momento grande, pausa de 0,3 a 0,6 s.
+4. Peso: lo pesado arranca lento y tarda en parar; el golpe dura 1 a 3 cuadros y la reacción 8 a 20.
+5. Sonido: cada golpe lleva un clic corto y un cuerpo; los repetidos cambian un poco de tono y volumen; silencio antes del momento grande.
+No se instaló nada del repo. Quedan fuera Unreal, Genesis e Infinigen (piden otra computadora) y LYGIA (su licencia no permite uso comercial).
+
 ## 6. Estado
+- 25/12: receta K escrita; su medición de pies se probó en El Profe, todavía no en un reel.
 - 24/12: receta J probada con el gol de Mena (final de ida 2014). Sin datos de retención todavía.
 - 23/12: receta I probada con "Del barrio al estadio" (21 s, muestra sin publicar); recetas A, C y D con muestras cortas. Faltan datos de retención.
 - Recetas B, E, F, G y H: escritas, sin probar en un reel. La primera vez que se use una, anotar aquí fecha, video y resultado (retención y "se quedaron para mirar"). Si baja la retención frente a reels parecidos, se quita.
