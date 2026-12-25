@@ -1,0 +1,147 @@
+[
+ {
+  "titulo": "Barcelona SC: encebollado y a votar",
+  "etiqueta": "BARCELONA SC · ELECCIONES",
+  "club": "barcelona",
+  "franja": [
+   "SÁBADO 26 · 08:30",
+   "ESTADIO MONUMENTAL",
+   "4.068 SOCIOS HABILITADOS"
+  ],
+  "escenas": [
+   {
+    "texto": "Mañana hay desayuno gratis en el Monumental, pero con una condición.",
+    "voz": "mui",
+    "foto": "img/2026-12-25/portada-bsc-voto.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "ENCEBOLLADO|GRATIS Y A VOTAR",
+     "sobre": "BARCELONA SC · ELECCIONES",
+     "fecha": "25.12.2026",
+     "pie": "¿Cuál es la condición?"
+    },
+    "resaltar": [
+     "desayuno",
+     "gratis"
+    ]
+   },
+   {
+    "texto": "El menú: sánduche de chancho, de jamón y queso, o encebollado.",
+    "voz": "andrea",
+    "video": "privado/menu.mp4",
+    "transicion": "barrido",
+    "resaltar": [
+     "encebollado"
+    ]
+   },
+   {
+    "texto": "También sortean 3 televisores y 10 paquetes de cerveza.",
+    "voz": "andrea",
+    "dicho": "También sortean tres televisores y diez paquetes de cerveza.",
+    "foto": "img/2026-12-25/premios.png",
+    "movimiento": "subir",
+    "transicion": "zoom",
+    "resaltar": [
+     "3",
+     "10"
+    ]
+   },
+   {
+    "texto": "Invita la única lista, con Rafael Verduga y el orense Carlos Cueva.",
+    "voz": "andrea",
+    "foto": "img/2026-12-25/verduga-cueva.png",
+    "movimiento": "zoom_out",
+    "transicion": "rota",
+    "resaltar": [
+     "orense"
+    ]
+   },
+   {
+    "texto": "¿Y por qué tanto esfuerzo, si no tienen rival?",
+    "voz": "mui",
+    "foto": "img/2026-12-25/verduga-vertical.png",
+    "movimiento": "zoom_in",
+    "transicion": "glitch",
+    "suspenso": true,
+    "sticker": "pregunta",
+    "resaltar": [
+     "rival"
+    ]
+   },
+   {
+    "texto": "Porque sin 2.035 socios presentes, no hay elección.",
+    "voz": "mui",
+    "dicho": "Porque sin dos mil treinta y cinco socios presentes, no hay elección.",
+    "foto": "img/reels-1412/urna.png",
+    "movimiento": "paneo_der",
+    "transicion": "flash",
+    "destello": true,
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "2.035",
+     "texto": "SOCIOS O NADA"
+    },
+    "resaltar": [
+     "socios"
+    ]
+   },
+   {
+    "texto": "En 2024 votaron apenas 1.858.",
+    "voz": "andrea",
+    "dicho": "En dos mil veinticuatro votaron apenas mil ochocientos cincuenta y ocho.",
+    "video": "privado/barras.mp4",
+    "transicion": "barrido",
+    "resaltar": [
+     "1.858"
+    ]
+   },
+   {
+    "texto": "Si a las 09:00 falta gente, todo pasa para 2027.",
+    "voz": "andrea",
+    "dicho": "Si a las nueve de la mañana falta gente, todo pasa para dos mil veintisiete.",
+    "foto": "img/bsc-urna.png",
+    "movimiento": "paneo_izq",
+    "transicion": "zoom",
+    "hora": "SÁB · 09:00",
+    "sticker": "alerta",
+    "resaltar": [
+     "2027"
+    ]
+   },
+   {
+    "texto": "Sigue a Guineo Comunicaciones para enterarte de lo que mueve al Ídolo.",
+    "voz": "andrea",
+    "foto": "img/fondos/rayos-amarillos.png",
+    "movimiento": "zoom_out",
+    "transicion": "rota",
+    "hinchada": true,
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/Barcelonasc.png",
+     "sobre": "GUINEO COMUNICACIONES",
+     "texto": "NOTICIAS TORERAS"
+    },
+    "resaltar": [
+     "Guineo",
+     "Comunicaciones"
+    ]
+   },
+   {
+    "texto": "¿Tú madrugarías por ese encebollado?",
+    "voz": "mui",
+    "foto": "img/2026-12-25/encebollado.png",
+    "movimiento": "subir",
+    "transicion": "flash",
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "COMPLETA LA FRASE",
+     "texto": "YO MADRUGO POR…"
+    },
+    "resaltar": [
+     "encebollado"
+    ]
+   }
+  ]
+ }
+]
