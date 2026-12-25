@@ -135,9 +135,9 @@ def revisar_reel(r, n, base):
         ult = plano(esc[-1].get("texto", ""))
         cola = plano(" ".join(x.get("texto", "") for x in esc[-2:]))
         if "?" in esc[-1].get("texto", "") and any(a in ult for a in ABIERTAS):
-            av.append(f"{pre}: la pregunta final es abierta; cerrada (sí/no, A/B o emoji) con las opciones en pantalla (07/12)")
-        if "?" in esc[-1].get("texto", "") and not esc[-1].get("opciones"):
-            av.append(f"{pre}: la pregunta final no tiene \"opciones\" en pantalla (ej. [\"SÍ\", \"NO\"]) (07/12)")
+            av.append(f"{pre}: la pregunta final es abierta; debe ser cerrada (07/12)")
+        if {plano(str(o)).strip() for o in (esc[-1].get("opciones") or [])} & {"si", "no"}:
+            av.append(f"{pre}: quitar las opciones SÍ / NO de la pantalla; solo van opciones con 2 nombres (Mui 24/12)")
         for e in esc:
             for campo in ("texto", "dicho"):
                 if re.search(r",?\s*\b(si|sí)\s+o\s+no\s*\?", e.get(campo) or "", re.I):

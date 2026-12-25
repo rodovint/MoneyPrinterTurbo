@@ -69,7 +69,7 @@ CAMPOS:
   · {"tipo": "escudo", "escudo": "img/escudos/emelec.png", "texto": "…", "sobre": "…"}
   · (12/12) {"tipo": "estadisticas", "sobre": "ESTADÍSTICAS DEL PARTIDO", "local": {"nombre": "BOCA", "color": "#0B3D91", "escudo": "img/escudos/boca.png"}, "rival": {"nombre": "RIVER", "color": "#D71920", "color2": "#FFFFFF", "escudo": "img/escudos/river-plate.png"}, "filas": [["POSESIÓN", "58%", "42%"], ["REMATES", 14, 7], ["xG", "1,84", "0,61"]], "fuente": "API-Football"}  → barras local | rival (máx. 5 filas; un dato vacío no se pone, nunca como 0)
   · (12/12) {"tipo": "tabla", "sobre": "LIGAPRO · FECHA 15", "destacar": "Orense", "filas": [[1, "Liga de Quito", 34, 15], [2, "Independiente del Valle", 32, 12], [4, "Orense", 28, 4]], "fuente": "API-Football"}  → pos, equipo, puntos, diferencia de gol (máx. 8 filas)
-  · (12/12) En la ÚLTIMA escena, si termina en pregunta: "opciones": ["SÍ", "NO"] (o ["A", "B"]) a nivel de escena → las opciones salen escritas en pantalla. El botón rojo "SÍGUENOS" sale solo en los últimos 3 s ("boton": false en el reel para quitarlo).
+  · (12/12) En la ÚLTIMA escena, si termina en pregunta: NO pongas "opciones": ["SÍ", "NO"] (Mui, 24/12: sobran). Solo si la pregunta es entre 2 nombres, "opciones": ["MENA", "BOLAÑOS"]. El botón rojo "SÍGUENOS" sale solo en los últimos 3 s ("boton": false en el reel para quitarlo).
   · {"tipo": "tv"} o {"tipo": "retro"}: jugada animada con estadio lleno. Formato:
     {"tipo": "tv", "titulo": "ASÍ FUE EL 1-0",
      "local": {"nombre": "ORENSE", "color": "#1E8A4C"}, "rival": {"nombre": "EMELEC", "color": "#0B4EA2"},
@@ -91,7 +91,7 @@ Antes de entregar, revisa: ¿el gancho revela el final? ¿la pregunta está al f
 - (Mui 07/12) REEL CON DECLARACIONES: si te paso un clip de alguien hablando (streamer, DT, exjugador, periodista), arma el guion INTERCALADO: mi frase → pedazo del clip con su voz (3–6 s, cita textual marcada "→ 🎬 CLIP X") → mi frase → otro pedazo… Gancho y pregunta final son míos. Verifica lo que reclama y muestra los dos lados. Detalles técnicos en RECURSOS.md, sección "REEL CON CLIPS DE DECLARACIONES".
 
 ## Cierre que consigue seguidores (Mui, 07/12 — obligatorio)
-- La pregunta final es CERRADA (sí/no, A/B o emoji) con las opciones escritas en pantalla y en la descripción.
+- La pregunta final es CERRADA, sin SÍ / NO en pantalla ni en la descripción (Mui, 24/12): invita a comentar con algo ligado al tema.
 - Antes o junto a la pregunta, una invitación a seguir a Guineo Comunicaciones según el tipo de video, SIN adelantar temas: "para más historias como esta", "para recordar más partidos como este", "para enterarte de partidos como estos". Cambia la frase en cada video.
 - Primera línea de la descripción de Facebook: nombre de la página y por qué seguirla.
 - Detalle completo en RECURSOS.md → "Convertir vistas en seguidores".

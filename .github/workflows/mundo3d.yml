@@ -1,0 +1,81 @@
+name: Guineo Mundo 3D
+
+# 24/12: graba una historia de scripts/guineo/animacion/mundo3d (goles recreados, dioramas) repartida en 8 máquinas.
+# La puede lanzar cualquier agente: no necesita la laptop. Deja <historia>.mp4 y hoja.jpg en el Release "mundo3d".
+#   gh api -X POST repos/rodovint/MoneyPrinterTurbo/actions/workflows/mundo3d.yml/dispatches -f ref=main -f 'inputs[historia]=mena-2014'
+on:
+  workflow_dispatch:
+    inputs:
+      historia:
+        description: "Nombre sin .js (ej. mena-2014, gol-chilena)"
+        required: true
+      voz:
+        description: "Voz en UNA pista, desde la raíz del repo (vacío = sin voz)"
+        default: ""
+      partido:
+        description: "Solo gol-chilena: local|visita|hora|quién hace el gol"
+        default: ""
+
+permissions:
+  contents: write
+
+env:
+  HISTORIA: ${{ inputs.historia }}
+  VOZ: ${{ inputs.voz }}
+  PARTIDO: ${{ inputs.partido }}
+  TRAMOS: 8
+
+jobs:
+  tramo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      matrix:
+        tramo: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Grabar una de 8 partes
+        working-directory: scripts/guineo/animacion/mundo3d
+        run: |
+          set -eo pipefail
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python3 -m venv /tmp/v && /tmp/v/bin/pip install -q playwright numpy scipy scikit-image
+          npm ci --no-audit --no-fund
+          /tmp/v/bin/python -I esculpir.py && /tmp/v/bin/python -I esculpir.py leve
+          A=(); [ -n "$VOZ" ] && A+=(--voz "$GITHUB_WORKSPACE/$VOZ"); [ -n "$PARTIDO" ] && A+=(--partido "$PARTIDO")
+          /tmp/v/bin/python -u grabar.py "$HISTORIA" --tramo ${{ matrix.tramo }}/$TRAMOS "${A[@]}" 2>&1 | tee /tmp/log.txt
+          ! grep -q '^ERROR' /tmp/log.txt
+          test -s salida/tramo-${{ matrix.tramo }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tramo-${{ matrix.tramo }}
+          path: |
+            scripts/guineo/animacion/mundo3d/salida/tramo-*.mp4
+            scripts/guineo/animacion/mundo3d/salida/sonidos.json
+          retention-days: 2
+
+  armar:
+    needs: tramo
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tramo-*
+          path: scripts/guineo/animacion/mundo3d/salida
+          merge-multiple: true
+      - name: Unir, sonido a -14 LUFS y hoja de contacto
+        working-directory: scripts/guineo/animacion/mundo3d
+        run: |
+          set -e
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python3 -m venv /tmp/v && /tmp/v/bin/pip install -q numpy scipy
+          for i in $(seq 0 $((TRAMOS-1))); do echo "file 'tramo-$i.mp4'"; done > salida/lista.txt
+          A=(); [ -n "$VOZ" ] && A+=("$GITHUB_WORKSPACE/$VOZ")
+          /tmp/v/bin/python -I sonido.py salida "salida/$HISTORIA.mp4" "${A[@]}"
+          ffmpeg -v error -y -i "salida/$HISTORIA.mp4" -vf "fps=1,scale=216:-1,tile=10x6" -frames:v 1 "salida/$HISTORIA-hoja.jpg"
+          gh release view mundo3d >/dev/null 2>&1 || gh release create mundo3d --prerelease --title "Mundo 3D" --notes "Videos 3D de Guineo (goles recreados e historias)."
+          gh release upload mundo3d "salida/$HISTORIA.mp4" "salida/$HISTORIA-hoja.jpg" --clobber

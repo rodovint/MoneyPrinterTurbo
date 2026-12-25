@@ -21,7 +21,7 @@ Al proponer el guion, una línea: "Recursos: principal … · apoyo … · por q
 | Previa | `partido` con hora | `tabla`, alineación | cifras sin fuente |
 | Datos del partido | `estadisticas` | `cifra` con `fichas`, `marcador` | más de 5 filas |
 | Resumen de año, torneo o jugador | receta A "Tu año en el fútbol" | `cifra`, `tabla`, confeti | colores o nombre de Spotify |
-| Efeméride (Rebobina) | jugada `retro` o `tv` | foto de Commons | estética de noticia |
+| Efeméride (Rebobina) | gol recreado en 3D (receta J) o jugada `retro` / `tv` | foto de Commons | estética de noticia |
 | Guineo Animación | Cine 3D (three.js) + receta C, o receta I (Mundo 3D) | receta D, efectos Lottie | tarjetas sobre escena fija |
 | Informe especial 16:9 | clips + escudos | Manim, apertura 3D, recetas D y E | fondo negro, misma pantalla > 2,5 s |
 | Personajes virales | motor 2D o Blender del repo | Rigby2D si hay dibujo por capas | caras o frases ofensivas |
@@ -30,7 +30,7 @@ Al proponer el guion, una línea: "Recursos: principal … · apoyo … · por q
 
 ## 3. Lo que ya está funcionando
 - **Datos:** conector API-Football (`futbol_*`) y football-docs. **Gráficos de datos:** dataviz.
-- **Motor:** `generar.py` + capa Remotion (karaoke, gancho, hora, SÍ/NO, SÍGUENOS) + movimiento de Cinetic + 14 Lottie propios + efectos, sonidos y transiciones de `guineo_fx.py`.
+- **Motor:** `generar.py` + capa Remotion (karaoke, gancho, hora, SÍGUENOS) + movimiento de Cinetic + 14 Lottie propios + efectos, sonidos y transiciones de `guineo_fx.py`.
 - **Imagen:** fotos de Commons, fotos de Mui, escudos (`lotes/img/escudos`), Dibujos de Cloudflare, arte-y-gifs (Trópico Tipográfico), guineo-miniaturas, portadas con IA externa.
 - **Clips:** descargar-videos (buzón de la laptop), ventana TV, cortes y tramos.
 - **Voz:** grabación de Mui, su clon (Chatterbox) y Andrea.
@@ -114,8 +114,11 @@ Cuándo: personaje 2D que se repite (canal de personajes virales). Exige un PNG 
 Cuándo: una historia con personaje, lugar y transformación (barrio que se vuelve estadio, club que nace, ascenso, sueño cumplido). Motor en `scripts/guineo/animacion/mundo3d/` (leer su LEEME.md). Fórmula: gancho con el personaje en acción → dice su frase → conflicto → acción que dispara el cambio → el lugar se transforma → revelación → pregunta. No usar en noticias del día.
 
 ### J. Gol recreado 2D + 3D
-Cuándo: gol o jugada importante sin clip disponible, o gol antiguo. Jugadores 3D estilo anime + tribuna, efectos y pizarra 2D. Modelo y reglas en `scripts/guineo/animacion/mundo3d/LEEME.md`. Rótulo RECREACIÓN obligatorio. Usar 3–6 s dentro del reel, no el video entero.
+Cuándo: gol o jugada importante sin clip disponible, o gol antiguo. Plantilla: `mundo3d/historias/mena-2014.js` (gol real, 20 s). Piezas listas: `cancha.js` (césped, arco, red, balón, vallas), `ambiente.js` (hinchadas, banderas y luz del partido), `cine.js` (acabado), `heroe.js` (jugadores).
+Estructura que funcionó: estadio lleno → recuperación → pase visto desde atrás → carrera de frente → remate en cámara lenta → red → reacción de las 2 hinchadas → pizarra en 3 pasos → por qué importa hoy.
+Reglas en RECURSOS.md ("Goles recreados en 3D"). Se graba sin laptop: Action `mundo3d.yml`; el mp4 y la hoja quedan en el Release `mundo3d`.
 
 ## 6. Estado
+- 24/12: receta J probada con el gol de Mena (final de ida 2014). Sin datos de retención todavía.
 - 23/12: receta I probada con "Del barrio al estadio" (21 s, muestra sin publicar); recetas A, C y D con muestras cortas. Faltan datos de retención.
 - Recetas B, E, F, G y H: escritas, sin probar en un reel. La primera vez que se use una, anotar aquí fecha, video y resultado (retención y "se quedaron para mirar"). Si baja la retención frente a reels parecidos, se quita.
