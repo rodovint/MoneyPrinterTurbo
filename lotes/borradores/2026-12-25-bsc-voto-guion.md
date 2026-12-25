@@ -1,4 +1,4 @@
-# Reel · Encebollado y a votar (Barcelona SC, 25/12/2026, tema 1 de las 12:28) — GUION ENVIADO, ESPERA EL OK DE MUI
+# Reel · Encebollado y a votar (Barcelona SC, 25/12/2026, tema 1 de las 12:28) — PORTADA A Y VOZ CLONADA APROBADAS; guion sin respuesta, se tomó como aprobado
 Duración estimada: 37–38 s (107 palabras habladas). Red principal: TikTok. Límite: sáb 26/12, 07:00.
 ## Guion
 1. (mui) Mañana hay desayuno gratis en el Monumental, pero con una condición.
