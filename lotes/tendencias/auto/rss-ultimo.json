@@ -1,17 +1,39 @@
 {
- "fecha": "2026-12-25T16:29-05:00",
+ "fecha": "2026-12-25T17:11-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
    {
+    "tema": "lakers - 76ers",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T14:00:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Luka Doncic and the Los Angeles Lakers hold the edge over Philadelphia 76ers in NBA Christmas Day showdown (Fox News)",
+     "Visualizing the Game: LeBron James' historic Christmas Day numbers (NBA.com)"
+    ]
+   },
+   {
     "tema": "mauricio larriera",
-    "volumen": "500+",
-    "volumen_min": 500,
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-25T13:10:00-08:00",
     "deporte_probable": true,
     "titulares": [
      "Nuevo director técnico de Barcelona SC será anunciado este viernes, 25 de diciembre, un día antes de la elección presidencial (El Universo)",
-     "Crisis legal, finanzas urgentes y SAD: los desafíos del nuevo presidente de Barcelona SC (Teleamazonas)"
+     "OFICIAL: Mauricio Larriera es el nuevo DT de Barcelona SC (Studiofutbol)"
+    ]
+   },
+   {
+    "tema": "ignacio galván",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-25T12:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Barcelona SC presentó una oferta formal por el defensor Ignacio Galván (Studiofutbol)",
+     "Barcelona SC estaría interesado en el defensor argentino Ignacio Galván para 2027 (El Universo)"
     ]
    },
    {
@@ -27,8 +49,8 @@
    },
    {
     "tema": "celtics - heat",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2026-12-25T12:00:00-08:00",
     "deporte_probable": true,
     "titulares": [
@@ -38,8 +60,8 @@
    },
    {
     "tema": "amazon",
-    "volumen": "500+",
-    "volumen_min": 500,
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-25T10:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
@@ -52,10 +74,10 @@
     "volumen": "200+",
     "volumen_min": 200,
     "desde": "2026-12-25T10:20:00-08:00",
-    "deporte_probable": true,
+    "deporte_probable": false,
     "titulares": [
      "Georgina Melatini: ¿De qué murió la atleta paraolímpica de surf? (TV Azteca)",
-     "Murió a los 27 años una doble medallista mundial de surf adaptado (Diario de Cuyo)"
+     "¿De qué murió Georgina Melatini? Quién era la surfista argentina y qué se sabe de su muerte (Revista Mercado)"
     ]
    },
    {
@@ -82,151 +104,172 @@
    },
    {
     "tema": "navidad google",
-    "volumen": "100+",
-    "volumen_min": 100,
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2026-12-25T09:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
      "Mercadillos de Navidad de Madrid: 12 lugares para encontrar regalos, artesanía y sabores tradicionales (Cronica Norte)",
      "Planazo de Navidad: Google Maps encuentra los mercadillos navideños que tienes alrededor (MovilZona)"
     ]
-   },
-   {
-    "tema": "vehículo",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T07:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Tandapi prepara un alojamiento temporal ante la emergencia en la vía Alóag-Santo Domingo (El Universo)",
-     "Vía Alóag–Santo Domingo reabrirá este 24 de diciembre, conozca los horarios de circulación (Primicias)"
-    ]
-   },
-   {
-    "tema": "gualberto ibarreto",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-25T07:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Muere hija del cantante Gualberto Ibarreto a los 28 años en accidente automovilístico (Univision)",
-     "Accidente de tránsito en Boca de Uchire dejó 6 fallecidos este miércoles (Noticias Venevisión)"
-    ]
    }
   ],
   "US": [
    {
-    "tema": "nfl standings",
-    "volumen": "50000+",
-    "volumen_min": 50000,
-    "desde": "2026-12-25T13:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Live tracking the NFL playoff picture: Updated chances to make the postseason, win divisions (ESPN)",
-     "NFL playoff picture, NFL standings updates in Week 16 Christmas Day (Yahoo Sports)"
-    ]
-   },
-   {
-    "tema": "are the packers out of the playoffs",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-25T13:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Inbox: That would be the greatest present of all (Green Bay Packers – packers.com)",
-     "NFL playoff scenarios, here are teams Packers fans should root for in Week 16 (Milwaukee Journal Sentinel)"
-    ]
-   },
-   {
-    "tema": "broncos schedule",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-25T13:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Sources: Broncos' Alex Singleton has ankle procedure, targets playoff return (ESPN)",
-     "T Mike McGlinchey, DT Malcolm Roach active for Broncos’ Week 16 game vs. Bills (Denver Broncos)"
-    ]
-   },
-   {
-    "tema": "superbowl 2027",
+    "tema": "waymo",
     "volumen": "1000+",
     "volumen_min": 1000,
-    "desde": "2026-12-25T13:10:00-08:00",
+    "desde": "2026-12-25T13:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "How much are tickets to see JAY-Z and Beyoncé at the 2027 Super Bowl? (Yahoo)",
-     "Jay-Z's Super Bowl halftime debut could be a family affair (ESPN)"
+     "How Waymo Was Upstaged by Tesla Cybercab in 2026 (Business Insider)",
+     "From 5 cities to 15: How Waymo scaled in 2026 (Waymo)"
     ]
    },
    {
-    "tema": "chase brown",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-25T13:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Fantasy football Week 16 inactives: Who is playing, who is out for Friday's games (ESPN)",
-     "NFL Injury Report, Week 16: Latest news, fantasy football implications as Trevor Lawrence, Bengals 'feel good' about Chase Brown playing; Joe Mixon to start for Seahawks as Zach Charbonnet ruled out with concussion (Yahoo Sports)"
-    ]
-   },
-   {
-    "tema": "caleb williams girlfriend",
+    "tema": "home run inn pizza recall",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-25T13:10:00-08:00",
+    "desde": "2026-12-25T13:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "A Deep Dive Into Bears QB Caleb Williams’ Love Life (Yahoo)",
-     "Does Bears Qb Caleb Williams Have a Girlfriend? All About His Love Life (IMDb)"
+     "USDA Announces Recall on Popular Frozen Pizza for Possible Foreign Matter Contamination (Allrecipes)",
+     "Over 55,000 pounds of frozen pizzas recalled after plastic pieces found (FOX 13 Tampa Bay)"
     ]
    },
    {
-    "tema": "nfl standings today",
+    "tema": "friday night lights",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-25T13:10:00-08:00",
+    "desde": "2026-12-25T13:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Kyle Chandler revives ‘Friday Night Lights’ quote for promo from series director (exclusive) (Entertainment Weekly)"
+    ]
+   },
+   {
+    "tema": "sean mcdermott",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-25T13:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Colin Cowherd Predicts Jerry Jones Will Replace Brian Schottenheimer With Sean McDermott (Yahoo Sports)",
+     "Eagles could inadvertently push Sean McDermott right to the Cowboys (The Landry Hat)"
+    ]
+   },
+   {
+    "tema": "lakers game today",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-25T13:40:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Raheem Morris believes struggling Patrick Mahomes is an 'anomaly.' Niners DC is prepping for 'the best' (NFL.com)",
-     "Brock Purdy Leaves No Doubt About His Opinion of Patrick Mahomes (Yahoo Sports)"
+     "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal (ESPN)",
+     "News: \"Inside the NBA,\" Charter-Lakers suit, Hannah Storm and more (Sports Media Watch)"
     ]
    },
    {
-    "tema": "are the bears in the playoffs",
+    "tema": "sam leavitt",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-25T13:10:00-08:00",
+    "desde": "2026-12-25T13:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "NFC NORTH: Where all four teams stand heading into Week 16 (Detroit Lions)",
-     "Brad Biggs: Forget seeding scenarios. Bears’ playoff future hinges on ability to be peaking in January. (Yahoo Sports)"
+     "LSU QB Sam Leavitt: Playing with nerves is a privilege, not a curse (Southeastern Conference)",
+     "LSU QB Sam Leavitt Under Fire After Leaving Future College Decision Entirely on Money (Yahoo Sports)"
     ]
    },
    {
-    "tema": "bo nix wife",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T13:10:00-08:00",
-    "deporte_probable": false,
+    "tema": "is luka playing today",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-25T13:40:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "Bo Nix Wife: Broncos QB Celebrated Major Personal Milestone With Izzy in 2026 (Men's Journal)",
-     "Is Bo Nix Married or Dating Anyone? Meet His Wife & Their Baby Daughter! (NewsBreak: Local News & Alerts)"
+     "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers (ESPN)",
+     "Why Luka Doncic won’t be in attendance for Lakers-76ers game (Yahoo Sports)"
     ]
    },
    {
-    "tema": "jonah coleman",
+    "tema": "hailee steinfeld",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-25T13:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Josh Allen's Wife Hailee Steinfeld Gets Personal in Christmas Message From Buffalo as They Celebrate a Big Year (Sports Illustrated)",
+     "Hailee Steinfeld Reveals “Small Joy” From Her, Josh Allens’ Baby Girl (Yahoo)"
+    ]
+   },
+   {
+    "tema": "gary trent jr",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-25T13:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Sources -- Trent to sign with Blazers after release from Bucks (ESPN)",
+     "Gary Trent Jr. Reportedly Lands Blazers Contract After Mutually Agreeing to Bucks Release (Bleacher Report)"
+    ]
+   },
+   {
+    "tema": "melanie collins",
     "volumen": "1000+",
     "volumen_min": 1000,
-    "desde": "2026-12-25T13:00:00-08:00",
+    "desde": "2026-12-25T13:30:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Omarion Hampton vs. Jonah Coleman: Who Has the Fantasy Football Edge in Week 16? (Sports Illustrated)",
-     "Week 16 Preview: Jags' Lawrence, Lions' Williams lead holiday gifts | Rotoworld Football Show (FULL) (BVM Sports)"
+     "Best photos of CBS Sports sideline reporter Melanie Collins (Yahoo Sports)",
+     "Are there NFL games on Christmas Day? What to know about schedule (Democrat and Chronicle)"
     ]
    }
   ],
   "ES": [
+   {
+    "tema": "broncos - bills",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T13:50:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Bills vs Broncos live | controversial calls, fan reaction and Week 16 sideline drama (Diario AS)",
+     "WATCH DEN vs. BUF Live Free Score Updates, Stats and NFL Play-by-Play 2026 (Steady)"
+    ]
+   },
+   {
+    "tema": "hilary swank",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T13:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Hilary Swank Welcomes Baby No. 3 with Husband Philip Schneider: ‘Best Christmas Gift Ever’ (People.com)",
+     "Pregnant Hilary Swank, 52, shares rare photo of twins celebrating Christmas as she announces birth of baby No. 3 (Page Six)"
+    ]
+   },
+   {
+    "tema": "lox pratt",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-25T13:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Tom Felton Advises New Draco Malfoy to Capture Set Memories and Enjoy the Role (Yahoo)",
+     "Who plays Draco Malfoy in HBO's Harry Potter? Lox Pratt, 15, the Jack from Lord of the Flies (Nacionale)"
+    ]
+   },
+   {
+    "tema": "murió george michael",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-25T13:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "George Michael, 10 años de su propio 'Last Christmas': la triste paradoja del cantante que amaba la Navidad y murió un 25 de diciembre (HOLA)",
+     "Diez años sin George Michael: la historia de «Last Christmas», el himno navideño del cantante que murió un 25 de diciembre (El Economista)"
+    ]
+   },
    {
     "tema": "nfl",
     "volumen": "1000+",
@@ -234,8 +277,8 @@
     "desde": "2026-12-25T13:20:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds (ESPN)",
-     "Survivor Pool Breakdown: Week 16 (Establish The Run)"
+     "NFL Christmas Games 2026: Time, where to watch and every detail about the Holiday's matches (MARCA)",
+     "Christmas Day Live Game Thread and Discussion (The Phinsider)"
     ]
    },
    {
@@ -251,13 +294,13 @@
    },
    {
     "tema": "lakers - 76ers",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-25T13:10:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Los Angeles Lakers vs Philadelphia 76ers: Where to watch the NBA Christmas game and what time LeBron James plays today against Los Angeles (MARCA)",
-     "LeBron James returns to Los Angeles, this time as a rival (Qazinform)"
+     "Bronny James questions Savannah James’ loyalty as the Lakers-Sixers matchup creates a family dilemma (MARCA)",
+     "Visualizing the Game: LeBron James' historic Christmas Day numbers (NBA.com)"
     ]
    },
    {
@@ -292,53 +335,108 @@
      "Año cero: El nacimiento de Cristo: La historia más grande mal contada (**) (El Mundo)",
      "Herodes vuelve por Navidad en el nuevo taquillazo bíblico de Hollywood (RTVE.es)"
     ]
-   },
-   {
-    "tema": "ilias akhomach",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T12:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "La respuesta del Villarreal CF al Valencia CF por Ilias Akhomach: la preferencia es una venta (Superdeporte)",
-     "Ilyes Hammache se cuela en la agenda del Villarreal para reforzar la banda izquierda (MARCA)"
-    ]
-   },
-   {
-    "tema": "maria lamela",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-25T12:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "María Lamela se reencuentra con su primera profesora 28 años después: \"Siempre fue una niña cariñosa y muy riquiña\" (El Progreso de Lugo)",
-     "María Lamela: \"Me he reencontrado con doña Carmen, mi primera profesora, 28 años después. Nos pusimos a llorar al vernos. Éramos 8 alumnos en total, no teníamos agua potable y mucho menos comedor\" (Semana)"
-    ]
-   },
-   {
-    "tema": "iñigo martínez",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-25T12:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Iñigo Martínez, en el aire (MARCA)",
-     "¿Iñigo Martínez, rumbo a España? (El Correo)"
-    ]
-   },
-   {
-    "tema": "alcorcón",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T12:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Alcorcón adjudica definitivamente el CREAA al grupo Wonderland para crear 'Soho City' (Telemadrid)",
-     "Soho City en Alcorcón: Wonderland finalizará las obras del CREAA (Noticias para Municipios)"
-    ]
    }
   ],
   "AR": [
+   {
+    "tema": "antonela roccuzzo",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T13:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Las fotos del festejo navideño de Lionel Messi, Antonella Roccuzzo y sus tres hijos: el detalle en la decoración (Infobae)",
+     "Messi pasó la Navidad en Rosario con un guiño a la Selección argentina (Página|12)"
+    ]
+   },
+   {
+    "tema": "fútbol",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-25T13:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Los 13 clubes de Primera que cambiaron de técnico (TyC Sports)",
+     "El mapa de los técnicos de Primera: uno por uno, los 13 nuevos para el 2027 (Olé)"
+    ]
+   },
+   {
+    "tema": "knicks contra spurs",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-25T13:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Wembanyama, el héroe de los Spurs contra los Knicks en Navidad (ESPN Argentina)",
+     "Wemby se desborda con 41 puntos y los Spurs asaltan el Madison Square Garden (La Nación)"
+    ]
+   },
+   {
+    "tema": "misil",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-25T13:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Finlandia revela que el supuesto dron que derribó sería un misil y convoca al embajador ruso (La Nación)",
+     "Reino Unido y Francia expresan su solidaridad con Finlandia tras el derribo de un misil ruso (Infobae)"
+    ]
+   },
+   {
+    "tema": "club sportivo independiente rivadavia",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-25T13:30:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Un equipo de la Liga Profesional incorporó al goleador de Laferrere (TyC Sports)",
+     "Fazzi se fue libre de Unión y se suma a Independiente Rivadavia (LT10)"
+    ]
+   },
+   {
+    "tema": "lakers - 76ers",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-25T13:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "LeBron James returns to Los Angeles to spend Christmas with son Bronny during Sixers-Lakers matchup (La Nación)",
+     "Luka Doncic and the Los Angeles Lakers hold the edge over Philadelphia 76ers in NBA Christmas Day showdown (Fox News)"
+    ]
+   },
+   {
+    "tema": "juez",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T13:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Pulseada por SanCor: la Justicia rechazó un pedido para recusar al juez y sigue una millonaria venta de activos de la láctea (La Nación)",
+     "Fue ratificado el juez que lleva la quiebra de Sancor y ahora sí podría destrabarse antes de fin de año la agenda para la venta de los últimos activos (Bichos de Campo)"
+    ]
+   },
+   {
+    "tema": "pauny",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T13:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Una fábrica de maquinaria agrícola vendió 2 tractores que fabricaron sus trabajadores para pagarles parte de los sueldos atrasados (Infobae)",
+     "Crisis en Pauny: se vendieron los dos tractores, pero persiste la incertidumbre (Cba24n)"
+    ]
+   },
+   {
+    "tema": "boston celtics",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-25T13:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "NBA: San Antonio Spurs at New York Knicks (Reuters Connect)",
+     "Licensable picture: NBA: Philadelphia 76ers at Los Angeles Lakers (Reuters Connect)"
+    ]
+   },
    {
     "tema": "barra brava independiente",
     "volumen": "200+",
@@ -349,128 +447,40 @@
      "Cayó el jefe de la barra de Independiente: qué hizo y cómo quedó el poder en la tribuna (TyC Sports)",
      "Golpe a la barra de Independiente: detuvieron a su jefe por robo y privación ilegítima de la libertad (Infobae)"
     ]
-   },
-   {
-    "tema": "soledad aquino",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T12:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Marcelo Tinelli pasó Navidad con Soledad Aquino y sus hijas luego de 30 años: “Persigan el amor verdadero” (Infobae)",
-     "Tras separarse de Ágata, Marcelo Tinelli celebró la Navidad con una de sus ex: las fotos del encuentro familiar (A24.com)"
-    ]
-   },
-   {
-    "tema": "agustín ruberto",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-25T12:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Agustín Ruberto recibiría el alta médica en la pretemporada y es casi un refuerzo para River en 2027 (La Página Millonaria)",
-     "El delantero que se sumará a la pretemporada de River (TyC Sports)"
-    ]
-   },
-   {
-    "tema": "netflix",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-25T11:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Time Is Running Out to Binge The CW's 4-Season Masterpiece Before It Leaves Streaming (Yahoo)",
-     "A Cult-Classic Detective Series Is Leaving Netflix & Time Is Running Out to Stream It (ComicBook.com)"
-    ]
-   },
-   {
-    "tema": "airbnb",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T11:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Airbnb Reveals 10 Of Its Most Desired Winter Hideaways (Forbes)",
-     "Check Out The Most Wishlisted Airbnb Rentals for Winter (TravelAwaits)"
-    ]
-   },
-   {
-    "tema": "x men",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-25T11:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "X-Men's New Fighter Is Captain America's Equal, Marvel Confirms (ScreenRant)",
-     "How Avengers: Doomsday Easily And Unnecessarily Unraveled Years Of Work (Forbes)"
-    ]
-   },
-   {
-    "tema": "miguel angel robles actor venezolano",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-25T11:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "\"Quisiera ver a mi esposa\": hallan al actor venezolano Miguel Ángel Robles en situación de calle y habló con su familia tras 5 años desaparecido (Clarin.com)",
-     "Encontraron en situación de calle a un reconocido actor venezolano que llevaba cinco años desaparecido (La Gaceta)"
-    ]
-   },
-   {
-    "tema": "hbomax",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T11:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable (The Guardian)",
-     "Harry Potter and the Philosopher's Stone: How many episodes will the first season have and what day will they premiere on HBO Max? (MARCA)"
-    ]
-   },
-   {
-    "tema": "celtics - heat",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-25T11:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Heat take NBA’s top scoring offense to Boston with Andrew Wiggins available (Full Access Magazine)",
-     "Erik Spoelstra needs more than luck to keep his perfect Christmas Day streak alive (All U Can Heat)"
-    ]
-   },
-   {
-    "tema": "jumanji",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-25T11:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Box Office: 'Doomsday' Ties With 'Brand New Day' As Fastest To $500M (Deadline)",
-     "Christmas Eve Box Office: 'Avengers: Doomsday' Leads Over 'Jumanji 3' (Variety)"
-    ]
    }
   ],
   "MX": [
+   {
+    "tema": "hailee steinfeld",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-25T13:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Hailee Steinfeld Reveals “Small Joy” She’s Received Since Becoming a Mom to Her, Josh Allen’s Baby Girl (E! News)",
+     "Josh Allen Wife: Hailee Steinfeld Catches Attention With Personal Revelation (Men's Journal)"
+    ]
+   },
+   {
+    "tema": "emma watson",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-25T13:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Emma Watson Celebrates Earning Her Master’s Degree in Creative Writing from Oxford University (People.com)",
+     "Emma Watson Finishes Oxford Master's and Launches Poetry Substack After Dream to 'Just Be a Student' (International Business Times UK)"
+    ]
+   },
    {
     "tema": "savion williams",
     "volumen": "200+",
     "volumen_min": 200,
     "desde": "2026-12-25T13:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Miles Bokeem Melton Week 16 Preview vs. the Bears (Fox Sports 1070)",
-     "'All you can do from here on out is just win,' Savion Williams says | FOX 11 One on One (WLUK)"
-    ]
-   },
-   {
-    "tema": "bills - broncos",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T13:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Broncos linebacker Singleton undergoes ankle clean-up procedure, likely out until the playoffs (9News)",
-     "Sources: Broncos' Alex Singleton has ankle procedure, targets playoff return (ESPN)"
+     "How do the Packers actually feel about playing on Christmas Day? (WFRV Local 5)",
+     "Savion Williams surpasses 100-yard mark in Week 16 (Yahoo Sports)"
     ]
    },
    {
@@ -486,8 +496,8 @@
    },
    {
     "tema": "multa",
-    "volumen": "2000+",
-    "volumen_min": 2000,
+    "volumen": "5000+",
+    "volumen_min": 5000,
     "desde": "2026-12-25T13:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
@@ -497,8 +507,8 @@
    },
    {
     "tema": "lakers - 76ers",
-    "volumen": "500+",
-    "volumen_min": 500,
+    "volumen": "2000+",
+    "volumen_min": 2000,
     "desde": "2026-12-25T13:10:00-08:00",
     "deporte_probable": true,
     "titulares": [
@@ -518,20 +528,9 @@
     ]
    },
    {
-    "tema": "knicks contra spurs",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T13:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Wembanyama, el héroe de los Spurs contra los Knicks en Navidad (ESPN México)",
-     "Da show Wembanyama en Nueva York y Spurs derrota a Knicks (Reforma)"
-    ]
-   },
-   {
     "tema": "diego campillo",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2026-12-25T13:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
@@ -540,25 +539,25 @@
     ]
    },
    {
+    "tema": "knicks contra spurs",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T13:00:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "En vivo: La NBA juega en el día de Navidad (ESPN México)",
+     "Wembanyama mete 41 en el triunfo navideño de los Spurs en Nueva York (El Universal)"
+    ]
+   },
+   {
     "tema": "lox pratt",
-    "volumen": "100+",
-    "volumen_min": 100,
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2026-12-25T12:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
      "Tom Felton Advises New Draco Malfoy to Capture Set Memories and Enjoy the Role (Yahoo)",
      "Who plays Draco Malfoy in HBO's Harry Potter? Lox Pratt, 15, the Jack from Lord of the Flies (Nacionale)"
-    ]
-   },
-   {
-    "tema": "broncos - bills",
-    "volumen": "20000+",
-    "volumen_min": 20000,
-    "desde": "2026-12-25T12:40:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Buffalo Bills at Denver Broncos | Where to watch, stream and listen | Week 16 (Buffalo Bills)",
-     "Bills vs Broncos Prediction, Picks & Odds for Today's NFL Christmas Day Game (Covers.com)"
     ]
    }
   ]
