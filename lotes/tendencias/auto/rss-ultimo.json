@@ -1,12 +1,34 @@
 {
- "fecha": "2026-12-24T17:45-05:00",
+ "fecha": "2026-12-24T20:29-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
    {
-    "tema": "2027",
+    "tema": "juicio",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T17:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Caso Petroecuador: jueza llama a juicio a nueve personas y ordena retener sus cuentas (Primicias)",
+     "¿Qué se investiga en el contrato de USD 98 millones de Petroecuador con 11 acusados? (Teleamazonas)"
+    ]
+   },
+   {
+    "tema": "marea",
     "volumen": "500+",
     "volumen_min": 500,
+    "desde": "2026-12-24T15:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Aguaje máximo y oleaje afectan a Manta, Pedernales y Crucita (El Universo)",
+     "Mareas altas y lluvias podrían provocar inundaciones en la Costa durante Navidad (Teleamazonas)"
+    ]
+   },
+   {
+    "tema": "2027",
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-24T12:20:00-08:00",
     "deporte_probable": true,
     "titulares": [
@@ -21,8 +43,19 @@
     "desde": "2026-12-24T12:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Cinco juegos para disfrutar en familia mientras llega la medianoche (Metro Ecuador)",
-     "Navidad 2026: Ideas para celebrar en familia sin gastar demasiado (Emisoras Unidas)"
+     "Tres juegos para disfrutar en familia durante la Nochebuena (Teleamazonas)",
+     "Cinco juegos para disfrutar en familia mientras llega la medianoche (Metro Ecuador)"
+    ]
+   },
+   {
+    "tema": "santa tracker",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T12:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Where's Santa? Follow his sleigh with US military's annual tracker (BBC)",
+     "US military tracks Santa's journey in decades-old Christmas tradition (Yahoo)"
     ]
    },
    {
@@ -38,8 +71,8 @@
    },
    {
     "tema": "josé luis rodríguez el puma",
-    "volumen": "100+",
-    "volumen_min": 100,
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2026-12-24T11:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
@@ -54,8 +87,8 @@
     "desde": "2026-12-24T10:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "\"Oyuncuları psikolojik olarak nasıl hazırlıyorsunuz, özel görüşme mi yapıyorsunuz?\" - Vincenzo Italiano: \"Bu bir hoca için büyük bir mutluluktur. Herkes işin içine ve projeye dahil. Ben de her zaman herkesle fikirlerimi paylaşırım. Modern futbolda 5 değişiklik ha (Instagram)",
-     "Hakan Şapçı: Gerçek hedefimiz lig (Fotospor)"
+     "Kartal Kayra Yılmaz bu sezonki ilk golünü attı (Cumhuriyet)",
+     "\"Oyuncuları psikolojik olarak nasıl hazırlıyorsunuz, özel görüşme mi yapıyorsunuz?\" - Vincenzo Italiano: \"Bu bir hoca için büyük bir mutluluktur. Herkes işin içine ve projeye dahil. Ben de her zaman herkesle fikirlerimi paylaşırım. Modern futbolda 5 değişiklik ha (Instagram)"
     ]
    },
    {
@@ -79,485 +112,453 @@
      "In 1986, Jennifer Grey Got Charlie Sheen His Famous 'Ferris Bueller' Role and He Showed Up 2 Hours Late; It Took Him 40 Years to Appreciate It (Parade Magazine)",
      "Charlie Sheen Finally Watches His Iconic 'Ferris Bueller' Scene and Shares His Thoughts (AOL.com)"
     ]
-   },
-   {
-    "tema": "trabzonspor - sebat gençlikspor",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T08:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Reis'tan Richarlison yorumu (TRTSpor)",
-     "Batagov’dan geri dönüş sözleri: “Süre aldığım için çok mutluyum” (NTV Haber)"
-    ]
-   },
-   {
-    "tema": "rafael correa",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-24T08:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Rafael Correa ve una \"victoria moral\" en el fallo de la ONU y anticipa una batalla jurídica para volver a Ecuador (CNN en Español)",
-     "Cúmplase la ley de Dios… (El Telégrafo (por eliminar))"
-    ]
-   },
-   {
-    "tema": "bono de contingencia",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T07:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "El Gobierno Nacional responde a las familias afectadas por las lluvias: 23.003 hogares de Los Ríos cuentan con el Bono de Contingencia – Ministerio de Desarrollo Humano (Ministerio de Desarrollo Humano)",
-     "Bono de Contingencia de USD 305: consulta con tu cédula si eres uno de los 57.000 nuevos beneficiarios (El Diario Ecuador)"
-    ]
    }
   ],
   "US": [
    {
-    "tema": "arbys",
+    "tema": "jalen hurts",
     "volumen": "1000+",
     "volumen_min": 1000,
-    "desde": "2026-12-24T14:30:00-08:00",
+    "desde": "2026-12-24T17:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "New Arby’s Menu Items Were Just Spotted In This One City (Sporked)",
-     "Arby’s Is Testing Slow Smoked Ribs in Fort Wayne — Here’s What We Know (Totally The Bomb)"
+     "‘The Man Is Hiding’ — Stephen A. Smith Takes Issue With Eagles GM Howie Roseman’s ‘Egregious’ Handling of Jalen Hurts’ Health Scare (AOL.com)",
+     "Jalen Hurts deserves an apology from his harshest Eagles critics (Metro Philadelphia)"
     ]
    },
    {
-    "tema": "new tesla models 2027",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T14:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "4 New Tesla Models Making Their Debut In 2027 (Engadget)",
-     "2027 Tesla Cars: What’s New, What’s Next, What’s Gone (MotorTrend)"
-    ]
-   },
-   {
-    "tema": "kieran culkin",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T14:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Kieran Culkin Movies and TV Shows, Home Alone to an Oscar (Digital Boom)",
-     "Kieran Culkin’s Christmas viewing? ‘Home Alone’ (AP News)"
-    ]
-   },
-   {
-    "tema": "seattle airport ice detention ruling",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T14:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained (CNN)",
-     "Judge says man arrested by ICE on airport jetway can't be detained again (ABC News - Breaking News, Latest News and Videos)"
-    ]
-   },
-   {
-    "tema": "purple alert",
+    "tema": "jordan mailata",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-24T14:20:00-08:00",
-    "deporte_probable": false,
+    "desde": "2026-12-24T17:10:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "Purple Alert issued for missing man in Wichita (KSN.com)",
-     "Police searching for missing 47-year-old Wichita man (KAKE)"
+     "Eagles star sick of seeing teammate disrespected by NFL peers: ‘I find that absurd’ (NJ.com)",
+     "Eagles News: Landon Dickerson says Jordan Mailata never making a Pro Bowl is “absurd” (Bleeding Green Nation)"
     ]
    },
    {
-    "tema": "jack smith",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T14:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Trump’s DOJ takes steps to interfere with the publication of Jack Smith’s upcoming book (MS NOW)",
-     "Trump administration claims Jack Smith needs DOJ permission to publish book (NBC News)"
-    ]
-   },
-   {
-    "tema": "vince young",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T14:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "How Vince Young Made the Rose Bowl His Own Long Before Beating USC (Sports Illustrated)",
-     "The 2006 Rose Bowl through the eyes of current Longhorns (Yahoo Sports)"
-    ]
-   },
-   {
-    "tema": "tesla",
+    "tema": "love actually cast",
     "volumen": "5000+",
     "volumen_min": 5000,
-    "desde": "2026-12-24T14:10:00-08:00",
+    "desde": "2026-12-24T17:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors (Yahoo Finance)",
-     "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers (WSJ)"
+     "Love Actually Cast: Who Plays Who and How They Connect (Digital Boom)",
+     "'Beautiful' Christmas film airing on ITV tonight is 'simply genius' (The Mirror)"
     ]
    },
    {
-    "tema": "will ferrell",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-24T14:10:00-08:00",
+    "tema": "jimmy movie",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-24T17:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Zac Efron takes Will Ferrell’s TV judge hostage in ‘Judgment Day’ first look (exclusive) (Entertainment Weekly)",
-     "Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date (Deadline)"
+     "Opinion | Free Ex Q&A: Karolyn Grimes of ‘It’s a Wonderful Life’ (WSJ)",
+     "We Asked Some of the Biggest Fans of ‘It’s a Wonderful Life’ What It Would Be Like if the Movie Never Existed (Smithsonian Magazine)"
     ]
    },
    {
-    "tema": "hong kong",
+    "tema": "top 5 news",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-24T17:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Kia MVP Ladder: Cooper Flagg reaches Top 5 for first time (NBA.com)",
+     "LeBron James backs Cooper Flagg in the face of bubbling anti-White basketball player narrative (Fox News)"
+    ]
+   },
+   {
+    "tema": "vince vaughn",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-24T17:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Vince Vaughn Shares Daughter's Plans for Her First Car (Limapagi)",
+     "Vince Vaughn Makes Rare Comment About His 16-Year-Old Daughter Locklyn Ahead of This Major Teen Milestone (InStyle)"
+    ]
+   },
+   {
+    "tema": "demeco ryans",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-24T14:10:00-08:00",
+    "desde": "2026-12-24T17:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Emphasis on national security causes frustration and 'learned helplessness,' Hong Kong cardinal says (Hong Kong Free Press HKFP)",
-     "The transformation of Cardinal Chow (The Pillar)"
+     "Losses continue to pile up for Texans' inexplicable season (ESPN)",
+     "Short Week to Rebound | VanderBlog (Houston Texans)"
+    ]
+   },
+   {
+    "tema": "al michaels",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-24T17:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Al Michaels has lots of Eagles memories, including Birds fans at the Vet and an angry Ed Rendell (Inquirer.com)",
+     "Kirk Herbstreit Responds After Al Michaels Career Announcement (Yahoo Sports)"
+    ]
+   },
+   {
+    "tema": "eagles record",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-24T17:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "What awaits Nick Sirianni after most tumultuous season under his watch? (ESPN)",
+     "Whether Nick Sirianni deserves to be fired from Eagles is a different question than whether he will be (Yahoo Sports)"
+    ]
+   },
+   {
+    "tema": "dennis rodman",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T16:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Dennis Rodman Doesn’t Believe Chicago Bulls Complete 2nd 3-Peat Without Him Despite Having Michael Jordan And Scottie Pippen: ‘They Really Don’t Do The Things That I Do’ (NewsBreak: Local News & Alerts)",
+     "Rodman Defends His Role in Bulls Second Three-Peat (Limapagi)"
     ]
    }
   ],
   "ES": [
    {
-    "tema": "manuel carrasco",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T14:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "RTVE apuesta por Manuel Carrasco como relevo de 'Malas lenguas noche' en La 1 durante su descanso por Navidad (elDiario.es)",
-     "La 1 pone fecha al especial musical de Manuel Carrasco: día, hora y todos los invitados (El Periódico)"
-    ]
-   },
-   {
-    "tema": "jake paul vs doumbe",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T14:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Licensable picture: Spain's King Felipe VI delivers his traditional Christmas address (Reuters Connect)",
-     "Licensable picture: Iraqi Christians attend a Christmas Eve Mass at the Syriac Catholic Church of Hope in Al-Hamdaniya (Reuters Connect)"
-    ]
-   },
-   {
-    "tema": "ursula andress",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T14:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Ursula Andress Says $21 Million Of Her Fortune Disappeared. So Far, She's Recovered Just $102,000 (Celebrity Net Worth)",
-     "Exclusive | The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier (WSJ)"
-    ]
-   },
-   {
-    "tema": "morgan freeman",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-24T14:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "The six best Clint Eastwood films (The Economist)",
-     "The quaint California enclave where Clint Eastwood served as mayor (The Guardian)"
-    ]
-   },
-   {
-    "tema": "carlos areces",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T13:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Carlos Areces, actor y fenómeno de La que se avecina: \"A veces parece que la manera de posicionarse en el mundo consiste en indignarse por un chiste\" (El Mundo)",
-     "Carlos Areces, el actor de Muertos S.L. que teme morir y colecciona fotos de difuntos (Martin Cid Magazine)"
-    ]
-   },
-   {
-    "tema": "carlos sobera",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T13:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Carlos Sobera se queda impactado al descubrir cuántas relaciones ha tenido Lilith: \"El poliamor está en tu agenda\" (Cuatro)",
-     "Sobera, sorprendido cuando una soltera le cuenta con cuántos hombres y mujeres ha estado: \"El poliamor está en tu agenda\" (20 Minutos)"
-    ]
-   },
-   {
-    "tema": "natalia figueroa",
+    "tema": "bonoloto",
     "volumen": "1000+",
     "volumen_min": 1000,
-    "desde": "2026-12-24T13:30:00-08:00",
+    "desde": "2026-12-24T17:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Raphael, incombustible a los 83 años: protagonista del especial de Nochebuena tras su espectacular regreso en Madrid y sus nuevos planes para 2027 (HOLA)",
-     "Raphael anuncia nueva gira, “Tour 2027”, con primeras fechas confirmadas en ocho ciudades de España (www.diariojaen.es)"
+     "Comprobar Bonoloto de hoy jueves 24 de diciembre de 2026 (La Vanguardia)",
+     "Bonoloto: comprobar sorteo del jueves 24 de diciembre (EL PAÍS)"
     ]
    },
    {
-    "tema": "jacob elordi",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T13:30:00-08:00",
+    "tema": "loteria del jueves",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-24T16:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Inside The Met Gala 2027: The Theme, The Stars And The Fashion (graziamagazine.com)",
-     "Jacob Elordi and Margot Robbie Will Co-Chair the 2027 Met Gala (Sweety High)"
+     "Lotería Nacional hoy: comprobar resultados del sorteo del jueves 24 de diciembre, en directo (El Confidencial)",
+     "Lotería Nacional: comprobar sorteo del jueves 24 de diciembre (EL PAÍS)"
     ]
    },
    {
-    "tema": "julio iglesias",
+    "tema": "primitiva",
     "volumen": "2000+",
     "volumen_min": 2000,
-    "desde": "2026-12-24T13:20:00-08:00",
+    "desde": "2026-12-24T16:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "La Navidad de Julio Iglesias en Bahamas con todos sus hijos: “Vamos allí para que él no se desplace. Está casi más en las Bahamas que en Punta Cana” (Lecturas)",
-     "Julio Iglesias, en Bahamas rodeado de sus 8 hijos y sus 6 nietos (La Razón)"
+     "Comprobar Primitiva de hoy jueves 24 de diciembre de 2026 (La Vanguardia)",
+     "La Primitiva: sorteo del jueves 24 de diciembre (EL PAÍS)"
     ]
    },
    {
-    "tema": "sabrina carpenter",
+    "tema": "enrique iglesias",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-24T13:20:00-08:00",
+    "desde": "2026-12-24T16:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Sabrina Carpenter Upgrades Micro Minidress & Fur-Trimmed Coat With Louboutins (Yahoo)"
+     "Enrique Iglesias Shares Promise He Made Anna Kournikova When They Started Dating (E! News)",
+     "Enrique Iglesias Made This Promise to Anna Kournikova in Early Dating (NewsBreak: Local News & Alerts)"
+    ]
+   },
+   {
+    "tema": "iphone 15",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T16:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "iPhone getting slimmer (TechPana)",
+     "iPhone 15 to be launched in five new models! (TechPana)"
+    ]
+   },
+   {
+    "tema": "ricky martin",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T16:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Ricky Martin celebra sus 55 años en una fecha que comparte con su hija Lucía (HOLA)",
+     "Ricky Martin cumple 55 años y en Nochebuena tenemos cinco motivos para bailar sin parar: de 'Livin' la Vida Loca' a 'Vente Pa' Ca' (Cadena 100)"
+    ]
+   },
+   {
+    "tema": "ada colau",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-24T15:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Ada Colau carga contra el discurso del rey: \"Mi enhorabuena a Spielberg por la dirección. El actor un poco forzado\" (Ultima Hora)",
+     "Ada Colau ironiza sobre el discurso de Navidad de Felipe VI y reivindica la diversidad (Demócrata)"
+    ]
+   },
+   {
+    "tema": "harry potter",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-24T15:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "‘Harry Potter’ TV Series: What to Know (The New York Times)",
+     "Expensive new Harry Potter series debuts on Christmas Day (Morning Brew)"
+    ]
+   },
+   {
+    "tema": "play 5",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T15:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "The 25 Best PS5 Games in 2026 (Polygon.com)",
+     "Siliconera’s PlayStation Game of the Year 2026 (Siliconera)"
+    ]
+   },
+   {
+    "tema": "roblox",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-24T15:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "FTC sues Roblox, alleging it misled parents on child safety (ABC News - Breaking News, Latest News and Videos)",
+     "Attorney General seeks to route millions in new settlement money to scrutinized nonprofit (Montana Free Press)"
     ]
    }
   ],
   "AR": [
    {
-    "tema": "colo barco",
+    "tema": "brad pitt",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T17:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "'Heart of the Beast' powerful survival tale (Johnson City Press)",
+     "Where to Stream Brad Pitt’s ‘Heart of the Beast’ Movie: Streaming Release Date & Details (Just Jared)"
+    ]
+   },
+   {
+    "tema": "luna llena",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-24T16:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo (BBC)",
+     "La “luna fría” despide el año: así se ha visto la superluna más grande de 2026 (CNN en Español)"
+    ]
+   },
+   {
+    "tema": "sensación térmica",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-24T16:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Tucumán, bajo doble alerta meteorológica en la víspera de Navidad: qué anticipa el SMN para esta noche (La Gaceta)",
+     "Alerta naranja por tormentas para este jueves 24 de diciembre en la ciudad de San Miguel de Tucumán (TN)"
+    ]
+   },
+   {
+    "tema": "el tiempo en san miguel de tucumán",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-24T14:30:00-08:00",
+    "desde": "2026-12-24T16:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El Colo Barco anunció que será papá: a los 22 años, espera su segundo hijo con la influencer Yaz Jáureguy (TN)",
-     "El Colo Barco y Yaz Jaureguy anunciaron que esperan su segundo hijo: el emotivo posteo (Radio Mitre)"
+     "Clima en San Miguel de Tucumán hoy: cuál es el pronóstico del tiempo para el 25 de diciembre de 2026 (La Nación)",
+     "Clima hoy en Tucumán, el pronóstico del tiempo para este 24 diciembre 2026 (Infocampo)"
     ]
    },
    {
-    "tema": "puente general belgrano",
+    "tema": "reino unido",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-24T16:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "En un mensaje de Navidad, Andy Burnham reivindicó la autodeterminación de los isleños en Malvinas: “Sus islas seguirán siendo británicas el tiempo que ustedes quieran” (Clarin.com)",
+     "El mensaje del primer ministro del Reino Unido a los habitantes de las Islas Malvinas por Navidad: “Seguirán siendo británicas mientras ustedes lo deseen” (Infobae)"
+    ]
+   },
+   {
+    "tema": "clima para amanhã",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-24T14:30:00-08:00",
+    "desde": "2026-12-24T16:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Un barco boliviano chocó en la Hidrovia y apuntan a la desregulación de Sturzenegger con la Ley de Cabotaje (La Política Online)",
-     "Un convoy boliviano rozó el puente Belgrano y una barcaza sufrió ingreso de agua (El Litoral | Novedades de Corrientes)"
+     "Clima para amanhã em Manaus: tarde de pancadas de chuva com calor abafado (Portal do Holanda)",
+     "Previsão do tempo hoje para Maués (AM): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens (G1)"
     ]
    },
    {
-    "tema": "allanamiento",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T14:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Secuestran cocaína, armas de fuego y una moto con pedido judicial tras allanamientos en Cutral Co (Diario Río Negro)",
-     "Allanamientos en Cutral Co: secuestraron cocaína y armas en una investigación por disparos (ADNSUR)"
-    ]
-   },
-   {
-    "tema": "gordo dan",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T14:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Pidieron la indagatoria del Gordo Dan y otros tuiteros por las amenazas al Congreso (Página|12)",
-     "Piden la indagatoria del Gordo Dan y otros tuiteros libertarios por pedirle a Milei que “dinamite el Congreso” (La Nación)"
-    ]
-   },
-   {
-    "tema": "s&p 500",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T14:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end (CNBC)",
-     "Stock market today: Dow, S&P 500, Nasdaq rise as investors eye Santa Claus rally (Yahoo Finance)"
-    ]
-   },
-   {
-    "tema": "papel moneda",
+    "tema": "clima salta",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-24T14:00:00-08:00",
+    "desde": "2026-12-24T15:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Sacó dinero de un cajero automático en Neuquén y el insólito billete de 20.000 pesos que recibió se volvió viral (Infobae)",
-     "El insólito billete de $20.000 que recibió al retirar dinero de un cajero (El Liberal)"
+     "Alerta naranja por tormentas intensas: recomiendan extrema precaución (Municipalidad de Salta)",
+     "Clima en Salta: nueva alerta por tormentas, fin de semana caluroso y una Navidad sofocante (El Tribuno)"
     ]
    },
    {
-    "tema": "club atlético newell's old boys",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T14:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "La AFA retendrá casi 10 mil dólares a Newell's de los derechos de TV para saldar una deuda con un club amateur (La Capital)",
-     "La AFA retendrá a Newell’s mas de 9000 dólares por una deuda de un equipo amateur (OrgulloRojinegro)"
-    ]
-   },
-   {
-    "tema": "yersiplast",
+    "tema": "dalma maradona",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-24T13:50:00-08:00",
+    "desde": "2026-12-24T15:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Cerró una fábrica en Pilar: una textil que abastecía a las marcas más grandes del país despidió a sus empleados (Infobae)",
-     "Cerró una empresa textil que abastecía a reconocidas marcas y despidió a todos sus empleados (Clarin.com)"
+     "La respuesta de Dalma Maradona a una tía que la acusó de no visitar a Diego antes de su muerte (TN)",
+     "Rita Maradona, durísima con Dalma y Gianinna: “A esta altura no vamos a mendigar amor” (eltrecetv)"
     ]
    },
    {
-    "tema": "promedio industrial dow jones",
+    "tema": "cohetes",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-24T13:50:00-08:00",
+    "desde": "2026-12-24T15:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Wall Street completó su segunda semana con ganancias por el impulso de las tecnológicas y la tregua comercial (Infobae)",
-     "Wall Street cierra en alza neta tras datos de inflación de EEUU (La Nación)"
+     "Cohete le explota en la mano y pierde tres dedos en Las Choapas. (Gobernantes.com)",
+     "Explosión de cohete deja a un hombre con tres dedos amputados en Las Choapas (Oliva Radio Noticias)"
     ]
    },
    {
-    "tema": "lucas benamo",
+    "tema": "hantavirus",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-24T13:40:00-08:00",
-    "deporte_probable": true,
+    "desde": "2026-12-24T15:50:00-08:00",
+    "deporte_probable": false,
     "titulares": [
-     "Franco Colapinto no olvida: \"Llegué a ser unos de los pilotos de la F1 gracias a vos\" (TyC Sports)",
-     "El mensaje de Colapinto al bahiense Lucas Benamo: \"Llegué a la F1 gracias a vos\" (BHInfo)"
+     "Confirmaron un caso de hantavirus en San Martín de los Andes y aislaron a tres contactos estrechos (Página|12)",
+     "Inédito operativo: el paciente con hantavirus fue trasladado de forma aérea a Neuquén con el sistema ECMO (Lmneuquen.com)"
     ]
    }
   ],
   "MX": [
    {
-    "tema": "nintendo",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T14:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development (Nintendo Life)",
-     "Nintendo plans to take control of PUX. This one's for the toolbox (Digg)"
-    ]
-   },
-   {
-    "tema": "rescate financiero",
+    "tema": "cuetes",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-24T14:20:00-08:00",
+    "desde": "2026-12-24T17:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Toca deuda pública récord en 30 años (Reforma)",
-     "México apostará por deuda interna en 2027: 84.5% del financiamiento será nacional (UnoTV)"
+     "Reportan 50 menores con quemaduras relacionadas con pirotecnia en Guanajuato durante 2026 (Milenio)",
+     "¿Qué hacer si un cohete no explota? Cenapred explica cómo actuar (ADN 40)"
     ]
    },
    {
-    "tema": "promedio industrial dow jones",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T14:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Wall Street cierra al alza en la víspera de Navidad (DW.com)",
-     "Wall Street sube en Nochebuena: el Dow gana 0.86% y suma su segunda semana al alza (Yahoo Finanzas)"
-    ]
-   },
-   {
-    "tema": "maxi romero",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T14:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Al estilo 'Peaky Blinders', León anuncia a Maxi Romero como refuerzo de cara al Clausura 2027 (Mediotiempo)",
-     "Llega un auténtico ‘Killer’ al Club León (TUDN)"
-    ]
-   },
-   {
-    "tema": "la esperanza",
+    "tema": "evangelio de hoy",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-24T14:00:00-08:00",
+    "desde": "2026-12-24T17:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Palestinos celebran la Navidad en Belén con gaitas y desfiles, aún sin los peregrinos de antes (CNN en Español)",
-     "Belén celebra la Navidad con la esperanza de días mejores tras años de guerra (DW.com)"
+     "El Evangelio de hoy: Preparar el corazón para recibir a Jesús (El Sol de México)",
+     "Evangelio de hoy: Tú le pondrás el nombre de Jesús (Mosaico CSI)"
     ]
    },
    {
-    "tema": "pizza",
+    "tema": "smart",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-24T13:50:00-08:00",
+    "desde": "2026-12-24T17:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Florida pizza chain files for bankruptcy, blaming high-interest lenders (Fox Business)",
-     "Beloved pizza chain files Chapter 11 bankruptcy to cut high debt (TheStreet)"
+     "Meta ordered to halt sales of smart glasses in the Netherlands (Reuters)",
+     "Dutch court bans sale of Meta smart glasses over personal privacy concerns (The Guardian)"
     ]
    },
    {
-    "tema": "harry potter",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T13:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "‘Harry Potter’ TV Series: What to Know (The New York Times)",
-     "What Time Does ‘Harry Potter’ Premiere on HBO on Christmas Day? Full 8-Episode Release Schedule (IMDb)"
-    ]
-   },
-   {
-    "tema": "salmonella",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-24T13:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Cat food recalled across 17 states over FDA Salmonella contamination fears: Avoid this impacted product (Fast Company)",
-     "RAWR Chicken Eats Frozen Cat Food Recalled For Salmonella (Food Poisoning Bulletin)"
-    ]
-   },
-   {
-    "tema": "carlos rotondi",
+    "tema": "clint eastwood actor",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-24T13:20:00-08:00",
+    "desde": "2026-12-24T16:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "¿Rodolfo Rotondi deja a Cruz Azul? Esto se sabe del futuro del argentino con la Máquina (Récord)",
-     "¿Carlos Rotondi saldrá de Cruz Azul? En Argentina se habla de su llegada tras bicampeonato (MARCA)"
+     "The six best Clint Eastwood films (The Economist)",
+     "Clint Eastwood’s Parallel Career as a Real Estate Developer (The New York Times)"
     ]
    },
    {
-    "tema": "copa de turquía",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-24T13:20:00-08:00",
+    "tema": "club universidad nacional",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-24T16:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Pumas, cerca de amarrar a su segundo refuerzo en la defensa (El Universal)",
+     "Pumas y su “oferta” de segundas oportunidades; ahora con Alexis Peña (MARCA)"
+    ]
+   },
+   {
+    "tema": "maximiliano romero",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-24T16:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "León presentó a su ‘killer’ para el Clausura 2027 (Récord)",
+     "Al estilo 'Peaky Blinders', León anuncia a Maxi Romero como refuerzo de cara al Clausura 2027 (Mediotiempo)"
+    ]
+   },
+   {
+    "tema": "musica navideña",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T16:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "La ciencia explica por qué odiamos los villancicos pero los escuchamos en secreto cada año, la psicología detrás de la música navideña demuestra que las reuniones familiares disparan dopamina pese a la fatiga, mientras se registra un desplome del 80% (El Imparcial)",
+     "¿Por qué los olores de la Navidad nos hacen agua la boca? La ciencia detrás del ponche y la canela (UnoTV)"
+    ]
+   },
+   {
+    "tema": "tanner mckee",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T16:40:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Gaziantep FK - Balikesirspor en directo - Copa de Turquía: Resultados y resúmenes de Fútbol - 24/12/2026 (Eurosport)",
-     "Alineaciones de Gaziantep FK vs Balikesirspor | Copa de Turquía (YSscores)"
+     "NFL: Joe Milton III Bids Farewell to the Eagles’ Season After High Ankle Sprain (Al Bat)",
+     "Tanner McKee News: Should start rest of season (RotoWire)"
+    ]
+   },
+   {
+    "tema": "césar arturo ramos",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-24T16:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "César Ramos Palazuelos, la \"salvación\" del arbitraje en la Liga MX (MARCA)",
+     "¿Sacudida en la FMF? César Ramos podría presidir la Comisión de Árbitros, según reportes (Mediotiempo)"
+    ]
+   },
+   {
+    "tema": "eagles - texans",
+    "volumen": "10000+",
+    "volumen_min": 10000,
+    "desde": "2026-12-24T16:30:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Texans vs Eagles Predictions, Odds, Thursday Night Football Props, Picks, Inactives (Action Network)",
+     "Texans vs Eagles Prediction, Top Picks & TD Scorer: Christmas Eve (Covers.com)"
     ]
    }
   ]
