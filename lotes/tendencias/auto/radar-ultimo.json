@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-25T17:14-05:00",
+ "fecha": "2026-12-25T17:47-05:00",
  "como_leerlo": "noticias_ecuador va primero SIEMPRE, por puntaje; noticias_mundo solo figuras o historias enormes. ya_propuesto = fecha en que Mui ya lo vio (no repetir salvo novedad). Prioridad: (1) noticias con medios>=2 y brecha_temprana; (2) temas de X nuevo_desde_ultima_hora o que suben puestos y son de deporte o de personajes del fútbol. Google Trends confirma, no descubre.",
  "x_ecuador": {
   "fuente": "https://trends24.in/ecuador/ (X)",
@@ -23,8 +23,8 @@
    {
     "tema": "Mauricio Larriera",
     "puesto": 3,
-    "nuevo_desde_ultima_hora": true,
-    "sube_puestos": null,
+    "nuevo_desde_ultima_hora": false,
+    "sube_puestos": 0,
     "ya_en_google_trends": true,
     "brecha_temprana": false
    },
@@ -32,7 +32,7 @@
     "tema": "Esmeraldas",
     "puesto": 4,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -1,
+    "sube_puestos": 0,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
@@ -40,7 +40,7 @@
     "tema": "Jesús",
     "puesto": 5,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -1,
+    "sube_puestos": 0,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
@@ -53,10 +53,10 @@
     "brecha_temprana": true
    },
    {
-    "tema": "Santas Vainas",
+    "tema": "Peñarol",
     "puesto": 7,
-    "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -2,
+    "nuevo_desde_ultima_hora": true,
+    "sube_puestos": null,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
@@ -64,7 +64,7 @@
     "tema": "Teaone",
     "puesto": 8,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -1,
+    "sube_puestos": 0,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
@@ -72,7 +72,7 @@
     "tema": "Las Orquídeas",
     "puesto": 9,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": 1,
+    "sube_puestos": 0,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
@@ -80,15 +80,15 @@
     "tema": "El Embudo",
     "puesto": 10,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -2,
+    "sube_puestos": 0,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
    {
-    "tema": "Atacames",
+    "tema": "La Propicia",
     "puesto": 11,
-    "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -2,
+    "nuevo_desde_ultima_hora": true,
+    "sube_puestos": null,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
@@ -101,40 +101,48 @@
     "brecha_temprana": true
    },
    {
-    "tema": "La Navidad",
+    "tema": "Atacames",
     "puesto": 13,
+    "nuevo_desde_ultima_hora": false,
+    "sube_puestos": -2,
+    "ya_en_google_trends": false,
+    "brecha_temprana": true
+   },
+   {
+    "tema": "Santas Vainas",
+    "puesto": 14,
+    "nuevo_desde_ultima_hora": false,
+    "sube_puestos": -7,
+    "ya_en_google_trends": false,
+    "brecha_temprana": true
+   },
+   {
+    "tema": "La Navidad",
+    "puesto": 15,
     "nuevo_desde_ultima_hora": false,
     "sube_puestos": -2,
     "ya_en_google_trends": true,
     "brecha_temprana": false
    },
    {
-    "tema": "Progreso",
-    "puesto": 14,
+    "tema": "Ayrton",
+    "puesto": 16,
+    "nuevo_desde_ultima_hora": false,
+    "sube_puestos": -1,
+    "ya_en_google_trends": false,
+    "brecha_temprana": true
+   },
+   {
+    "tema": "Almada",
+    "puesto": 17,
     "nuevo_desde_ultima_hora": true,
     "sube_puestos": null,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
    {
-    "tema": "Ayrton",
-    "puesto": 15,
-    "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -2,
-    "ya_en_google_trends": false,
-    "brecha_temprana": true
-   },
-   {
-    "tema": "San Pedro",
-    "puesto": 16,
-    "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -2,
-    "ya_en_google_trends": false,
-    "brecha_temprana": true
-   },
-   {
     "tema": "Rioverde",
-    "puesto": 17,
+    "puesto": 18,
     "nuevo_desde_ultima_hora": false,
     "sube_puestos": -1,
     "ya_en_google_trends": false,
@@ -142,14 +150,6 @@
    },
    {
     "tema": "Pedro Granja",
-    "puesto": 18,
-    "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -3,
-    "ya_en_google_trends": false,
-    "brecha_temprana": true
-   },
-   {
-    "tema": "pase del niño viajero",
     "puesto": 19,
     "nuevo_desde_ultima_hora": false,
     "sube_puestos": -1,
@@ -157,31 +157,31 @@
     "brecha_temprana": true
    },
    {
-    "tema": "Milei",
+    "tema": "#Xmas2026xFreenBecky",
     "puesto": 20,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -3,
+    "sube_puestos": 1,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
    {
-    "tema": "#Xmas2026xFreenBecky",
+    "tema": "pase del niño viajero",
     "puesto": 21,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": 3,
+    "sube_puestos": -2,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
    {
-    "tema": "ciudad celeste",
+    "tema": "Progreso",
     "puesto": 22,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -3,
+    "sube_puestos": -8,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
    {
-    "tema": "Palestina",
+    "tema": "Milei",
     "puesto": 23,
     "nuevo_desde_ultima_hora": false,
     "sube_puestos": -3,
@@ -189,7 +189,7 @@
     "brecha_temprana": true
    },
    {
-    "tema": "Año Nuevo",
+    "tema": "ciudad celeste",
     "puesto": 24,
     "nuevo_desde_ultima_hora": false,
     "sube_puestos": -2,
@@ -197,7 +197,7 @@
     "brecha_temprana": true
    },
    {
-    "tema": "sociedades anónimas deportivas",
+    "tema": "Palestina",
     "puesto": 25,
     "nuevo_desde_ultima_hora": false,
     "sube_puestos": -2,
@@ -205,8 +205,32 @@
     "brecha_temprana": true
    },
    {
-    "tema": "pablo cornejo",
+    "tema": "Barcelona SC",
     "puesto": 26,
+    "nuevo_desde_ultima_hora": true,
+    "sube_puestos": null,
+    "ya_en_google_trends": true,
+    "brecha_temprana": false
+   },
+   {
+    "tema": "Año Nuevo",
+    "puesto": 27,
+    "nuevo_desde_ultima_hora": false,
+    "sube_puestos": -3,
+    "ya_en_google_trends": false,
+    "brecha_temprana": true
+   },
+   {
+    "tema": "sociedades anónimas deportivas",
+    "puesto": 28,
+    "nuevo_desde_ultima_hora": false,
+    "sube_puestos": -3,
+    "ya_en_google_trends": false,
+    "brecha_temprana": true
+   },
+   {
+    "tema": "#ฟรีนเบค",
+    "puesto": 29,
     "nuevo_desde_ultima_hora": false,
     "sube_puestos": -1,
     "ya_en_google_trends": false,
@@ -214,23 +238,7 @@
    },
    {
     "tema": "#DiciembreConSeguridadYFirmeza",
-    "puesto": 27,
-    "nuevo_desde_ultima_hora": false,
-    "sube_puestos": 0,
-    "ya_en_google_trends": false,
-    "brecha_temprana": true
-   },
-   {
-    "tema": "#ฟรีนเบค",
-    "puesto": 28,
-    "nuevo_desde_ultima_hora": false,
-    "sube_puestos": 1,
-    "ya_en_google_trends": false,
-    "brecha_temprana": true
-   },
-   {
-    "tema": "Rosemblat",
-    "puesto": 29,
+    "puesto": 30,
     "nuevo_desde_ultima_hora": false,
     "sube_puestos": -3,
     "ya_en_google_trends": false,
@@ -238,15 +246,31 @@
    },
    {
     "tema": "León XIV",
-    "puesto": 30,
+    "puesto": 31,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -9,
+    "sube_puestos": -1,
+    "ya_en_google_trends": false,
+    "brecha_temprana": true
+   },
+   {
+    "tema": "Rosemblat",
+    "puesto": 32,
+    "nuevo_desde_ultima_hora": false,
+    "sube_puestos": -3,
+    "ya_en_google_trends": false,
+    "brecha_temprana": true
+   },
+   {
+    "tema": "Este 25",
+    "puesto": 33,
+    "nuevo_desde_ultima_hora": true,
+    "sube_puestos": null,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
    {
     "tema": "apolo 45",
-    "puesto": 31,
+    "puesto": 34,
     "nuevo_desde_ultima_hora": false,
     "sube_puestos": -3,
     "ya_en_google_trends": false,
@@ -254,47 +278,39 @@
    },
    {
     "tema": "La Bahía",
-    "puesto": 32,
+    "puesto": 35,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -2,
+    "sube_puestos": -3,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
    {
     "tema": "#ZeeNuNew",
-    "puesto": 33,
+    "puesto": 36,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -2,
+    "sube_puestos": -3,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
    {
     "tema": "San Jacinto",
-    "puesto": 34,
+    "puesto": 37,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -2,
+    "sube_puestos": -3,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
    {
     "tema": "roberto kury",
-    "puesto": 35,
+    "puesto": 38,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -2,
-    "ya_en_google_trends": false,
-    "brecha_temprana": true
-   },
-   {
-    "tema": "#btsbestband",
-    "puesto": 36,
-    "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -2,
+    "sube_puestos": -3,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    },
    {
     "tema": "Pablo González",
-    "puesto": 37,
+    "puesto": 39,
     "nuevo_desde_ultima_hora": false,
     "sube_puestos": -2,
     "ya_en_google_trends": false,
@@ -302,25 +318,9 @@
    },
    {
     "tema": "Valdiri",
-    "puesto": 38,
-    "nuevo_desde_ultima_hora": true,
-    "sube_puestos": null,
-    "ya_en_google_trends": false,
-    "brecha_temprana": true
-   },
-   {
-    "tema": "LEE KNOW TRACKLIST FOR KNOW",
-    "puesto": 39,
-    "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -3,
-    "ya_en_google_trends": false,
-    "brecha_temprana": true
-   },
-   {
-    "tema": "Emelec",
     "puesto": 40,
     "nuevo_desde_ultima_hora": false,
-    "sube_puestos": -3,
+    "sube_puestos": -2,
     "ya_en_google_trends": false,
     "brecha_temprana": true
    }
@@ -328,23 +328,23 @@
  },
  "noticias_ecuador": [
   {
-   "historia": "Mauricio Larriera es nuevo entrenador de un grande de Ecuador tras su paso por Defensor Sporting",
-   "puntaje": 36.1,
-   "medios": 10,
+   "historia": "Barcelona SC tiene nuevo DT: Mauricio Larriera asumirá el banquillo amarillo para la temporada 2027",
+   "puntaje": 33.7,
+   "medios": 9,
    "medios_ecuador": 7,
    "medios_lista": [
     "Afición Central",
     "Diario Extra",
-    "EL PAÍS Uruguay",
     "Ecuavisa",
     "El Universo",
     "Panorama Ecuador",
     "Primicias",
-    "Studiofutbol"
+    "Studiofutbol",
+    "Teleamazonas"
    ],
    "primera_publicacion": "2026-12-25T11:02-05:00",
-   "ultima_publicacion": "2026-12-25T17:03-05:00",
-   "velocidad_medios_por_hora": 1.61,
+   "ultima_publicacion": "2026-12-25T17:13-05:00",
+   "velocidad_medios_por_hora": 1.34,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -358,7 +358,7 @@
   },
   {
    "historia": "Barcelona SC habría hecho una oferta formal a Racing por el lateral Ignacio Galván",
-   "puntaje": 20.3,
+   "puntaje": 20.1,
    "medios": 5,
    "medios_ecuador": 4,
    "medios_lista": [
@@ -370,7 +370,7 @@
    ],
    "primera_publicacion": "2026-12-25T11:08-05:00",
    "ultima_publicacion": "2026-12-25T15:00-05:00",
-   "velocidad_medios_por_hora": 0.82,
+   "velocidad_medios_por_hora": 0.75,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -384,7 +384,7 @@
   },
   {
    "historia": "Franco Posse se despide de Macará con fuertes críticas a la dirigencia: “Eligieron recurrir a declaraciones falsas”",
-   "puntaje": 19.0,
+   "puntaje": 18.7,
    "medios": 4,
    "medios_ecuador": 4,
    "medios_lista": [
@@ -395,7 +395,7 @@
    ],
    "primera_publicacion": "2026-12-25T14:09-05:00",
    "ultima_publicacion": "2026-12-25T16:09-05:00",
-   "velocidad_medios_por_hora": 1.29,
+   "velocidad_medios_por_hora": 1.1,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -408,45 +408,20 @@
    "brecha_temprana": true
   },
   {
-   "historia": "Enner Valencia envía camiseta de Boca a Michael Estrada, quien estuvo cerca de fichar en 2021",
-   "puntaje": 16.4,
-   "medios": 5,
-   "medios_ecuador": 0,
-   "medios_lista": [
-    "Columna Digital",
-    "FM Universo 97.3",
-    "La Señal FM - 97.7",
-    "Olé",
-    "Radio Hache 97.7"
-   ],
-   "primera_publicacion": "2026-12-25T15:18-05:00",
-   "ultima_publicacion": "2026-12-25T16:31-05:00",
-   "velocidad_medios_por_hora": 2.57,
-   "ecuador": true,
-   "deporte": true,
-   "enlaces": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNelJ6MWRNQ3M1WHdoRDBDeThOZGItQlRZQkg2X2Z5NFFmRmVhYVlIeXRqUjhQUHUySVRqcGZSSlR6MWtxNjFDcTlvMlFRQWRuWWxraFRraVBlVVJfUktaSk9ocFNLV05uV3Y1cGtScnVYT3RlaEFjV2FveXVOTVNfR1UzVHV0Y1Y5WVhkbnU1Y0pTblZseDdKREFWRjlydw?oc=5",
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFU0eklpYzVlZzJkUzd2SHk0ZlhDMkpzbThWNWllazRNQm8yWU91OXdCQkJyQnQ2d0RGYzlyZmQyRkZ6MUtETnU0ZzhOdHlSdk9zVEhUbTJZcmpCbmg4NFpYQlhTWFpXcmZjc1J6VXMxd2NCbThjRjlEckRYUlJXY01uT0gwN0F3d0FhX2M5Y01DM3lEY0llc1dtdEtaT1ZHZjU2S2VmcG1ldXMyWHM0ZmlUbUtMREZkVUFDMHpMSnBQcTdBTXI00gHMAUFVX3lxTFBGc0JjMzVSc2NfdFFzMlNpRFhEMHlnWklJTUEtazhZU2Vnc2JsbHNCMXEyak5sVDUxMWJzY2hsTlEtb0ZTbGk4VUV3LWFpb2VnTk9tSHk0NkttVkRLVkpYNGdlQ0ZJVVhPWmp4Qk1qRnFMUWUxS2dTYWdhU1RfMFA3eUU4YWU1b2xrTGNNU3hBZEl3Q3NzRWpDMjVBN2Q2cUUwbnZIMVRrQkZOMVhFTmJmblNNTUJfNVpwcmJDTUotaG9xSEZLaENidW01Yw?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNelJOcl84RVJFSXZTLWlub2Rjb3EwZVVRVUt2ZFFOazVYR0gzWDlHVm5Nc0V5UExCRTYzaDZJeXpJMm9TMnFob1FzbEM0VnRtNEIyQ3hjemUwbGF2UTJsZ3lNcnNTeXhUbjRqdkF1NmtublNudlFtNkE1dkVRWU9iVlVKWGY1eWFtaFppcDFCWTQ5R0FwWkdVU1h3QlBfWG82eDlXV1hkV0lQa0Q1SEZBQWJvWGI5aVlJSlZr?oc=5"
-   ],
-   "ya_propuesto": null,
-   "ya_en_google_trends": false,
-   "brecha_temprana": true
-  },
-  {
    "historia": "Entre reuniones familiares y solidaridad: así celebraron la Navidad Moisés Caicedo, Willian Pacho, Piero Hincapié y otros futbolistas ecuatorianos",
-   "puntaje": 15.5,
-   "medios": 4,
+   "puntaje": 17.5,
+   "medios": 5,
    "medios_ecuador": 2,
    "medios_lista": [
+    "Afición Central",
     "El Futbolero Ecuador",
     "El Universo",
     "La República EC",
     "futbolecuador.com"
    ],
    "primera_publicacion": "2026-12-25T10:00-05:00",
-   "ultima_publicacion": "2026-12-25T16:58-05:00",
-   "velocidad_medios_por_hora": 0.55,
+   "ultima_publicacion": "2026-12-25T17:20-05:00",
+   "velocidad_medios_por_hora": 0.64,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -459,8 +434,83 @@
    "brecha_temprana": true
   },
   {
+   "historia": "Enner Valencia envía camiseta de Boca a Michael Estrada, quien estuvo cerca de fichar en 2021",
+   "puntaje": 15.7,
+   "medios": 5,
+   "medios_ecuador": 0,
+   "medios_lista": [
+    "Columna Digital",
+    "FM Universo 97.3",
+    "La Señal FM - 97.7",
+    "Olé",
+    "Radio Hache 97.7"
+   ],
+   "primera_publicacion": "2026-12-25T15:18-05:00",
+   "ultima_publicacion": "2026-12-25T16:31-05:00",
+   "velocidad_medios_por_hora": 2.01,
+   "ecuador": true,
+   "deporte": true,
+   "enlaces": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNelJ6MWRNQ3M1WHdoRDBDeThOZGItQlRZQkg2X2Z5NFFmRmVhYVlIeXRqUjhQUHUySVRqcGZSSlR6MWtxNjFDcTlvMlFRQWRuWWxraFRraVBlVVJfUktaSk9ocFNLV05uV3Y1cGtScnVYT3RlaEFjV2FveXVOTVNfR1UzVHV0Y1Y5WVhkbnU1Y0pTblZseDdKREFWRjlydw?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFU0eklpYzVlZzJkUzd2SHk0ZlhDMkpzbThWNWllazRNQm8yWU91OXdCQkJyQnQ2d0RGYzlyZmQyRkZ6MUtETnU0ZzhOdHlSdk9zVEhUbTJZcmpCbmg4NFpYQlhTWFpXcmZjc1J6VXMxd2NCbThjRjlEckRYUlJXY01uT0gwN0F3d0FhX2M5Y01DM3lEY0llc1dtdEtaT1ZHZjU2S2VmcG1ldXMyWHM0ZmlUbUtMREZkVUFDMHpMSnBQcTdBTXI00gHMAUFVX3lxTFBGc0JjMzVSc2NfdFFzMlNpRFhEMHlnWklJTUEtazhZU2Vnc2JsbHNCMXEyak5sVDUxMWJzY2hsTlEtb0ZTbGk4VUV3LWFpb2VnTk9tSHk0NkttVkRLVkpYNGdlQ0ZJVVhPWmp4Qk1qRnFMUWUxS2dTYWdhU1RfMFA3eUU4YWU1b2xrTGNNU3hBZEl3Q3NzRWpDMjVBN2Q2cUUwbnZIMVRrQkZOMVhFTmJmblNNTUJfNVpwcmJDTUotaG9xSEZLaENidW01Yw?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNelJOcl84RVJFSXZTLWlub2Rjb3EwZVVRVUt2ZFFOazVYR0gzWDlHVm5Nc0V5UExCRTYzaDZJeXpJMm9TMnFob1FzbEM0VnRtNEIyQ3hjemUwbGF2UTJsZ3lNcnNTeXhUbjRqdkF1NmtublNudlFtNkE1dkVRWU9iVlVKWGY1eWFtaFppcDFCWTQ5R0FwWkdVU1h3QlBfWG82eDlXV1hkV0lQa0Q1SEZBQWJvWGI5aVlJSlZr?oc=5"
+   ],
+   "ya_propuesto": null,
+   "ya_en_google_trends": false,
+   "brecha_temprana": true
+  },
+  {
+   "historia": "Willian Pacho, el muro de Quinindé que conquistó Europa e hizo historia para Ecuador en 2026",
+   "puntaje": 15.4,
+   "medios": 4,
+   "medios_ecuador": 2,
+   "medios_lista": [
+    "El Comercio",
+    "El Diario Ecuador",
+    "Tribuna.com",
+    "www.eldiario.ec"
+   ],
+   "primera_publicacion": "2026-12-25T10:22-05:00",
+   "ultima_publicacion": "2026-12-25T17:19-05:00",
+   "velocidad_medios_por_hora": 0.54,
+   "ecuador": true,
+   "deporte": true,
+   "enlaces": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdFdGNEpxYkJjVjQtNURPcXF6QUxhRDJKTkNyOFdfUExKbTFzZ2haQnA1cnFIOG5tRXBYNXBZTG5UeWw2aEdqbFlYVG9icEpoNUhoRGtia0o3S2VwNnl2VXpZRzhHdXpKcWlaNVRYdjhZeVQtVlU2LW1HSEUwMUh3cjhaYVBVaU5XandmN3I2WFc3NFNxMGx6Ri15NA?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0NBV1dvZDhyT3NHODJRRmx2N1ZDTXhOUTkxcWg3RnNwSGR0czhHbnVXVFNrUDlCVk15QnY5QlUtNVlGblZLOWhHazY2MkZ0aDlEREZTNHJsaDNCYzF3MGpHaHB4bVhGNGppWGNJV0VfWmljX3BGRlFaVER6WDdTeE5zZGM3UjhIZHJmYVZQSjlQRURH0gGaAUFVX3lxTE0xb0VOdFdWUEdKNXowVS1nVG12YjNHR3hSZzRKaTFQNEZFSVI4c281RHljTUJGQ3BnTkc5dE5mMnYyNEZZMWhGM2RHWDN6V20wb2JFWXI2aGcwLUN0Tm1JS2dLNkYxbG1WWTIyU3pMSS1paGZsY3AwazhKeU5UcUZ5a0NpQmVtYVJISFZiUUJXM2tVdVdIRjN3OWc?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQmZxLUhhc25pamFUa0t6WE1XZEY3Nk9qbnZXTjVmU256d0pxbDJEM0VieldOY0NJZy0wZ2tOYWJ4YXdCY01tdFVrUzVQZ3NnLVFZSG1jaTAycloxaHpxZlAxb0xMT2FXRlNILVBWRGhDTkh5NWtxbkdEOGdQNElQSi1wQ0l4bEVYN2E3TlhpVFc1aHA5UTNmSE13dTZxbS1LVWhtdmJENy1BT3lGOWFQLWd0QmtzZHRyMGxqUFZfTE9nM1N4WnZfTWU3NUhiQQ?oc=5"
+   ],
+   "ya_propuesto": null,
+   "ya_en_google_trends": false,
+   "brecha_temprana": true
+  },
+  {
+   "historia": "Noticias de Liga de Quito hoy: el regreso de Quintero, la salida de Álvarez y el futuro de Alvarado y Villamil",
+   "puntaje": 14.1,
+   "medios": 3,
+   "medios_ecuador": 2,
+   "medios_lista": [
+    "Bolavip",
+    "Diario Extra",
+    "El Comercio"
+   ],
+   "primera_publicacion": "2026-12-25T15:24-05:00",
+   "ultima_publicacion": "2026-12-25T17:14-05:00",
+   "velocidad_medios_por_hora": 1.26,
+   "ecuador": true,
+   "deporte": true,
+   "enlaces": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ2V0NHAwMEc0VUl2OXVJVXNzVHhZSnpYcWhHMWpleHVjNFZxMmpwR21XT2RXcDJscDRBQWtiTXhSeDFNZnNUQ2owajdpZ19nZWJsTUxueDItbTlzdUowdURNS0pSSHFZc2F2NFlGVjE3bWkzS2lKeG9hUEtXQWVxSG5fNGVMb3Z4LUxpTE1tOWw3NXFXaUNPYm9EWTBkQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR196UUEyWUJJWlFocFlpNlFXVm51WWtOX05wMEZ4SU00cjUyeFpWejI1dTBfRjlfUk5STVJkc3B0dDE5TVhoLUlFTld0eHo0R1MtcUVDVnQzX0J1MUc1UkhULXAtS0lFUVdmVTA3YTVac1puWmRHVDZKcVJtWWlNdFlDWGVkYkFOenF6NVRoU09ybGRuRi1KV29zOVdDOFhvM205T2FLTmkzUExORk14a3BWVkYzTjhGb25LellMLW7SAcYBQVVfeXFMTTV2Tk16RGNTS0JZWUNLV21mY2RhUWcyUXJsS1V0bTlidEhXOWhVdUF6YnpZcVA2dkd3MVdTMmdxWUlNbXd0TVJrbjFvSk5fRmtMMFJLTXlpRUpDWmxJSUhCMnBFV3V2QXBUd1ZRbGdBYXFScjh0X1k4VFUxT1JyZE1RY2xGYklHZ21mLVVOek9uMkc5N0dYSjA5SWFiZDVSZmVwQl92WVRZSmdMZVVPX1ZmY3lyZVJiU3BkTXktQkd2SW5rRmFn?oc=5",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb2prNUJXNDV0OEJJZG1udmdlTjhyRlBVNlctWTM3ZV9oQTA5Vk9OUG9wU25JRjAwd3FVNXdvODhRMmxHU3hmcmFfa1gtbzFMZW1TU3NzMmhMXzFNLV9jLVBlbXVCV3p1b0pNOWNyTnBDRWdPak03Q0taMlh4cnFZVVlPN0pEQnhPYU1iX0dsaHpnbjY4UU51SGJ2SDh4a0VPdFhiQ1ROcEpWaEs1eE5aV01LYnRKNHd6QUFyYkFaWC01VzlPcTYyWmRNZ1ROV1UtbWRqOTM1M3BDbUXSAeABQVVfeXFMUFIyY01jVXE2a3RzQjcyb3BCZ0VFbFByc2Y0XzNqLTQ0bnhvZUViMUYxV2t1RGZIZXFrUGJuWFlnTldKNUY0MDlDT09kd0JqTW9Zbmx1SVpoZ2tiYUVqYVBGaGp5UDZRSUJ0VTJXUkxjVTdQRFI0cTVJSFpaLThQRmZJR1JUcGV4azNid1p3aVcxbmdPZ280cVQxMHJOVF9SVlBUT1ExSjQzcUxoWlQ4NnhDMGtPUzRadC11dFlHSGxZTHhXMHVwY0NFa25GanNHU19zM1ZHcU1LcmNMSUZLWm0?oc=5"
+   ],
+   "ya_propuesto": null,
+   "ya_en_google_trends": false,
+   "brecha_temprana": true
+  },
+  {
    "historia": "Gustavo Álvarez, extécnico de Liga de Quito, fue presentado en Independiente de Avellaneda",
-   "puntaje": 13.7,
+   "puntaje": 13.5,
    "medios": 3,
    "medios_ecuador": 3,
    "medios_lista": [
@@ -470,7 +520,7 @@
    ],
    "primera_publicacion": "2026-12-25T10:44-05:00",
    "ultima_publicacion": "2026-12-25T12:08-05:00",
-   "velocidad_medios_por_hora": 0.46,
+   "velocidad_medios_por_hora": 0.43,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -484,7 +534,7 @@
   },
   {
    "historia": "Gonzalo Plata volvió a sus raíces: llevó alegría y regalos de Navidad al barrio donde creció en Guayaquil",
-   "puntaje": 13.5,
+   "puntaje": 13.4,
    "medios": 3,
    "medios_ecuador": 3,
    "medios_lista": [
@@ -494,7 +544,7 @@
    ],
    "primera_publicacion": "2026-12-25T09:52-05:00",
    "ultima_publicacion": "2026-12-25T11:44-05:00",
-   "velocidad_medios_por_hora": 0.41,
+   "velocidad_medios_por_hora": 0.38,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -508,7 +558,7 @@
   },
   {
    "historia": "Martín Varini y el desafío de devolver a Liga de Quito al protagonismo en 2027",
-   "puntaje": 12.5,
+   "puntaje": 12.3,
    "medios": 3,
    "medios_ecuador": 2,
    "medios_lista": [
@@ -518,7 +568,7 @@
    ],
    "primera_publicacion": "2026-12-25T11:08-05:00",
    "ultima_publicacion": "2026-12-25T13:21-05:00",
-   "velocidad_medios_por_hora": 0.49,
+   "velocidad_medios_por_hora": 0.45,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -532,7 +582,7 @@
   },
   {
    "historia": "Franco Posse se despide de Macará y apunta contra la dirigencia: “Se cometieron errores contractuales”",
-   "puntaje": 11.9,
+   "puntaje": 11.7,
    "medios": 3,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -542,7 +592,7 @@
    ],
    "primera_publicacion": "2026-12-25T13:45-05:00",
    "ultima_publicacion": "2026-12-25T15:31-05:00",
-   "velocidad_medios_por_hora": 0.86,
+   "velocidad_medios_por_hora": 0.74,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -555,30 +605,8 @@
    "brecha_temprana": true
   },
   {
-   "historia": "Gustavo Álvarez deja atrás a Liga de Quito y es presentado en Independiente de Avellaneda",
-   "puntaje": 11.7,
-   "medios": 2,
-   "medios_ecuador": 2,
-   "medios_lista": [
-    "Diario Extra",
-    "El Comercio"
-   ],
-   "primera_publicacion": "2026-12-25T15:24-05:00",
-   "ultima_publicacion": "2026-12-25T15:42-05:00",
-   "velocidad_medios_por_hora": 1.09,
-   "ecuador": true,
-   "deporte": true,
-   "enlaces": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ2V0NHAwMEc0VUl2OXVJVXNzVHhZSnpYcWhHMWpleHVjNFZxMmpwR21XT2RXcDJscDRBQWtiTXhSeDFNZnNUQ2owajdpZ19nZWJsTUxueDItbTlzdUowdURNS0pSSHFZc2F2NFlGVjE3bWkzS2lKeG9hUEtXQWVxSG5fNGVMb3Z4LUxpTE1tOWw3NXFXaUNPYm9EWTBkQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR196UUEyWUJJWlFocFlpNlFXVm51WWtOX05wMEZ4SU00cjUyeFpWejI1dTBfRjlfUk5STVJkc3B0dDE5TVhoLUlFTld0eHo0R1MtcUVDVnQzX0J1MUc1UkhULXAtS0lFUVdmVTA3YTVac1puWmRHVDZKcVJtWWlNdFlDWGVkYkFOenF6NVRoU09ybGRuRi1KV29zOVdDOFhvM205T2FLTmkzUExORk14a3BWVkYzTjhGb25LellMLW7SAcYBQVVfeXFMTTV2Tk16RGNTS0JZWUNLV21mY2RhUWcyUXJsS1V0bTlidEhXOWhVdUF6YnpZcVA2dkd3MVdTMmdxWUlNbXd0TVJrbjFvSk5fRmtMMFJLTXlpRUpDWmxJSUhCMnBFV3V2QXBUd1ZRbGdBYXFScjh0X1k4VFUxT1JyZE1RY2xGYklHZ21mLVVOek9uMkc5N0dYSjA5SWFiZDVSZmVwQl92WVRZSmdMZVVPX1ZmY3lyZVJiU3BkTXktQkd2SW5rRmFn?oc=5"
-   ],
-   "ya_propuesto": null,
-   "ya_en_google_trends": false,
-   "brecha_temprana": true
-  },
-  {
    "historia": "\"Una magia que vuelve a encender la ilusión celeste\": Macará anuncia el regreso del uruguayo Pablo González",
-   "puntaje": 10.6,
+   "puntaje": 10.5,
    "medios": 3,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -588,7 +616,7 @@
    ],
    "primera_publicacion": "2026-12-25T10:56-05:00",
    "ultima_publicacion": "2026-12-25T11:50-05:00",
-   "velocidad_medios_por_hora": 0.48,
+   "velocidad_medios_por_hora": 0.44,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -602,7 +630,7 @@
   },
   {
    "historia": "Nuevo director técnico de Barcelona SC será anunciado este viernes, 25 de diciembre, un día antes de la elección presidencial",
-   "puntaje": 10.5,
+   "puntaje": 10.3,
    "medios": 2,
    "medios_ecuador": 2,
    "medios_lista": [
@@ -611,7 +639,7 @@
    ],
    "primera_publicacion": "2026-12-25T11:00-05:00",
    "ultima_publicacion": "2026-12-25T13:54-05:00",
-   "velocidad_medios_por_hora": 0.32,
+   "velocidad_medios_por_hora": 0.29,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -624,7 +652,7 @@
   },
   {
    "historia": "Gabriel Villamil, campeón en Ecuador, podría fichar con club grande de la Liga 1 : “Conversaciones”",
-   "puntaje": 9.4,
+   "puntaje": 9.2,
    "medios": 3,
    "medios_ecuador": 0,
    "medios_lista": [
@@ -634,7 +662,7 @@
    ],
    "primera_publicacion": "2026-12-25T10:53-05:00",
    "ultima_publicacion": "2026-12-25T12:51-05:00",
-   "velocidad_medios_por_hora": 0.47,
+   "velocidad_medios_por_hora": 0.43,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -647,30 +675,8 @@
    "brecha_temprana": true
   },
   {
-   "historia": "Emelec oficializó el regreso de Ayrton Preciado para la temporada 2027",
-   "puntaje": 8.6,
-   "medios": 2,
-   "medios_ecuador": 1,
-   "medios_lista": [
-    "DSports",
-    "Machala Móvil"
-   ],
-   "primera_publicacion": "2026-12-25T09:31-05:00",
-   "ultima_publicacion": "2026-12-25T12:29-05:00",
-   "velocidad_medios_por_hora": 0.26,
-   "ecuador": true,
-   "deporte": true,
-   "enlaces": [
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbDFyN3lxRGVLMTc0aF9fT0Zhei1iSjRoN3NJeXpBdmRzc0dtQm5XZVhQZmcxeTBwRTAtOXBsd0ZBSk43VWlQb3pKa3gzVzI1UlN3WXhLNGxwNWpjM1BxdHlkVlBteXdMT3FRQXJ0LUZHYjVUZGFsbjJBemxwSjd4ZVlBTHA5a0RVR2VKZlhkM3VKSjVrWTRDdFhR?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2EyVXYtNE5aUjdpNzJ5Nlc4bjd6Yklaa041MDlzaFBiMzFucnVKRGN0NHZkTWJwUk5uNmZtR0hna1NNOXdzVl9weTRPZ2NNcDdiOUJoVXhaSFFkZXBxQVRQaFNWU25HbUR5dFFxZVhuRE8xUFkyb1E0U1lzb0k4cjV1YTZvZVgyTWFWZjlKR0xmWVZsdkxxQ0NnRmlkY1hkRkNzUjRKdEdDVnhjdWVkaU1OZVdlYVloMVBkNnY0ZHhmbU4w0gHKAUFVX3lxTFBsaXlIemNjQ3RWcXA5Z2ZoX2MxQ1pTRFV3bzRZMFdwNWpuN09CTFl3alU3dldac2pyTWV2ckhGckR3QU0zM1E1NldQWVZ3R1hvNGFZQ0hseTgwUlQ2cUJaOFUybVJjZGQwZXBSWmNnV1FDUGxhekY3MEJKZExiUWNqU3JVU3g2X2k3Y2NHUWZ0X2Y0VTZBU1piNUJxVGdyNFFJY25DNUhJOHNySjVnRWRtVENwWjVScmlkX2c1TzRSeU9pX2txSnR5SkE?oc=5"
-   ],
-   "ya_propuesto": "2026-12-24",
-   "ya_en_google_trends": false,
-   "brecha_temprana": true
-  },
-  {
    "historia": "LigaPro 2026 cierra con 736 goles y el uruguayo Franco Posse como máximo artillero",
-   "puntaje": 8.4,
+   "puntaje": 8.2,
    "medios": 2,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -679,7 +685,7 @@
    ],
    "primera_publicacion": "2026-12-25T10:30-05:00",
    "ultima_publicacion": "2026-12-25T11:36-05:00",
-   "velocidad_medios_por_hora": 0.3,
+   "velocidad_medios_por_hora": 0.27,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -692,7 +698,7 @@
   },
   {
    "historia": "Elecciones en Barcelona SC: transporte, desayuno y sorteo de premios, los incentivos para que socios acudan a votar",
-   "puntaje": 8.0,
+   "puntaje": 7.8,
    "medios": 2,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -701,7 +707,7 @@
    ],
    "primera_publicacion": "2026-12-25T09:46-05:00",
    "ultima_publicacion": "2026-12-25T10:10-05:00",
-   "velocidad_medios_por_hora": 0.27,
+   "velocidad_medios_por_hora": 0.25,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -714,7 +720,7 @@
   },
   {
    "historia": "Gabriel Villamil ya recibió un llamado para dejar Liga de Quito en el 2027",
-   "puntaje": 7.7,
+   "puntaje": 7.5,
    "medios": 2,
    "medios_ecuador": 0,
    "medios_lista": [
@@ -723,7 +729,7 @@
    ],
    "primera_publicacion": "2026-12-25T13:13-05:00",
    "ultima_publicacion": "2026-12-25T14:13-05:00",
-   "velocidad_medios_por_hora": 0.5,
+   "velocidad_medios_por_hora": 0.44,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -735,8 +741,28 @@
    "brecha_temprana": true
   },
   {
-   "historia": "Piero Hincapié elogia a Marcelo Gallardo: \"Es un gran entrenador, confiamos mucho en él\"",
+   "historia": "Fue campeón con Emelec en 2017, jugó en México y Argentina y volvería por tres temporadas",
    "puntaje": 7.4,
+   "medios": 1,
+   "medios_ecuador": 1,
+   "medios_lista": [
+    "El Futbolero Ecuador"
+   ],
+   "primera_publicacion": "2026-12-25T17:15-05:00",
+   "ultima_publicacion": "2026-12-25T17:15-05:00",
+   "velocidad_medios_por_hora": 1.86,
+   "ecuador": true,
+   "deporte": true,
+   "enlaces": [
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYlZleW9yTmF4MTZhRno1ZXFnYloxZDFJN2tqOUVmbEVRZkxET2pZSV9CWUgydXVNT0Rabk9RUnBfOXpaZGhZaFMxOVo3M2E5UmJCaERyWHZKdEExX1hza3h5S1k4bEFUOWdUc0plTkpGdWhyd21OYmRvRHBWcFNqR3ZocmsxVUxubWdzQXFOakNIU0F3ckFjRHdVM0FrSU1zTlR5RURvOC1YSDhBUm5RRy1xbnVVbzFVVHlzSzJXREx4bXZYRDJqeVlHSUtYbm12M3Vac3o3THo3UnNL?oc=5"
+   ],
+   "ya_propuesto": null,
+   "ya_en_google_trends": false,
+   "brecha_temprana": false
+  },
+  {
+   "historia": "Piero Hincapié elogia a Marcelo Gallardo: \"Es un gran entrenador, confiamos mucho en él\"",
+   "puntaje": 7.3,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -744,7 +770,7 @@
    ],
    "primera_publicacion": "2026-12-25T17:00-05:00",
    "ultima_publicacion": "2026-12-25T17:00-05:00",
-   "velocidad_medios_por_hora": 4.0,
+   "velocidad_medios_por_hora": 1.27,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -756,7 +782,7 @@
   },
   {
    "historia": "Dixon Arroyo pasó por Barcelona SC y ahora podría dejarlo sin Copa Sudamericana 2027",
-   "puntaje": 7.3,
+   "puntaje": 7.2,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -764,7 +790,7 @@
    ],
    "primera_publicacion": "2026-12-25T16:30-05:00",
    "ultima_publicacion": "2026-12-25T16:30-05:00",
-   "velocidad_medios_por_hora": 1.34,
+   "velocidad_medios_por_hora": 0.78,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -776,7 +802,7 @@
   },
   {
    "historia": "Barcelona SC hizo una propuesta a Jefferson Intriago para que siga en 2027",
-   "puntaje": 7.2,
+   "puntaje": 7.1,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -784,7 +810,7 @@
    ],
    "primera_publicacion": "2026-12-25T16:00-05:00",
    "ultima_publicacion": "2026-12-25T16:00-05:00",
-   "velocidad_medios_por_hora": 0.8,
+   "velocidad_medios_por_hora": 0.56,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -796,7 +822,7 @@
   },
   {
    "historia": "Joao Ortiz está en la órbita de Independiente del Valle para la temporada 2027",
-   "puntaje": 6.8,
+   "puntaje": 6.7,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -804,7 +830,7 @@
    ],
    "primera_publicacion": "2026-12-25T14:24-05:00",
    "ultima_publicacion": "2026-12-25T14:24-05:00",
-   "velocidad_medios_por_hora": 0.35,
+   "velocidad_medios_por_hora": 0.3,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -816,7 +842,7 @@
   },
   {
    "historia": "Gabriel Villamil sobre su futuro en Liga de Quito: “Ninguna oferta concreta todavía”",
-   "puntaje": 6.8,
+   "puntaje": 6.7,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -824,7 +850,7 @@
    ],
    "primera_publicacion": "2026-12-25T14:28-05:00",
    "ultima_publicacion": "2026-12-25T14:28-05:00",
-   "velocidad_medios_por_hora": 0.36,
+   "velocidad_medios_por_hora": 0.3,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -836,7 +862,7 @@
   },
   {
    "historia": "El FC Barcelona estudiaría comprar a Josué Caicedo por 2,5 millones de euros a LDU",
-   "puntaje": 6.7,
+   "puntaje": 6.6,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -844,7 +870,7 @@
    ],
    "primera_publicacion": "2026-12-25T14:00-05:00",
    "ultima_publicacion": "2026-12-25T14:00-05:00",
-   "velocidad_medios_por_hora": 0.31,
+   "velocidad_medios_por_hora": 0.26,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -856,7 +882,7 @@
   },
   {
    "historia": "Ayrton Preciado vuelve a Emelec: 25 goles en 68 partidos en su primera etapa",
-   "puntaje": 6.4,
+   "puntaje": 6.3,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -864,7 +890,7 @@
    ],
    "primera_publicacion": "2026-12-25T13:00-05:00",
    "ultima_publicacion": "2026-12-25T13:00-05:00",
-   "velocidad_medios_por_hora": 0.24,
+   "velocidad_medios_por_hora": 0.21,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -876,7 +902,7 @@
   },
   {
    "historia": "Decreto 572 cambia el conteo de votos para la SAD que Emelec define el sábado 26",
-   "puntaje": 6.2,
+   "puntaje": 6.1,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -884,7 +910,7 @@
    ],
    "primera_publicacion": "2026-12-25T12:00-05:00",
    "ultima_publicacion": "2026-12-25T12:00-05:00",
-   "velocidad_medios_por_hora": 0.19,
+   "velocidad_medios_por_hora": 0.17,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -896,7 +922,7 @@
   },
   {
    "historia": "¡Felices fiestas! Así celebraron la navidad los futbolistas de la Selección Ecuatoriana",
-   "puntaje": 6.0,
+   "puntaje": 5.9,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -904,7 +930,7 @@
    ],
    "primera_publicacion": "2026-12-25T11:24-05:00",
    "ultima_publicacion": "2026-12-25T11:24-05:00",
-   "velocidad_medios_por_hora": 0.17,
+   "velocidad_medios_por_hora": 0.16,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -915,8 +941,28 @@
    "brecha_temprana": false
   },
   {
+   "historia": "Independiente del Valle se movió y tendría dos nuevos refuerzos para el 2027",
+   "puntaje": 5.9,
+   "medios": 1,
+   "medios_ecuador": 0,
+   "medios_lista": [
+    "Bolavip"
+   ],
+   "primera_publicacion": "2026-12-25T17:27-05:00",
+   "ultima_publicacion": "2026-12-25T17:27-05:00",
+   "velocidad_medios_por_hora": 3.07,
+   "ecuador": true,
+   "deporte": true,
+   "enlaces": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTk9MNlY0dEZtQlF5ZjdScTNCM3RQcDJGNGhucHFiVlFFVkdiZ2lpNXJtRWNjR05aR08wMTd4YjJ6OTBTNWhfZS15UlV0SUZLM2lpQ1NEZHV3SExEQjhyVEwybUszVVJnSFhsTTYzTFNMMVFaQ3pwUEJIeS1ERkZUeHpnbWQyNVBOd2pWYTM1cTQ4aWFDUHd2WGJSSTFOd2tuVnBVa1dBdGw1TE8tU3Vhc9IBtgFBVV95cUxNeEI0THVXazVFeElJREk3NDNqY3hBQkhtblpRX0lpX3lKVzNaQ045UXM4aEJoVkx5VGdES3E5MklBZHN5ZWl6OVh1VS1Ta1JlM1ZtQzAyZVI0eWVMaGV6UnlQYVZHRW90Sm16VFdpdFkyTEs0bXpPaHhXZWhaMjB1UTFDdEJCYkwyX2tpOEtuMHloLWxkdHRITm9wYW1FRk5Hc2FmTlFVZDZNRjJxRHREQnk1WTByQQ?oc=5"
+   ],
+   "ya_propuesto": null,
+   "ya_en_google_trends": false,
+   "brecha_temprana": false
+  },
+  {
    "historia": "Arruabarrena quiere para Boca a un compañero de Enner Valencia en Ecuador",
-   "puntaje": 6.0,
+   "puntaje": 5.8,
    "medios": 1,
    "medios_ecuador": 0,
    "medios_lista": [
@@ -924,7 +970,7 @@
    ],
    "primera_publicacion": "2026-12-25T17:05-05:00",
    "ultima_publicacion": "2026-12-25T17:05-05:00",
-   "velocidad_medios_por_hora": 4.0,
+   "velocidad_medios_por_hora": 1.42,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -935,28 +981,8 @@
    "brecha_temprana": false
   },
   {
-   "historia": "El mensaje navideño de Willian Pacho y la Selección de Ecuador",
-   "puntaje": 5.8,
-   "medios": 1,
-   "medios_ecuador": 1,
-   "medios_lista": [
-    "El Comercio"
-   ],
-   "primera_publicacion": "2026-12-25T10:22-05:00",
-   "ultima_publicacion": "2026-12-25T10:22-05:00",
-   "velocidad_medios_por_hora": 0.15,
-   "ecuador": true,
-   "deporte": true,
-   "enlaces": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdFdGNEpxYkJjVjQtNURPcXF6QUxhRDJKTkNyOFdfUExKbTFzZ2haQnA1cnFIOG5tRXBYNXBZTG5UeWw2aEdqbFlYVG9icEpoNUhoRGtia0o3S2VwNnl2VXpZRzhHdXpKcWlaNVRYdjhZeVQtVlU2LW1HSEUwMUh3cjhaYVBVaU5XandmN3I2WFc3NFNxMGx6Ri15NA?oc=5"
-   ],
-   "ya_propuesto": null,
-   "ya_en_google_trends": false,
-   "brecha_temprana": false
-  },
-  {
    "historia": "Todo listo para la Asamblea General de Elecciones de Barcelona SC",
-   "puntaje": 5.7,
+   "puntaje": 5.6,
    "medios": 1,
    "medios_ecuador": 0,
    "medios_lista": [
@@ -964,7 +990,7 @@
    ],
    "primera_publicacion": "2026-12-25T16:00-05:00",
    "ultima_publicacion": "2026-12-25T16:00-05:00",
-   "velocidad_medios_por_hora": 0.8,
+   "velocidad_medios_por_hora": 0.56,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -975,28 +1001,8 @@
    "brecha_temprana": false
   },
   {
-   "historia": "Franco Posse se despidió de Macará y apuntó a la directiva del club",
-   "puntaje": 5.7,
-   "medios": 1,
-   "medios_ecuador": 0,
-   "medios_lista": [
-    "ESPN Ecuador"
-   ],
-   "primera_publicacion": "2026-12-25T16:03-05:00",
-   "ultima_publicacion": "2026-12-25T16:03-05:00",
-   "velocidad_medios_por_hora": 0.84,
-   "ecuador": true,
-   "deporte": true,
-   "enlaces": [
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUHBMSlBzZHZYYkFlOUVxYlRjcWl5QkdHYmNIaFB5Vk1SRzd1Tm1FbWNDcU8wSmNQMGpiT1dzWE5hTFdSbGJIYmsxNFJSbzVLdkkxd3QyR2tsbzF2REcxRldIVzVGLUNqNlAweGcxdWRZQV9vMkFBMWkyc05nYjNuV1R1UEJQbVFlOXNZaHowQi1LUWR3VDRzLUpfUUVuTml5N01hRnBzejhsMGVrZDBkRDgyY2VoZzlfdHdWejJ2aW1lN21seFlybWdyV2xKQQ?oc=5"
-   ],
-   "ya_propuesto": "2026-12-23",
-   "ya_en_google_trends": false,
-   "brecha_temprana": false
-  },
-  {
    "historia": "Barcelona SC y Emelec definirán su futuro institucional este sábado: ¿qué pasará en las asambleas del Astillero?",
-   "puntaje": 5.6,
+   "puntaje": 5.5,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -1004,7 +1010,7 @@
    ],
    "primera_publicacion": "2026-12-25T09:46-05:00",
    "ultima_publicacion": "2026-12-25T09:46-05:00",
-   "velocidad_medios_por_hora": 0.13,
+   "velocidad_medios_por_hora": 0.12,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -1015,48 +1021,28 @@
    "brecha_temprana": false
   },
   {
-   "historia": "Se formó en Estudiantes, se destacó en el ascenso y podría jugar la Copa Libertadores en un club de Ecuador",
-   "puntaje": 5.6,
+   "historia": "Franco Posse se despidió de Macará y apuntó a la directiva del club",
+   "puntaje": 5.5,
    "medios": 1,
    "medios_ecuador": 0,
    "medios_lista": [
-    "0221"
+    "ESPN Deportes"
    ],
-   "primera_publicacion": "2026-12-25T15:31-05:00",
-   "ultima_publicacion": "2026-12-25T15:31-05:00",
-   "velocidad_medios_por_hora": 0.58,
+   "primera_publicacion": "2026-12-25T15:56-05:00",
+   "ultima_publicacion": "2026-12-25T15:56-05:00",
+   "velocidad_medios_por_hora": 0.54,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbS1zNWdyN0FxSTBfQjh4SHB3RTNlUVVYTEZiWVIwU2l4VzRRUWswVEl0Qm1DZTN6dGdWR1FjWW1QUEg1U2h4aG9ucjNqbjIwNXFTSDY3d2JtQVdtNkV5R3BVTzJaYXhYNkhaSkZuMVhuNWNZWDJ1SnJOTzhleUFzV2IwdmlEZHFncW50VzV4bEg4d1JfaHBxMXd2Vmd1cXJ6REVRS0dlNVVxQi1leWlUd3VPSXU2M0gtUlU3aC00S0lRZ01DVDVBVmg5TjJQckxiR1Rwc9IB2gFBVV95cUxPeFVCbGVKWHNZU0pYYlUtel9VNVRBYllXZWVqZk1haXpBRGxmeG9vaVZKeE5zZDBONzh0RjkxRHlLNXB6b0pQX3IzSXB6eHRpY1FvdWZiV0RFNUI4T0ZWbjMzLVVYbERpUVVPV2JjN2l2WjhFLURGZ0x4U05NdXpRVEJvRERVZXBjdkFsWTlIOG4xM2xNb1FlVlBmblc2RWZ5dnFEZ3BnRlZZektWQklGM3ktZEk5cExWa0laM09FZkJNNHRyXzl5LURzOUJxY1ZoZ3F2M3EzZmNFQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUnRWNzlDZTQ0QnVrejJNLUtKNzdtdktaSFNmT2hvbVRIcWkzaXJabzA1a3FHNVpvaTFQT3NsZHpXWVF1cW1HOFkyUk9fWjYybng3M0x6dEU3MXcxOXVndnIxQlptck1rQk5YeDVudVRHUUhmZjNJTDAxSWxtWnV5TndvSUlKdDRQbDBZYnAyNkYtbWpmV01KRlZ5ejlTdTU5NWxUOHp6UEtjX1R2ZXZHUzRxVS1Pc3YwUlVrN3pzcVVOUEpETll2VzNvSnFnVmR5SmNhWFB3?oc=5"
    ],
-   "ya_propuesto": null,
-   "ya_en_google_trends": false,
-   "brecha_temprana": false
-  },
-  {
-   "historia": "Emelec reúne a sus campeones para 2027: el plan de Arias, Mena y Preciado",
-   "puntaje": 5.5,
-   "medios": 1,
-   "medios_ecuador": 1,
-   "medios_lista": [
-    "Diario Extra"
-   ],
-   "primera_publicacion": "2026-12-25T09:21-05:00",
-   "ultima_publicacion": "2026-12-25T09:21-05:00",
-   "velocidad_medios_por_hora": 0.13,
-   "ecuador": true,
-   "deporte": true,
-   "enlaces": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTHYxTUZyQmUtc0FYQkk2VjkxWTlESDlPYkphdGpqR251VEtCX3hzUWdpOWtWNERESFdtVjB4TDR3blliNHVrak5vZXZYWEFLOTl1cE5wWDRTQlVqZDk3WkhGNFQzNnZQRG84SFQ2YXBNRjdkTXFqakxmVVVZZlRheHdKc1g0NmxlaVBDYVFvY0g5T3JYcHRiUUNSWTNhXzk0SzhzMNIBqgFBVV95cUxPamlXNXEzbVJ4czd2TlpET0oyUFdKVkdOVEdmN1hxTzB5UmduTnR2OUdLQTRXUWRpQnZtc0FnZ3o4ZnJreDZnY0licjl4OHNEMnFYZk4yWUdEZTZDTTl6dUJiSW9hbFhXZEJBVkxueUt1NFE4d1hRa092WWtQb1ZCaEpqWlo0OWNkTFpqZTVDbnF2N0RESzJxd3dHVWVfQTFnQ2dPMW1jU251QQ?oc=5"
-   ],
-   "ya_propuesto": null,
+   "ya_propuesto": "2026-12-23",
    "ya_en_google_trends": false,
    "brecha_temprana": false
   },
   {
    "historia": "Noticias de Barcelona SC hoy: las elecciones de directorio y supuesto nuevo DT",
-   "puntaje": 5.5,
+   "puntaje": 5.4,
    "medios": 1,
    "medios_ecuador": 0,
    "medios_lista": [
@@ -1064,7 +1050,7 @@
    ],
    "primera_publicacion": "2026-12-25T15:25-05:00",
    "ultima_publicacion": "2026-12-25T15:25-05:00",
-   "velocidad_medios_por_hora": 0.55,
+   "velocidad_medios_por_hora": 0.42,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
@@ -1075,20 +1061,40 @@
    "brecha_temprana": false
   },
   {
-   "historia": "Emelec decide este sábado si deja de ser un club de socios y se convierte en sociedad anónima",
+   "historia": "Se formó en Estudiantes, se destacó en el ascenso y podría jugar la Copa Libertadores en un club de Ecuador",
    "puntaje": 5.4,
    "medios": 1,
    "medios_ecuador": 0,
    "medios_lista": [
-    "La República EC"
+    "0221"
    ],
-   "primera_publicacion": "2026-12-25T14:41-05:00",
-   "ultima_publicacion": "2026-12-25T14:41-05:00",
-   "velocidad_medios_por_hora": 0.39,
+   "primera_publicacion": "2026-12-25T15:31-05:00",
+   "ultima_publicacion": "2026-12-25T15:31-05:00",
+   "velocidad_medios_por_hora": 0.44,
    "ecuador": true,
    "deporte": true,
    "enlaces": [
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUDFfc2pOanBLZFhLMG9HVHNGQU1pLVBKaWlFb2pLSVprOFVWTGprejFKUlRTYjFtSUhFaGhTVnNVN2JjYzVUQmRxX2VnNlAxVlFOQnhfTlhzSjJaRjNvSExiTVNTWUtpVkE2clNGNFk5QXFiYmE4dk5rUDNLOUNJeDBCZFB0aHBIaWdMT2dFUVhYcXEwWTFtLUt3QjNWTjM4a2duWkVYb2gyTGh1NC0yX2ZBYXc1eks2MlRDb0xvVTI0bWFiY3JOaWFVWEFzSk9DOHhR?oc=5"
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbS1zNWdyN0FxSTBfQjh4SHB3RTNlUVVYTEZiWVIwU2l4VzRRUWswVEl0Qm1DZTN6dGdWR1FjWW1QUEg1U2h4aG9ucjNqbjIwNXFTSDY3d2JtQVdtNkV5R3BVTzJaYXhYNkhaSkZuMVhuNWNZWDJ1SnJOTzhleUFzV2IwdmlEZHFncW50VzV4bEg4d1JfaHBxMXd2Vmd1cXJ6REVRS0dlNVVxQi1leWlUd3VPSXU2M0gtUlU3aC00S0lRZ01DVDVBVmg5TjJQckxiR1Rwc9IB2gFBVV95cUxPeFVCbGVKWHNZU0pYYlUtel9VNVRBYllXZWVqZk1haXpBRGxmeG9vaVZKeE5zZDBONzh0RjkxRHlLNXB6b0pQX3IzSXB6eHRpY1FvdWZiV0RFNUI4T0ZWbjMzLVVYbERpUVVPV2JjN2l2WjhFLURGZ0x4U05NdXpRVEJvRERVZXBjdkFsWTlIOG4xM2xNb1FlVlBmblc2RWZ5dnFEZ3BnRlZZektWQklGM3ktZEk5cExWa0laM09FZkJNNHRyXzl5LURzOUJxY1ZoZ3F2M3EzZmNFQQ?oc=5"
+   ],
+   "ya_propuesto": null,
+   "ya_en_google_trends": false,
+   "brecha_temprana": false
+  },
+  {
+   "historia": "Aucas no afloja ni en Navidad y deja atados a dos futbolistas mas para su plantilla 2027",
+   "puntaje": 5.3,
+   "medios": 1,
+   "medios_ecuador": 0,
+   "medios_lista": [
+    "futbolecuador.com"
+   ],
+   "primera_publicacion": "2026-12-25T14:47-05:00",
+   "ultima_publicacion": "2026-12-25T14:47-05:00",
+   "velocidad_medios_por_hora": 0.33,
+   "ecuador": true,
+   "deporte": true,
+   "enlaces": [
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYXZhNnY0clZrZVB2NDN0VVprVlpGajlndVJ1b0VIcHlKNkNMajJWZjdjcDVVUEF1Um5BTjUzd2I4QW0zNnc0T1F4TmxicmQyZldPd2xXNHBXR3RiYVBCSktLcG10Q09SYWZPWGZ0b0h2RHlvSDZuYmh2dk9zQjlZcGFneVF4SlFDQjlpZW1mVWoyWW5ueHhibEVYNkpZS0ZLdllQY1JfVzZMVl9VQWdSYmdpOGo3NV9SWmFmc2FndjZkaXljM2VaMHk5cFFydHZMZXotdw?oc=5"
    ],
    "ya_propuesto": null,
    "ya_en_google_trends": false,
@@ -1098,7 +1104,7 @@
  "otros_ecuador": [
   {
    "historia": "Lluvias fuertes en Navidad: el Inamhi prevé precipitaciones en ocho provincias de Ecuador",
-   "puntaje": 9.9,
+   "puntaje": 9.8,
    "medios": 2,
    "medios_ecuador": 2,
    "medios_lista": [
@@ -1107,7 +1113,7 @@
    ],
    "primera_publicacion": "2026-12-25T10:48-05:00",
    "ultima_publicacion": "2026-12-25T11:46-05:00",
-   "velocidad_medios_por_hora": 0.31,
+   "velocidad_medios_por_hora": 0.29,
    "ecuador": true,
    "deporte": false,
    "enlaces": [
@@ -1119,28 +1125,28 @@
    "brecha_temprana": true
   },
   {
-   "historia": "¿Cómo pasaron la Navidad los famosos ecuatorianos?: De un Chucky a canastas de víveres",
-   "puntaje": 7.0,
+   "historia": "Temblor en Ecuador hoy: sismo se sintió este viernes 25 de diciembre",
+   "puntaje": 7.4,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
-    "Portal Extra"
+    "Diario Extra"
    ],
-   "primera_publicacion": "2026-12-25T15:10-05:00",
-   "ultima_publicacion": "2026-12-25T15:10-05:00",
-   "velocidad_medios_por_hora": 0.48,
+   "primera_publicacion": "2026-12-25T17:34-05:00",
+   "ultima_publicacion": "2026-12-25T17:34-05:00",
+   "velocidad_medios_por_hora": 4.0,
    "ecuador": true,
    "deporte": false,
    "enlaces": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDV4MHFWQkhHTS1uNXFMRC11RFQ3ZkFFSlZ2TUU1N0t6dl8ydUtRTXQtNnk4TU1hLUJoXzNSbWVNTlh1ejViVEpFNmtFTkQ1UFlBMDkyeE5FdnExTFdEQnYySXhWTkFkYlhLRGMyaExKV0U4WnN2OVZGTzJJWGttdDgtNUtpVUt6d0dBUnhrN1hjS3pVYkZHTXJMbXRkb1pkMDZIWnhzOFZmaFBkSERWSw?oc=5"
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV0I5OGU0NWVtXzdab1p3UmNFcThZR0ltcmFiM2owZ2xaZnV6MFFUaDI1ZG5kdTRkX3NQaDc5dnY3WWx1Nm9CQldmQkU5dENMcm04U3JBczhIREI0SlVRWUR0cjdGN05VOExVNm91TEcwUGFqYVdDUEZtVkhCdXU4NXBMdVVEUFpUeU5PNEEwMzM2VTZrdkY3WGcxbWZiOGptY0tzTdIBqgFBVV95cUxPVlhzUWRMZ1Z4WFBMTUNIdk16X0FkTmJWcXRDVEp0c1Z1RUdlWEZVSTY5UGhvb1RIWHFLdS1mMkQ1cmZ2YUZURmR1eGNzNWdSUlNyYzJlODdxTFNGcHpGNjVXVGlKMk0tQU9hOTBhZmtVX3RVajAxeXJrYTFFeVBHcnBkMnktQ2RQZUhZdVBqZ1JqaDdDUHlRc1lSWXpEcjdYTHMzamdkalFpQQ?oc=5"
    ],
    "ya_propuesto": null,
-   "ya_en_google_trends": false,
+   "ya_en_google_trends": true,
    "brecha_temprana": false
   },
   {
    "historia": "Las remesas a Ecuador marcan un récord de $7.729 millones en 2025 y siguen en alza durante el primer semestre de 2026",
-   "puntaje": 7.0,
+   "puntaje": 6.9,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -1148,7 +1154,7 @@
    ],
    "primera_publicacion": "2026-12-25T15:14-05:00",
    "ultima_publicacion": "2026-12-25T15:14-05:00",
-   "velocidad_medios_por_hora": 0.5,
+   "velocidad_medios_por_hora": 0.39,
    "ecuador": true,
    "deporte": false,
    "enlaces": [
@@ -1159,8 +1165,28 @@
    "brecha_temprana": false
   },
   {
+   "historia": "¿Cómo pasaron la Navidad los famosos ecuatorianos?: De un Chucky a canastas de víveres",
+   "puntaje": 6.8,
+   "medios": 1,
+   "medios_ecuador": 1,
+   "medios_lista": [
+    "Portal Extra"
+   ],
+   "primera_publicacion": "2026-12-25T15:10-05:00",
+   "ultima_publicacion": "2026-12-25T15:10-05:00",
+   "velocidad_medios_por_hora": 0.38,
+   "ecuador": true,
+   "deporte": false,
+   "enlaces": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDV4MHFWQkhHTS1uNXFMRC11RFQ3ZkFFSlZ2TUU1N0t6dl8ydUtRTXQtNnk4TU1hLUJoXzNSbWVNTlh1ejViVEpFNmtFTkQ1UFlBMDkyeE5FdnExTFdEQnYySXhWTkFkYlhLRGMyaExKV0U4WnN2OVZGTzJJWGttdDgtNUtpVUt6d0dBUnhrN1hjS3pVYkZHTXJMbXRkb1pkMDZIWnhzOFZmaFBkSERWSw?oc=5"
+   ],
+   "ya_propuesto": null,
+   "ya_en_google_trends": false,
+   "brecha_temprana": false
+  },
+  {
    "historia": "Aguaje en Ecuador: Inocar prevé olas de hasta 1,90 metros en Galápagos durante el feriado",
-   "puntaje": 6.7,
+   "puntaje": 6.6,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -1168,7 +1194,7 @@
    ],
    "primera_publicacion": "2026-12-25T14:00-05:00",
    "ultima_publicacion": "2026-12-25T14:00-05:00",
-   "velocidad_medios_por_hora": 0.31,
+   "velocidad_medios_por_hora": 0.26,
    "ecuador": true,
    "deporte": false,
    "enlaces": [
@@ -1180,7 +1206,7 @@
   },
   {
    "historia": "Más de 74.000 detenidos suma Ecuador en 2026: analistas resaltan las intervenciones de la fuerza pública, aunque plantean desafíos en lo judicial y social",
-   "puntaje": 6.2,
+   "puntaje": 6.1,
    "medios": 1,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -1188,7 +1214,7 @@
    ],
    "primera_publicacion": "2026-12-25T12:10-05:00",
    "ultima_publicacion": "2026-12-25T12:10-05:00",
-   "velocidad_medios_por_hora": 0.2,
+   "velocidad_medios_por_hora": 0.18,
    "ecuador": true,
    "deporte": false,
    "enlaces": [
@@ -1197,34 +1223,13 @@
    "ya_propuesto": null,
    "ya_en_google_trends": false,
    "brecha_temprana": false
-  },
-  {
-   "historia": "Ecuador amanece en Navidad con inundaciones y deslizamientos: estas son las provincias afectadas",
-   "puntaje": 5.8,
-   "medios": 1,
-   "medios_ecuador": 1,
-   "medios_lista": [
-    "Diario Extra"
-   ],
-   "primera_publicacion": "2026-12-25T09:55-05:00",
-   "ultima_publicacion": "2026-12-25T10:20-05:00",
-   "velocidad_medios_por_hora": 0.14,
-   "ecuador": true,
-   "deporte": false,
-   "enlaces": [
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN0ktd1lvLU0xa2ZrVWU5Zk9EYUx2NWFFUG9nbFk1RWMxNUt6MUpwRzZucTZxRk1zcDNLRGRScUVlLTE4cnJxb0FzUDN5RTJwTzVNeE9lZkxNaEkyMGZxSHpHcEtsaWdzRkcxa1JYdm1jZVh0b2N5REtqcGthNE5iTlVoMkVwRGtSb3VGODhuUDdvRlhGOWJnRUp6UW9DdzJvejJSUWlRQzlpQUNTQmt3WmZ2aWJFODZXNTBuOHF3VHZFWDNXQWNnSUItbnBacUItLXBYSDF30gHbAUFVX3lxTE91VEpZU05UX2FNMFZPZFpyczcxU1F4S3FOYWtrdDRWRHZsVEc1aVpOdE1HSFFDSU9TZ0IzeUhYbkJKS05Tc2ptUW5KaXlUanNwTzJxUHlrcXFzS0otNkdNdmYwTnQxWHJnVVg1NDhXOVZHc0x1TTFZSWlRMDBJWDRhZmM0cU8yd0ZkdUlhbGxVTHVGVHFYcGJna1czWmlLYmUwZ3J6YnVXaWliWkQ2bXVIemNzVHNYWWxrSE5zRmlzaXZYampzTHUzTFctbXZmMUFFVlhRUUw4aldoTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMUt5NGRKX3BrdkxhNXhSNDhfalBUbk9YamRmYkZnU0I3YkY2U1dBNkVoYmd4QUZxNThpM2ZDZjBCbWVaVnoyb1VKeXpUeXhSejhialFBaGxkSURxNzZmMldyNk5LdGgxd2kzM1FCTG40aXlEYnNscGJKT01FOGhiaDhDckNwaGVRbnVGUjFGUXdDZDVzLXBoR2x6Qkc2Y01tenkzdXlDMHJjUWdPQXhvVlFBTdIBuAFBVV95cUxPNXFyNlo0bldpWTdHc1FZbjZMbC1NWjBWSVZOY1NtNlFSTXQ2QzVGaHNGTmtFNXVfLUtvelRKUGR1OHVCeXUyMDdyOG1ORU40aHN0aUJBVy1CeExPLW9PRE1Sb2VLUDhfSU9uUks2RnFwcUVKYUVjSWlBd01XMnU4VmxObmduV1JpczFwSFI0Z0VhMHlEdXVzUzU1UHZpX1I5R3RJZ2ZVZ3pwWGc5SklBcV9TVV81NnAy?oc=5"
-   ],
-   "ya_propuesto": null,
-   "ya_en_google_trends": false,
-   "brecha_temprana": false
   }
  ],
  "noticias_mundo": [
   {
-   "historia": "Lionel Messi, Cristiano Ronaldo, Erling Haaland y otras figuras del fútbol mundial: así celebraron la Navidad",
-   "puntaje": 15.5,
-   "medios": 6,
+   "historia": "Así es la mansión de Cristiano Ronaldo y Georgina Rodríguez donde pasaron la Navidad: árbol gigante, sillón amplio y ventanales con vista al bosque",
+   "puntaje": 17.9,
+   "medios": 7,
    "medios_ecuador": 2,
    "medios_lista": [
     "Diario AS",
@@ -1232,11 +1237,12 @@
     "El Marplatense",
     "El Universo",
     "Minuto60",
+    "Radio Mitre",
     "Soy502"
    ],
    "primera_publicacion": "2026-12-25T10:42-05:00",
-   "ultima_publicacion": "2026-12-25T15:27-05:00",
-   "velocidad_medios_por_hora": 0.92,
+   "ultima_publicacion": "2026-12-25T17:19-05:00",
+   "velocidad_medios_por_hora": 0.99,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
@@ -1250,53 +1256,102 @@
   },
   {
    "historia": "Hazard se vio al mismo nivel de Cristiano Ronaldo: \"No es que me sintiera mejor, pero no tenía nada que envidiarle en cuanto a calidad futbolística\"",
-   "puntaje": 13.7,
-   "medios": 6,
+   "puntaje": 16.4,
+   "medios": 7,
    "medios_ecuador": 1,
    "medios_lista": [
     "El Comercio Perú",
-    "En Cancha",
     "Estadio Deportivo",
     "Mundo Deportivo",
+    "Noticias Caracol",
+    "Qué.es",
     "Vermouth Deportivo",
     "Yahoo"
    ],
-   "primera_publicacion": "2026-12-25T09:24-05:00",
-   "ultima_publicacion": "2026-12-25T15:00-05:00",
-   "velocidad_medios_por_hora": 0.77,
+   "primera_publicacion": "2026-12-25T10:31-05:00",
+   "ultima_publicacion": "2026-12-25T17:31-05:00",
+   "velocidad_medios_por_hora": 0.96,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNamEtelJnRVFBYWNXRFRLZE55a1Nwdlh0WVMwbktETG9LUV9keWNwSUM5RDNsQnVSTlgyY3U4MDlwRmlFV3p2TVV3dEMySE5qZTZ2aEVNd0Voc3NBbTZqb2RxREdVbVhhdlVLeURtbFRKd1oyUXJRbEo2bWNEME5rYU43UGRfUmlXd203R3ZpeWVXVDRYR0ZRUUpyc2NiZTFhc19yZ0QwMHBpRUFtUkZvNWVXSThHTjdLaEp6dGI3ZlhWamFpWGc?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUc0N0EydzBZS0ZLenA1a3hKNHh6YTV0N0M2Z1lXbUhWY25VcGV4RmpzUWE5cEVubUtaaGNHVUVlcHZOdm9xVW11SGxUaW52bWtlb0JhRlZrTnYtNUU0S1M0YlEtQkJ2MHVmWDVaaWJaZXlOZEU3c3BsY2lfS1ZVbWVNR2lRZ0tmS2t3Yy1zLWUzSFZDZjVURXF3a0hvMUVXN1gyazdQc1Z1eEZZZHc?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU2xYQ056X05CTm42Q05ldDMxZ2lNUGFxemN3UmhZZGtYQXc2aV9vdFZfc3d1QWlCbEFUeE1FRDdYLVM0SXVwcHNpbTYzZ0lCX2RCLXlaRGdXUW1LYXlVZWVFdHhrUndud2J6ZjBJOTlWdFdGY2pIS3JvN2RJTUhoYmd0clhxWWlKUFJtamM1U2U0TTl5RkVQenJrNmZnVEItRTR1V2pMNlNwNl9raExpUS1WSmtHM2k2OERJNS1fbjdsYlliSE5VSw?oc=5"
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU2xYQ056X05CTm42Q05ldDMxZ2lNUGFxemN3UmhZZGtYQXc2aV9vdFZfc3d1QWlCbEFUeE1FRDdYLVM0SXVwcHNpbTYzZ0lCX2RCLXlaRGdXUW1LYXlVZWVFdHhrUndud2J6ZjBJOTlWdFdGY2pIS3JvN2RJTUhoYmd0clhxWWlKUFJtamM1U2U0TTl5RkVQenJrNmZnVEItRTR1V2pMNlNwNl9raExpUS1WSmtHM2k2OERJNS1fbjdsYlliSE5VSw?oc=5",
+    "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdmhMcEV2X01iSExOaEZ3NEVKdUNtTVNMWnFmMFdKNXVMT1ROSlZUM3pJMG9ILUZsNFROOWJ5TjJmVGxLUHd1LUZPaTQtR0syWF82TU9keXhNb1dWOHBHLWt0dmJaRDdMcTFPQW5LM3lRV2kwWk9EVjBIcjN1RE1PdnFUSjNlSTB5RmIydE5YRG1XbkhIVHVxd2FkaUo5Zmc1WG9FT3pGdUFpeU5vbkxXNDRWS18tT0dkQXFLNU00QTFpUzZKT19Da0VMYjRscFJWOElTWHBYRl9aNk1kZ2xtaDREX00wWVVvd2ltYlZGTnhqaVJkdWVadUFXTzJENHNhOGJzWVlrcWN0bzUz?oc=5"
    ],
    "ya_propuesto": "2026-12-25",
    "ya_en_google_trends": false,
    "brecha_temprana": true
   },
   {
-   "historia": "El club que compró Lionel Messi en España está a un paso de incorporar al máximo goleador del fútbol argentino en 2026",
-   "puntaje": 13.4,
-   "medios": 6,
-   "medios_ecuador": 0,
+   "historia": "Un fallecido y un herido tras el choque de una moto contra un árbol en la avenida Simón Bolívar",
+   "puntaje": 12.6,
+   "medios": 3,
+   "medios_ecuador": 3,
    "medios_lista": [
-    "365Scores",
-    "DSports",
-    "Diario Río Negro",
-    "La Gaceta",
-    "Lmneuquen.com",
-    "TN"
+    "Ecuavisa",
+    "El Universo",
+    "Teleamazonas"
    ],
-   "primera_publicacion": "2026-12-25T13:30-05:00",
-   "ultima_publicacion": "2026-12-25T16:36-05:00",
-   "velocidad_medios_por_hora": 1.6,
+   "primera_publicacion": "2026-12-25T16:25-05:00",
+   "ultima_publicacion": "2026-12-25T17:13-05:00",
+   "velocidad_medios_por_hora": 2.21,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pbXU3TzhsSHBFb2U4Z1hsVnBMcklRM0xEa1g2c2hNZWs3NG9aNlZtdUtpRkNuRHR4OTlvV0VOWDY5YmJOMVQtYlRBMlptVy1DUTA5cC13cE1rQXpzY2did0FxRzlNSmI0U0VhenQ1cFFfN0dB?oc=5",
-    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcXc1QUxiOEpiVVpPeDQwTDdBYnduZDhXV09mb1ZKbTFjVzdJU3FYNGFpak10U2ZmcXd3VmR1MzBPRXBFVUZWbl9OdE9vaUJLZy1QU0M1Ynk1VWpJb0QtVkNqSDM2czZwdFBCbWNPeVVaNGlyM0tEQnVwcFU1NXFoaHdrcXo1VWFuU296VE83N0ctRURrZjBEN21kYi02ZkdhVm0wTTFSaG82NF82Z1pRelVNQXFzUWVzaERaS2xHQmQ0SWZjMVFhUGFsb2lTbXpMV3cyS3lIRXkzWGhhemE3amNnejFoVU5WNFRoM3BmeUpKLXVlT2kw0gGLAkFVX3lxTFBTY3R4OG5FWVNKVVdPdmg2dXc1bloxeFlVSkJqaGp1cjdZWlNwS2FhLURiN2ZWc3VFRThydmJxUGREeU9NWXh4RkdlNUpBR0JLcTNta1hZVWhPLWF5QmFIdktwOFlUckFyMEJtZ1kxZmlLRFFuTXNESFFFTGI3T2w1Ty1vVFl4UHNPVHhFWlJ3OVd5TEU0eVJ5TVJ2Y3k3RmdlRVBRX0gzRmxzN1VwRmpKVHoxUENIalExaGRZYnpyZG04ODZuZ1kyRk1LMllEYlVPUzYwWWhEUWpUYTVoRXFiRUNBaGFoX2FPNi00a2VGRjZvZ2l4Ym5rdTBmb09UYlVoVUJhdl9UQXl4RQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVE90NHA0MFQzOW1lcVVxckhlWDBWak9YS0JFaHBUbmIxM3IwN1owS0syM0xFa2k5RlU4S0Z4cW1KWFZETzZlNmFMcDNReXFndVA5d2pKZHdYdWtPa0FZY2dhdmVHMzV0N2RSVS12S3ZEX25aS0cwSUs5bXdNN2tBaU9zRThxX2JORW40elNhWW5TZmUzQWdvNlpqWEdSZ3o5VEp1N0JKTXBkOUJVaTE4Q3ZYQ0ZxZlZ2TDVHTDJ2SQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObFI1VWY0YlppVUFjYVpPdHlFUW5GOVlsOTRNRDFmUFdHNE01SkJFejRnX1NMeFFoOTBCcW96MjJOZFl3ckZlZlpfTk5VdUxyUG1uN0dqeWMxenM2NXVac29iQnUzT3FFZm90QXBudmNRcnQ5em9DZTd4Z0pmMmNxdExvd3lYODk3SHJUZ3V6bFhiM0t4dFpOQUJNbFQ0MkphVlVPdVFGSExCd9IBvgFBVV95cUxQdnRobEdTNFhyVE56UmRhZHo3NEVkQklpaGRwbk1fRDVjMW9fcjZpd0RkRHVsOUpjMV9PTFdXOW1RSE5fSVZza3p5Y2hjRlVibU9wc19FV2FXLWRyR0dINjFZM29zdWdIVVZEQkM3YXpyT2ZKU0Yyc0Q2VzU4NXNwNkRycThPelV5YzRkbVA1eGZFSjFDcjQ2blhMOTZqLVVneHVQVDZrclZfaUNmQldWQzF1VENnT1JUbC1MUGpn?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmRjQVF3bzhvV1hyMUE5djdhanpoV0VSSjY1Q2d5ZGl3cHNyUzZpRHRFZUJ3WjFiNGNMQXR0XzMyelppa05aS21EYlJVbkgxTTFqcDQydkVjZ1NhYVNJZTBJaUNKSVJ6d2U4ZzdlNEVCSmlhcTdwRDBTa09Xblh5VFpCVGxuTlRybHIyWjZhNTgyNXFVNE9fOWQ5NTd0VnhZNzNUbDVVdVhVZ9IBrwFBVV95cUxPVzdpV2dIckFBd3h6SzhuOHhqUHdsVTJ6VllPa2lyMzM5dTY1QkxSUXNpZXdlcFFlQTFNRWpBbzA5M0otY3o3OC1mV1ZhamZmRDkzTDNjLVBzREFDd0stX0FFVjVRQ2ViMFVkYnNaLWtIbkRSZERuU0RIRVU4U0ZrTlJ2ZWJOUXk4MS1qME5ITzZVRDJ3UWljTHNwRzRwSlBHeGN3akhyMXBldXl5Q1B3?oc=5"
+   ],
+   "ya_propuesto": null,
+   "ya_en_google_trends": false,
+   "brecha_temprana": true
+  },
+  {
+   "historia": "Martín Pino es nuevo refuerzo de Eldense, el club de Lionel Messi en la segunda división de España",
+   "puntaje": 11.2,
+   "medios": 5,
+   "medios_ecuador": 0,
+   "medios_lista": [
+    "Bolavip Argentina",
+    "Diario Popular",
+    "La Gaceta",
+    "La Página Bodeguera",
+    "Mendoza Post"
+   ],
+   "primera_publicacion": "2026-12-25T14:21-05:00",
+   "ultima_publicacion": "2026-12-25T16:40-05:00",
+   "velocidad_medios_por_hora": 1.46,
+   "ecuador": false,
+   "deporte": true,
+   "enlaces": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWpCdjhSbHhJU0tBQTVvMGJKLU5DUkJBNzVrdFFRSWNDUUlKaU1Ddkp5UUQtNVI4azZ5cmdaUGwzN3k5b0R5cEtXR3pHaE11Q0MtQ1RORUdaSlZBQjBmRFI1ekxwQmcxbmF1UXluM0J5bmNnekdHNTMtNDFocUZkOXl1eW96QTl1?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUW1fT19zYldlVnVNUkRIampnZ0Z2dnlLMFFCWHVpRTNVOThWeDgxYUdLdTdTWDExM2oxeEFZNHZ0TW5NLTJhSHhKUGZSWWx2RUZuSGxYOEZzMzFDZ1JGa205aGRtWF9IQ09qSTB6ZW92MFBxa1RtbE5Fc0NDcmo4R3NxRWJKenNaUmZaRGUwT2xvYnpQVUNKOEZuQlJkSFNwdU9r0gGjAUFVX3lxTFBRbV9PX3NiV2VWdU1SREhqamdnRnZ2eUswUUJYdWlFM1U5OFZ4ODFhR0t1N1NYMTEzajF4QVk0dnRNbk0tMmFIeEpQZlJZbHZFRm5IbFg4RnMzMUNnUkZrbTloZG1YX0hDT2pJMHplb3YwUHFrVG1sTkVzQ0NyajhHc3FFYkp6c1pSZlpEZTBPbG9ielBVQ0o4Rm5CUmRIU3B1T2s?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczRvRUFWc1R4RWF0Z0ZHNlJNY2U3OGxmbEVxYVI1QlRhMVFuaXlsZFpwTVBHRmc3QnVBYURkeERJSmNXNFV2cEViZGdfODNlZ1dEWjRNa01OMDRTS054TkhSYXZ0UXp6X3I3ZnpxT3JreGdkXzJhUDZueDlyUjB0UDJGem1jT2d3WTFwaHp5emhyWVhOZHZEYXpKSUhWaHI0Z3VGakg2NWl1TjY1UDAtRXZHVDdDdmtuTmtPMVNFNm9zYkXSAcgBQVVfeXFMT3pZT1NTMnAteUlDVHJfOWdvMUhTUEtrSnYyWFhZcWpDZHNJdW9xNWpoeUR6dC1hcUhxeEtnQURBOEVTNmVjeVRVcW95TVozdU9BcHdGZ2g4eURNT3hYWjN2NVpUX0JoNnhJbHNEVUctRDdqYjJxLUdDUGIxY0liTnNDbk9fV3N3bGJlRlk0VGhYb2ZWc245aUdWcVZ5UzR6OW9Xb2pwV2pic0k2cWZYVUI1dXBvZURmX3V3c1lxN3FZRklOckdjQ1g?oc=5"
+   ],
+   "ya_propuesto": null,
+   "ya_en_google_trends": false,
+   "brecha_temprana": true
+  },
+  {
+   "historia": "El club que compró Lionel Messi en España está a un paso de incorporar al máximo goleador del fútbol argentino en 2026",
+   "puntaje": 9.2,
+   "medios": 4,
+   "medios_ecuador": 0,
+   "medios_lista": [
+    "DSports",
+    "Lmneuquen.com",
+    "Radio Mitre",
+    "TN"
+   ],
+   "primera_publicacion": "2026-12-25T14:46-05:00",
+   "ultima_publicacion": "2026-12-25T17:16-05:00",
+   "velocidad_medios_por_hora": 1.33,
+   "ecuador": false,
+   "deporte": true,
+   "enlaces": [
+    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcXc1QUxiOEpiVVpPeDQwTDdBYnduZDhXV09mb1ZKbTFjVzdJU3FYNGFpak10U2ZmcXd3VmR1MzBPRXBFVUZWbl9OdE9vaUJLZy1QU0M1Ynk1VWpJb0QtVkNqSDM2czZwdFBCbWNPeVVaNGlyM0tEQnVwcFU1NXFoaHdrcXo1VWFuU296VE83N0ctRURrZjBEN21kYi02ZkdhVm0wTTFSaG82NF82Z1pRelVNQXFzUWVzaERaS2xHQmQ0SWZjMVFhUGFsb2lTbXpMV3cyS3lIRXkzWGhhemE3amNnejFoVU5WNFRoM3BmeUpKLXVlT2kw0gGLAkFVX3lxTFBTY3R4OG5FWVNKVVdPdmg2dXc1bloxeFlVSkJqaGp1cjdZWlNwS2FhLURiN2ZWc3VFRThydmJxUGREeU9NWXh4RkdlNUpBR0JLcTNta1hZVWhPLWF5QmFIdktwOFlUckFyMEJtZ1kxZmlLRFFuTXNESFFFTGI3T2w1Ty1vVFl4UHNPVHhFWlJ3OVd5TEU0eVJ5TVJ2Y3k3RmdlRVBRX0gzRmxzN1VwRmpKVHoxUENIalExaGRZYnpyZG04ODZuZ1kyRk1LMllEYlVPUzYwWWhEUWpUYTVoRXFiRUNBaGFoX2FPNi00a2VGRjZvZ2l4Ym5rdTBmb09UYlVoVUJhdl9UQXl4RQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZC01R0VaZ2VOcU1semtsbnJYeHRiNmNDYnZiS2xVTElkd3lqbG02VkUtUXlUOXpsRGRMc2djYlVfanhOQkp2X081akRvUXVXLU1yd0lXRmRuajBuQ0NXTGVTNmpXeU5fcWFfMHZVcWNRbktSN3hpQ0ZkTmN6UXJnUHgzLWd4YU9aNlA5SmM2clJWLWpVQ25WSnEyT3ZRRXF2MTFuMVFTbEE2Rl9rV2tONF9HdTNGbkZwTkJUejJTU2sxY3hpMEtyLUlfVGgtZ1NwbFB1TTZR0gHbAUFVX3lxTE5rZERxNDVXbHJnOFhZLUppS08waWlEeVRQZ3BKd1FoTXB1NGN6el91Q2FiQmhIMzdiTi1TTlE0WDRvbTZiclJUMVNTTzJmQ3QzeEVIdlBFUHlHZm9HY3owUkpxc0pYU0dyTU1IS1k3enJZRVNVY1pETUltMW9WaFlOY2ppNUFEbmNzWUNhMEQ2a0dxVmc4alRlVGRQWHhyZG5XWkNpTEtBRlFtQU0tWlpWTTJGY2lwNzk5ZFlrblpHNzZoVndPdllsVnJQZXo2M3dKTnJRTWtnaV9nSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdElJMndESHl1UVVudG1kZWFSMHA0aEp2WkFFTFlmaThvWmw4TUNPSXYyX1Jranl0Tk84WFhrQ3QyMEtDbG1GelNEOFNSdV9UUXozRUo1Y1JEX0hWYnRsUVRNY0FoNllMSGNyTHRlUWVUTVBaY2dGeW5UZ3ZsZ1BlcmxpdVYwR09GVVktV0VueEtCYU1TWnRnY2RsZ3lzcEdxUGpneVBTcnlOZndDMGhMRDlDVUhIUFlSR1ZrRzQ0Y0w1NW55encxU0Jrb2dSclE2eEpGUXBFcndpblNLMVRWeElEWVZWS283WXZmbHVqd9IB9AFBVV95cUxQOFVFWmpTQnp5QUl3akJadnB1LXFLam1KczZPeGhyaEJBRUJ3aFllZEpkdGt0eVRxY1hpX3VIbW1qemp4bUZsZWppV1ljSGFDTHFBSVJGOWZhUmVHT0hZVjFYdEVoem9RWng4NVduTEM1S0hLUHg2RzZaVmJmSUkzRDBGTVdPNnlib281RUo0a3FaeWVNemM2UWNRVk41ZXZUc1dIMUM2dE1UdlV1MW40N0MzbDdndEFBOVBUNndlcno3dWtYQ0F0bGVTSVFBdGo0bUNReDc3blVSSFI3VEJhX0lnSTctS3M4RHhQRVB3Ukhwb2ph?oc=5"
    ],
    "ya_propuesto": "2026-12-25",
    "ya_en_google_trends": false,
@@ -1304,101 +1359,74 @@
   },
   {
    "historia": "Las fotos del festejo navideño de Lionel Messi, Antonella Roccuzzo y sus tres hijos: el detalle en la decoración",
-   "puntaje": 10.4,
-   "medios": 5,
+   "puntaje": 8.7,
+   "medios": 4,
    "medios_ecuador": 0,
    "medios_lista": [
-    "Diario El Día de La Plata",
-    "Diario Época Corrientes",
     "Infobae",
     "Olé",
+    "Radio Dos Corrientes",
     "TN"
    ],
    "primera_publicacion": "2026-12-25T12:35-05:00",
-   "ultima_publicacion": "2026-12-25T14:34-05:00",
-   "velocidad_medios_por_hora": 1.07,
+   "ultima_publicacion": "2026-12-25T17:29-05:00",
+   "velocidad_medios_por_hora": 0.77,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU1hxS2xJNTYxQ2Rqa1ltOGdxZ2lDSWd6Z2RfRlY1M05ULVI1ZjNjdFJxREN3MUZZdldnd0N6QzNQOTJ2aENDT1VVdHZibWtmNU82ZUNNSXk5Y2VuYmEwa2hUb1ZrTm1xeTVhdFByaU9UZlZJZkNjZTBveGxBMlBDcE50aWFmUEd2YmFSV2N1dFBjUVctNHJkbmk3a3FMRGlMNmdOV2lWdW81dUdxWEhlZVFnSEdTeEhpTHZfal8zcHFPdzc0U0VjdFNvNVF2anhtb2dzcVo1clNXaVFYZFN1a3ZGTmthcjR1ZWNJ0gGGAkFVX3lxTE1FeVR6dkNxRUQxMVBpRkp4WEgtYlNFalRGR1NCc0dISEVSbmx1QlVuTDlxV2NaRzZFRll4X3NNSVl5MUM1VTBaZEE3dGZuUk44WHhVNUc0ZDJZaWlLYjFyTVg1WGRwSEhSVnIxWWczM2FqVXl4aTJvdXJMMXVBaldxRlJJc08xcGJVaHZZN2p5RWw5R21RbU5CbHlxV1MxSjNITEoxQlVLY0pwbFJXTGN6dWgxR2lVQUdqM09YbFoyZjBPX2NadHVScVJOSWxWVFNJeTlGektnVUJvdnpxQjRJLTFkNG5ILUQxQWk3UzIxSzNoSWd5eWNMWVpKNHVwRXdILU9lTWc?oc=5",
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTUdndXJTQjFQYVktX0djZGNwcXBFU3g0V1h5UmlreWh6dFBOcFNrNmRkMXBzWDBkRWVxcFdDd0ZuR01zZUVYSUVycDdfSXhsODh5eXRwUXNTaHVwUmRrMzh6VXR4LUNhMEJUejFKNUNfSzlhTXFHYVVwNjN0UWk4X2RBM3VxNnF4OE5zdnJnME5XTmxpTlhnbGZsQkRoLUF3cVFSRXVJeUl2LXU5azAyem4zbnczRzBSTk1WVXh3cUlTUTl5YnNBelFyQkxhbUxKZmxQZGlKa3BNS2l4ek1MZ1B30gH2AUFVX3lxTE80dlhVRUxoSHJzVUZPVzUxX2xCM1Itc1Bvc0tRSkRWRmswTnllSnpRYTFGV2VYeTdINEN2VHpUUUQtajVDVTVJS2ZPTjlrWlV2Z0ctS284OU4wa09yd1JVLVR6bWtCS01VMlZmOVJBRzJzcFhILXNyNnU2d3h2Vy12VldTMlpaTzdyeUZYMmpkbE03a2t2UmM2YXJqYjVJYWh1Tm5BMnhSV2V5cy1LS3c4VDNodWdaZ1BnYmh4MTlodll6RXBTWlFWSXZhMzBrQ2t2UmlRTnZhcENBRXVzSWpNQkxFaWVWQkdOWDh2SjQ1c0s0QzFNQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONnhfeWNZeENMQUJqbGJ2SGNKYXlDMzZ1ajN3V0FCMjZOcFA0aVFaMWNPSHV0TjY3YWdrYjhfTndRckQtNVAtejVQREotT1VKX1g4SUIwdmlrMG1tNzE1aFlEazRDOUZxbEpBQkJNV2U0eHFROE5VNmE3UjVZN0UtS3lJZEtEV3FNS29FRXVHSVE4V1kwZm1aeXlYblRxY1FObVVoWEltalZfZVR5U0EtY2pvUjFFLW14Q0t1RU1BSVpNRnZ3cGdULTZuYXZJZ0kxcTAxWEx3V0RkWUFrTU1zSkV3X2U?oc=5"
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYXp3dXFyS1FCbnBIX1lrcW9MNDJXM0RRWW1nRVowTWtGRkV5dUN6V1gtSWV0bTVJTEw1VHViLTZzRHlybU4zM251R0JkY2t2TjQtSU5KMXJBRk5QN2R5Z3Rxb29tbHEzX0JDQW1UVUU1VUIzNXVicVBLYy1VSUM0b2hnMXNtdGd4eHpDRHVVT3V6bkMyeGdwcGVTdkFuTUJsSGVVWjBQLXFTSDJ0UHoxY2xaY0VZTktGMVU0c2NDRzBsbUXSAcgBQVVfeXFMTzVEN1hFVm4wQmRPU0ktWWpGaE9SMndobmtNY2NEQXZwLXB3bGs1Q21mMUVCMFpWSnp6ZzJnMmNoRUJid3RJWnZNV1Ryb0hSN012TmNDWG1UVC1oUFg0bDBJZDdHZGswSWZuejVtUUFYclMtZC1jTkg1M0ZYUlVQWTZfQ1J0VThPOVNYc3RaaFVFLW1iMm5NMEROY2dBbkdvcGdhUUdTZTYzOThnS3ROYnFCdkM1b1BxajFmbkxwNTBzSFNLbE1RY1E?oc=5"
    ],
    "ya_propuesto": null,
    "ya_en_google_trends": false,
    "brecha_temprana": true
   },
   {
-   "historia": "Ramiro Funes Mori sorprendió con un baile al ritmo de BTS: el video navideño que se volvió viral",
-   "puntaje": 9.9,
-   "medios": 5,
-   "medios_ecuador": 0,
-   "medios_lista": [
-    "Cadena 3 Argentina",
-    "Diario El Norte - San Nicolás",
-    "El Argentino Diario",
-    "Minutouno",
-    "TN"
-   ],
-   "primera_publicacion": "2026-12-25T09:20-05:00",
-   "ultima_publicacion": "2026-12-25T14:20-05:00",
-   "velocidad_medios_por_hora": 0.63,
-   "ecuador": false,
-   "deporte": true,
-   "enlaces": [
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM2pMdnJmX1VfMTJiblVSNkZvYXJkWnl6b0Q3Z3ZSZXl3Nlhuemh2cGo4aTJSaHlBWS0tU2VGSFNxd3dEOW9LYXR0czJCZ2QxYjNONW1XZThCSzg1RkNETDlFYVRiZmVBMzJGUzVadXBmeDE1YjVGR29CUy11d1RHVnF2TDVEbFBvWjg5WVkzUFlFQzFnYWlCR1VWbFBsY1ZybUZHdDUxMTE0WEJwVG55VVN5U3FoRmcwVHB6SWkxLXdmaDF5c1ltMjJxclBHQTTSAeMBQVVfeXFMTnZwZXFaRS02RXMyM0FOUlE4N2Nxb1ZZWGx6WUhfaGFrV3AtWmhhTExOQWJ3QmM4YkRVazFSWjN3TEhfT2dTTHdlenkzZkhvaHVmT3NjWi15eHBWTzJvZmhHVGxXZlROX3BpUUNTSllDa0NnVDVyNGFEQVVXemY4cmU4T1RTZUZBSnk0emJtWjBTOVZLM3ZEaUxEVUViTzF4NnM1R2ZqYjh5N0ZjUDVtaHJYX2JDYllKT1NmTnJLb0ZCeGlxR3FfZGFLeUVYbVBXS1A0dFI3WjZ2cUxPSWFmYi1rYlk?oc=5",
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZWhRZjlPT0h6SlF1TlhYLWo4T2N1amNlemNGVFJfVzZ4WlhySlJDSDVSRnNGT1JiSGQtMk9iQnpFVmVwVlpqSFdHUGxvWGRORW1Yek9IVjJUMjZramJRZjdVb3pNN0xxd3ZOQXlOS1J3WGwyRjFkMHVUbmsweE53VjZHQWtPUU54b3JReGV5TTBfX3Q3ZE13d2JORXdaNUd1cmVCZUc0a0pDbnVVODUycUFrbzNPVlB6aWpjN1l1X0xlUTRHcDF5N0NuZFFpMHZlVmc3RkZkUm3SAewBQVVfeXFMTnppY1dkRGdZMFI4aE1vWE0zcHN3Z09NRm9tck5hS0phVXEzSFhNUVo5c0I3NXFQcXhLN1pQd2ZsbVdtcWNDSkhsRVlKb19NLUVPbUxVZmpfeDdNUTIteVJyNjdoM0VjX3ZjaFEzTEh3YlRxcFE1YTZqUjB4bmRuZHBuYlVSb0x6Y005Rzh2MlJaZ1dsSXM0RmVEWW9KSXNfWXRGa1lFWDBNcHZMQWRIazNyMVc1OVlHbzQ0Mnd3NFc1WlA2WW1vNnY0RjA1b243eTlfdHV5TmxqUFozU1JJRVVrVEJCUTNGbkcwWEY?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdUd0V1EzWlhBa3pjRW9iLWo0bUY1WmhZLXZudi1zWUZ1djNncVVCRUgzRklFc19UOW1aY2d4SkNvVWNvQWZUUGo0eDNVaTBmR2tQMFotd2Z5LTBlZWR5UTJ6U3NhTmhfSENXU0M5c3BQYS1qNXhqa1BuZGFnNjJtNTUyRlg2eEVsZTlyQ2xOcTh6TGZTN0lpNHp0eDVjWVlELXk0WnMyQ012NVZJanVySmpQV1BObnlQMXpScdIBvAFBVV95cUxPdUd0V1EzWlhBa3pjRW9iLWo0bUY1WmhZLXZudi1zWUZ1djNncVVCRUgzRklFc19UOW1aY2d4SkNvVWNvQWZUUGo0eDNVaTBmR2tQMFotd2Z5LTBlZWR5UTJ6U3NhTmhfSENXU0M5c3BQYS1qNXhqa1BuZGFnNjJtNTUyRlg2eEVsZTlyQ2xOcTh6TGZTN0lpNHp0eDVjWVlELXk0WnMyQ012NVZJanVySmpQV1BObnlQMXpScQ?oc=5"
-   ],
-   "ya_propuesto": "2026-12-25",
-   "ya_en_google_trends": false,
-   "brecha_temprana": true
-  },
-  {
-   "historia": "Martín Pino es nuevo refuerzo de Eldense, el club de Lionel Messi en la segunda división de España",
-   "puntaje": 9.2,
+   "historia": "Messi escaló en un ranking global tras su papel en el Mundial: \"Cargó con el éxito de llegar a la final\"",
+   "puntaje": 8.7,
    "medios": 4,
    "medios_ecuador": 0,
    "medios_lista": [
-    "Bolavip Argentina",
-    "Diario Popular",
-    "La Página Bodeguera",
-    "Mendoza Post"
+    "Diario Época Corrientes",
+    "ESPN Argentina",
+    "ESPN Deportes",
+    "Mendoza Today"
    ],
-   "primera_publicacion": "2026-12-25T14:21-05:00",
-   "ultima_publicacion": "2026-12-25T16:40-05:00",
-   "velocidad_medios_por_hora": 1.38,
+   "primera_publicacion": "2026-12-25T14:39-05:00",
+   "ultima_publicacion": "2026-12-25T15:34-05:00",
+   "velocidad_medios_por_hora": 1.28,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWpCdjhSbHhJU0tBQTVvMGJKLU5DUkJBNzVrdFFRSWNDUUlKaU1Ddkp5UUQtNVI4azZ5cmdaUGwzN3k5b0R5cEtXR3pHaE11Q0MtQ1RORUdaSlZBQjBmRFI1ekxwQmcxbmF1UXluM0J5bmNnekdHNTMtNDFocUZkOXl1eW96QTl1?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUW1fT19zYldlVnVNUkRIampnZ0Z2dnlLMFFCWHVpRTNVOThWeDgxYUdLdTdTWDExM2oxeEFZNHZ0TW5NLTJhSHhKUGZSWWx2RUZuSGxYOEZzMzFDZ1JGa205aGRtWF9IQ09qSTB6ZW92MFBxa1RtbE5Fc0NDcmo4R3NxRWJKenNaUmZaRGUwT2xvYnpQVUNKOEZuQlJkSFNwdU9r0gGjAUFVX3lxTFBRbV9PX3NiV2VWdU1SREhqamdnRnZ2eUswUUJYdWlFM1U5OFZ4ODFhR0t1N1NYMTEzajF4QVk0dnRNbk0tMmFIeEpQZlJZbHZFRm5IbFg4RnMzMUNnUkZrbTloZG1YX0hDT2pJMHplb3YwUHFrVG1sTkVzQ0NyajhHc3FFYkp6c1pSZlpEZTBPbG9ielBVQ0o4Rm5CUmRIU3B1T2s?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSnVwWGNHcEp5bjE0LU1yRWk5NW9Pc1ppYnRPQ3dEeGtqN1ZSWHhpSnlQaWNqZExLY1RuaFZURzdGMFJ6VncwcEhLSVppVUhjSjBxd2NoMmRpUEdSc2FGdm5JMERHcEMzaWtTZE4yMGpxRXFfb1pYWlVtOVk2TE9KNWlMVkRhaWxkaGo5dE94VXJ3ZWZua1RieTJ4WkRtbHkzMjgwa2pkN2JlT3lxWXlVaHh5NUw2ZTc3NDRLLU5IcFNZVEhzb2fSAcsBQVVfeXFMTm5Icm9TREFyU2VkejExUi1sNjdLUFc0Y2k5TTdHRG9EZ19KSk9vUEw4YzdIVUZreE9PVVV0WmZwVmJzMWFDMVVjaGRWMi1ta01SM3VVRlVXOVl1MFdVT3NJN2VDc1g3VExqN3ZrZ2JOZDdyNzdxckJsdC0yMFR2OWpzS0VXUXlKMWplVkRaQXl3MzVicWdrNXpUSUZpbmFIbjdGX0xvTGVnX28xaFZ5ZlFGTFFLV2tGamZoVDlrb19kMmplODQzTmdNNzA?oc=5"
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT3UzSjhsZ2VRbDBzT3M1NVhEM2RpZlA3RHNvczlXOWh1VXZwOWJJbGE4UFJ4dWxGYkZGMUF0QU9DSGh6TXpCQ0h6cFBuc3hqdVpyYmlxS3ZneDl2ejdtbGNfdkY4VDhiSjV3OGFFd21mSVdkbm9feGc4dF92WGVJbFRhRlk3Q1hrRDc2eTF2NzNNRU5hWWxleDJVWWlwNUtuR1d5R09mWmxnNFlNTGVTUk83eVMwckMyQWdZMHpJUzBxaWRQekdmTlBZNHF2TjZSYVZJNmNn0gHPAUFVX3lxTE5feTFiSzlOVEluNFZzSHo5ZlZyVVRtVG5TU0ptRWFKXzRJSVU1LUdjejNUTnZuenQxa25HWXo3Wml0b2ZYZDlsaUw2S3dXLVgxNVRFSHBURnRCeUVRTnU2cE5GY2xyYWYtYi0wX1dDd3I3R041Nk1qRURmeTdIb2pkVTVCTzdKSWo3MHRkLVVqS2E3b2d0QkVndWFtVFdWWkR4dFM0dlNxZExmalk4LUJZSUd0ek5TaWtiWEN6NDZQX0dzSmMtaDJrdGNzME5oSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVJWWFFNYmk1VE53U2ZnSl8zZnIxZDMzZnNya19wQXh2dmd2dFo3YmtiVnFmb0ZMUEdBVXBILXl1cGRXeXVWN19ISm5HRHJBU21iVTNHSmdmNEVjR3lrRXN1aW1JWm42ajR1dmFlOGtpUlVVWHQ4cWJkUllSOFFzeEZkX0lTd25Yb1lORmo0ci10d2VXM09fRGZlN3ZXc0pkbm9yQUZn?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPUjFITmUwZWJpQkJnVjlvdU0zVDk4VEZ6OERUTjhVSDJidTFuUmEyOXBxQXNCaGhJS1oxNWVoclhMT2UxVkJwREx2emdLaHIzbWNnb2NzSGlDV2NlT2JWUkE3RVBLMjlsallMOEQ5bjdEVjA3NXpJbjNPWUJIR0s5blZ6Z1dsaFpiODBWZXFzNXI0QzNvX1RJVXRRNXZ1UQ?oc=5"
    ],
    "ya_propuesto": null,
    "ya_en_google_trends": false,
    "brecha_temprana": true
   },
   {
-   "historia": "Evra publicó un video con la camiseta de Boca, le pidió a Riquelme jugar seis meses y sumó elogios tras la despedida de Tevez",
-   "puntaje": 8.8,
+   "historia": "«Roman, llámame para jugar seis meses»: Evra se pone la camiseta de Boca Juniors y bromea con Riquelme",
+   "puntaje": 8.2,
    "medios": 4,
    "medios_ecuador": 0,
    "medios_lista": [
     "ABC Diario",
+    "El Argentino Diario",
     "Goal.com",
-    "MisionesOnline",
     "Olé"
    ],
-   "primera_publicacion": "2026-12-25T12:44-05:00",
-   "ultima_publicacion": "2026-12-25T16:47-05:00",
-   "velocidad_medios_por_hora": 0.89,
+   "primera_publicacion": "2026-12-25T11:24-05:00",
+   "ultima_publicacion": "2026-12-25T16:14-05:00",
+   "velocidad_medios_por_hora": 0.63,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWGFIQVVkdGVVZzRkMU5rRnJSajNZa3A2c1ktZ2pJWHVOa1pmZEVpN2dqZzJLSDdVOEp0NnY4VU1za0JQcmM3V2pRWUV0VGlWazliTWVWSU1lUjBvUEN2cHZ1TC1va0xFQ1hFWm1IcVRJUk1CTWVzYlhfUDdiRDZhNm5nOFlGUlZCbVFXc1lTWFJOX0NhTkM2QXc0a2tHZ2Iwb2pvR3hUdFplMUk?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMkVMUFpscTJKbjNFOTlRYjYzRHlIR3VxUldvMmpDNjRWZ0RIQ2NPTUFJS1lJZWVXd2RvZmhDN2RsWk1GNUk3cWFCVEpKLXJnS3poVXFzZ1VmYUdaNkt4S0dIeXh2VDFRdzZnSG1pNVg1UHRMMlh1VnV4T21HeEpIVVlzRHpob3FQLV9OOVJWT3NpSGhpeDdvWlYyY2dzNE9UbkVaTlM2Y09ZMXBMbDI2a2M0OTZTeWpzaXczZThCSy1MVHc?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2dRX3BheVluVGExWTVmUTBya2szWmw5cDY3WFQ4ZDJYc09sRUtfYURzZ19tSWVRLVNxRnlQdmFOZS11YmsxaXZBZGw4SkdkY1J4YTVmeS1ybnNvV09VNDFEMEtPOHdqZ3pELWJGcWlOX3F3QlgyNEN5N2NJS2hkYWJ4eEVONExSU0N3UWVnQ0ZYb1ZqVXVIXzNRMzhZUmdQbkJLVVpqOEN0MDZQMkR5eC13Y1l6LWhS0gG-AUFVX3lxTE5qbGpkZGRPaUEzamtVTEhKRU5xbzRrS3kyYUE4MGxyRUg3Z0hRc3poVDhXc3dOQkZWSllXRGlHV1ljLUJQN081LWZNZkNGSzM2enhKOVNEWnBRUEU0RUhySjBxVW5BX2M1bWZmTlV3SW1BMlJZN2pBNjB5QUxES1JmalNTeFV1M18ybV9jRzFpdVRsSXMyYVJhZFRHVHdOV1dCUF93YTBiQWx6UVMzZzlhZnpvUzJTWGpiTjY1ZkE?oc=5",
-    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNklnWUxlMFdYeXQtUHpqa3AtMzVTVDZDT2wwcUR6NkxmOVBlRWJ1bElvVzY2Q1ktdTQza0FPSVFCQk1PVk1vS1J2ejRjRjQtSHp6MXB3S1RESnVGb00zbjlydWV0RURNS2NhUjdBdVZiV1p1YU1Eb2xxQjJhcGpNdUtORHZmTG9pelNCcUdOcTdxa09XbGxaVVFaYktsd2t5QTNkNUZSdDJMdzZYMWlxdkJ1OWwyRFNRZGdPdHF1ckl4cFNnMWJMWnJySnRVSURSV2YzRVpfcFJlZ29HSE9GYlktSUx3QQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2dRX3BheVluVGExWTVmUTBya2szWmw5cDY3WFQ4ZDJYc09sRUtfYURzZ19tSWVRLVNxRnlQdmFOZS11YmsxaXZBZGw4SkdkY1J4YTVmeS1ybnNvV09VNDFEMEtPOHdqZ3pELWJGcWlOX3F3QlgyNEN5N2NJS2hkYWJ4eEVONExSU0N3UWVnQ0ZYb1ZqVXVIXzNRMzhZUmdQbkJLVVpqOEN0MDZQMkR5eC13Y1l6LWhS0gG-AUFVX3lxTE5qbGpkZGRPaUEzamtVTEhKRU5xbzRrS3kyYUE4MGxyRUg3Z0hRc3poVDhXc3dOQkZWSllXRGlHV1ljLUJQN081LWZNZkNGSzM2enhKOVNEWnBRUEU0RUhySjBxVW5BX2M1bWZmTlV3SW1BMlJZN2pBNjB5QUxES1JmalNTeFV1M18ybV9jRzFpdVRsSXMyYVJhZFRHVHdOV1dCUF93YTBiQWx6UVMzZzlhZnpvUzJTWGpiTjY1ZkE?oc=5"
    ],
    "ya_propuesto": "2026-12-25",
    "ya_en_google_trends": false,
@@ -1406,7 +1434,7 @@
   },
   {
    "historia": "Jhonny Quiñónez despierta el interés del Deportivo Cali para 2027",
-   "puntaje": 8.0,
+   "puntaje": 7.5,
    "medios": 2,
    "medios_ecuador": 2,
    "medios_lista": [
@@ -1415,7 +1443,7 @@
    ],
    "primera_publicacion": "2026-12-25T15:36-05:00",
    "ultima_publicacion": "2026-12-25T16:18-05:00",
-   "velocidad_medios_por_hora": 1.22,
+   "velocidad_medios_por_hora": 0.92,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
@@ -1427,71 +1455,48 @@
    "brecha_temprana": true
   },
   {
-   "historia": "Los 100 mejores futbolistas del mundo según The Guardian: Messi volvió al top 10 y hay otros nueve argentinos, de Nico Paz a Leandro Paredes",
-   "puntaje": 7.7,
-   "medios": 4,
-   "medios_ecuador": 0,
-   "medios_lista": [
-    "CFIN Noticias",
-    "Clarin.com",
-    "Red Uno",
-    "TN"
-   ],
-   "primera_publicacion": "2026-12-25T10:40-05:00",
-   "ultima_publicacion": "2026-12-25T13:26-05:00",
-   "velocidad_medios_por_hora": 0.61,
-   "ecuador": false,
-   "deporte": true,
-   "enlaces": [
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUVJ0RFFROXB2YTRUNjNFQW9URTc1czZhb2RNUkZJMXd2ekpfNVg1MDRmeXdIdnJFRVdHVWg4NnluaFBEWkpFU2NTRTZteHpJcmRvQ0F5UnB0VXNUb1pTUW5nSWJpR2ZJaHRFUEMtRjBLbm5XSTFUUm5RbXlWaGJmZGdadkNONXBjb3VZZ3JOaXhCTGJmOWVzNzJEWW1ScFVKVUVfSWl5QVVKX1g5VWhqUm15aGRCTlRuV2hJWllsNHRudTdlc0Z5TmFzSFBWNUJjOG9DbkdUQzFvczdvWFRNMUNDc1hWMTBxeEl2anp3czRiQVRmQ2fSAYoCQVVfeXFMT1Jlc3N5d1k0Q1B3b1ZxYnpjRHdPQVRfTjE2X0JJTlhwU3QyVlluVWJ6Nmx6YkFIVDNzXzVIdmcyeEZWaEE3Y2M5QnNLNk9UY1BtQUQwRkRzTTFpM3NwVTh1NEFnTTk4dTdsczhuMjhEdVREb2pidGdmdTVKYmNTbVRSY3BaUVlnVDQwT1NhWUxJQzRYbUZPN2RyVEttXzFsUzd3X0d0MjFrZ3JZNko2Y1M5MXdhM2V2RjNNemkxcWx3TE9FNHROeXozbUhLSUViMHl3WjlJcURKd3BjZ0YtTkpaVWlYSGRQNE1wbmtpNmEwdXdOaFNNWmZ0a2dKVF8zMVl5cE96ZlpfWVE?oc=5",
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSHU0QkM1LVJQTW1tYWVjMkhNaXJGU0tTUW1JSDJ3OVZNMHFkTVpWd1RsUGd6VWx1ZGd6d1ozY1V5cGhXRGRHNGdOVWVFRjY3REtvam9lT2FSOUYxa3c3eExtakFFRF9Gd1J0Zm5rT2xiWmhpR3hQclNTU3hjVGxKRGNPMlBGX01qeWlNQ3c2N0FVbnlsWl84b21jQVk1Nk1HVXhCTUo3UzNZSllaVE5QV1B0MHB0MzlYWkE2b0RoSVlQcnBWQ25SWndCMmNpaDdzcHpxQVB0TURQTTZzSDBNZGl3?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa05qOEJrSmtzbGNIRi1ZNTN5bGFzalFodUNkTlUtSnMydTZub3RwamNfckpLOFQySmdhQ2kyQkNiMURnd19LdGswY2IxRlVUT1NMSjk4cjlVcEFJcnBYZ044S3E3WnExTFR6TV9TZFp5aEJHN3J2TGV4NGxPOXd3SjFoRGxHNWM?oc=5"
-   ],
-   "ya_propuesto": null,
-   "ya_en_google_trends": false,
-   "brecha_temprana": true
-  },
-  {
-   "historia": "De Lamine Yamal y Vinicius a Gattuso y más: Boca, la obsesión de las estrellas del fútbol mundial",
-   "puntaje": 6.8,
-   "medios": 2,
-   "medios_ecuador": 0,
-   "medios_lista": [
-    "FM del Sol - 100.5",
-    "Olé"
-   ],
-   "primera_publicacion": "2026-12-25T16:32-05:00",
-   "ultima_publicacion": "2026-12-25T17:01-05:00",
-   "velocidad_medios_por_hora": 2.83,
-   "ecuador": false,
-   "deporte": true,
-   "enlaces": [
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMlExY1o3VjZ6Zk12bWo4OWVUR2pkMFFWM3dyaDNlVWhrN2hxZndrbEE5MU9ueXJiZTJWNHZ5bVh1MnF2ZTNzTndGMWF2dGRSTkxIZjNoSWdvSmtmclZ4RS02RFhKNzlMNTA1UHJpQmdjeXk5MUlHMERFOHRvYS13a3o1aEJFOFNFREpFbnQ0bU9pZFc1TEd1bkFTR3JDQjJGMlhOR0Y5QVo5RXFPellFMmhR0gG3AUFVX3lxTE9rYnA3UEd2SFIzcF95ejFTMm8tM0lfVWZ5ZC1vdmVyUy12NGpxUzVhLVBrMFVlZGVRV2V4cV9HcmxWQmRCZk1PVkVobWNJTHZHSFBEZEhac0EwNi1KR3NSX3NKY3FGai1vUms4ZnBxdldHVW9EbmRZcVRFdFV2SDRVMG9uN05nYXg2bndrcjBBN2FoRmRPcjRaRjRXbVp3VVZIX1M1OFZkdndaMHF5cmFCd2pocVNJcw?oc=5",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMVJ3d2MyelBtWXc2bThEd3JkT05udEtwYTYxZTJPUkpLbEg1THdBOFBURllTYlNVeHlscGVVUVVNanN6NllCVXNuWnZ3c1EtU3QwT1hBTHdhODdVY3dQdVVwQ0c0NnhhU09ldkZ5REhhSm01TGMzU2pNUXdXcDZJTkhOTDBtcEE5Q1JxZExGeS1nd2Z4NmRjOFNNXzFpekFvcXczNEFkWHZ5cElram00RktTbjdYdkNOcUFHaHpxaGktY00xZmxST2h5by1lazFycnN5RnEyMEQxUmNSZjZjeWZWOUc?oc=5"
-   ],
-   "ya_propuesto": null,
-   "ya_en_google_trends": false,
-   "brecha_temprana": true
-  },
-  {
-   "historia": "Messi escaló en un ranking global tras su papel en el Mundial: \"Cargó con el éxito de llegar a la final\"",
-   "puntaje": 6.7,
+   "historia": "La millonaria cláusula de Rodolfo Rotondi en Cruz Azul que podría complicar los planes de Boca Juniors",
+   "puntaje": 7.0,
    "medios": 3,
    "medios_ecuador": 0,
    "medios_lista": [
-    "Diario Época Corrientes",
-    "ESPN Argentina",
-    "Mendoza Today"
+    "Telediario",
+    "Vamos Azul",
+    "www.xeudeportes.mx"
    ],
-   "primera_publicacion": "2026-12-25T14:39-05:00",
-   "ultima_publicacion": "2026-12-25T15:34-05:00",
-   "velocidad_medios_por_hora": 1.16,
+   "primera_publicacion": "2026-12-25T14:49-05:00",
+   "ultima_publicacion": "2026-12-25T17:35-05:00",
+   "velocidad_medios_por_hora": 1.01,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT3UzSjhsZ2VRbDBzT3M1NVhEM2RpZlA3RHNvczlXOWh1VXZwOWJJbGE4UFJ4dWxGYkZGMUF0QU9DSGh6TXpCQ0h6cFBuc3hqdVpyYmlxS3ZneDl2ejdtbGNfdkY4VDhiSjV3OGFFd21mSVdkbm9feGc4dF92WGVJbFRhRlk3Q1hrRDc2eTF2NzNNRU5hWWxleDJVWWlwNUtuR1d5R09mWmxnNFlNTGVTUk83eVMwckMyQWdZMHpJUzBxaWRQekdmTlBZNHF2TjZSYVZJNmNn0gHPAUFVX3lxTE5feTFiSzlOVEluNFZzSHo5ZlZyVVRtVG5TU0ptRWFKXzRJSVU1LUdjejNUTnZuenQxa25HWXo3Wml0b2ZYZDlsaUw2S3dXLVgxNVRFSHBURnRCeUVRTnU2cE5GY2xyYWYtYi0wX1dDd3I3R041Nk1qRURmeTdIb2pkVTVCTzdKSWo3MHRkLVVqS2E3b2d0QkVndWFtVFdWWkR4dFM0dlNxZExmalk4LUJZSUd0ek5TaWtiWEN6NDZQX0dzSmMtaDJrdGNzME5oSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPUjFITmUwZWJpQkJnVjlvdU0zVDk4VEZ6OERUTjhVSDJidTFuUmEyOXBxQXNCaGhJS1oxNWVoclhMT2UxVkJwREx2emdLaHIzbWNnb2NzSGlDV2NlT2JWUkE3RVBLMjlsallMOEQ5bjdEVjA3NXpJbjNPWUJIR0s5blZ6Z1dsaFpiODBWZXFzNXI0QzNvX1RJVXRRNXZ1UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNemZOcE9PWS1qeUU5ekxFR0t2aWFwaTFqSDBIeXNnTm1wMzRKWDlRdzgyS1hOYno4bzByOEc2RHpha0dUUXY5RE55RHBuMloweTlJZEgzRjhmcnBYSHpQRXB2TlhnekQ4dzB2MjZuQUpMbWk3QWx5ZUFlMWcyMGVTLUxOSFdjZ25HcGNobUNKYTAtMDJ2ajZ6Xzl3QkNBQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY3FDel9YbDVRVXJ6aFFlRVNxVkRGYjJ2UVlnSmI0OWFhUXNSTGNORXlMZktrUVlQWVZOSU53ZVJjOFlIc0ludDFlRS03Nk5jd3ZqM3YwcFRDSzE5NHJQTGg0Mk16VHRmUnVGVlI2ZC0wNktON2dvWk5UNnZaeFc1N1RDakJOS3I4aFBFNzl0Q0FFeVJxa240Wmc0ZWVQa2RlU0FTTGpXOEZsV3FUbWhHRVltV2llb1RjMFB1VGVUbkdkOUJXQzkwMXVnNUVwSHVJNDRlNm9vdHE1cy1MT1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGs3N19QNFY2bHNCRmFnbDEwVE5GOFVVYVdpUkkzaTVhaktPR3ZlcUZEMjZfX0VOeXFkM0kyeU1LcHBxcGRONDZpQUJ1aWZxSmlTRmFMOHJlQXhrTTNUMUhSbXJQbWZuWHo1bUZVcGxFWHllSEg0Sy1sYU1hcUpncl9fa2lqalpBZUplMGx3bTdJUFZQN21vQ0tEc1ltOUFueWZ30gGjAUFVX3lxTFBUTWoyUHFxTTNuMG9KMjhUakx4QU9jZjhGVnF6OUlrVjM0ZE9teDlUdUU2bnhycHd1b2MxbV9sMURFVEYxRFlUa1JuM3ZENVpaTjNFd2JydmNmeUpxOTJYZ1VmcklqM0YtSHlZS2RQSDRYZnoxeVloLVlUOWxWNjVFWVJ4c2VoZWV1SmZtX0hpMk1rR1JUWnJsdm43ZGVaa1lBQmM?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX244Ymo5MUtDclAxQ2RrT2doblkzbDNmeHNwd3Nhek5JajU4R3ZuTzlhVUFpY05Fc0c4YzZfVi0tZlExUE1IMGZERjdNdjZxUDJCUFBhR0ZyaF9tWUEtRXlWYUdkTWRqaFV6SjZKQzNyTEJjQzQ4VV82YjlHbkYzSVZETGFFbmc?oc=5"
+   ],
+   "ya_propuesto": null,
+   "ya_en_google_trends": false,
+   "brecha_temprana": true
+  },
+  {
+   "historia": "Lionel Messi quedó 9° entre los 100 mejores del mundo, según un diario inglés: quiénes son los argentinos que lo siguen",
+   "puntaje": 6.5,
+   "medios": 3,
+   "medios_ecuador": 0,
+   "medios_lista": [
+    "El Esquiu",
+    "MejorInformado.com",
+    "Radio Mitre"
+   ],
+   "primera_publicacion": "2026-12-25T12:30-05:00",
+   "ultima_publicacion": "2026-12-25T17:20-05:00",
+   "velocidad_medios_por_hora": 0.57,
+   "ecuador": false,
+   "deporte": true,
+   "enlaces": [
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxORkNicnpmanMwYkpCRzZmQUJsQ0tKZE5uSUhUUDh5VUM0UGR0Sll0NW53b1BiTG5vYWNzbzVVbmJ4T0RoUkdrbE5rRkRXVjVUZ0h1MGJfUDV5QXU3a0FtRm01RTJ1VUlVZ1V0RGRNZE9JTFRJTENPLWg1QzkxSDVIbG5ZVWx6UVZXZkgtSmdGTWNkbWRaLUZyME1DUHRLUm96bl93eU5JR0E3MU1xeERHNFNOc3RwQk5EeVNNadIBvAFBVV95cUxORkNicnpmanMwYkpCRzZmQUJsQ0tKZE5uSUhUUDh5VUM0UGR0Sll0NW53b1BiTG5vYWNzbzVVbmJ4T0RoUkdrbE5rRkRXVjVUZ0h1MGJfUDV5QXU3a0FtRm01RTJ1VUlVZ1V0RGRNZE9JTFRJTENPLWg1QzkxSDVIbG5ZVWx6UVZXZkgtSmdGTWNkbWRaLUZyME1DUHRLUm96bl93eU5JR0E3MU1xeERHNFNOc3RwQk5EeVNNaQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTkowV1Q2MF9DTjljazdjTDVCdDJNUW50SHRKRVp0MEFJTDJvM3M2elQxNzNaTl9yd2hvMFBFMUtNdmxlcEhVaklNUDEzSWZraGp4SmdYSjlWM3NSSC03TEZ3ek5hbWtNUkhzRVR5X0JXdm9pcmNaMWdTbmhpemRBc1VFODFpTmxSOFFMb0RPMUVYX2x4MlZock1rck51N2l0VXExOTZ6S05zWm8xU1NpWnVDUV9Ia2dnb3V3dGE0MVVBWk9tWEd6bGZGUkVZUXgyYUNvX0I2TVdBQXQ0QS16THFVTVFLQm9BbUdyQ21TNDBNQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbjFqNUJXRTlZcDIwQUUzaDgtODlwek1xOHRnLWlHei1Uai1UbG9MX2FXUVd6QmlqeXN1RkxVdk1JY2lYd1hzV1IwdkppWEdCak9HTlRiNGFCN1FUQkFtaGJWQnVsZ1ZBM0lka1BUcmQyZzdpWm1ZaE91Q2MxSUU3SGE2elVWdXZrTlFfSzVYcVJLYnFCMmFaYTZoMHF1a1dJWWw0cW5LbHZ1VDA2RERYTk85bUtGU2NMMUtLNlhOc1lYSG52MDk2bDBZY3lDQkpRMVU4NG9xZWxVUU5fN0h6TnFwTjE5aGUxM0VZSmM2Wm1LVWs?oc=5"
    ],
    "ya_propuesto": null,
    "ya_en_google_trends": false,
@@ -1499,7 +1504,7 @@
   },
   {
    "historia": "El álbum de navidad de los Messi en Rosario: decoración personalizada y un detalle que emocionó a los hinchas de la selección",
-   "puntaje": 6.3,
+   "puntaje": 6.1,
    "medios": 3,
    "medios_ecuador": 0,
    "medios_lista": [
@@ -1509,7 +1514,7 @@
    ],
    "primera_publicacion": "2026-12-25T14:16-05:00",
    "ultima_publicacion": "2026-12-25T14:36-05:00",
-   "velocidad_medios_por_hora": 1.01,
+   "velocidad_medios_por_hora": 0.85,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
@@ -1523,7 +1528,7 @@
   },
   {
    "historia": "Leandro Paredes fue elegido entre los 100 mejores futbolistas del mundo: en qué puesto quedó",
-   "puntaje": 6.2,
+   "puntaje": 6.0,
    "medios": 3,
    "medios_ecuador": 0,
    "medios_lista": [
@@ -1533,7 +1538,7 @@
    ],
    "primera_publicacion": "2026-12-25T10:01-05:00",
    "ultima_publicacion": "2026-12-25T16:19-05:00",
-   "velocidad_medios_por_hora": 0.42,
+   "velocidad_medios_por_hora": 0.39,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
@@ -1546,24 +1551,24 @@
    "brecha_temprana": true
   },
   {
-   "historia": "La millonaria cláusula de Rodolfo Rotondi en Cruz Azul que podría complicar los planes de Boca Juniors",
-   "puntaje": 6.0,
+   "historia": "Tercer fichaje más caro del Real Madrid se compara con Cristiano Ronaldo",
+   "puntaje": 5.9,
    "medios": 3,
    "medios_ecuador": 0,
    "medios_lista": [
-    "La Verdad de Tamaulipas",
-    "Telediario",
-    "Vamos Azul"
+    "El Horizonte",
+    "Meridiano.net",
+    "Noroeste"
    ],
-   "primera_publicacion": "2026-12-25T09:16-05:00",
-   "ultima_publicacion": "2026-12-25T15:38-05:00",
-   "velocidad_medios_por_hora": 0.38,
+   "primera_publicacion": "2026-12-25T11:01-05:00",
+   "ultima_publicacion": "2026-12-25T15:32-05:00",
+   "velocidad_medios_por_hora": 0.44,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLamMxb2pETVNib1hZVzFrSXl2cWI1Vm5QU0dpSnloWnFwTllQUUJPbzUwc2l3RE1RbE1CY3ZSMlZhZlJNbEtzbllIMlM5VnBBdE5HbkNScDgxTXdoMkRteU9hbFFPQmt2cF95TWR3c3lHSHVUem1HMA?oc=5",
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY3FDel9YbDVRVXJ6aFFlRVNxVkRGYjJ2UVlnSmI0OWFhUXNSTGNORXlMZktrUVlQWVZOSU53ZVJjOFlIc0ludDFlRS03Nk5jd3ZqM3YwcFRDSzE5NHJQTGg0Mk16VHRmUnVGVlI2ZC0wNktON2dvWk5UNnZaeFc1N1RDakJOS3I4aFBFNzl0Q0FFeVJxa240Wmc0ZWVQa2RlU0FTTGpXOEZsV3FUbWhHRVltV2llb1RjMFB1VGVUbkdkOUJXQzkwMXVnNUVwSHVJNDRlNm9vdHE1cy1MT1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGs3N19QNFY2bHNCRmFnbDEwVE5GOFVVYVdpUkkzaTVhaktPR3ZlcUZEMjZfX0VOeXFkM0kyeU1LcHBxcGRONDZpQUJ1aWZxSmlTRmFMOHJlQXhrTTNUMUhSbXJQbWZuWHo1bUZVcGxFWHllSEg0Sy1sYU1hcUpncl9fa2lqalpBZUplMGx3bTdJUFZQN21vQ0tEc1ltOUFueWZ30gGjAUFVX3lxTFBUTWoyUHFxTTNuMG9KMjhUakx4QU9jZjhGVnF6OUlrVjM0ZE9teDlUdUU2bnhycHd1b2MxbV9sMURFVEYxRFlUa1JuM3ZENVpaTjNFd2JydmNmeUpxOTJYZ1VmcklqM0YtSHlZS2RQSDRYZnoxeVloLVlUOWxWNjVFWVJ4c2VoZWV1SmZtX0hpMk1rR1JUWnJsdm43ZGVaa1lBQmM?oc=5"
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2VEQ1FWZVBhMllNRkRtQWxLT2thRVNpMThJaHhWNGVFNE9jbzZZX0o0ZHFza1BEUG16WlVFTTh0akxkcElHSHNPTU9BU2hYTk94LUlQc3RmVmJjLVZPajI5cFIwRWM3U0M1Q1pHUzFYZmVXdWVVQ0NldTFtM190ZzVWTTVOZ3lDNUFmc0VrY0lEdTZTZkwwVFdYZXByZTdFYlZFSTVWM0lGV1RLanNraA?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbkUtQ1Mzd293QnFpTzRzV2dpaXZ2UkROelUtX0FISTktSEdyMEVOR2p2eGwtWHp2RkptVHBYdngzWWpQU2dWVTNPS1pKRXFWUWxHSDhBOHdIWE95SDBITzhNaG9kc1kyVzlsVFEtdmZFX3k1U3VtdFpHSzZEdUt5VmhoNGt3aW03M2g5YTNmVnNsazJaSlFpc1hzaG1DYmtLNloydkprQkdZRnYyVzBpcWg5alFGOEtsNTFZ?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3lKaXg4c09IaWpWMEpGM194QUxHLTBqWUZlcXpmS0JxdnQ2VHJzRmlkNFREVW5sNDd0d3RCTzAyNFdPQ1BFaU9vMHFsbVdwMnIzdGgyUWExVTMwLWd4R29TSEJZbUtuVlRBN2lnS0llMGQ3MElOdGdYRjFuUmdOdkFiblh6ajJZR2RSVENZREJEMnA0M3E0ZzZJZ0ozTDl2bkZEZGRtZnRoZ2JzT1hXeVFzMGk2ZTjSAbwBQVVfeXFMUFdoamx0YkNNNHRHcEQwQ2ozdGhqaEYtS1hfTUU3VjVESXJ4NVl6OTctQzJ5SGxkSFctVnhMR2c1MFJvcEJfWDBYejdpSW5FV0JjRy1IUVBaQWFLQ0J1U2dlQ1kwMTNLVTEzbzdtalNESEZvUXR1VGNUX1k4ZXlZZnhMcERrb0JxT2IwdC1aanBxMGVlSUp1S0ZjZzZRNmJCblRZR2lPM0Q5NWlXN1RkMXZxRkZWdmRUS0FPT2c?oc=5"
    ],
    "ya_propuesto": null,
    "ya_en_google_trends": false,
@@ -1571,7 +1576,7 @@
   },
   {
    "historia": "Con Messi otra vez en el Top 10: quiénes son los futbolistas argentinos elegidos entre los 100 mejores del mundo",
-   "puntaje": 6.0,
+   "puntaje": 5.8,
    "medios": 3,
    "medios_ecuador": 0,
    "medios_lista": [
@@ -1581,7 +1586,7 @@
    ],
    "primera_publicacion": "2026-12-25T10:25-05:00",
    "ultima_publicacion": "2026-12-25T15:30-05:00",
-   "velocidad_medios_por_hora": 0.44,
+   "velocidad_medios_por_hora": 0.41,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
@@ -1595,7 +1600,7 @@
   },
   {
    "historia": "La Navidad en que el fútbol detuvo la Primera Guerra Mundial: el partido entre soldados alemanes y británicos en 1914",
-   "puntaje": 5.8,
+   "puntaje": 5.6,
    "medios": 2,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -1604,7 +1609,7 @@
    ],
    "primera_publicacion": "2026-12-25T13:24-05:00",
    "ultima_publicacion": "2026-12-25T16:09-05:00",
-   "velocidad_medios_por_hora": 0.52,
+   "velocidad_medios_por_hora": 0.46,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
@@ -1616,8 +1621,54 @@
    "brecha_temprana": true
   },
   {
+   "historia": "De Lamine Yamal y Vinicius a Gattuso y más: Boca, la obsesión de las estrellas del fútbol mundial",
+   "puntaje": 5.6,
+   "medios": 2,
+   "medios_ecuador": 0,
+   "medios_lista": [
+    "La Señal FM - 97.7",
+    "Olé"
+   ],
+   "primera_publicacion": "2026-12-25T16:32-05:00",
+   "ultima_publicacion": "2026-12-25T17:34-05:00",
+   "velocidad_medios_por_hora": 1.61,
+   "ecuador": false,
+   "deporte": true,
+   "enlaces": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMlExY1o3VjZ6Zk12bWo4OWVUR2pkMFFWM3dyaDNlVWhrN2hxZndrbEE5MU9ueXJiZTJWNHZ5bVh1MnF2ZTNzTndGMWF2dGRSTkxIZjNoSWdvSmtmclZ4RS02RFhKNzlMNTA1UHJpQmdjeXk5MUlHMERFOHRvYS13a3o1aEJFOFNFREpFbnQ0bU9pZFc1TEd1bkFTR3JDQjJGMlhOR0Y5QVo5RXFPellFMmhR0gG3AUFVX3lxTE9rYnA3UEd2SFIzcF95ejFTMm8tM0lfVWZ5ZC1vdmVyUy12NGpxUzVhLVBrMFVlZGVRV2V4cV9HcmxWQmRCZk1PVkVobWNJTHZHSFBEZEhac0EwNi1KR3NSX3NKY3FGai1vUms4ZnBxdldHVW9EbmRZcVRFdFV2SDRVMG9uN05nYXg2bndrcjBBN2FoRmRPcjRaRjRXbVp3VVZIX1M1OFZkdndaMHF5cmFCd2pocVNJcw?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd3lBWEFER1JwbVJqSjk3QnItZ1NnUFJxMV9IamdoVDVRUVllZzVweGY3eHFJMEppVnUtN19xQ3FGZjMxZWJOcjE2OU1zX016S3pfaGIxTjJqNzA1MFRUV1RubVhIaEdldkdYZjhVNmpaR0JvS3ZaUnlUYkNual9ucGNWajRKb1hqY1JvRVRqMWdMc01RZzB0ZjhYLXk0TkZMdF8yMXlCcXJqQUhpS2JtYWdOck0zN2ZyV1Zhei1hQjRQLUNoaE9xUkhVc0FySm9RdkhJ?oc=5"
+   ],
+   "ya_propuesto": null,
+   "ya_en_google_trends": false,
+   "brecha_temprana": true
+  },
+  {
+   "historia": "Los 100 mejores futbolistas del mundo según The Guardian: Messi volvió al top 10 y hay otros nueve argentinos, de Nico Paz a Leandro Paredes",
+   "puntaje": 5.3,
+   "medios": 3,
+   "medios_ecuador": 0,
+   "medios_lista": [
+    "Clarin.com",
+    "Red Uno",
+    "TN"
+   ],
+   "primera_publicacion": "2026-12-25T10:40-05:00",
+   "ultima_publicacion": "2026-12-25T13:26-05:00",
+   "velocidad_medios_por_hora": 0.42,
+   "ecuador": false,
+   "deporte": true,
+   "enlaces": [
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUVJ0RFFROXB2YTRUNjNFQW9URTc1czZhb2RNUkZJMXd2ekpfNVg1MDRmeXdIdnJFRVdHVWg4NnluaFBEWkpFU2NTRTZteHpJcmRvQ0F5UnB0VXNUb1pTUW5nSWJpR2ZJaHRFUEMtRjBLbm5XSTFUUm5RbXlWaGJmZGdadkNONXBjb3VZZ3JOaXhCTGJmOWVzNzJEWW1ScFVKVUVfSWl5QVVKX1g5VWhqUm15aGRCTlRuV2hJWllsNHRudTdlc0Z5TmFzSFBWNUJjOG9DbkdUQzFvczdvWFRNMUNDc1hWMTBxeEl2anp3czRiQVRmQ2fSAYoCQVVfeXFMT1Jlc3N5d1k0Q1B3b1ZxYnpjRHdPQVRfTjE2X0JJTlhwU3QyVlluVWJ6Nmx6YkFIVDNzXzVIdmcyeEZWaEE3Y2M5QnNLNk9UY1BtQUQwRkRzTTFpM3NwVTh1NEFnTTk4dTdsczhuMjhEdVREb2pidGdmdTVKYmNTbVRSY3BaUVlnVDQwT1NhWUxJQzRYbUZPN2RyVEttXzFsUzd3X0d0MjFrZ3JZNko2Y1M5MXdhM2V2RjNNemkxcWx3TE9FNHROeXozbUhLSUViMHl3WjlJcURKd3BjZ0YtTkpaVWlYSGRQNE1wbmtpNmEwdXdOaFNNWmZ0a2dKVF8zMVl5cE96ZlpfWVE?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSHU0QkM1LVJQTW1tYWVjMkhNaXJGU0tTUW1JSDJ3OVZNMHFkTVpWd1RsUGd6VWx1ZGd6d1ozY1V5cGhXRGRHNGdOVWVFRjY3REtvam9lT2FSOUYxa3c3eExtakFFRF9Gd1J0Zm5rT2xiWmhpR3hQclNTU3hjVGxKRGNPMlBGX01qeWlNQ3c2N0FVbnlsWl84b21jQVk1Nk1HVXhCTUo3UzNZSllaVE5QV1B0MHB0MzlYWkE2b0RoSVlQcnBWQ25SWndCMmNpaDdzcHpxQVB0TURQTTZzSDBNZGl3?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcHpRR1NTOVh3XzlpOG55REIxa0ZzdHpVRk5uSnY5Zi1CRGdxMWNlWVI1T1ZQbUN0WEM3akJ2TlpEcjA0LWc1RElVZFpxUVYtTFRHNTQxb1hnaG9CSVg4a040YVZmTjF0Zl9uZXQ1UEdmUE9UUWxhMndfVUxyRmJVb2pycWpMSHV4MXZVY1NWS1ZQcXF3cVVSNDl1dGZZWEN0UlJsUHFxdjB2SmVmUG5jaGh0TjFkNnUwdlo0VmFvaTlXbHBwNm9B?oc=5"
+   ],
+   "ya_propuesto": null,
+   "ya_en_google_trends": false,
+   "brecha_temprana": true
+  },
+  {
    "historia": "Barcelona apunta a la continuidad de Jefferson Intriago ante el interés de otros clubes",
-   "puntaje": 5.1,
+   "puntaje": 5.0,
    "medios": 2,
    "medios_ecuador": 1,
    "medios_lista": [
@@ -1626,7 +1677,7 @@
    ],
    "primera_publicacion": "2026-12-25T13:11-05:00",
    "ultima_publicacion": "2026-12-25T13:51-05:00",
-   "velocidad_medios_por_hora": 0.49,
+   "velocidad_medios_por_hora": 0.43,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
@@ -1638,32 +1689,8 @@
    "brecha_temprana": true
   },
   {
-   "historia": "El video viral de la fiesta de Navidad en la que coincidieron Marcelo Solomita, presidente de Peñarol, y Guzmán Rodríguez: \"¡Llevalo al club!\"",
-   "puntaje": 4.9,
-   "medios": 3,
-   "medios_ecuador": 0,
-   "medios_lista": [
-    "EL PAÍS Uruguay",
-    "El Observador",
-    "Montevideo Portal"
-   ],
-   "primera_publicacion": "2026-12-25T09:31-05:00",
-   "ultima_publicacion": "2026-12-25T11:18-05:00",
-   "velocidad_medios_por_hora": 0.39,
-   "ecuador": false,
-   "deporte": true,
-   "enlaces": [
-    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2Z1OElyMmQ1eV9teENoeDRTSlRVZ2RKZkF5OUJjdi00cnlTeGdZX2V0dW5lZm1YM1NUdE16RHlCRFpRajItVmVxWFFPZHdaNzdqMWZvY25Wd0F1am8xSjVpZjhrQUJzZGlsNmFEaXI0TmZSZUE5cktFMFh2SzlrNmtmNW9aUEF1dEZ6R1RFd1liQUJWVjM1eUVsN1k2aW55NllVX3RWQUxuZTZhN1JMbm9tWVBQYTlNZDE3NDY2ckFSdnZKaWNISlh6MDRsSm5Mc1g0TzVjMFZfSFk3RHVF?oc=5",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVmk2M0RaN3NoT1ROMGNTOF9wSkZrUVJZMkltUkNzM0JyQWNWSk9tVXJBYlk4RkNLS2ZpbFMyRWl4Q2owYm5sOWZJdWdySVIzcGNWZkJxZmpxZEJ4YklMa216RVF4aGNuU1Rob2FJUnZsUEJSME5jQW5CeUxSaDM4VE1tSzFpTUN5TEY2YmltTW5HT1JOTWxmUlo4OVhHVGNYX0NOWk51aXdlbW5iS1FTUDduTWxxTmRUMlVNdVh1bjRVM3o2YUVuOEVLWGFEeUs2LTkw?oc=5",
-    "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbTFKT3N5LUx3QmRqN3dzQ2RWZHlsV3JLTnlncTBaNUtfQ1RhZGUxejRFWUp0OUlkVXk3dExyd21BMTZXLTA0M25hbnRyeHN4LUpqaHVkMWJ3UGp4RzY3VVp6cWRjUkF3eVpPeDhocGU1aDBuSmNOUmN4dDZjc3JETXZkelRoLWhnSXVYNTFyazJRZ3h2eG5sQ0RESWxTZ1MwTmFfeWhJaWdUNUUteXZzRWtFNDNqTzBDWUFZb0hTQUk4TllRZFZUeGFNdFUyakFXY0ZqOTUzbTZmWjZXaVgxT2JZYzBVRUYwRkEyU25Qa0JuZVJfZGpKUXJSNHcxbXhq0gGGAkFVX3lxTE1ySjVmenhSUWxkeGlIY2dDRjl5WFFTYTJ3aDNkSjlYT0piTk84NU1rWFRPSTlIVGotZ1RzWXZoZWotUjY3LWdpLVQ2VDNXWnRwczNMUFdwWXlsT0lXLWNxVWs3NldoODNtSzd2MWc3YU9xRXNhbzA1SUtsNXI2TXo4bXJTWDZKR0l1QkxGQTNFVHJhMlZGZmVtdS1VbzlNVlJ3bV9XNWw0NjVYd1ZocXROYnAxSkNoZzNDWmtTYm1YcGppbUZCX2ZKTUlST3ZON1Y5SkVuY2xzazFGSDZ4bEhPR1BTT1B6M0YzUXlzekFyU2NBU3BUcmQ0QllBbGhQRnBqeEdIdEE?oc=5"
-   ],
-   "ya_propuesto": null,
-   "ya_en_google_trends": false,
-   "brecha_temprana": true
-  },
-  {
    "historia": "Messi mostró cómo pasó la Navidad en Rosario y una foto familiar dejó al descubierto un tesoro de su historia con la Selección argentina",
-   "puntaje": 4.8,
+   "puntaje": 4.5,
    "medios": 2,
    "medios_ecuador": 0,
    "medios_lista": [
@@ -1672,34 +1699,12 @@
    ],
    "primera_publicacion": "2026-12-25T15:00-05:00",
    "ultima_publicacion": "2026-12-25T16:55-05:00",
-   "velocidad_medios_por_hora": 0.89,
+   "velocidad_medios_por_hora": 0.72,
    "ecuador": false,
    "deporte": true,
    "enlaces": [
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdTZSaTNnaTVjOUFVTzBsdFh6X1FjOENoTEltV2ZZYnhTQ3RiQkdZbWp0Q1hUalJ2YWJieFRhR01NNTh4Zmt5a2tUdFRFMmxBMXBseWlrazc0ZWQ3MWxyaExlNDBWZTZjckszOTN5dnpNNVFKV0Q2OFVqaTkzTzJyRURCTndVY0hlNHc1eHhONi1kNkxTazJVb2FkMkRNR2xhcF85dTNkX3I1MTg0eWtN?oc=5",
     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPT3hvT3lyV1U5ZkxYVE1BLUVBbzVTaFNJWDhVYkRJalFuaVA5S01ERnFiQzQtczd3MUx2NUxYZ0hiR2t4Q0lZUGVmbGJIakZDaVJpSllrZFZmY04zUlBKTVRPTklxNlBtQ282TXhHZ24yaENpb1ViOF9qNG9NTnVIZmdSdjRpM0JkZ0kzRGpJS1p4WEtIQnBPRG95SFd2Sk5mMkxtYlBvRURXTTRDekRtV3ZnNC0tWmluXzJhM1V6d09lRjVkQ0RuaGpjejJ5NS1OTjQ5U0ZpakhTdjRsRTA1bmJaSXBjWEZ4ei0zWVlR0gHzAUFVX3lxTE54d3UtMVE0THRWWTlLYU1GaHpnTHk4dDZDaWZ3UEhCWlJ5S1N4ZWZMdlRfSlZJT05hRzI5UXJVdmtoYmR6SkdUeUVnUlAxYnpOMDlFUVhKcVlGLVhFN2N5NnNIeDlkM1VHcTMxZVlseDk3eW5JbHVwTXV5bVZIdHZSZ2EzckpmX0hzeUZ5OUg5OXlTTE5aZlJnbTg3dEFIUThJWnQzdGJmOUs1c1RSZk1Ic1pHLTRzdkJMU2tyd3BxemN0Q2xlTDEzSVF1aDI5UTlTbzVNQ1h0cllaWFJUaDN0VUtMelBHbHhyd0xIMW1EM3VUUQ?oc=5"
-   ],
-   "ya_propuesto": null,
-   "ya_en_google_trends": false,
-   "brecha_temprana": true
-  },
-  {
-   "historia": "Más del Ascenso que de Primera: el Top 10 de los goleadores 2026 en todo el fútbol argentino y los dos asteriscos...",
-   "puntaje": 4.3,
-   "medios": 2,
-   "medios_ecuador": 0,
-   "medios_lista": [
-    "BHInfo",
-    "Olé"
-   ],
-   "primera_publicacion": "2026-12-25T12:14-05:00",
-   "ultima_publicacion": "2026-12-25T16:52-05:00",
-   "velocidad_medios_por_hora": 0.4,
-   "ecuador": false,
-   "deporte": true,
-   "enlaces": [
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEJqb2NVZDhEajdlSGVHT2hpcEs5R0lrREZqLWhJelJSQ0NBT3FVTERIMWJORUJyMzNJNkxmbTVrRUZ5TGwxMmFMQlNKT2Jqc0xhT2pfdVRuWlZnb2x5UnphV1lMQW9LRmxmSW05bW9GNlpwbmozNi05YktTaGJCcDBrSjJrOHpmOFJnWUFEQlU0NEtJOWJoRG1JUUZiOF92d0NibklWMklsbldWdDlaTWdhNHBTbGNGZ0I0Tmd3?oc=5",
-    "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQXJnZFB1VkVCNl9lM2hHYVJiRTVvRVdVSGZVTTVpdDFwR1FCblpidlZWRGxtMkczOFk5WGVselFpZXF4ZTNTVW0wMGN6eGQyc1dFb2haaUFYU3JyeGdtZV9tNVdLc29Ed1dsTDN5eEozRjVZNHNTY3lhWE1Mbm1UQ2tYTTdoV2Z2LWM2T2I2Q3pMR2x3dmtvTlBueGNveXBkamRISk5PMWlyRlBISVFibDBwMjkzZXludElibDBMQkVaU3dxNUd0Q0JGTzlRNXg5bFBpaHJMZ3JLTDktc1daV0w5NFg4ZzZycm5tR1dlNUllQVozTXowM3hBcjlVbHRMdUJaS3NnVUdyZ3hGc3NUXy1tczlFV0JfUHJVd3FmRzlCQTdSem9abGs3S0bSAbICQVVfeXFMTmxxVmRfQnVhOEY1OUxId3JtLVlGMFdRZVlsMTAxemZMYURrVzhDb3BlR1Fhdndaa2NkVjM3Y3lzNHNraTZBdGVKaWhXUE9CVTA0cEFZdENJTFh3X0ZqWnhFbnY5V0JyRXJ2UHZGUW5GUjFPXzV4dWxpRU9NSldVdEZpYTFGZDZHQ05iNHlsenpXbjNCZkpnOF9jT1ZTeGVjQVZHYjRvSi1zRHROVkNCNGVaazRrTUtZVy0zV1lRSGM3Tnc5dmtjOFhab29sbmpwZkFWbm1MWURzTC1ENTdybGwyS191TjljeEtrMEhud2M1Zy1ZRUhlblotV1g5eGxkRklzR19xYnJ1cW1XR0YzTVBaZUROd3BpNG9HQnhTVE16WHZobFZBQmlTVXd0SE1kajBR?oc=5"
    ],
    "ya_propuesto": null,
    "ya_en_google_trends": false,
