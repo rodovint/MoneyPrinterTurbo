@@ -1,0 +1,148 @@
+[
+ {
+  "titulo": "Barcelona SC: la urna se quedó esperando",
+  "etiqueta": "BARCELONA SC · ELECCIONES",
+  "club": "barcelona",
+  "franja": [
+   "SÁBADO 26 DE DICIEMBRE",
+   "ESTADIO MONUMENTAL",
+   "4.068 SOCIOS HABILITADOS"
+  ],
+  "escenas": [
+   {
+    "texto": "Ofrecieron buses, desayuno y sorteos, pero al Ídolo le faltó algo.",
+    "voz": "mui",
+    "foto": "img/2026-12-26/portada-bsc-quorum.png",
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "LA URNA|SE QUEDÓ ESPERANDO",
+     "sobre": "BARCELONA SC · ELECCIONES",
+     "fecha": "26.12.2026",
+     "pie": "¿Qué pasó hoy?"
+    },
+    "resaltar": [
+     "faltó"
+    ]
+   },
+   {
+    "texto": "Desde las 08:00 hubo largas filas, con Uquillas y el Chanfle Muñoz.",
+    "voz": "andrea",
+    "dicho": "Desde las ocho hubo largas filas, con Uquillas y el Chanfle Muñoz.",
+    "foto": "img/2026-12-26/filas.png",
+    "movimiento": "subir",
+    "transicion": "barrido",
+    "hora": "SÁB · 08:00",
+    "resaltar": [
+     "filas"
+    ]
+   },
+   {
+    "texto": "Rafael Verduga llegó como candidato único, sin nadie que le compitiera.",
+    "voz": "andrea",
+    "foto": "img/2026-12-25/verduga-vertical.png",
+    "movimiento": "zoom_out",
+    "transicion": "zoom",
+    "credito": "Imagen: Barcelona en Acción",
+    "resaltar": [
+     "único"
+    ]
+   },
+   {
+    "texto": "Para elegirlo debían presentarse 2.035 socios.",
+    "voz": "andrea",
+    "dicho": "Para elegirlo debían presentarse dos mil treinta y cinco socios.",
+    "foto": "img/bsc-urna.png",
+    "movimiento": "paneo_der",
+    "transicion": "rota",
+    "suspenso": true,
+    "grafico": {
+     "tipo": "cifra",
+     "valor": "2.035",
+     "texto": "SOCIOS MÍNIMO"
+    },
+    "resaltar": [
+     "2.035"
+    ]
+   },
+   {
+    "texto": "Se acreditaron apenas 1.257, y no hubo votación.",
+    "voz": "mui",
+    "dicho": "Se acreditaron apenas mil doscientos cincuenta y siete, y no hubo votación.",
+    "video": "img/2026-12-26/barras.mp4",
+    "transicion": "flash",
+    "destello": true,
+    "resaltar": [
+     "1.257,"
+    ]
+   },
+   {
+    "texto": "El club lo hizo oficial: su directorio resolverá la segunda convocatoria.",
+    "voz": "andrea",
+    "video": "img/2026-12-26/comunicado.mp4",
+    "transicion": "barrido",
+    "credito": "Comunicado: Barcelona SC (@BarcelonaSC)",
+    "resaltar": [
+     "oficial:"
+    ]
+   },
+   {
+    "texto": "Se perfila el domingo 17 de enero, y bastará con los que estén presentes.",
+    "voz": "andrea",
+    "dicho": "Se perfila el domingo diecisiete de enero, y bastará con los que estén presentes.",
+    "video": "img/2026-12-26/calendario.mp4",
+    "transicion": "glitch",
+    "resaltar": [
+     "17",
+     "enero,"
+    ]
+   },
+   {
+    "texto": "Pero el reloj corre, porque 14 contratos vencen este 31 de diciembre.",
+    "voz": "andrea",
+    "dicho": "Pero el reloj corre, porque catorce contratos vencen este treinta y uno de diciembre.",
+    "foto": "img/2026-12-26/contratos.png",
+    "movimiento": "zoom_in",
+    "transicion": "zoom",
+    "sticker": "alerta",
+    "resaltar": [
+     "14",
+     "contratos"
+    ]
+   },
+   {
+    "texto": "Sigue a Guineo Comunicaciones para no perderte esta novela torera.",
+    "voz": "andrea",
+    "foto": "img/fondos/rayos-amarillos.png",
+    "movimiento": "zoom_out",
+    "transicion": "rota",
+    "hinchada": true,
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/Barcelonasc.png",
+     "sobre": "GUINEO COMUNICACIONES",
+     "texto": "NOTICIAS TORERAS"
+    },
+    "resaltar": [
+     "Guineo",
+     "Comunicaciones"
+    ]
+   },
+   {
+    "texto": "¿Tú harías la fila el próximo mes?",
+    "voz": "mui",
+    "foto": "img/2026-12-26/filas.png",
+    "movimiento": "paneo_izq",
+    "transicion": "flash",
+    "grafico": {
+     "tipo": "titular",
+     "sobre": "COMPLETA LA FRASE",
+     "texto": "YO HAGO FILA POR…"
+    },
+    "resaltar": [
+     "fila"
+    ]
+   }
+  ]
+ }
+]

@@ -18,3 +18,11 @@ Portadas: A Verduga (img/verduga/verduga.jpg) "FALTÓ ALGO | EN EL MONUMENTAL"; 
 Clip candidato: https://www.youtube.com/watch?v=LXPFNyrIjXE (Studio Fútbol; YouTube, puede bloquearse). Laptop no conectada a las 10:20.
 ## Emelec (aparte)
 Corte de las 10:16: 187 socios de 2.996 habilitados dentro del Capwell (Extra; La República dice 2.727). Sin resultado encontrado.
+
+# ▶️ TRASPASO (26/12): lo termina la versión con laptop
+Mui aprobó la portada B, pidió poner el comunicado oficial de @BarcelonaSC en el reel y ajustar el guion a él. El guion vigente es el de lotes/borradores/2026-12-26-bsc-quorum.json (10 frases, ~38 s); reemplaza al de arriba. No lo ha objetado ni aprobado expresamente. El comunicado NO menciona el 17 de enero: es tentativo.
+- Voces hechas: clon en lotes/audio/clon/ y Andrea en lotes/voces/bsc-quorum/. Si cambia una frase, hay que rehacer su voz.
+- Imágenes y animaciones hechas: lotes/img/2026-12-26/ (portada-bsc-quorum, filas, contratos, barras, calendario, comunicado).
+- Falta: clip de las filas del Monumental para la escena 2 (máx. 3 s, ventana TV, crédito). Candidato: https://www.youtube.com/watch?v=LXPFNyrIjXE (Studio Fútbol; YouTube puede bloquear, buscar en X o TikTok).
+- Armar: copiar el JSON a lotes/privado-bsc-quorum.json, poner el clip en lotes/privado/bsc-quorum/ y correr: REMOTION_CHROME=<chrome-headless-shell> uv run python lotes/voces/bsc-quorum/armar.py lotes/privado-bsc-quorum.json <salida> (antes: uv sync --frozen y npm ci en scripts/guineo/remotion). El render NO se ha probado.
+- Revisar el mp4 y entregarlo con los textos SEO de las 3 redes. Emelec va en reel aparte y Mui pidió esperar el resultado de la votación.

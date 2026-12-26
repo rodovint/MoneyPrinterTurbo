@@ -919,3 +919,7 @@ Vienen de revisar github.com/doorlessai/explainer-video. Rama de prueba `claude/
 - **Contar guiones de voz (24/12):** `python3 scripts/guineo/contar_guion.py guion.md` cuenta las palabras como se LEEN (380 son 3 palabras, 2-0 son 3) y da la duración a 167, 170 y 175 ppm por sección. Un informe de 9:30–10 min pide ~1.560 palabras habladas. Usarlo siempre antes de entregar.
 - (25/12) Una corrida de Cinecode puede quedarse "in_progress" sin empezar la voz (se atascó 1 h en "checkout"). A los 3 min de lanzarla, mirar el PASO en curso (`actions/runs/<id>/jobs`), no solo el estado: si no está en "Ejecutar tarea", cancelar y relanzar. Las 4 frases clonadas normales tardan ~20 min.
 - (25/12) Cuórum = mitad más 1: calcularlo antes de corregir una cifra de un medio (4.068 → 2.035; dos notas publicaban 2.036). Dibujos reutilizables en lotes/img/2026-12-25/: encebollado (con urna y estadio amarillo) y premios (3 televisores con lazo y cervezas).
+
+## Agente con laptop SIEMPRE (Mui, 26/12/2026, corrección)
+- Mui reclamó que el agente no estaba conectado a Descargas. Desde el 26/12 corre la versión con laptop (Descargas conectada) y la de la nube queda en pausa. Mui aceptó que, con la laptop apagada, una ronda puede no salir. Reemplaza la nota del 24/12 de correr en la nube.
+- Reels sobre un comunicado oficial: el comunicado sale en pantalla con crédito, y el guion no afirma nada que el comunicado no diga sin marcarlo como tentativo.
