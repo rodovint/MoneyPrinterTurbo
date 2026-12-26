@@ -1,28 +1,61 @@
 {
- "fecha": "2026-12-25T21:54-05:00",
+ "fecha": "2026-12-26T04:43-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
    {
+    "tema": "marea",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-25T20:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Marea alta provoca acumulación de agua en varios sectores de Guayaquil (El Universo)",
+     "Aguaje en Ecuador: Inocar prevé olas de hasta 1,90 metros en Galápagos durante el feriado (Teleamazonas)"
+    ]
+   },
+   {
+    "tema": "warriors - nuggets",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-25T19:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "(+!LIVESTREAMs)!*Warriors vs Nuggets Live stream updates, TV Channel, Time, NBA Christmas game (Steady)",
+     "Nikola Jokić records 205th triple-double as Denver beats Golden State and sets a new franchise appearance record (KarloBag.eu)"
+    ]
+   },
+   {
     "tema": "terremoto",
-    "volumen": "5000+",
-    "volumen_min": 5000,
+    "volumen": "20000+",
+    "volumen_min": 20000,
     "desde": "2026-12-25T18:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Fuerte terremoto magnitud 5.3 - South Indian Ocean, Friday 25 Dec 2026 a las 17:07 (GMT +0) (Volcano Discovery)",
-     "Reconstrucción por terremoto en Colombia recibe más de $222.000 millones del sector empresarial (Infobae)"
+     "Fuerte terremoto magnitud 5.1 - Mid-Indian Ridge, Saturday 26 Dec 2026 a las 07:41 (Tiempo Universal) (Volcano Discovery)",
+     "Un fuerte terremoto de magnitud 5,5 sacude la isla indonesia de Célebes en la noche de este viernes 25 de diciembre: epicentro y profundidad (El Tiempo)"
+    ]
+   },
+   {
+    "tema": "epicentro",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-25T17:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Un segundo temblor sacude la Costa de Ecuador este viernes 25 de diciembre (El Comercio)",
+     "Sismo de 3,2 en Navidad: epicentro se localizó a menos de cuatro kilómetros de Guayaquil (El Universo)"
     ]
    },
    {
     "tema": "robo",
-    "volumen": "500+",
-    "volumen_min": 500,
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-25T17:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Robo de ganado en Villonaco alerta a ganaderos de Loja (Noticias de Loja – Ecuador)",
-     "Procesan a una mujer embarazada por robo a dos departamentos en el norte de Quito (Diario Extra)"
+     "Procesan a una mujer embarazada por robo a dos departamentos en el norte de Quito (Diario Extra)",
+     "El delantero de la Universidad Católica, José Fajardo sufre un robo en Panamá y pierde regalos que iba a donar por Navidad (Primicias)"
     ]
    },
    {
@@ -30,16 +63,16 @@
     "volumen": "200+",
     "volumen_min": 200,
     "desde": "2026-12-25T17:30:00-08:00",
-    "deporte_probable": true,
+    "deporte_probable": false,
     "titulares": [
-     "NBA: Oklahoma City Thunder at Minnesota Timberwolves (Reuters Connect)",
-     "Wolves Host OKC in First Home Christmas Game | Daily Howl (twolvesblog.com)"
+     "Thunder – Timberwolves (114-107): report, stats and video · SNA (Sport News Africa)",
+     "Brock Purdy of the San Francisco 49ers and Patrick Mahomes of the Kansas City Chiefs (The Lufkin Daily News)"
     ]
    },
    {
     "tema": "gustavo álvarez",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2026-12-25T16:50:00-08:00",
     "deporte_probable": true,
     "titulares": [
@@ -52,21 +85,10 @@
     "volumen": "200+",
     "volumen_min": 200,
     "desde": "2026-12-25T16:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "EN VIVO: Fenómeno de El Niño en Esmeraldas deja muertos y desaparecidos en medio de deslizamientos e inundaciones (Primicias)",
-     "Despliegue militar y policial ante la emergencia en Esmeraldas (El Universo)"
-    ]
-   },
-   {
-    "tema": "guayaquil",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-25T15:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Sismo de 3,2 en Navidad: epicentro se localizó a menos de cuatro kilómetros de Guayaquil (El Universo)",
-     "Un segundo temblor sacude la Costa de Ecuador este viernes 25 de diciembre (El Comercio)"
+     "El Niño pone en alerta a la Refinería Esmeraldas: suspende operación por ingreso de agua debido a inundaciones (Primicias)",
+     "Tormentas eléctricas e intensas lluvias golpean a cuatro cantones de Esmeraldas en Navidad (Teleamazonas)"
     ]
    },
    {
@@ -74,9 +96,9 @@
     "volumen": "500+",
     "volumen_min": 500,
     "desde": "2026-12-25T15:40:00-08:00",
-    "deporte_probable": true,
+    "deporte_probable": false,
     "titulares": [
-     "Franco Posse acuerda su llegada a Independiente del Valle (Ecuagol)",
+     "Franco Posse rompe el silencio tras su salida de Macará y apunta contra la dirigencia: \"Eligieron recurrir ... (Ecuavisa)",
      "IDV tiene negociaciones adelantadas para fichar a Franco Posse (Studiofutbol)"
     ]
    },
@@ -87,289 +109,333 @@
     "desde": "2026-12-25T15:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Carolina Lozano anuncia el despliegue de equipos de emergencia por inundaciones en cuatro cantones de Esmeraldas (El Universo)",
-     "Esmeraldas amanece con inundaciones, deslizamientos, ríos desbordados y sectores sin luz en Navidad (Primicias)"
-    ]
-   },
-   {
-    "tema": "iphone",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T15:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Why Apple won’t release an iPhone 19 next year (Mashable)",
-     "Apple Stock: 2027 Will Be a Product-Heavy Year (Barron's)"
-    ]
-   },
-   {
-    "tema": "lakers - 76ers",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-25T14:00:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "LeBron James returns to Los Angeles to spend Christmas with son Bronny during Sixers-Lakers matchup (AP News)",
-     "WATCH Nuggets vs Warriors Live Free Score Updates, Stats and NBA Play-by-Play (Christmas Night, Dec 25, 2026) (Steady)"
+     "17 fallecidos en Esmeraldas por deslizamientos de tierra provocados por las intensas lluvias (Ecuavisa)",
+     "Despliegue militar y policial ante la emergencia en Esmeraldas (El Universo)"
     ]
    }
   ],
   "US": [
    {
-    "tema": "andrew tate",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-25T18:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "How Andrew Tate’s Empire of Abuse Finally Crumbled (The New Yorker)",
-     "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars (Reuters)"
-    ]
-   },
-   {
-    "tema": "scott caan",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-25T18:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Scott Caan couldn’t believe that Quentin Tarantino was watching Hawaii Five-0 as he wrote Cliff Booth : ‘Is that real?’ (Entertainment Weekly)",
-     "Pitt, Tarantino, Fincher: The Hollywood Dream Team Behind ‘Cliff Booth’ (WSJ)"
-    ]
-   },
-   {
-    "tema": "jason myers",
+    "tema": "clavicular",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-25T18:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Jason Myers tops 1,000 Seahawks points with 57-yarder vs. Rams (Yahoo Sports)",
-     "Jason Myers Goes Over 1,000 Points On 57-Yard FG (Seattle Seahawks)"
-    ]
-   },
-   {
-    "tema": "ty okada",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-25T18:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Ty Okada Intercepts Stafford as NFL Christmas Games Deliver Drama (Limapagi)",
-     "Okada Intercepts Stafford in Rams Clash With Seahawks (bsinews.id)"
-    ]
-   },
-   {
-    "tema": "chris shula",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-25T18:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Trent McDuffie vs. Jaxon Smith-Njigba: How Rams CB is gearing up for first matchup with Seahawks WR (NFL.com)",
-     "'This is why I play football, for that competition to go best-on-best': Trent McDuffie excited to face another top receiver in Jaxon Smith-Njigba (Rams)"
-    ]
-   },
-   {
-    "tema": "cam skattebo",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-25T18:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Lions must stop 'bowling ball' Cam Skattebo to beat New York Giants (Charlotte Observer)",
-     "Giants Insider Reveals Cam Skattebo Plans Before Browns Game (NewsBreak: Local News & Alerts)"
-    ]
-   },
-   {
-    "tema": "mixon",
-    "volumen": "5000+",
-    "volumen_min": 5000,
-    "desde": "2026-12-25T18:00:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Seahawks elevate RB Joe Mixon off practice squad, plays vs. Rams (ESPN)",
-     "Emanuel Wilson vs. Rams Week 16: Three Expectations for Seahawks RB With Joe Mixon Up (Yahoo Sports)"
-    ]
-   },
-   {
-    "tema": "peso mexicano",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-25T18:00:00-08:00",
+    "desde": "2026-12-26T00:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Así está el dólar en México hoy: tipo de cambio y cotizaciones en bancos (Dallas News)",
-     "Precio del dólar HOY viernes 25 de diciembre de 2026: Así cotiza el tipo de cambio en México (Milenio)"
+     "‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge (The New York Times)",
+     "Clavicular Pleads Not Guilty to Rape and Providing Alcohol to a Minor (Complex)"
     ]
    },
    {
-    "tema": "robotaxi",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-25T18:00:00-08:00",
+    "tema": "artificial intelligence",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-26T00:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Get-a-Waymo 2: S.F. burglary suspects used a robotaxi to flee — again (San Francisco Chronicle)",
-     "SF Mailroom Burglary: Suspects Fled in Waymo Robotaxi (Hoodline)"
+     "Iran threatens US AI infrastructure if war resumes. What is at stake? (Al Jazeera)",
+     "IRGC Warns of Retaliatory Strikes on Enemy AI Datacenters (Tasnim)"
     ]
    },
    {
-    "tema": "quenton nelson",
+    "tema": "x-men",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-25T18:00:00-08:00",
+    "desde": "2026-12-26T00:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Seahawks OG Quenton Nelson returns to limited participation (NBC Sports)",
-     "Seahawks OG Quenton Nelson returns to limited participation (Yahoo Sports)"
+     "The Russos Explain Why Halle Berry And Famke Janssen Are Not In Avengers: Doomsday (Cosmic Book News)",
+     "Why Halle Berry & Famke Janssen Weren't Involved in 'Avengers: Doomsday' As Storm & Jean Grey (Just Jared)"
+    ]
+   },
+   {
+    "tema": "sa vs eng",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-25T23:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates (BBC)",
+     "SA vs ENG 2026/27, SA vs ENG 2nd Test Match Preview - Can upbeat England breach South Africa's fortress? (Cricinfo)"
+    ]
+   },
+   {
+    "tema": "noah jupe",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T23:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Avengers: Secret Wars leak confirms A Quiet Place star Noah Jupe's role (GamesRadar+)",
+     "Noah Jupe's Mystery Role in Avengers: Secret Wars Just Leaked (IMDb)"
+    ]
+   },
+   {
+    "tema": "the rookie",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T23:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "‘The Rookie’ Season 9 Officially Removes a Fan-Favorite Character From His Role (IMDb)",
+     "Nathan Fillion’s ‘The Rookie’ Season 9 Officially Finds Its Tim Bradford Replacement (Collider)"
+    ]
+   },
+   {
+    "tema": "911",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T23:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Man charged with murder after woman found shot to death along Grand Parkway on Christmas morning (KHOU)",
+     "Woman killed on Christmas morning in Montgomery Co., 911 caller arrested, sheriff's office says (ABC13 Houston)"
+    ]
+   },
+   {
+    "tema": "seattle mariners",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T23:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Mariners and Nationals Agreed to a Trade After Cal Raleigh's All-Star Season (Athlon Sports)",
+     "Mariners Traded Harry Ford After Raleigh's 2025 Breakout (Peradaban.id)"
+    ]
+   },
+   {
+    "tema": "j.t. realmuto phillies angels deal",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T23:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Phillies and Angels Agreed to a Trade After J.T. Realmuto's All-Star Season (Athlon Sports)",
+     "Phillies Retain Realmuto Through 2028 After Trading OHoppe (cwibc.co.id)"
+    ]
+   },
+   {
+    "tema": "seth meyers",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T21:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Seth Meyers Says His Slammed Fingernail Has Become a 'Tattoo' (BroadwayWorld)",
+     "Seth Meyers details how he sustained bloody fingernail injury: ‘I’ve fallen in love with it’ (Entertainment Weekly)"
     ]
    }
   ],
   "ES": [
    {
-    "tema": "a",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-25T18:40:00-08:00",
-    "deporte_probable": true,
+    "tema": "extinción",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-26T01:30:00-08:00",
+    "deporte_probable": false,
     "titulares": [
-     "Bills clear path to No. 1 seed with thrilling win over Broncos (ESPN)",
-     "Josh Allen comes up big with a game-winning TD to DJ Moore to beat Broncos and get control of AFC's No. 1 seed (Yahoo Sports)"
+     "Iguana yucateca de cola espinosa: así es el reptil en peligro de extinción visto en Chuburná Puerto (Por Esto!)",
+     "Encuentran un chopito, iguana en peligro de extinción, en Chuburná Puerto (El Momento Yucatán)"
     ]
    },
    {
-    "tema": "timberwolves - thunder",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-25T17:00:00-08:00",
-    "deporte_probable": true,
+    "tema": "klaas-jan huntelaar",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-26T01:20:00-08:00",
+    "deporte_probable": false,
     "titulares": [
-     "Timberwolves - Thunder LIVE. NBA latest updates (MARCA)",
-     "Wolves Host OKC in First Home Christmas Game | Daily Howl (twolvesblog.com)"
+     "Huntelaar wandelend én scorend op goede weg terug (Ajax.nl)",
+     "'Ik kon langer door, maar in een stap zoals Tadic naar NEC had ik geen zin meer' (VoetbalPrimeur)"
     ]
    },
    {
-    "tema": "murió georgina melatini",
+    "tema": "elena de borbón",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-26T01:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Lara Ferreiro, psicóloga: \"El mayor apoyo emocional que Elena y Cristina pueden ofrecerle a la Reina Sofía es hacerle sentir que sigue siendo una parte fundamental de sus vidas\" (Semana)",
+     "La reina Sofía y su primera Navidad sin Irene de Grecia: sus hijas y nietos se reunirán con ella en Zarzuela (Libertad Digital)"
+    ]
+   },
+   {
+    "tema": "televisión",
     "volumen": "10000+",
     "volumen_min": 10000,
-    "desde": "2026-12-25T17:00:00-08:00",
+    "desde": "2026-12-26T01:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Murió Georgina Melatini, atleta paraolímpica de surf adaptado: tenía 27 años (La Nación)",
-     "Enorme tristeza por el fallecimiento de Georgina Melatini (Diario La Capital de Mar del Plata)"
+     "'El mejor sueño eres tú': RTVE celebra la Navidad que une a millones de espectadores (RTVE.es)",
+     "Guía de Nochebuena en televisión: de ‘Telepasión’ a ‘First dates’ y ‘Lo mejor de cada casa’ (La Vanguardia)"
     ]
    },
    {
-    "tema": "anfernee simons",
+    "tema": "javier cámara",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-26T01:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Javier Cámara: “Mi profesora de interpretación me dijo que en cine iba a hacer poco: eres calvo y tienes los ojos pequeños” (La Vanguardia)",
+     "Javier Cámara pasa de la pantalla a escena con 'Verborrea' en el Coliseum (El Periódico)"
+    ]
+   },
+   {
+    "tema": "investidura",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-26T01:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "La investidura de Feijóo será todavía con pinganillos (Libertad Digital)",
+     "El debate interno del PP por los \"pinganillos\" del Congreso: del prohibir a la \"proporcionalidad\" (La Razón)"
+    ]
+   },
+   {
+    "tema": "crisis de deuda",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-26T01:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "El avance sin control de la IA y una crisis de deuda, los dos grandes riesgos que pueden desestabilizar a España en 2027 (El Economista)",
+     "Un 2027 volátil: Kutxabank alerta del riesgo de crédito y liquidez en la IA (Cinco Días)"
+    ]
+   },
+   {
+    "tema": "real valladolid club de fútbol",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-25T16:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "76ers tough defense leads to an Anfernee Simons bucket (ESPN)",
-     "Anfernee Simons talks Sixers struggles, benefits of upcoming road trip (Yahoo Sports)"
-    ]
-   },
-   {
-    "tema": "dean wade",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T16:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "The Sixers have a Nick Nurse problem (Basketball Network)",
-     "3 Glaring Issues Plaguing 76ers This Season (Sports Illustrated)"
-    ]
-   },
-   {
-    "tema": "tacko fall",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T15:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Rockets Center Steven Adams Gets Choked By Smiling Tacko Fall (Yahoo Sports)",
-     "“You're Getting Manhandled”: Kevin Durant Urges Steven Adams to Get Revenge After Incident With 76ers Star (NewsBreak: Local News & Alerts)"
-    ]
-   },
-   {
-    "tema": "austin reaves",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T15:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "LeBron James receives a tough warning from Austin Reaves ahead of his Christmas return to Los Angeles (MARCA)",
-     "On Christmas, LeBron James will face one of his greatest Lakers legacies: Austin Reaves (The New York Times)"
-    ]
-   },
-   {
-    "tema": "walker kessler",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-25T15:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "JJ Redick has been impressed with Walker Kessler’s improved mindset this season (Silver Screen and Roll)",
-     "Lakers are heating up: Luka’s historic scoring and Walker Kessler’s elite defense (Spectrum News)"
-    ]
-   },
-   {
-    "tema": "elizabeth debicki",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-25T15:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Elizabeth Debicki stars as Karen Crosby, a talent agent wooed by Brad Pitt's title ex-stuntman in \"The Further Mis-Adventures of Cliff Booth.\" (The Daily News | Texas' Oldest Newspaper)",
-     "Elizabeth Debicki says her 'Cliff Booth' character is the only grown-up in the room (NewsBreak: Local News & Alerts)"
-    ]
-   },
-   {
-    "tema": "adem bona",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T15:40:00-08:00",
+    "desde": "2026-12-26T01:10:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Yanic Konan Niederhäuser (head) absent from injury report (NBC Sports)",
-     "Isaiah Jackson (illness) remains out vs. Memphis (NBC Sports)"
+     "\"No negociaremos por Arnu, ni hoy, ni el verano, ni el siguiente verano\", dice Gabriel Solares (El Día de Valladolid)",
+     "¡Feliz Navidad blanquivioleta! (Real Valladolid CF)"
+    ]
+   },
+   {
+    "tema": "iphone 18 e",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-26T01:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "El iPhone 18 cambiaría su diseño, pero a peor, aún siendo más caro (MovilZona)",
+     "Malas noticias para quienes esperen un iPhone 18 revolucionario, apenas cambia nada con el iPhone 17 (MovilZona)"
+    ]
+   },
+   {
+    "tema": "guerra ucrania",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-26T01:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles tras la tregua por Navidad (EL PAÍS)",
+     "Un ataque ruso con misiles golpea el corazón de Ucrania y pone fin a la tregua navideña (20 Minutos)"
     ]
    }
   ],
   "AR": [
    {
-    "tema": "warriors - nuggets",
+    "tema": "la gaceta",
     "volumen": "200+",
     "volumen_min": 200,
+    "desde": "2026-12-26T01:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "¿Cómo podemos vivir tan mal? (La Gaceta)",
+     "Un fuerte temporal azotó Tucumán y dejó un muerto, inundaciones y daños materiales (Cadena 3 Argentina)"
+    ]
+   },
+   {
+    "tema": "contexto",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-26T01:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "La disputa por la Uatre vuelve a Tucumán: la Justicia porteña devolvió el expediente sin resolver la competencia (La Gaceta)",
+     "Asumieron las autoridades del gremio de peones rurales tras la fallida intervención judicial (TN)"
+    ]
+   },
+   {
+    "tema": "diario panorama",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-26T00:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Alerta naranja por tormentas para este sábado 26 de diciembre en la ciudad de Santiago del Estero (TN)",
+     "Clima en ciudad de Santiago del Estero hoy: cuál es el pronóstico del tiempo para el 26 de diciembre de 2026 (La Nación)"
+    ]
+   },
+   {
+    "tema": "clima tucuman",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-26T00:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Tucumán se encuentra bajo alerta roja por tormentas para la madrugada del sábado (Comunicación Tucumán)",
+     "San Miguel y Tafí del Valle, minuto a minuto: cómo evolucionarán la temperatura y las lluvias este viernes (La Gaceta)"
+    ]
+   },
+   {
+    "tema": "viento",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-25T19:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "El viento provocó destrozos en varios rincones de Neuquén: cómo sigue la alerta amarilla (Lmneuquen.com)",
+     "Alerta por fuertes vientos en Neuquén y Río Negro este sábado: las zonas afectadas (Diario Río Negro)"
+    ]
+   },
+   {
+    "tema": "cordoba",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-25T18:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Avanza un frente frío en Córdoba y rige alerta por viento sur y tormentas (Cba24n)",
+     "Alerta naranja en Córdoba: cayó granizo en Traslasierra y Alta Gracia y la tormenta llegó a la Capital (La Voz del Interior)"
+    ]
+   },
+   {
+    "tema": "warriors - nuggets",
+    "volumen": "2000+",
+    "volumen_min": 2000,
     "desde": "2026-12-25T18:40:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Denver Nuggets vs. Golden State Warriors Live NBA Updates, Scores and Highlights (Bleacher Report)",
-     "The joyous art of Christmas basketball (Dub Nation HQ)"
+     "Jokic posts 205th career triple-double as Nuggets beat Warriors 116-108 in Christmas nightcap (La Nación)",
+     "Golden State Warriors vs Denver Nuggets: How to watch, Live Stream, TV Channel and Time for 2026-27 NBA reg... (Bolavip US)"
     ]
    },
    {
     "tema": "bel powley",
-    "volumen": "100+",
-    "volumen_min": 100,
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2026-12-25T18:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "‘Harry Potter’ Is Finally Giving Us the Aunt Petunia From the Books (IMDb)",
-     "Bel Powley on Petunia's Jealousy of Harry in the 'Harry Potter' Series, Exploring Privet Drive & Filming the Zoo Scene (TV Insider)"
+     "‘Harry Potter’ Star Bel Powley Says the Letter Scene in Episode 1 Was All Real: ‘I Thought It’d Be CG’ (Exclusive) (People.com)",
+     "Bel Powley reveals magical Harry Potter filming secret (Minute Mirror)"
     ]
    },
    {
-    "tema": "corte de luz en cordoba",
-    "volumen": "500+",
-    "volumen_min": 500,
+    "tema": "cuba",
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-25T18:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Un apagón masivo dejó a la ciudad de Córdoba a oscuras (eldoce)",
-     "Venezuela vivió una Nochebuena en medio de un apagón masivo y protestas por el colapso del sistema eléctrico (Infobae)"
+     "U.S. Ramps Up Planning for Possible Strikes on Cuba (The New York Times)",
+     "Trump downplays immediate Cuba operation (Politico)"
     ]
    },
    {
@@ -382,183 +448,117 @@
      "Danny Moder Plans to Do ‘His Own Thing’ While Wife Julia Roberts Is Off Starring on Broadway (Yahoo)",
      "Julia Roberts' Broadway Comeback After 20 Years Features a Near-Silent Role and Tickets Near $1,000 (International Business Times UK)"
     ]
-   },
-   {
-    "tema": "cuba",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T18:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Donald Trump puso plazo para definir una intervención militar en Cuba y comparó la situación con Irán (Clarin.com)",
-     "Trump ha pasado dos años debilitando al gobierno de Cuba: ¿y ahora qué? (Infobae)"
-    ]
-   },
-   {
-    "tema": "corte de luz cordoba",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-25T18:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Condenaron a 22 años de prisión a un productor rural de Córdoba por el suicidio de su pareja a la que violó (eldoce)",
-     "Justicia. Pena de 22 años de cárcel para el empresario “papero” por la muerte de Nadia Balmaceda (La Voz del Interior)"
-    ]
-   },
-   {
-    "tema": "cadena 3",
-    "volumen": "50000+",
-    "volumen_min": 50000,
-    "desde": "2026-12-25T18:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Navidad con tormentas en el Litoral, 37 °C en el NEA y ráfagas de 100 km/h en Patagonia: el pronóstico del fin de semana (Meteored Argentina)",
-     "Llueve en el AMBA y rige una alerta naranja por tormentas durante la Navidad: cómo seguirá el tiempo (Infobae)"
-    ]
-   },
-   {
-    "tema": "corte de luz",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-25T18:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Atención. Corte de luz masivo en distintos barrios de la ciudad de Córdoba (La Voz del Interior)",
-     "Cómo siguen los cortes de luz por estos días en Córdoba (Cba24n)"
-    ]
-   },
-   {
-    "tema": "brasil",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-25T17:50:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Brasil sedia Kings League, competição criada pelo ex-jogador espanhol Piqué (Diário Campineiro)",
-     "Cheia fecha fronteira entre Paraguai e Argentina e desvia viajantes para Foz (H2FOZ)"
-    ]
-   },
-   {
-    "tema": "gonzalo klusener",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-25T17:50:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Klusener anunció su retiro del fútbol a los 43 años y los hinchas de Talleres enloquecieron con su regreso (eldoce)",
-     "Se retiró un legendario goleador del ascenso que pasó por 3 equipos del fútbol mendocino (Diario UNO)"
-    ]
    }
   ],
   "MX": [
    {
-    "tema": "warriors - nuggets",
+    "tema": "cuba",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-25T23:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Avistan buque de guerra de EU a 12 kilómetros de la costa de Cuba (La Jornada)",
+     "Buque de EU navega cerca de Cuba; desvían vuelos a Miami por \"operaciones especiales\" (Sin Embargo)"
+    ]
+   },
+   {
+    "tema": "alud",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-25T23:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Sube a 73 cifra de muertos en Perú por avalancha de lodo tras intensas lluvias (DW.com)",
+     "Tragedia en Perú: Alud sepulta autobuses y deja 73 muertos; continúa búsqueda de desaparecidos (El Financiero)"
+    ]
+   },
+   {
+    "tema": "christa pike",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-25T18:40:00-08:00",
-    "deporte_probable": true,
+    "desde": "2026-12-25T23:10:00-08:00",
+    "deporte_probable": false,
     "titulares": [
-     "Denver Nuggets vs. Golden State Warriors Live NBA Updates, Scores and Highlights (Bleacher Report)",
-     "The joyous art of Christmas basketball (Dub Nation HQ)"
+     "Sister details Christa Pike’s recovery after botched execution attempt (The Washington Post)",
+     "Tennessee Death Row Inmate Christa Pike Left With ‘Rotten Flesh’ And ‘Constant Pain’ After Botched Execution, Sister Says (IMDb)"
     ]
    },
    {
-    "tema": "matthew stafford",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-25T18:40:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "NFL player Matthew Stafford told his daughters he called Santa to reschedule their Christmas gift delivery (Entertainment Weekly)",
-     "Matthew Stafford's wife Kelly shares concerning news ahead of Rams vs. Seahawks Xmas showdown (Sportskeeda)"
-    ]
-   },
-   {
-    "tema": "jaxon smith-njigba",
+    "tema": "jennifer lawrence",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-25T18:30:00-08:00",
+    "desde": "2026-12-25T22:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Jahmyr Gibbs Jumps Jaxon Smith-Njigba in Offensive Player of the Year Kalshi Market (Sports Illustrated)",
-     "Seahawks superstar WR top five on Bleacher Report's MVP rankings (The Olympian)"
+     "18 Times Jennifer Lawrence Took A Major Red Carpet Fashion Risk (Bustle)",
+     "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’ (Variety)"
     ]
    },
    {
-    "tema": "jared mccain",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-25T18:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Jared McCain Emerges as Thunder Second Scoring Option (cwibc.co.id)",
-     "Jared McCain drops 22 points Wednesday (FantasyPros)"
-    ]
-   },
-   {
-    "tema": "alan rickman",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-25T18:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Residents walk in a dark park during a power blackout in Kyiv (The Lufkin Daily News)",
-     "Clark Backo plays a geologist investigating a strange anomaly in the Canadian Badlands in the eco-horror flick \"Split Rock.\" (The Lufkin Daily News)"
-    ]
-   },
-   {
-    "tema": "manifestación",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-25T18:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Tras protesta, IMSS plantea ampliar tres meses contrato de guardería Citlali (El Popular, periodismo con causa)",
-     "Cierre de guardería Citlali dejaría sin atención a 105 niños en Cholula; padres exigen al IMSS mantenerla abie (Milenio)"
-    ]
-   },
-   {
-    "tema": "meghan, duquesa de sussex",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-25T18:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Trasladan a padre de Meghan Markle a prisión federal (Reforma)",
-     "Hermana de Meghan Markle pide dinero para defender a su padre de graves cargos (Panorama Web)"
-    ]
-   },
-   {
-    "tema": "joe mixon",
+    "tema": "hoy no circula 26 de diciembre 2026",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-25T17:50:00-08:00",
-    "deporte_probable": true,
+    "desde": "2026-12-25T21:30:00-08:00",
+    "deporte_probable": false,
     "titulares": [
-     "Source: Seahawks currently plan to start RB Joe Mixon vs. Rams (NBC Sports)",
-     "Former Bengals star gets the best Christmas present he could've asked for on his new team (Yahoo Sports)"
+     "Hoy No Circula sábado 26 de diciembre de 2026: ¿qué autos descansan en CDMX y Edomex? (El Economista)",
+     "Hoy No Circula, sábado 26 de diciembre: estos autos descansan en CDMX y Edomex (UnoTV)"
     ]
    },
    {
-    "tema": "blake corum",
+    "tema": "aston villa vs leeds",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-25T17:50:00-08:00",
+    "desde": "2026-12-25T21:20:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Blake Corum Leads Rams Backfield as Kyren Williams Loses Ground (cwibc.co.id)",
-     "Blake Corum Emerges as 2026 Fantasy Football Steal (Yahoo Sports)"
+     "Premier League: 10 things to look out for this weekend (The Guardian)",
+     "Team news for Leeds encounter (Aston Villa)"
     ]
    },
    {
-    "tema": "horario liverpool hoy",
+    "tema": "stephen curry",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-25T20:30:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Stephen Curry gives update on injured elbow (TalkBasket.net)",
+     "Denver Nuggets Updated Injury Report for Christmas Day Showdown vs. Golden State Warriors (Heavy.com)"
+    ]
+   },
+   {
+    "tema": "liverpool horario navidad",
     "volumen": "2000+",
     "volumen_min": 2000,
-    "desde": "2026-12-25T17:30:00-08:00",
+    "desde": "2026-12-25T20:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
      "Mientras Liverpool cierra sus tiendas este 25 de diciembre, lanza su Gran Barata 2026-2027 con descuentos de hasta 45% (Revista Merca2.0)",
      "¿Liverpool abre HOY 25 de diciembre? Estos son los horarios (Chic Magazine)"
+    ]
+   },
+   {
+    "tema": "irina baeva",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T20:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Irina Baeva y sus vacaciones decembrinas; pasará la Navidad en ¡la Antártida! (El Universal)",
+     "Cambia Irina Baeva reuniones por aventura en la Antártida (El Horizonte)"
+    ]
+   },
+   {
+    "tema": "cooper kupp",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-25T19:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Stafford Reunites With Kupp as Rams Face Seahawks (cwibc.co.id)",
+     "Matthew Stafford reunites with old running mate ahead of Rams-Seahawks Christmas Day showdown (New York Post)"
     ]
    }
   ]
