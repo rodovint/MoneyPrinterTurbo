@@ -1,0 +1,117 @@
+[
+ {
+  "titulo": "Emelec será sociedad anónima deportiva: así votaron los socios",
+  "etiqueta": "EMELEC · ASAMBLEA SAD",
+  "club": "emelec",
+  "franja": [
+   "EMELEC · ASAMBLEA EXTRAORDINARIA DE SOCIOS",
+   "ESTADIO CAPWELL · 26/12/2026",
+   "@GUINEOCOMUNICACIONES"
+  ],
+  "escenas": [
+   {
+    "texto": "Hoy se decidió si Emelec deja de ser un club de socios.",
+    "voz": "mui",
+    "foto_commons": "EMELEC GANA SU ESTRELLA NÚMERO 14 (38237079025).jpg",
+    "grafico": {"tipo": "portada", "texto": "EMELEC:|¿CLUB O|EMPRESA?", "sobre": "GUINEO · EMELEC", "fecha": "26.12.2026", "pie": "Los socios votaron hoy"},
+    "resaltar": ["club de socios"]
+   },
+   {
+    "texto": "El 4 de diciembre fueron apenas 107, y la asamblea ni se instaló.",
+    "dicho": "El cuatro de diciembre fueron apenas ciento siete, y la asamblea ni se instaló.",
+    "voz": "andrea",
+    "foto": "img/reels-1512/granda-sillas.png",
+    "movimiento": "zoom_in",
+    "transicion": "barrido",
+    "grafico": {"tipo": "cifra", "valor": "107", "texto": "SOCIOS EL 4/12"},
+    "sticker": "equis",
+    "resaltar": ["107"]
+   },
+   {
+    "texto": "Esta vez votaron 971 socios en el Capwell.",
+    "dicho": "Esta vez votaron novecientos setenta y un socios en el Capwell.",
+    "voz": "andrea",
+    "foto": "img/2026-12-26/emelec-sad-socios-votan.png",
+    "movimiento": "paneo_der",
+    "transicion": "flash",
+    "grafico": {"tipo": "cifra", "valor": "971", "texto": "SOCIOS VOTARON"},
+    "resaltar": ["971"]
+   },
+   {
+    "texto": "Jiménez pedía el cambio por una deuda que llegaría a 40 millones.",
+    "dicho": "Jiménez pedía el cambio por una deuda que llegaría a cuarenta millones.",
+    "voz": "andrea",
+    "foto": "img/emelec-plata.png",
+    "movimiento": "subir",
+    "transicion": "glitch",
+    "grafico": {"tipo": "cifra", "valor": "40", "texto": "MILLONES DE DEUDA"},
+    "credito": "Datos: Primicias · Diario Extra",
+    "resaltar": ["40 millones"]
+   },
+   {
+    "texto": "Pepe Auad no estaba en el padrón, y gritó: «Todo es una corrupción».",
+    "voz": "mui",
+    "foto": "img/emelec-hincha.png",
+    "movimiento": "zoom_out",
+    "transicion": "rota",
+    "grafico": {"tipo": "cita", "texto": "Todo es una corrupción.", "autor": "José «Pepe» Auad, socio de Emelec"},
+    "suspenso": true,
+    "credito": "Declaraciones: Diario Extra"
+   },
+   {
+    "texto": "Y ganó el sí: 848 votos contra 119.",
+    "dicho": "Y ganó el sí: ochocientos cuarenta y ocho votos contra ciento diecinueve.",
+    "voz": "mui",
+    "foto": "img/2026-12-26/emelec-sad-urna-azul.png",
+    "movimiento": "zoom_in",
+    "transicion": "flash",
+    "destello": true,
+    "grafico": {"tipo": "cifra", "valor": "848", "texto": "VOTOS POR EL SÍ", "fichas": [{"num": "119", "texto": "en contra"}]},
+    "sticker": "check",
+    "credito": "Datos: comunicado de Emelec",
+    "resaltar": ["ganó el sí"]
+   },
+   {
+    "texto": "Ojo: faltan permisos, y eso tardaría de 3 a 6 meses.",
+    "dicho": "Ojo: faltan permisos, y eso tardaría de tres a seis meses.",
+    "voz": "andrea",
+    "foto": "img/emelec-contrato.png",
+    "movimiento": "paneo_izq",
+    "transicion": "zoom",
+    "grafico": {"tipo": "cifra", "valor": "3 A 6", "texto": "MESES DE TRÁMITE"},
+    "credito": "Datos: Primicias",
+    "resaltar": ["permisos"]
+   },
+   {
+    "texto": "Y sin 3 millones para levantar sanciones, no podrá inscribir jugadores.",
+    "dicho": "Y sin tres millones para levantar sanciones, no podrá inscribir jugadores.",
+    "voz": "andrea",
+    "foto": "img/emelec-estadio.png",
+    "movimiento": "bajar",
+    "transicion": "barrido",
+    "grafico": {"tipo": "titular", "texto": "SIN 3 MILLONES, NO INSCRIBE", "sobre": "LO URGENTE PARA 2027"},
+    "sticker": "alerta",
+    "credito": "Datos: Primicias",
+    "resaltar": ["3 millones"]
+   },
+   {
+    "texto": "Síguenos para seguir cada giro de los grandes.",
+    "voz": "mui",
+    "foto_commons": "ESTADIO CAPWELL.jpg",
+    "movimiento": "zoom_out",
+    "transicion": "glitch",
+    "grafico": {"tipo": "titular", "texto": "GUINEO COMUNICACIONES", "sobre": "SÍGUENOS"},
+    "resaltar": ["giro"]
+   },
+   {
+    "texto": "¿Tú también hubieras votado por el sí?",
+    "voz": "mui",
+    "foto": "img/2026-12-26/emelec-sad-urna-azul.png",
+    "movimiento": "subir",
+    "transicion": "rota",
+    "grafico": {"tipo": "titular", "texto": "YO HUBIERA VOTADO…", "sobre": "COMPLÉTALO EN LOS COMENTARIOS"},
+    "resaltar": ["votado"]
+   }
+  ]
+ }
+]
