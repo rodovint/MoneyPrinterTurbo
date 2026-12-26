@@ -1,0 +1,10 @@
+{
+  "modelo": "9b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic floodlights, rich saturated colors. No text, no letters, no numbers, no logos, no crests, no flags with symbols, no sponsors anywhere. No recognizable real people, no visible faces.",
+  "ancho": 1080, "alto": 1920,
+  "escenas": [
+    {"id": "urna-azul", "seed": 261, "referencias": [0], "prompt": "Vertical illustration: a transparent glass ballot box overflowing with white paper ballots, tied with a deep blue and silver grey ribbon, standing on a wooden table in the middle of a football pitch at night, empty stands painted deep blue all around, bright floodlights, dramatic spotlight on the box."},
+    {"id": "socios-votan", "seed": 262, "referencias": [0], "prompt": "Vertical illustration seen from behind: a long queue of adult football club members in plain deep blue shirts walking towards a ballot box on a table inside a stadium concourse, holding folded white papers, blue and grey stands in the background, warm afternoon light, no faces visible."}
+  ]
+}
