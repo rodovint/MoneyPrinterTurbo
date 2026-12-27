@@ -1,4 +1,4 @@
-# Guiones 27/12/2026 (temas 1, 2, 5 y 7) — PENDIENTES DEL OK DE MUI (guion y portada)
+# Guiones 27/12/2026 (temas 1, 2, 5 y 7) — APROBADOS POR MUI
 ## Reel 1 · United
 1. (mui) Un gigante de Inglaterra toca fondo, y un ecuatoriano le dio el empujón.
 2. (andrea) El Manchester United suma apenas 11 puntos en 16 partidos.
@@ -47,3 +47,7 @@
 7: El Futbolero (contratos; Contreras según FotMob), ESPN (cita), Bolavip (Lugo). Sin anuncio oficial de salidas. El conteo de 4 días vale solo HOY.
 ## Clips (en la laptop, listos; NO al repo)
 1: SportsCenter 2134696746705997824 (gol 10–14 s, festejo 15–20 s). 2: Diomandé FC 2136948234023026689 y 2136953212733173761. 5: Club Alianza Lima 2136970098636115969 (cara 38 s, 12 s, 3 s). 7: Aucas 0-4 BSC Y8miy7LCJoY (Contreras 4:47–4:50) y bienvenida sMgpW3bmlWA (19–27 s). Sin clip de Villalba, Báez, Martínez ni Lugo.
+
+## Estado (12:06)
+Entregados: Diomande (33 s), Gaibor (31 s) y Barcelona SC (33 s), en el chat y en Descargas\guineo-reels. Nada publicado. United: aprobado, pero no alcanzó antes de las 11:30; se termina con el resultado (voces clonadas ya hechas).
+Recursos usados: clip en ventana TV (3), portada, cifra con ficha, cita, escudos, dibujos ya existentes (cupo de Cloudflare agotado), destello en la revelación.
