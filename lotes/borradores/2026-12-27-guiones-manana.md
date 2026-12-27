@@ -2,14 +2,13 @@
 ## Reel 1 · United
 1. (mui) Un gigante de Inglaterra toca fondo, y un ecuatoriano le dio el empujón.
 2. (andrea) El Manchester United suma apenas 11 puntos en 16 partidos.
-3. (andrea) Ganó 2, empató 5 y perdió 9.
-4. (andrea) Desde 1992, 34 equipos pasaron la Navidad en el último puesto, y solo 4 se salvaron.
-5. (mui) Y en la derrota que lo dejó colista, marcó Piero Hincapié.
-6. (andrea) Fue de cabeza, en el 3-2 del Arsenal.
-7. (andrea) Los Diablos Rojos no vivían unas fiestas así desde 1936, y esa temporada descendieron.
-8. (andrea) Hoy reciben al Nottingham Forest a las 11:30.
-9. (andrea) Síguenos para enterarte de lo que hacen los nuestros afuera.
-10. (mui) ¿Se salva el United de esta caída?
+3. (andrea) Desde 1992, 34 equipos pasaron la Navidad en el último puesto, y solo 4 se salvaron.
+4. (mui) Y en la derrota que lo dejó colista, marcó Piero Hincapié.
+5. (andrea) Fue de cabeza, en el 3-2 del Arsenal.
+6. (andrea) Los Diablos Rojos no vivían unas fiestas así desde 1936, y esa temporada descendieron.
+7. (andrea) Hoy reciben al Nottingham Forest a las 11:30.
+8. (andrea) Síguenos para enterarte de lo que hacen los nuestros afuera.
+9. (mui) ¿Se salva el United de esta caída?
 ## Reel 2 · Diomande
 1. (mui) Fue a un concierto en sus vacaciones, y terminó saliendo entre policías.
 2. (andrea) Es Yan Diomande, el fichaje más caro en la historia del Real Madrid.
@@ -18,9 +17,8 @@
 5. (mui) Lo jalaron, le rompieron la camiseta y quisieron arrancarle la cadena.
 6. (andrea) Su seguridad y varios agentes le abrieron paso.
 7. (andrea) Los medios no reportan heridas, pero todo quedó grabado.
-8. (andrea) El 3 de enero, los blancos reciben al Getafe.
-9. (andrea) Sigue a Guineo Comunicaciones para más historias de los cracks fuera de la cancha.
-10. (mui) ¿Tú te meterías entre la gente si fueras tan famoso?
+8. (andrea) Sigue a Guineo Comunicaciones para más historias de los cracks fuera de la cancha.
+9. (mui) ¿Tú te meterías entre la gente si fueras tan famoso?
 ## Reel 5 · Gaibor
 1. (mui) Muchos hinchas del Bombillo soñaban con su regreso, pero él tomó otra decisión.
 2. (andrea) Fernando Gaibor acaba de salir campeón en Perú.
@@ -43,8 +41,8 @@
 8. (andrea) Sigue a Guineo Comunicaciones para no perderte las novedades del cuadro torero.
 9. (mui) ¿Tú renovarías a Contreras?
 ## Datos y fuentes
-1: Mundiario, ESPN (30 de 34 descendieron), beIN (1936 y el gol). Si sale después de las 11:30 hay que cambiar la frase 8 y revisar si sigue último.
-2: El Debate, Periódico de Ibiza, El Financiero (más caro), befoot (nacido en Abiyán, sin heridas), Olé vía argentinos.es (Getafe 03/01). No señalar a nadie del público como ladrón: difuminar caras.
+1: Mundiario, ESPN (30 de 34 descendieron), beIN (1936 y el gol). Si sale después de las 11:30 hay que cambiar la frase 7 y revisar si sigue último.
+2: El Debate, Periódico de Ibiza, El Financiero (más caro), befoot (nacido en Abiyán, sin heridas). No señalar a nadie del público como ladrón: difuminar caras.
 5: Primicias (cita), Infobae y Ovación (renovación, penales), Líbero (Libertadores). OJO: Infobae da 33 PJ y 3 asistencias, Primicias 31 y 2: no se usa la cifra.
 7: El Futbolero (contratos; Contreras según FotMob), ESPN (cita), Bolavip (Lugo). Sin anuncio oficial de salidas. El conteo de 4 días vale solo HOY.
 ## Clips (en la laptop, listos; NO al repo)
