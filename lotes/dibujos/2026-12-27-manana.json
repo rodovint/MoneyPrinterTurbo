@@ -1,0 +1,13 @@
+{
+  "modelo": "9b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic lights, rich saturated colors. No text, no letters, no numbers, no logos, no crests, no flags with symbols, no sponsors anywhere. No recognizable real people, no visible faces.",
+  "ancho": 1080, "alto": 1920,
+  "escenas": [
+    {"id": "concierto-escenario", "seed": 281, "referencias": [0], "prompt": "Vertical illustration: a huge rap concert inside a packed football stadium at night, bright stage with purple and gold spotlights and smoke, a sea of raised hands and glowing phones seen from behind, no faces visible."},
+    {"id": "concierto-seguridad", "seed": 282, "referencias": [0], "prompt": "Vertical illustration: security guards in black vests seen from behind opening a path through a dense crowd at a night stadium concert, one young man with a plain yellow t-shirt in the middle seen from behind, purple stage lights, no faces visible, exactly two arms per person."},
+    {"id": "united-lluvia", "seed": 283, "referencias": [0], "prompt": "Vertical illustration: a soccer player in a plain red jersey and white shorts seen from behind, sitting on the wet grass with his head down, heavy rain, an old english football stadium with red stands at night, gloomy grey sky, exactly two arms and two legs, no face visible."},
+    {"id": "united-hinchas", "seed": 284, "referencias": [0], "prompt": "Vertical illustration: football fans with plain red and white scarves seen from behind, hands on their heads in despair, rainy english stadium at dusk with red seats, small christmas lights hanging on the stand, no faces visible."},
+    {"id": "gaibor-lima", "seed": 285, "referencias": [0], "prompt": "Vertical illustration: a soccer player seen from behind with a plain jersey of navy blue and white vertical stripes without number, arms open greeting a packed stadium at night with navy blue and white smoke and paper streamers, exactly two arms and two legs, no face visible."}
+  ]
+}
