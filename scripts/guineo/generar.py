@@ -266,6 +266,17 @@ def escudo_de_commons(base, destino):
             with abrir(info.get("thumburl") or info["url"], 60) as r, open(destino, "wb") as fh:
                 shutil.copyfileobj(r, fh)
             print(f"::notice::Escudo bajado de Commons: {titulo} -> {destino}", flush=True)
+            try:  # 27/12: sin borde transparente y al menos 400 px, para que salga del mismo tamano que los del banco
+                im = Image.open(destino).convert("RGBA")
+                caja = im.getchannel("A").getbbox()
+                if caja:
+                    im = im.crop(caja)
+                if max(im.size) < 400:
+                    k = 400 / max(im.size)
+                    im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+                im.save(destino)
+            except Exception as e:
+                print(f"::warning::No se pudo ajustar el escudo {destino}: {e}", flush=True)
             try:  # 27/12: copia en salida/ para guardarlo despues en lotes/img/escudos/
                 os.makedirs(os.path.join(ROOT, "salida"), exist_ok=True)
                 shutil.copy(destino, os.path.join(ROOT, "salida", "escudo-" + base + ".png"))
