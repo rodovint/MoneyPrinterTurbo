@@ -59,8 +59,7 @@ Recursos usados: clip en ventana TV (3), portada, cifra con ficha, cita, escudos
 4. (mui, ya clonada) Y en la derrota que lo dejó colista, marcó Piero Hincapié.
 5. (andrea) Fue de cabeza, en el 3-2 del Arsenal.
 6. (andrea) Pero hoy los Diablos Rojos reaccionaron: 2-0 al Nottingham Forest.
-7. (andrea) Tielemans abrió la cuenta, y Rashford volvió a marcar con el club después de 2 años.
-8. (andrea) Con 14 puntos, salieron del último lugar.
-9. (andrea) Síguenos para enterarte de lo que hacen los nuestros afuera.
-10. (mui, ya clonada) ¿Se salva el gigante de esta caída?
+7. (andrea) Con 14 puntos, salieron del último lugar.
+8. (andrea) Síguenos para enterarte de lo que hacen los nuestros afuera.
+9. (mui, ya clonada) ¿Se salva el gigante de esta caída?
 Datos: 2-0, Tielemans 47' y Rashford 51' (ESPN, dsn.pe, LM Neuquén); 14 puntos y puesto 17 (dsn.pe; ESPN mostraba la tabla sin actualizar); Rashford no marcaba con el United desde el 01/12/2024 (Brit Brief, un solo medio). El puesto exacto puede moverse con Crystal Palace–Arsenal (14:00): no decirlo.
