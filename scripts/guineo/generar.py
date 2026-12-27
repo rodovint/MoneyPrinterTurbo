@@ -246,7 +246,12 @@ ESCUDO_COMMONS = {"palmeiras": ["Palmeiras logo.svg", "SE Palmeiras.svg"],
                   "guadalajara": ["Logo del Club Deportivo Guadalajara (México).svg"],
                   "chivas": ["Logo del Club Deportivo Guadalajara (México).svg"],
                   # 20/12 (Mui): Universitario de Deportes (Lima, Perú)
-                  "universitario": ["Escudo del Club Universitario de Deportes.svg", "Logo oficial de Universitario.svg", "Logo oficial de Universitario.png"]}
+                  "universitario": ["Escudo del Club Universitario de Deportes.svg", "Logo oficial de Universitario.svg", "Logo oficial de Universitario.png"],
+                  # 27/12 (Mui): Defensor Sporting (Montevideo, Uruguay), rumor de Lucas de los Santos a Emelec
+                  "defensor-sporting": ["Escudo del Defensor Sporting Club.svg", "Defensor Sporting Club logo.svg",
+                                        "Defensor Sporting Club.svg", "Defensor Sporting.svg", "Logo Defensor Sporting Club.svg"]}
+# 27/12: si ningun nombre de ESCUDO_COMMONS existe, se busca en la categoria del club (solo archivos con escudo/logo/crest en el nombre)
+ESCUDO_CATEGORIA = {"defensor-sporting": "Defensor Sporting Club"}
 
 
 def escudo_de_commons(base, destino):
@@ -261,9 +266,32 @@ def escudo_de_commons(base, destino):
             with abrir(info.get("thumburl") or info["url"], 60) as r, open(destino, "wb") as fh:
                 shutil.copyfileobj(r, fh)
             print(f"::notice::Escudo bajado de Commons: {titulo} -> {destino}", flush=True)
+            try:  # 27/12: copia en salida/ para guardarlo despues en lotes/img/escudos/
+                os.makedirs(os.path.join(ROOT, "salida"), exist_ok=True)
+                shutil.copy(destino, os.path.join(ROOT, "salida", "escudo-" + base + ".png"))
+            except Exception:
+                pass
             return True
         except Exception as e:
             print(f"::warning::No se pudo bajar el escudo {titulo} de Commons: {e}", flush=True)
+    cat = ESCUDO_CATEGORIA.get(base)
+    if cat:
+        try:
+            url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(
+                {"action": "query", "format": "json", "list": "categorymembers", "cmtitle": "Category:" + cat,
+                 "cmtype": "file", "cmlimit": 100})
+            with abrir(url, 30) as r:
+                nombres = [m["title"][5:] for m in json.load(r)["query"]["categorymembers"]]
+            print(f"::notice::Archivos en la categoria {cat}: {nombres[:40]}", flush=True)
+            buenos = [n for n in nombres if re.search(r"escudo|logo|crest|emblem|badge", n, re.I)
+                      and n.lower().endswith((".svg", ".png"))]
+            buenos.sort(key=lambda n: (not n.lower().endswith(".svg"), len(n)))
+            if buenos:
+                ESCUDO_COMMONS[base] = buenos[:3]
+                ESCUDO_CATEGORIA.pop(base, None)
+                return escudo_de_commons(base, destino)
+        except Exception as e:
+            print(f"::warning::No se pudo leer la categoria {cat}: {e}", flush=True)
     return False
 
 
