@@ -1,0 +1,11 @@
+{
+  "modelo": "9b",
+  "referencias": ["scripts/guineo/ref/estilo1.jpg"],
+  "estilo": "Same drawing style as the comic illustration reference image 0: detailed comic-book illustration, bold ink lines, dramatic floodlights, rich saturated colors. No text, no letters, no numbers, no logos, no crests, no flags with symbols, no sponsors anywhere. No recognizable real people, no visible faces.",
+  "ancho": 1080, "alto": 1920,
+  "escenas": [
+    {"id": "dls-silueta-violeta", "seed": 271, "referencias": [0], "prompt": "Vertical illustration: a slim soccer player seen from behind wearing a plain violet jersey without any logo or number, walking out of a dark stadium tunnel toward a bright pitch lit in electric blue light, his long shadow on the floor, blue and silver light beams, no face visible."},
+    {"id": "dls-dt-libreta-azul", "seed": 272, "referencias": [0], "prompt": "Vertical illustration: a football coach seen from behind sitting on a team bench, wearing a plain navy blue and grey tracksuit jacket without logos, writing in a small notebook, a night stadium with blue lights in front of him, empty pitch, no face visible."},
+    {"id": "dls-cancha-violeta-azul", "seed": 273, "referencias": [0], "prompt": "Vertical illustration: a round black-and-white soccer ball on the grass at the center circle of an empty stadium at night, half of the stadium lit in violet light and the other half in electric blue light, light haze, dramatic floodlights, no people close to the camera."}
+  ]
+}
