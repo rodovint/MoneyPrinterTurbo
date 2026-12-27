@@ -39,7 +39,7 @@
 6. (mui) Son 5 extranjeros con la misma fecha: 31 de diciembre.
 7. (andrea) Así, el técnico Mauricio Larriera ganaría cupos para armar su plantel.
 8. (andrea) Sigue a Guineo Comunicaciones para no perderte las novedades del cuadro torero.
-9. (mui) ¿Tú renovarías a Contreras?
+9. (mui) ¿Le renovarías el contrato a Contreras?
 ## Datos y fuentes
 1: Mundiario, ESPN (30 de 34 descendieron), beIN (1936 y el gol). Si sale después de las 11:30 hay que cambiar la frase 7 y revisar si sigue último.
 2: El Debate, Periódico de Ibiza, El Financiero (más caro), befoot (nacido en Abiyán, sin heridas). No señalar a nadie del público como ladrón: difuminar caras.
