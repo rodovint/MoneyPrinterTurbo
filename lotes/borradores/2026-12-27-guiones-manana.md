@@ -51,3 +51,16 @@
 ## Estado (12:06)
 Entregados: Diomande (33 s), Gaibor (31 s) y Barcelona SC (33 s), en el chat y en Descargas\guineo-reels. Nada publicado. United: aprobado, pero no alcanzó antes de las 11:30; se termina con el resultado (voces clonadas ya hechas).
 Recursos usados: clip en ventana TV (3), portada, cifra con ficha, cita, escudos, dibujos ya existentes (cupo de Cloudflare agotado), destello en la revelación.
+
+## Reel 1 · United, versión tras el 2-0 (27/12, 13:30) — PENDIENTE DEL OK DE MUI
+1. (mui) Un gigante de Inglaterra pasó la Navidad último, y un ecuatoriano tuvo que ver.
+2. (andrea) El Manchester United no caía tan bajo en estas fiestas desde 1936.
+3. (andrea) Desde 1992, 34 equipos vivieron lo mismo, y solo 4 se salvaron.
+4. (mui, ya clonada) Y en la derrota que lo dejó colista, marcó Piero Hincapié.
+5. (andrea) Fue de cabeza, en el 3-2 del Arsenal.
+6. (andrea) Pero hoy los Diablos Rojos reaccionaron: 2-0 al Nottingham Forest.
+7. (andrea) Tielemans abrió la cuenta, y Rashford volvió a marcar con el club después de 2 años.
+8. (andrea) Con 14 puntos, salieron del último lugar.
+9. (andrea) Síguenos para enterarte de lo que hacen los nuestros afuera.
+10. (mui, ya clonada) ¿Se salva el gigante de esta caída?
+Datos: 2-0, Tielemans 47' y Rashford 51' (ESPN, dsn.pe, LM Neuquén); 14 puntos y puesto 17 (dsn.pe; ESPN mostraba la tabla sin actualizar); Rashford no marcaba con el United desde el 01/12/2024 (Brit Brief, un solo medio). El puesto exacto puede moverse con Crystal Palace–Arsenal (14:00): no decirlo.
