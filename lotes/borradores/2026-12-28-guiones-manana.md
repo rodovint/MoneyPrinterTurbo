@@ -1,4 +1,4 @@
-# Guiones 28/12/2026 (temas 1, 2 y 9) — PENDIENTES DEL OK DE MUI
+# Guiones 28/12/2026 (temas 1, 2 y 9) — APROBADOS POR MUI
 Voz: (mui) gancho, revelación y pregunta; el resto Andrea. 170 ppm: 35 s, 35 s y ~44 s (con 12 s de voces originales).
 ## Reel 1
 Este arquero solo quería sacar, y desató 15 segundos de locura.
@@ -39,3 +39,9 @@ OJO: en el clip de Benedetto se ve el micrófono de una radio vetada: recortar p
 1: Infobae, Football360 (minuto 37, regla 12 de la IFAB, 2-0). 15 s medidos en el video.
 2: El Crack (6 prohibiciones, 2,8 millones, 14/12), El Futbolero 25/12 (Lima 08/01), Extra (13 contratos; se contradice: 3 y 6 prohibiciones), Primicias (14 contratos). Último dato publicado de prohibiciones: 25/12.
 9: Primicias 28/12 (lista), Expreso (Perelló, 2-1), Infobae (Benedetto y Trobbiani, 28/11), El Universo (Granda), Studio Fútbol (Deyverson). El orden del top es de Guineo.
+
+## Estado (cierre de la mañana)
+Entregados en el chat y en Descargas\guineo-reels: autogol (33 s), Kevin Carrasco (31 s), Iván Maggi (33 s), permiso de Barcelona SC (34 s) y top de frases (43 s). Nada publicado.
+Agregados por Mui a las 07:31 y 07:38: Carrasco (video xLa7A6RoTv8 de César Mosquera; edad y goles se contradicen entre su post y su video, no se dicen; firmó en julio) y Maggi (rumor de Radio Diblu; 19 goles y contrato confirmados en D10, Popular y El Nacional de Paraguay; clips de Tigo Sports E7mpWqtWHII 456-460 s y gIonWnHF4g0 100-103 s).
+Lecciones: el clon dijo "dorieron" por "dolieron" y "camerino Mario" por "camerino amarillo" en las 6 tomas; se reescribieron. Cinecode tarda unos 6 min por frase clonada. Si hay una corrida en cola, otro push a cinecode/job.sh la cancela.
+Recursos usados: clip en ventana TV (5 reels), portada, cifra, marcador, escudos, voces originales (top), opciones A/B (Maggi y top), destello en la revelación, dibujos ya existentes.
