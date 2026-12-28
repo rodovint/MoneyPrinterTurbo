@@ -19,14 +19,26 @@ jobs:
       - env: {AUDIO: "${{ inputs.audio }}", PISTA: "${{ inputs.pista }}"}
         run: |
           mkdir -p out && /tmp/w/bin/python - <<'PY'
-          import json,os
+          import json,os,re,subprocess
           from faster_whisper import WhisperModel
-          m=WhisperModel('medium',device='cpu',compute_type='int8')
-          s,_=m.transcribe('lotes/audio/'+os.environ['AUDIO'],language='es',word_timestamps=True,vad_filter=False,beam_size=5,initial_prompt=os.environ['PISTA'] or None,condition_on_previous_text=False)
-          d=[]
-          for x in s:
-              print(round(x.start,2),round(x.end,2),x.text,flush=True)
-              d+=[[w.word.strip(),round(w.start,2),round(w.end,2),round(w.probability,2)] for w in x.words]
+          src='lotes/audio/'+os.environ['AUDIO']
+          subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-ar','16000','-ac','1','/tmp/a.wav'],check=True)
+          dur=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','/tmp/a.wav'],capture_output=True,text=True).stdout)
+          log=subprocess.run(['ffmpeg','-hide_banner','-i','/tmp/a.wav','-af','silencedetect=n=-34dB:d=0.3','-f','null','-'],capture_output=True,text=True).stderr
+          cor=[(float(e)-float(d)/2) for e,d in re.findall(r'silence_end: ([\d.]+) \| silence_duration: ([\d.]+)',log)]
+          # trozos de 6 a 18 s cortados en silencios: whisper se salta palabras en audios largos seguidos
+          t=[0.0]
+          for c in cor:
+              if c-t[-1]>=6: t.append(c)
+          t.append(dur)
+          m=WhisperModel('large-v3-turbo',device='cpu',compute_type='int8'); d=[]
+          for a,b in zip(t,t[1:]):
+              if b-a<0.3: continue
+              subprocess.run(['ffmpeg','-v','error','-y','-ss',str(a),'-t',str(b-a),'-i','/tmp/a.wav','/tmp/b.wav'],check=True)
+              s,_=m.transcribe('/tmp/b.wav',language='es',word_timestamps=True,beam_size=5,condition_on_previous_text=False)
+              for x in s:
+                  print(round(a+x.start,2),round(a+x.end,2),x.text,flush=True)
+                  d+=[[w.word.strip(),round(a+w.start,2),round(a+w.end,2),round(w.probability,2)] for w in x.words]
           json.dump(d,open('out/palabras.json','w'),ensure_ascii=False)
           PY
       - name: Guardar en la rama transcripciones
