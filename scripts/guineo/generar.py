@@ -12,6 +12,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pizarra  # noqa: E402
+import cifras_vivas  # noqa: E402  (28/12: billetes, racha y barras animadas)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 W, H, FPS = 1080, 1920, 30
@@ -211,7 +212,11 @@ def _cab_equipos(im, d, a, b, y=110):
         d.text((xn, y), l[0] if l else "", font=f, fill=INK, anchor=anc, stroke_width=4, stroke_fill=BG)
 
 
-ANIMADOS = {"pizarra", "pixel", "retro", "tv"}
+JUGADAS = {"pizarra", "pixel", "retro", "tv"}
+# 28/12 (Mui, manual de ganchos: cifras visibles): billetes que se apilan, calendario que se tacha, barras que crecen.
+# Se dibujan cuadro a cuadro como las jugadas (cifras_vivas.capa), en la zona de las tarjetas.
+FISICOS = cifras_vivas.TIPOS
+ANIMADOS = JUGADAS | FISICOS
 
 
 _ESC = {}
@@ -1488,7 +1493,8 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
     if hora_esc and g and g.get("tipo") == "partido" and g.get("hora"):
         hora_esc = None  # la tarjeta ya trae la hora en grande: repetirla tapaba el pie (estadio y fecha)
     hora_y = cap_y - 120
-    if hora_esc and (c is not None or cifra_rm or medido_rm):
+    fisico = animado and g.get("tipo") in FISICOS  # 28/12: ocupa la zona de las tarjetas (900 px) como la cifra
+    if hora_esc and (c is not None or cifra_rm or medido_rm or fisico):
         fondo_tarjeta = 240 + baja + (c.height if c is not None else (alto_graf if medido_rm else 900)) + 10
         if hora_y < fondo_tarjeta:  # la pildora caeria sobre la tarjeta: va debajo del subtitulo
             hora_y = cap_y + 250 if cap_y + 250 + 130 <= 1690 else None
@@ -1538,7 +1544,11 @@ def render_escena(esc, wav_dur, marcas, clip, tag, dest, inicio, total, extra, c
         else:
             im.alpha_composite(ch)
         e = 1.0 if efectos.get("primera") else ease(t / 0.4)
-        layer = pizarra.capa(g, t, dur, *fuentes) if animado else c
+        if animado and g.get("tipo") in FISICOS:
+            layer = cifras_vivas.capa(g, t, dur, {"acento": Y, "tinta": YT, "claro": YC, "ink": INK, "bg": BG, "color": tuple(color)},
+                                      bool(efectos.get("primera")), escudo_img)
+        else:
+            layer = pizarra.capa(g, t, dur, *fuentes) if animado else c
         if layer is not None:
             if e < 1:
                 base = layer
@@ -1731,7 +1741,7 @@ def portada_auto(reel):
     t = g.get("tipo")
     if t == "portada":
         return
-    if t in ANIMADOS:
+    if t in JUGADAS:
         print(f"::warning::Escena 1 es una jugada animada ({t}): no se convierte en portada. "
               "Si el reel debe abrir con portada, pon la jugada en la escena 2 (Portada SIEMPRE, Mui 11/12)", flush=True)
         return
@@ -1749,6 +1759,13 @@ def portada_auto(reel):
         sobre = g.get("rol") or sobre
         if g.get("dato"):
             extra["pie"] = g["dato"]
+    elif t in ("billetes", "racha"):  # 28/12: como la cifra (el grafico animado se ve en otra escena)
+        v = (str(g.get("moneda", "$")) if t == "billetes" else "") + str(g.get("valor", "")).lstrip("$€£ ")
+        partes = [str(x) for x in (g.get("unidad"), g.get("texto")) if x]
+        texto = "|".join([v] + partes) if g.get("valor") and len(partes) == 2 else \
+            (v + "|" + _lineas_portada(partes[0], n=2)) if g.get("valor") and partes else (" ".join(partes) or titulo)
+    elif t == "barras":
+        texto = g.get("texto") or g.get("sobre") or titulo
     elif t in ("marcador", "partido"):
         texto = titulo  # nunca los goles: el resultado se revela al 60-70 % (Mui 22/11)
         eq = [{k: v for k, v in e.items() if k in ("nombre", "escudo")} for e in (g.get("equipos") or [])[:2]]
@@ -1888,6 +1905,13 @@ def generar_reel(reel, idx, salida, clips, work, lote):
     for k, (t0, esc) in enumerate(cortes):
         if k:
             pegar(fx, whoosh(seed=k), t0 - 0.22, 0.12)
+        gk = esc.get("grafico") or {}
+        if gk.get("tipo") in FISICOS:  # 28/12: cada fajo, hoja tachada o barra que llega suena (golpe suave)
+            dur_k = (cortes[k + 1][0] if k + 1 < len(cortes) else inicio) - t0
+            for tt in cifras_vivas.golpes(gk, dur_k):
+                if gk["tipo"] == "racha":
+                    pegar(fx, whoosh(dur=0.16, seed=int(tt * 100)), t0 + tt - 0.2, 0.07)
+                pegar(fx, golpe(dur=0.3), t0 + tt, 0.28)
         if esc.get("destello"):
             pegar(fx, golpe(), t0, 0.6)
         if esc.get("suspenso"):

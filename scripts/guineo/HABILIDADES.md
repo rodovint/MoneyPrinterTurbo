@@ -6,7 +6,7 @@ Las reglas de RECURSOS.md mandan sobre este archivo. Esto es un menú: NO se usa
 ## 1. Cómo elegir (en este orden; parar cuando el reel ya está resuelto)
 1. **¿Qué historia es?** La fila de la tabla 2 da el recurso principal. UNO solo manda en cada reel.
 2. **¿Qué material real hay?** Clip con crédito > foto real > dibujo de Cloudflare. Gol, atajada o jugada sin clip: avisar a Mui antes, no taparlo con efectos.
-3. **¿Qué dice cada frase?** Número → `cifra` (con `fichas` si se desglosa). Comparación → `estadisticas`. Posición → `tabla`. Resultado → `marcador`. Previa → `partido` con hora. Declaración → `cita`. Jugada sin clip en efemérides → `tv` o `retro`. Resto → `titular`.
+3. **¿Qué dice cada frase?** Número → `cifra` (con `fichas` si se desglosa). Monto de plata → `billetes`; racha → `racha`; comparación de 2–5 → `barras` (28/12, cifras visibles). Comparación → `estadisticas`. Posición → `tabla`. Resultado → `marcador`. Previa → `partido` con hora. Declaración → `cita`. Jugada sin clip en efemérides → `tv` o `retro`. Resto → `titular`.
 4. **¿Qué se usó hoy?** Leer "Recursos usados" de los borradores del día y elegir otra combinación.
 5. **¿Vale lo que cuesta?** Noticia urgente: solo lo que ya hace generar.py. Lo 3D o lo que se programa a mano queda para Animación, informes y especiales aprobados por Mui.
 6. **Máximo por reel:** 1 recurso principal + 2 de apoyo + 1 momento de cine + 2 o 3 stickers. Si algo no ayuda a entender o a quedarse, sobra.

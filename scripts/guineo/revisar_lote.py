@@ -114,6 +114,29 @@ def revisar_reel(r, n, base):
                 av.append(f"{donde}: tarjeta partido sin \"hora\"; en previas va la hora de Ecuador (12/12)")
             if g.get("tipo") == "partido" and g.get("hora") and e.get("hora"):
                 av.append(f"{donde}: \"hora\" de escena + tarjeta partido con hora: sale repetida y tapa el pie de la tarjeta; deja solo la de la tarjeta (13/12)")
+        if g.get("tipo") in ("billetes", "racha", "barras"):  # 28/12: cifras visibles (cifras_vivas.py)
+            num = lambda v: re.fullmatch(r"\d{1,3}(\.\d{3})+|\d+(,\d+)?", str(v).strip()) is not None
+            if g["tipo"] in ("billetes", "racha") and not num(g.get("valor", "")):
+                av.append(f"{donde}: {g['tipo']} con \"valor\" '{g.get('valor')}': va solo el número en cifras (\"8\", \"1,5\", \"2.500\"); "
+                          "la moneda va en \"moneda\" y la palabra en \"unidad\" (si no, no cuenta)")
+            if g["tipo"] == "racha" and num(g.get("valor", "")) and float(str(g["valor"]).replace(".", "").replace(",", ".")) > 30:
+                av.append(f"{donde}: racha de más de 30: se dibujan 30 hojas")
+            if g["tipo"] == "racha" and g.get("marcas") and num(g.get("valor", "")) and len(g["marcas"]) != int(float(str(g["valor"]).replace(".", "").replace(",", "."))):
+                av.append(f"{donde}: racha con {len(g['marcas'])} \"marcas\" y valor {g['valor']}: deben coincidir (una marca por partido)")
+            if g["tipo"] == "barras":
+                fl = [f for f in g.get("filas", []) if isinstance(f, dict)]
+                if not 2 <= len(fl) <= 5:
+                    av.append(f"{donde}: barras con {len(fl)} filas (de 2 a 5)")
+                if any(not num(f.get("valor", "")) for f in fl):
+                    av.append(f"{donde}: barras: cada \"valor\" va en cifras sin símbolos (la moneda en \"moneda\", lo demás en \"sufijo\")")
+                con = [bool(f.get("escudo")) for f in fl]
+                if any(con) and not all(con):
+                    av.append(f"{donde}: barras con escudo en unas filas y en otras no: salen SIN escudos (todos o ninguno, 17/11)")
+                for f in fl:
+                    if f.get("escudo") and not os.path.exists(os.path.join(base, f["escudo"])):
+                        av.append(f"{donde}: no existe el escudo {f['escudo']}; la tarjeta sale sin escudos")
+            if not g.get("fuente"):
+                av.append(f"{donde}: {g['tipo']} sin \"fuente\" (toda cifra con fuente)")
         for campo in ("foto", "video"):
             ruta = e.get(campo)
             if ruta and not os.path.exists(os.path.join(base, ruta)) and not ruta.startswith("privado/"):
@@ -132,7 +155,7 @@ def revisar_reel(r, n, base):
     # Mui 28/12 (ganchos virales): tres ganchos a la vez; el texto de la portada no repite la primera frase
     if esc:
         g1 = esc[0].get("grafico") or {}
-        if g1.get("tipo") in ("portada", "titular", "escudo", "cifra", "protagonista"):  # 28/12: todas se vuelven portada
+        if g1.get("tipo") in ("portada", "titular", "escudo", "cifra", "protagonista", "billetes", "racha", "barras"):  # 28/12: todas se vuelven portada
             voz1 = set(palabras(esc[0].get("texto", "")))
             pant = [w for w in palabras(g1.get("texto", "")) if len(w) >= 4 and w not in VACIAS]
             if len(pant) >= 2 and sum(w in voz1 for w in pant) >= 0.75 * len(pant):

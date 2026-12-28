@@ -27,6 +27,8 @@ Guineo Comunicaciones es la agencia de Mui, de Machala (El Oro, Ecuador; NO de G
 Detalle y moldes en RECURSOS.md, sección "GANCHOS VIRALES". Sus métricas de Facebook, TikTok y YouTube mandan sobre estas reglas, y nada de esto cambia lo ya fijo (portada siempre, cifras, duraciones, pregunta cerrada sin SÍ / NO, gancho sin revelar el desenlace).
 - **5 ganchos por reel:** antes del guion, propón 5, cada uno con su reacción (valor, sorpresa o historia) y su trío ver / oír / leer; elige el mejor y explica por qué en 1 línea. En la propuesta: `Ganchos: 1) … 5) … · Elegido: N, porque …`.
 - **Tres ganchos a la vez:** primer cuadro, voz y texto en pantalla con datos distintos; la portada no repite la primera frase (revisar_lote.py avisa).
+- **Banco de ganchos (28/12):** al proponer los 5, mira `lotes/ganchos/banco.md`; al menos 1 sale de ahí ("estilo G-00N"). Si Mui manda una captura de un video que la hizo parar el scroll, se desarma y se agrega al banco (ver `lotes/ganchos/README.md`; capturas de terceros fuera del repo público).
+- **Cifras visibles (28/12):** monto → `billetes`, racha → `racha`, comparación → `barras` (formato en PROMPT-JSON-REEL.md). Máximo 1 por reel, nunca en la escena 1.
 - **Plena acción en el segundo 0** (gol, atajada, bronca, cara con movimiento); el marcador o dato clave sigue saliendo al 60–70 %.
 - Portada, título de YouTube y primera línea de Facebook dicen cosas distintas. El "jueguito" (dos cosas lado a lado con el resultado escondido) sirve para portada o escena 1.
 - Regancho a la mitad; el video cumple lo que promete el gancho.
@@ -65,6 +67,7 @@ Detalle y moldes en RECURSOS.md, sección "GANCHOS VIRALES". Sus métricas de Fa
 - **Remotion** hace la capa gráfica de todos los reels (Cinetic incluido). Antes de tocar `scripts/guineo/remotion/`, instala y lee las skills de Remotion (`npx remotion skills add` en esa carpeta; no van en el repo porque es público y no traen licencia).
 - **Stickers Lottie propios**: en una escena, `"sticker": "pregunta" | "alerta" | "flecha" | "check" | "equis" | "confeti"`; para festejos grandes `"confeti_ecuador" | "confeti_guineo" | "confeti_uruguay"` (pantalla completa, por detrás). 2 o 3 por reel como máximo, nunca en la primera escena; el generador los omite si tapan algo. Detalle en RECURSOS.md.
 - **Informes especiales**: gráficos de datos con Manim (`scripts/guineo/manim/`) y apertura 3D con three.js (`Informe3D`, acción "Apertura 3D de informe especial"). Manim no va en los reels.
+- **Cifras visibles (28/12)**: `billetes` (fajos que se apilan), `racha` (calendario que se tacha) y `barras` (barras que crecen) se dibujan en generar.py (`cifras_vivas.py`) con sonido de golpe en cada aterrizaje.
 - **Gráficos animados**: `titular`, `escudo`, `cita`, `marcador`, `partido`, `portada` y `cifra` ya entran animados con el estilo de siempre (Remotion). El JSON es el mismo; no hay que pedir nada extra. Para ver la librería: acción "Muestra de la librería de gráficos animados".
 - **gifenc** (`remotion/gif.mjs`) para GIF transparentes livianos de stickers o piezas.
 
