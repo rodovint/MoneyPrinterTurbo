@@ -126,6 +126,15 @@ def revisar_reel(r, n, base):
                 av.append(f"{donde}: sticker en la primera escena: ahí manda el gancho, se omite")
             elif nom == "confeti" and (e.get("grafico") or {}).get("tipo") != "cifra":
                 av.append(f"{donde}: el confeti va solo en escenas con gráfico \"cifra\"")
+    # Mui 28/12 (ganchos virales): tres ganchos a la vez; el texto de la portada no repite la primera frase
+    if esc:
+        g1 = esc[0].get("grafico") or {}
+        if g1.get("tipo") in ("portada", "titular"):
+            voz1 = set(palabras(esc[0].get("texto", "")))
+            pant = [w for w in palabras(g1.get("texto", "")) if len(w) >= 4 and w not in VACIAS]
+            if len(pant) >= 2 and sum(w in voz1 for w in pant) >= 0.75 * len(pant):
+                av.append(f"{pre}: el texto de la {g1['tipo']} repite la primera frase ({', '.join(pant)}); "
+                          "voz y pantalla llevan datos distintos (ganchos virales, Mui 28/12)")
     # Mui 18/12: TODOS los agentes usan las mejoras nuevas (stickers Lottie y palabras resaltadas)
     if esc and not any(e.get("sticker") for e in esc):
         av.append(f"{pre}: sin \"sticker\" (2-3 por reel: alerta, pregunta, flecha, check, equis, confeti) (Mui 18/12)")

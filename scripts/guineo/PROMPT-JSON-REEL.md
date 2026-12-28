@@ -14,6 +14,7 @@ REGLAS DE CONTENIDO (obligatorias):
 - GANCHO SIN REVELAR: la primera frase abre tensión ("Barcelona se jugaba la Libertadores… y todo se definió en un minuto"), nunca el resultado. El dato clave (marcador, gol, récord, la frase) va al 60–70 % del reel.
 - PRIMEROS 3 SEGUNDOS: la imagen más fuerte + el gancho escrito en grande (3–6 palabras). Nunca un plano vacío o solo texto sobre fondo plano.
 - Del segundo 3 al 10, un cambio visual cada ~2 s (escenas cortas).
+- (Mui 28/12) GANCHOS VIRALES: antes del guion, propón 5 ganchos (cada uno: valor, sorpresa o historia + qué se ve, qué se oye y qué se lee) y elige uno ("Elegido: N, porque …"). Primer cuadro, voz y texto en pantalla llevan datos DISTINTOS: la portada no repite la primera frase. Portada, título y primera línea de Facebook dicen cosas distintas. Detalle en RECURSOS.md, sección "GANCHOS VIRALES".
 - PRIMER CUADRO: imagen con acción o cara reconocible, nunca texto sobre fondo oscuro. La frase 2 sigue la tensión: año, lugar y torneo solo como texto en pantalla.
 - La pregunta al hincha va en la ÚLTIMA frase y enlaza con el bucle ("¿Para ti fue penal?"). Nunca una pregunta con pausa a mitad del reel.
 - SIN cierre "Comenta y síguenos". La ÚLTIMA frase conecta con la primera para que el video se repita en bucle.
@@ -86,7 +87,7 @@ CAMPOS:
 - (Mui 01/12) Si uso voz clonada ("voz": "mui"), las frases van como en el reel de Delfín SC del 01/12: 9–14 palabras, sujeto + hecho, una coma de respiro y punto final. Si una frase clonada suena con tonada argentina, se cambia su texto para que se regenere (mismo texto = mismo audio).
 - NO pongas "voz" en las escenas (las grabo yo con el audio NN). NO pongas "inicio" ni "fin" (el generador corta mi audio por las pausas).
 
-Antes de entregar, revisa: ¿el gancho revela el final? ¿la pregunta está al final y no a mitad? ¿la frase 2 evita el contexto narrado? ¿la última frase enlaza con la primera? ¿los escudos están completos o no hay ninguno? ¿el JSON es válido?
+Antes de entregar, revisa: ¿el gancho revela el final? ¿la pregunta está al final y no a mitad? ¿la frase 2 evita el contexto narrado? ¿la última frase enlaza con la primera? ¿los escudos están completos o no hay ninguno? ¿la portada dice algo distinto de la primera frase? ¿el video cumple lo que promete el gancho? ¿el JSON es válido?
 
 - (Mui 07/12) REEL CON DECLARACIONES: si te paso un clip de alguien hablando (streamer, DT, exjugador, periodista), arma el guion INTERCALADO: mi frase → pedazo del clip con su voz (3–6 s, cita textual marcada "→ 🎬 CLIP X") → mi frase → otro pedazo… Gancho y pregunta final son míos. Verifica lo que reclama y muestra los dos lados. Detalles técnicos en RECURSOS.md, sección "REEL CON CLIPS DE DECLARACIONES".
 

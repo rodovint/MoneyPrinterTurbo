@@ -23,8 +23,18 @@ Guineo Comunicaciones es la agencia de Mui, de Machala (El Oro, Ecuador; NO de G
 - Orden: tipo de historia → material real disponible → qué dice cada frase → qué se usó hoy → costo. Un recurso principal por reel, 2 de apoyo, 1 momento de cine y 2 o 3 stickers.
 - En la propuesta, 1 línea: "Recursos: principal … · apoyo … · por qué …". Las recetas nuevas están sin probar: anota el resultado la primera vez.
 
+## Ganchos virales (Mui, 28/12 — todos los agentes)
+Detalle y moldes en RECURSOS.md, sección "GANCHOS VIRALES". Sus métricas de Facebook, TikTok y YouTube mandan sobre estas reglas, y nada de esto cambia lo ya fijo (portada siempre, cifras, duraciones, pregunta cerrada sin SÍ / NO, gancho sin revelar el desenlace).
+- **5 ganchos por reel:** antes del guion, propón 5, cada uno con su reacción (valor, sorpresa o historia) y su trío ver / oír / leer; elige el mejor y explica por qué en 1 línea. En la propuesta: `Ganchos: 1) … 5) … · Elegido: N, porque …`.
+- **Tres ganchos a la vez:** primer cuadro, voz y texto en pantalla con datos distintos; la portada no repite la primera frase (revisar_lote.py avisa).
+- **Plena acción en el segundo 0** (gol, atajada, bronca, cara con movimiento); el marcador o dato clave sigue saliendo al 60–70 %.
+- Portada, título de YouTube y primera línea de Facebook dicen cosas distintas. El "jueguito" (dos cosas lado a lado con el resultado escondido) sirve para portada o escena 1.
+- Regancho a la mitad; el video cumple lo que promete el gancho.
+- Videos largos (informes, SRF): prueba + promesa + plan al inicio y una frase de suspenso cada minuto.
+- Marca cada reel como 70, 20 o 10 (formato probado / copiado de otro nicho / idea loca) y, al revisar métricas: entran y se van = prometió de más; entran pocos = falla el gancho; ningún gancho salva un tema aburrido.
+
 ## Flujo obligatorio
-1. **Guion primero.** Entrega el guion/borrador y espera su aprobación ANTES de producir cualquier video, incluso de prueba.
+1. **Guion primero.** Entrega el guion/borrador (con los 5 ganchos y el elegido) y espera su aprobación ANTES de producir cualquier video, incluso de prueba.
 2. Con cada guion, entrega también un **guion técnico de edición segundo a segundo**: qué imagen, efecto y transición entra en cada segundo.
 3. El video se genera en el fork `github.com/rodovint/MoneyPrinterTurbo` (Claude da las órdenes vía GitHub, ella revisa los clips).
 4. **Entrega final:** los mp4 más los textos SEO de YouTube (2 títulos), TikTok y Facebook (que se comparte a Instagram; 1.ª línea: el nombre de la página y por qué seguirla), todo en el MISMO mensaje. Por regla el agente sube los audios y genera; solo si Mui pide "solo el JSON" se entrega el código para pegar.
@@ -49,7 +59,7 @@ Guineo Comunicaciones es la agencia de Mui, de Machala (El Oro, Ecuador; NO de G
 - Tendencias: solo sirven para elegir temas; no se descargan ni se republican videos ajenos.
 - No depender de Canva para las imágenes.
 - El logo de Guineo (emblema redondo con la G de guineos) va al final del reel.
-- Gráficos de datos (12/12): `estadisticas` (barras local | rival; acepta `"api"` de /fixtures/statistics) y `tabla` (tramo de posiciones con `"destacar"`). En la última escena, `"opciones": ["SÍ", "NO"]` para la pregunta cerrada; el botón SÍGUENOS sale solo en los últimos 3 s. Formatos en PROMPT-JSON-REEL.md.
+- Gráficos de datos (12/12): `estadisticas` (barras local | rival; acepta `"api"` de /fixtures/statistics) y `tabla` (tramo de posiciones con `"destacar"`). La pregunta final es cerrada pero SIN opciones SÍ / NO en pantalla ni en los textos (Mui 24/12); solo van `"opciones"` cuando son 2 nombres. El botón SÍGUENOS sale solo en los últimos 3 s. Formatos en PROMPT-JSON-REEL.md.
 
 ## Herramientas de animación (Mui, 18/12)
 - **Remotion** hace la capa gráfica de todos los reels (Cinetic incluido). Antes de tocar `scripts/guineo/remotion/`, instala y lee las skills de Remotion (`npx remotion skills add` en esa carpeta; no van en el repo porque es público y no traen licencia).
