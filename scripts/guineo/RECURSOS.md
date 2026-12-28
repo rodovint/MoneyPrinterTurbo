@@ -1010,3 +1010,4 @@ Del manual de ganchos: las ideas abstractas se hacen visibles. En vez de escribi
 - Los destellos blancos entre tomas son suaves (9 % por cuadro): los fuertes dejan la pantalla en blanco y tapan el clip.
 - Subtítulos de informes 16:9: tamaño 72 en 1080p, para que se lean en el celular.
 - Clips largos (en vivo, transmisiones): pedir solo el tramo necesario, nunca el video entero.
+- (28/12, reel Joan Alcaraz) El clon no dice bien "Joan" (12 tomas: "Juan", "Par", "Giovan"): esa frase va con Andrea y "dicho" "Yoán", que sí sale claro. "Samborondón" y "Ídolo" salen bien. Escudo de Guayaquil City: usar `guayaquil-city.png`; con un fondo amarillo de Barcelona SC, cambiar los canales R y B para volverlo celeste.

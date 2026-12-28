@@ -16,3 +16,5 @@ Fuentes: comunicado de Barcelona SC (28/12), Golsmedia 20/04/2020 (vivía en Sam
 OJO: el afiche del club lleva el logo "BSC en Acción", movimiento de Verduga (candidato); no se afirma quién lo trajo porque ninguna fuente lo dice.
 Clips: YouTube bloqueado (KfU8RtSmAhk y yDDrrCOnG2o sin bajar). Se usa 2136569338643496961 (Barcelona SC, estadio y túnel 0,3–7,2 s) y el afiche oficial (captura de Mui).
 Recursos: principal, afiche oficial · apoyo, línea de carrera con escudos y clip del Monumental.
+
+Estado: entregado (35,6 s), portada A. La frase 5 la dice Andrea porque el clon deforma "Joan". Nada publicado.
