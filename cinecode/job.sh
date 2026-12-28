@@ -1,7 +1,7 @@
 #!/bin/bash
-# 28/12: voces del reel del autogol.
+# 28/12: voces de los reels Barcelona SC y top de frases.
 set -e
-L="autogol-notts"
+L="bsc-permiso top-frases-2026"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
 guardar() { rm -rf scripts/guineo/remotion/node_modules; for i in $L; do mkdir -p cinecode/out/voces-$i/clon; cp /tmp/v/$i/audio/clon/*.wav cinecode/out/voces-$i/clon/ 2>/dev/null || true; done; }
