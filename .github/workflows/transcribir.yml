@@ -5,7 +5,7 @@ on:
     inputs:
       audio: {description: "Archivo en lotes/audio", required: true}
       pista: {description: "Nombres propios (ayuda a la transcripción)", default: ""}
-permissions: {contents: read}
+permissions: {contents: write}
 concurrency: {group: "transcribir-${{ inputs.audio }}"}
 jobs:
   t:
@@ -29,5 +29,10 @@ jobs:
               d+=[[w.word.strip(),round(w.start,2),round(w.end,2),round(w.probability,2)] for w in x.words]
           json.dump(d,open('out/palabras.json','w'),ensure_ascii=False)
           PY
-      - uses: actions/upload-artifact@v4
-        with: {name: palabras, path: out/palabras.json}
+      - name: Guardar en la rama transcripciones
+        env: {AUDIO: "${{ inputs.audio }}"}
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          cp out/palabras.json /tmp/p.json; n="$(basename "$AUDIO" | sed 's/\.[^.]*$//').json"
+          if git fetch -q --depth 1 origin transcripciones; then git checkout -qf -B transcripciones FETCH_HEAD; else git checkout -qf --orphan transcripciones; git rm -rfq . ; fi
+          cp /tmp/p.json "$n"; git add "$n"; git commit -qm "transcripcion $n"; git push -q origin transcripciones
