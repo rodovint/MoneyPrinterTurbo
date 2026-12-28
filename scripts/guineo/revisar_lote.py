@@ -55,6 +55,9 @@ def revisar_reel(r, n, base):
         err.append("menciona a Pocho Harb o Radio Centro: fuente vetada (Mui 08/12)")
     if r.get("portada") is False:
         av.append("tiene \"portada\": false; todo reel de noticias lleva portada salvo que Mui lo pida (11/12)")
+    elif esc and (esc[0].get("grafico") or {}).get("tipo") in ("tv", "pizarra", "pixel", "retro"):
+        av.append("la escena 1 es una jugada animada: el generador no la convierte en portada; "
+                  "pon la portada en la escena 1 y la jugada en la 2 (Portada SIEMPRE, Mui 28/12)")
     if "pendiente" in plano(todo) and "credito" in todo:
         for e in esc:
             if "pendiente" in plano(e.get("credito", "")):
@@ -129,11 +132,11 @@ def revisar_reel(r, n, base):
     # Mui 28/12 (ganchos virales): tres ganchos a la vez; el texto de la portada no repite la primera frase
     if esc:
         g1 = esc[0].get("grafico") or {}
-        if g1.get("tipo") in ("portada", "titular"):
+        if g1.get("tipo") in ("portada", "titular", "escudo", "cifra", "protagonista"):  # 28/12: todas se vuelven portada
             voz1 = set(palabras(esc[0].get("texto", "")))
             pant = [w for w in palabras(g1.get("texto", "")) if len(w) >= 4 and w not in VACIAS]
             if len(pant) >= 2 and sum(w in voz1 for w in pant) >= 0.75 * len(pant):
-                av.append(f"{pre}: el texto de la {g1['tipo']} repite la primera frase ({', '.join(pant)}); "
+                av.append(f"{pre}: el texto de la escena 1 ({g1['tipo']}) repite la primera frase ({', '.join(pant)}); "
                           "voz y pantalla llevan datos distintos (ganchos virales, Mui 28/12)")
     # Mui 18/12: TODOS los agentes usan las mejoras nuevas (stickers Lottie y palabras resaltadas)
     if esc and not any(e.get("sticker") for e in esc):

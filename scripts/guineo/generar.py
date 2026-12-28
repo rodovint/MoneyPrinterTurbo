@@ -442,6 +442,12 @@ def portada_layer(c, color, cara=False, solo_escudos=False):
 
 def _portada_escudos(im, d, c, cara):
     eq = c.get("equipos") or []
+    if c.get("escudo") and not eq:  # 28/12: portada de un solo club (escena 1 con grafico "escudo"); no es tarjeta de partido
+        e_ = escudo_img(c["escudo"], 170 if cara else 320)
+        if e_ is not None:
+            cx, cy = (W - 150, 1330) if cara else (W // 2, 1000)
+            im.alpha_composite(e_, (cx - e_.width // 2, cy - e_.height // 2))
+        return
     tam, ye = (170, 1330) if cara else (280, 1000)  # 30/11: con cara, los escudos bajan a las esquinas y no la tapan
     escs = [escudo_img(e.get("escudo") or escudo_auto(e), tam) for e in eq[:2]] if len(eq) == 2 else []
     if len(escs) == 2 and all(escs):  # los dos escudos o ninguno
@@ -1713,22 +1719,50 @@ def _lineas_portada(texto, n=3, ancho=15):
 
 def portada_auto(reel):
     """Mui 29/11: TODO reel abre con la portada "Trópico Tipográfico" aunque el agente no la pida.
-    Convierte el titular de la escena 1 en portada (salvo "portada": false en el reel)."""
+    Convierte la escena 1 en portada (salvo "portada": false en el reel).
+    Mui 28/12 ("Portada SIEMPRE"): antes solo se armaba si la escena 1 era un titular; un reel que abria con
+    escudo, cifra, protagonista o marcador salia sin portada. Ahora la portada se arma con los datos de ese grafico
+    (texto, escudos, nombre) y se quedan la voz, la foto y el movimiento de la escena. Solo las jugadas animadas
+    (tv, pizarra, pixel, retro) quedan como estan: ahi el gancho es la accion, y se avisa."""
     if reel.get("portada") is False or not reel.get("escenas"):
         return
     e0 = reel["escenas"][0]
     g = e0.get("grafico") or {}
-    if g.get("tipo") == "portada":
+    t = g.get("tipo")
+    if t == "portada":
         return
-    if g.get("tipo") in (None, "titular"):
-        texto = g.get("texto") or (reel.get("titulo", "").split(":")[-1].strip())
-        if not texto:
-            return
-        import datetime
-        hoy = (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).strftime("%d.%m.%Y")
-        e0["grafico"] = {"tipo": "portada", "texto": _lineas_portada(texto),
-                         "sobre": g.get("sobre") or reel.get("etiqueta", "GUINEO · NOTICIAS").split("·")[0].strip(), "fecha": hoy}
-        print(f"portada automática: {e0['grafico']['texto']}", flush=True)
+    if t in ANIMADOS:
+        print(f"::warning::Escena 1 es una jugada animada ({t}): no se convierte en portada. "
+              "Si el reel debe abrir con portada, pon la jugada en la escena 2 (Portada SIEMPRE, Mui 11/12)", flush=True)
+        return
+    titulo = reel.get("titulo", "").split(":")[-1].strip()
+    sobre = g.get("sobre") or reel.get("etiqueta", "GUINEO · NOTICIAS").split("·")[0].strip()
+    extra = {}
+    if t == "escudo":
+        texto = g.get("texto") or titulo
+        if g.get("escudo"):
+            extra["escudo"] = g["escudo"]
+    elif t == "cifra":  # la cifra sola en la primera linea (la enorme) y la explicacion debajo
+        texto = (str(g["valor"]) + "|" + _lineas_portada(str(g["texto"]), n=2)) if g.get("valor") and g.get("texto") else (g.get("valor") or g.get("texto") or titulo)
+    elif t == "protagonista":
+        texto = g.get("nombre") or titulo
+        sobre = g.get("rol") or sobre
+        if g.get("dato"):
+            extra["pie"] = g["dato"]
+    elif t in ("marcador", "partido"):
+        texto = titulo  # nunca los goles: el resultado se revela al 60-70 % (Mui 22/11)
+        eq = [{k: v for k, v in e.items() if k in ("nombre", "escudo")} for e in (g.get("equipos") or [])[:2]]
+        if len(eq) == 2:
+            extra["equipos"] = eq
+    else:  # titular, sin grafico, "ninguno" u otra tarjeta de texto
+        texto = g.get("texto") or titulo
+    if not texto:
+        return
+    import datetime
+    hoy = (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).strftime("%d.%m.%Y")
+    texto = str(texto)
+    e0["grafico"] = {"tipo": "portada", "texto": texto if "|" in texto else _lineas_portada(texto), "sobre": sobre, "fecha": hoy, **extra}
+    print(f"portada automática ({t or 'sin gráfico'}): {e0['grafico']['texto']}", flush=True)
 
 
 def variar_recursos(reel):
