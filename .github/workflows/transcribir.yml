@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       audio: {description: "Archivo en lotes/audio", required: true}
-      pista: {description: "Nombres propios (ayuda a la transcripción)", default: ""}
+      tramos: {description: "Opcional: solo estos pedazos en segundos, ej. 302.2-309,332-341", default: ""}
 permissions: {contents: write}
 concurrency: {group: "transcribir-${{ inputs.audio }}"}
 jobs:
@@ -16,7 +16,7 @@ jobs:
         with: {fetch-depth: 1}
       - uses: astral-sh/setup-uv@v5
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && uv venv -q --python 3.11 /tmp/w && uv pip install -q --python /tmp/w/bin/python faster-whisper
-      - env: {AUDIO: "${{ inputs.audio }}", PISTA: "${{ inputs.pista }}"}
+      - env: {AUDIO: "${{ inputs.audio }}", TRAMOS: "${{ inputs.tramos }}"}
         run: |
           mkdir -p out && /tmp/w/bin/python - <<'PY'
           import json,os,re,subprocess
@@ -31,8 +31,10 @@ jobs:
           for c in cor:
               if c-t[-1]>=6: t.append(c)
           t.append(dur)
+          P=list(zip(t,t[1:]))
+          if os.environ['TRAMOS']: P=[tuple(map(float,x.split('-'))) for x in os.environ['TRAMOS'].split(',')]
           m=WhisperModel('large-v3-turbo',device='cpu',compute_type='int8'); d=[]
-          for a,b in zip(t,t[1:]):
+          for a,b in P:
               if b-a<0.3: continue
               subprocess.run(['ffmpeg','-v','error','-y','-ss',str(a),'-t',str(b-a),'-i','/tmp/a.wav','/tmp/b.wav'],check=True)
               s,_=m.transcribe('/tmp/b.wav',language='es',word_timestamps=True,beam_size=5,condition_on_previous_text=False)
@@ -45,6 +47,6 @@ jobs:
         env: {AUDIO: "${{ inputs.audio }}"}
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          cp out/palabras.json /tmp/p.json; n="$(basename "$AUDIO" | sed 's/\.[^.]*$//').json"
+          cp out/palabras.json /tmp/p.json; n="$(basename "$AUDIO" | sed 's/\.[^.]*$//')${{ inputs.tramos && '-tramos' || '' }}.json"
           if git fetch -q --depth 1 origin transcripciones; then git checkout -qf -B transcripciones FETCH_HEAD; else git checkout -qf --orphan transcripciones; git rm -rfq . ; fi
           cp /tmp/p.json "$n"; git add "$n"; git commit -qm "transcripcion $n"; git push -q origin transcripciones
