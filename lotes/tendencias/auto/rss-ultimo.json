@@ -1,8 +1,19 @@
 {
- "fecha": "2026-12-28T04:42-05:00",
+ "fecha": "2026-12-28T06:42-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
+   {
+    "tema": "lluvia",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-28T01:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Inamhi prevé lluvias fuertes en ocho provincias de Ecuador este 28 de diciembre (Primicias)",
+     "Alerta por tormentas y lluvias de moderadas a fuertes desde este lunes hasta el viernes 1 de enero (El Universo)"
+    ]
+   },
    {
     "tema": "cuba",
     "volumen": "1000+",
@@ -10,14 +21,25 @@
     "desde": "2026-12-27T23:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Live updates: US attacks Cuba with ‘precision strikes’ (CNN)",
+     "Cuba latest: US attacks Cuba with ‘precision strikes’ (CNN)",
      "Trump says US hit military targets in Cuba (Reuters)"
     ]
    },
    {
-    "tema": "daniel paez",
+    "tema": "miguel ángel robles actor venezolano",
     "volumen": "100+",
     "volumen_min": 100,
+    "desde": "2026-12-27T22:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Actor de telenovelas venezolanas fue encontrado en situación de calle (Primicias)",
+     "Miguel Ángel Robles: actor venezolano que vivía en la calle volvió a ver a sus hijos tras cinco años (Diario Extra)"
+    ]
+   },
+   {
+    "tema": "daniel paez",
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2026-12-27T20:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
@@ -26,20 +48,9 @@
     ]
    },
    {
-    "tema": "deslizamiento de tierra",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-27T19:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "El Niño deja 108 muertos en Ecuador hasta este sábado 26 de diciembre (Primicias)",
-     "Maquinaria pesada y asistencia humanitaria son movilizadas hacia las zonas afectadas por las lluvias en Esmeraldas (El Universo)"
-    ]
-   },
-   {
     "tema": "registro civil",
-    "volumen": "500+",
-    "volumen_min": 500,
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2026-12-27T18:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
@@ -52,9 +63,9 @@
     "volumen": "200+",
     "volumen_min": 200,
     "desde": "2026-12-27T18:40:00-08:00",
-    "deporte_probable": false,
+    "deporte_probable": true,
     "titulares": [
-     "Lakers – Grizzlies (110-98): report, stats and video · SNA (Sport News Africa)",
+     "Lakers vs. Grizzlies Player Grades: A hillbilly flu game (Silver Screen and Roll)",
      "Austin Reaves deflects MVP talk to Doncic: “The MVP is sitting” (Eurohoops)"
     ]
    },
@@ -70,25 +81,25 @@
     ]
    },
    {
-    "tema": "china",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-27T18:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Explosions in Hezbollah’s Beirut stronghold caused by fire inside shoe factory, group says (The Times of Israel)",
-     "Trump calls Taiwan part of China in social media post (Reuters)"
-    ]
-   },
-   {
     "tema": "año nuevo",
     "volumen": "200+",
     "volumen_min": 200,
     "desde": "2026-12-27T18:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El 2026 se despide con vaivenes climáticos pero el Año Nuevo promete mejores condiciones (Diario Río Uruguay)",
-     "Todo apunta a brindar bajo las estrellas en el AMBA este Año Nuevo, pero la atmósfera pondrá algunas condiciones (Meteored Argentina)"
+     "A qué hora llega el tormentón con frío polar que transmutará el Año Nuevo de la pileta al buzo con campera (MinutoUno)",
+     "Del alivio térmico a una posible ciclogénesis: qué se espera para los últimos días del año (Elonce.com)"
+    ]
+   },
+   {
+    "tema": "china",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-27T18:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Poll: Americans' support for U.S. involvement in China-Taiwan conflict has dropped (NPR)",
+     "Would the US defend Taiwan if China attacked? No law requires it, and Trump won't say (Nacionale)"
     ]
    },
    {
@@ -99,357 +110,391 @@
     "deporte_probable": true,
     "titulares": [
      "NBA roundup: Stephen Curry injured in Warriors’ tight win over Wolves (KNBR)",
-     "New Stephen Curry knee injury: Best and worst-case scenarios revealed (BasketNews.com)"
-    ]
-   },
-   {
-    "tema": "estados unidos",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-27T16:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Trump dice que EE.UU. lanzó un \"ataque de precisión\" contra Cuba y destruyó una instalación militar (BBC)",
-     "Trump afirma que EE.UU. tiene una \"oportunidad de liberar a Cuba\" mientras naciones caribeñas preocupadas se ofrecen a mediar (CNN en Español)"
+     "Warriors hold off Timberwolves to steal tight win, 105-104 (Yahoo Sports)"
     ]
    }
   ],
   "US": [
    {
-    "tema": "brad pitt movies cliff booth",
+    "tema": "how can steelers make playoffs",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-28T03:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "How can Steelers clinch playoffs in Week 17? (Behind the Steel Curtain)",
+     "Steelers playoff odds: Pittsburgh hangs onto playoff spot after Patriots, Browns losses (Yahoo Sports)"
+    ]
+   },
+   {
+    "tema": "погода",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-28T01:00:00-08:00",
+    "desde": "2026-12-28T03:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines (Variety)",
-     "‘Quentin Tarantino has a deep, deep, lifelong obsession with Hollywood’ (Belfast Telegraph)"
+     "В Украину идет необычное для зимы потепление: температура подскочит до +10° и выше (УНИАН)",
+     "Почти весна: синоптики рассказали, какой будет погода в Одессе на Новый год (Думская)"
     ]
    },
    {
-    "tema": "sydney fc",
+    "tema": "tell me about the latest news on the deadly snowfall and avalanches in kashmir.",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-28T01:00:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Sydney FC vs Macarthur FC prediction and betting tips 28 December 2026 (Dailysports)",
-     "Ins and Outs MW 10: Teams are in for Monday night clash at Allianz (A-Leagues)"
-    ]
-   },
-   {
-    "tema": "iran war",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-28T00:50:00-08:00",
+    "desde": "2026-12-28T03:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report (The Hill)",
-     "US ‘needs 10 years to arm for war with China’ (The Telegraph)"
+     "Record Himalayan snow and rain raises threat of avalanches and landslides (BBC)",
+     "Extreme snowfall kills at least nine in Kashmir region (The Guardian)"
     ]
    },
    {
-    "tema": "venezuela",
+    "tema": "power outage near me",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-28T00:50:00-08:00",
+    "desde": "2026-12-28T03:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El regreso de Brewer Carías a Venezuela: un símbolo de la transición tras dos décadas de exilio (El Nacional)",
-     "Venezuela entrega viviendas a damnificados por terremotos: serán 3,355 (Telemundo Miami (51))"
+     "Christmas storm leaves more than 4,000 without power on Cape Cod (Cape Cod Times)",
+     "Thousands of Mass. customers without power on Christmas Day after storm (MassLive)"
     ]
    },
    {
-    "tema": "lol",
+    "tema": "wdbj7",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-28T02:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "First Alert Weather: Check projected snow totals into Monday morning (WDBJ7)",
+     "Statewide | Sunday storm expected to impact travel overnight and into Monday morning commute in Virginia (Virginia Department of Transportation (.gov))"
+    ]
+   },
+   {
+    "tema": "state of emergency nj",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-28T00:40:00-08:00",
-    "deporte_probable": true,
+    "desde": "2026-12-28T02:50:00-08:00",
+    "deporte_probable": false,
     "titulares": [
-     "Tencent to shut down League of Legends Esports Manager (Pocket Gamer.biz)",
-     "LoL Esports Manager Shuts Jan. 26, 61 Days After Notice (shattered.io)"
+     "Overnight nor'easter to make mess of Monday commutes — yes, both of them (NBC New York)",
+     "State of emergency to take effect in New Jersey ahead of Monday nor'easter (6abc Philadelphia)"
     ]
    },
    {
-    "tema": "wsj",
+    "tema": "japan",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2026-12-28T00:40:00-08:00",
+    "desde": "2026-12-28T02:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Trump says he will not sign bill that puts tight limits on AI chip exports (BBC)",
-     "Trump calls the AI chip bill 'bad and dangerous' but lets it pass (The Next Web)"
+     "Japan executes 2 death row inmates including 2016 care home killer (CNN)",
+     "Japan executes man who stabbed 19 people in a care home (BBC)"
     ]
    },
    {
-    "tema": "the guardian",
+    "tema": "notam",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-28T00:20:00-08:00",
+    "desde": "2026-12-28T02:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Can we just not? A manifesto on defeating the AI apocalypse with laziness (The Guardian)",
-     "It's Not AI We Need to Align. It's Us. (Psychology Today)"
+     "FAA issues alerts to flight ‘constrained’ areas in Central Florida and near Cuba (WPLG Local 10)",
+     "FAA Bans U.S. Aircraft From Cuban Airspace (WSJ)"
     ]
    },
    {
-    "tema": "politico",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-28T00:20:00-08:00",
+    "tema": "prison",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-28T02:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Why Russia’s war against Ukraine won’t end in 2027 (POLITICO.eu)",
-     "Ukraine’s endgame? The hard choices at the heart of a peace deal (The Irish Times)"
+     "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her (The New York Times)",
+     "Elizabeth Holmes dropped by longtime lawyers ahead of bid to leave prison (KRON4)"
     ]
    },
    {
-    "tema": "微博",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-28T00:20:00-08:00",
+    "tema": "trump approval rating",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-28T02:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "知名自媒体“兽爷”微博被禁言 (凤凰网)"
-    ]
-   },
-   {
-    "tema": "ozempic",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-28T00:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "The curious collision of cannabis and weight-loss drugs (The Washington Post)",
-     "What happens when you smoke weed on weight-loss drugs (Cleveland.com)"
+     "Donald Trump’s Approval Rating Takes a Turn Among His Own Voters (Newsweek)",
+     "Map shows Donald Trump's approval rating in every state on Christmas Day (Yahoo)"
     ]
    }
   ],
   "ES": [
    {
-    "tema": "diésel",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-28T01:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Marruecos castiga a España con un cerrojazo total de las exportaciones de diésel tras la invasión de Ceuta (Vozpopuli)",
-     "Marruecos corta las exportaciones de diésel a España tras la crisis de Ceuta y desaparecen los envíos en los últimos registros (Teleceuta)"
-    ]
-   },
-   {
-    "tema": "lola herrera",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-28T01:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Lola Herrera (91 años), actriz, sobre su infancia: \"A pesar de ser una posguerra dura, lo que reinaba en mi casa era el amor, la alegría\" (Vanitatis)",
-     "Lola Herrera (91 años), sobre cómo comía de niña en la posguerra: \"Nos hemos alimentado prácticamente de legumbres: mucha legumbre, mucha patata, muy poca carne\" (Vanitatis)"
-    ]
-   },
-   {
-    "tema": "tren d'alta velocitat",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-28T01:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Un tren de gran velocitat topa amb dos senglars i obliga a transbordar els passatgers (VilaWeb)",
-     "El trajecte en alta velocitat entre Barcelona i Madrid seguirà durant més de tres hores (3Cat)"
-    ]
-   },
-   {
-    "tema": "inocente inocente",
+    "tema": "futbolista",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-28T01:10:00-08:00",
+    "desde": "2026-12-28T03:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El fenómeno de Inocente, Inocente: cómo la gran 'mentira' de la televisión ha sobrevivido más de 30 años (El Mundo)",
-     "Gala Inocente Inocente 2026: a qué hora es, presentadores, canal TV y cómo ver online (Diario AS)"
+     "Consternación por la muerte del futbolista de 19 años Samuele Esposito mientras dormía (HOLA)",
+     "Muere el futbolista italiano Samuele Esposito a los 19 años mientras dormía: \"Una noticia que nos deja sin palabras, ante un dolor que no encuentra explicación\" (Lecturas)"
     ]
    },
    {
-    "tema": "josie",
+    "tema": "giovani lo celso",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-28T01:10:00-08:00",
+    "desde": "2026-12-28T03:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Josie Lean Mills Obituary (2026) - Denton, TX - Mulkey-Bowles-Montgomery Funeral Home (Legacy | Obituary)",
-     "Cristina Pedroche reveals new clues about her New Year's Eve dress: four assistants and a peculiar request to Chicote (El Constitucional)"
+     "Lo Celso, un caso abierto en el mercado de fichajes del Betis y de obligada vigilancia (Diario de Sevilla)",
+     "El 'annus horribilis' de Lo Celso: 752 minutos en 2026 (Muchodeporte)"
     ]
    },
    {
-    "tema": "fidel castro",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-28T01:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Rupturas, misiles y amenazas: casi siete décadas de hostilidades entre Cuba y Estados Unidos (EL PAÍS)",
-     "Cronología de las relaciones Cuba-EE.UU.: de la Revolución de 1959 a la crisis de los misiles, el deshielo con Obama y el ataque de Trump (RTVE.es)"
-    ]
-   },
-   {
-    "tema": "canarias7",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-28T00:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Abierta una investigación para esclarecer el disparo de hasta 28 balas contra un concesionario en Gran Canaria (El Mundo)",
-     "Tiroteo en Jinámar: disparos con un fusil de asalto militar en un concesionario de vehículos (Canarias7)"
-    ]
-   },
-   {
-    "tema": "autopista",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-28T00:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "La ‘nacional del miedo’ se impone en León a la costosa autopista fantasma (EL PAÍS)",
-     "Muere atropellada una mujer que deambulaba por la autopista de Llucmajor (La Vanguardia)"
-    ]
-   },
-   {
-    "tema": "subirats",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-28T00:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Un tren de Ouigo choca contra dos jabalíes en Subirats y deja atrapados a 461 pasajeros durante siete horas (La Vanguardia)",
-     "Evacuado un tren de alta velocidad de la ruta Barcelona-Madrid tras chocar con unos jabalíes (EL PAÍS)"
-    ]
-   },
-   {
-    "tema": "inflación",
+    "tema": "jorge martín",
     "volumen": "200+",
     "volumen_min": 200,
-    "desde": "2026-12-28T00:40:00-08:00",
+    "desde": "2026-12-28T03:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "¿Quieres saber si has perdido o ganado poder adquisitivo? Compruébalo con la calculadora salarial de 'La Información Económica' (20 Minutos)",
-     "2026, el año en el que los precios devoraron la frágil subida de salarios (ABC)"
+     "Jorge Martín: \"Necesitaba pasar tiempo con Marc Márquez el último día de su carrera en MotoGP. En el bus, donde casi nunca estábamos juntos, estuve con él hablando e intentando exprimir esos últimos momentos\" (Mundo Deportivo)",
+     "Martín needs six wins to break a Marc Márquez record that could fall before June (Grande Prêmio)"
+    ]
+   },
+   {
+    "tema": "enero",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-28T03:00:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Los 80* jugadores que serán libres el 1 de enero de 2027 (MARCA)",
+     "Las 10 figuras del fútbol y una estrella de la selección argentina que serán libres y podrían cambiar de equipo en 2027 (Infobae)"
+    ]
+   },
+   {
+    "tema": "ciberataque dgt",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-28T02:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "La DGT amplía los plazos administrativos tras el grave ciberataque en sus sistemas informáticos (ABC)",
+     "Miles de conductores y compradores de coches, afectados aún por el ciberataque que paraliza a la DGT (Autopista)"
+    ]
+   },
+   {
+    "tema": "beatriz biedma",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-28T02:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "\"Van a ocurrir hechos muy graves\": la juez Biedma vuelve a denunciar amenazas contra su integridad (COPE)",
+     "La juez Biedma acude a la Policía tras recibir un «último aviso»: «Van a ocurrir hechos muy graves» (ABC)"
+    ]
+   },
+   {
+    "tema": "azúcar",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-28T02:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Científicos franceses apuntan a que el azúcar es fundamental para consolidar recuerdos y demuestra que el hambre y la memoria están conectados (Xataka)",
+     "Científicos franceses lo confirman: el azúcar es fundamental para consolidar recuerdos y demuestra que el hambre y la memoria están conectados (Trendencias)"
+    ]
+   },
+   {
+    "tema": "susana saborido",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-28T02:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Susana Saborido, mujer de Joaquín Sánchez: “Este año se llevó una parte de mí que nunca volverá. Hay días en los que el vacío duele y la nostalgia aprieta el alma, pero en medio de esa tristeza aparecen los recuerdos” (Lecturas)",
+     "Susana Saborido agradece el apoyo recibido tras la inesperada muerte de su hermano: \"El vacío duele\" (Telecinco)"
+    ]
+   },
+   {
+    "tema": "josé luis moreno",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-28T02:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Los 56 años de cárcel que pide la Fiscalía para José Luis Moreno, vinculados a la serie que rodó en Cáceres (Hoy)",
+     "Natalia, la sobrina de José Luis Moreno, defiende públicamente a su tío (EuropaPress.tv)"
+    ]
+   },
+   {
+    "tema": "boeing 737",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-28T02:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "When you can fly Ryanair's new 737 MAX 10 (Kiwi.com)",
+     "How The Boeing 737 MAX 10 Will Change Flying In 2027 (Forbes)"
     ]
    }
   ],
   "AR": [
    {
-    "tema": "cuba hoy",
+    "tema": "predicción",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-28T00:50:00-08:00",
-    "deporte_probable": true,
+    "desde": "2026-12-28T03:10:00-08:00",
+    "deporte_probable": false,
     "titulares": [
-     "Estados Unidos lanzó una operación en La Habana contra objetivos militares del régimen cubano (Infobae)",
-     "Estados Unidos atacó a Cuba, EN VIVO: Trump ordenó una avanzada contra objetivos militares en La Habana (La Nación)"
+     "Predicción del clima: estas son las temperaturas en Iquitos (Infobae)",
+     "Clima en Iquitos: temperatura y probabilidad de lluvia para este domingo 27 de diciembre (Infobae)"
     ]
    },
    {
-    "tema": "cnn",
+    "tema": "el liberal",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-28T00:20:00-08:00",
+    "desde": "2026-12-28T03:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Live updates: US attacks Cuba with ‘precision strikes’ (CNN)",
-     "Trump says no more attacks on Cuba planned (The Times of Israel)"
+     "La mujer que fue agredida con una botella de vidrio en Villa Gesell hizo un descargo en sus redes sociales (La Nación)",
+     "Quién es la santiagueña acusada del botellazo en Villa Gesell y la denuncia previa por violencia que realizó (El Liberal)"
+    ]
+   },
+   {
+    "tema": "la capital",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-28T02:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Central: los jugadores que se pusieron el \"tachito\" en la cabeza de cara a una posible venta (La Capital)",
+     "Central, sin apuro pero con un plan: las prioridades de Almirón en el mercado de pases (La Capital)"
+    ]
+   },
+   {
+    "tema": "instituto de previsión social",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-28T02:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "El IPS acreditará los haberes entre el 29 y 30 de diciembre (Diario El Día de La Plata)",
+     "IPS: cuándo cobran los jubilados y pensionados en enero 2027 y qué confirmó el organismo (Ambito)"
+    ]
+   },
+   {
+    "tema": "infobae",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2026-12-28T02:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Uma Thurman, a pura belleza al natural en Punta del Este: look relajado, parador y buena compañía (Infobae)",
+     "De Valeria Mazza a Uma Thurman y Gaby Vaca Guzmán: todas las fotos de la exclusiva cena de Mauro Colagreco en... (Caras)"
+    ]
+   },
+   {
+    "tema": "la nacion",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-28T02:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Pese a los trascendidos, el Reino Unido elude confirmar qué medidas prepara contra la Argentina por la ley Malvinas (La Nación)",
+     "El Reino Unido evalúa vetar el ingreso de la Argentina al acuerdo del Pacífico por la \"guerra económica\" en Malvinas (Perfil)"
+    ]
+   },
+   {
+    "tema": "donald trump cuba",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-28T01:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Cuba latest: US attacks Cuba with ‘precision strikes’ (CNN)",
+     "US attacks Cuba, Trump says, 'destroying' military facility in Havana - live updates (BBC)"
+    ]
+   },
+   {
+    "tema": "noticias",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-28T01:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "LAS 5 NOTICIAS MÁS IMPORTANTES DE HOY... (Fenix951)",
+     "El joven delantero del Barça que busca minutos y apunta al Ajax (Flashscore.com.ar)"
+    ]
+   },
+   {
+    "tema": "cuba hoy",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-28T00:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Estados Unidos atacó Cuba: el anuncio de Donald Trump (Página|12)",
+     "Ampliación de cobertura EFE Audiovisual Internacional 28 dic (11.00 GMT) (Infobae)"
     ]
    },
    {
     "tema": "milei",
-    "volumen": "1000+",
-    "volumen_min": 1000,
+    "volumen": "2000+",
+    "volumen_min": 2000,
     "desde": "2026-12-27T20:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
      "“Milei pone en riesgo la paz en América Latina” (Página|12)",
-     "Milei respaldó a Trump por una posible invasión a Cuba: “Demostración del fracaso del socialismo” (La Nueva Provincia)"
-    ]
-   },
-   {
-    "tema": "marta fort",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-27T19:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Marta Fort se hizo un radical cambio de look para el verano y dejó en shock a sus seguidores: la foto (TN)",
-     "Marta Fort le dijo adiós al rubio uniforme y le dio la bienvenida a los tonos pastel: \"Nuevo look para el vera... (Caras)"
-    ]
-   },
-   {
-    "tema": "tsunami meteorológico brasil",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-27T19:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Santa Catarina registra segundo tsunami meteorológico em dois dias (O GLOBO)",
-     "Temporais e rajadas de vento marcam a véspera de Natal em Santa Catarina (Defesa Civil - SC)"
-    ]
-   },
-   {
-    "tema": "imanol machuca",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-27T19:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Llegó a Independiente en medio de una suspensión, jugó solo dos partidos y le buscan club (TyC Sports)",
-     "Anuario 2026: Machuca, tres meses de espera y poco fútbol (LocoXelRojo.com)"
-    ]
-   },
-   {
-    "tema": "cuando es el dia de los inocentes",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-27T19:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Las 50 frases divertidas del Día de los Inocentes para copiar y pegar en WhatsApp (Infobae)",
-     "Día de los Inocentes: 15 bromas originales para hacer por WhatsApp este 28 de diciembre (Ambito)"
-    ]
-   },
-   {
-    "tema": "gaspi",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-27T19:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "\"En memoria de Gaspar\": el video que la familia de Gaspi publicó en el día que cumpliría 24 años (Infobae)",
-     "El emotivo homenaje a Gaspi en Párense de Manos IV, a seis meses de su muerte (Exitoina)"
-    ]
-   },
-   {
-    "tema": "mendoza",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-27T18:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Clima en Mendoza hoy lunes 28 de diciembre: cielo claro y calor intenso (TN)",
-     "El tiempo en Mendoza: un lunes al horno y vuelven las tormentas en esta zona (Diario El Sol Mendoza)"
-    ]
-   },
-   {
-    "tema": "clippers - 76ers",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-27T18:30:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "LeBron James Ruled Out of 76ers-Clippers Clash (Realnews Magazine)",
-     "Tyrese Maxey drains trey vs. LA Clippers (ESPN)"
+     "Milei dijo que apoyar la liberación de Cuba es una “obligación moral” y viaja a EE.UU. para mostrarse con Trump (La Nación)"
     ]
    }
   ],
   "MX": [
+   {
+    "tema": "la jornada",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-28T03:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Más de mil comunicadores de 51 países se suman a carta abierta contra la complicidad con una agresión militar a Cuba (La Jornada)",
+     "Crecen las voces de rechazo a una intervención militar de Estados Unidos en Cuba (EL PAÍS)"
+    ]
+   },
+   {
+    "tema": "frío",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-28T02:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Tres frentes fríos afectarán a México antes de Año Nuevo; se prevén lluvias, vientos y bajas temperaturas (UnoTV)",
+     "Frente frío 15 reforzará la “heladez” en la Península de Yucatán durante los últimos días de 2026 (Meteored México)"
+    ]
+   },
+   {
+    "tema": "cuba donald trump",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-28T02:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Latest Updates: U.S. Attacks Cuba, Says It Targeted Drone and Missile Programs (WSJ)",
+     "Celebrations in Miami after US strikes on Cuba (CNN)"
+    ]
+   },
+   {
+    "tema": "ig",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-28T01:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Kate Beckinsale breaks Instagram silence months after 'I give up' post (USA Today)",
+     "Kate Beckinsale Shares Messages About Navigating Grief for Anyone ‘Feeling the Ache of the Empty Chairs’ This Holiday Season (People.com)"
+    ]
+   },
    {
     "tema": "sydney fc",
     "volumen": "200+",
@@ -457,19 +502,30 @@
     "desde": "2026-12-28T00:20:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Sydney FC vs Macarthur FC prediction and betting tips 28 December 2026 (Dailysports)",
-     "Ins and Outs MW 10: Teams are in for Monday night clash at Allianz (A-Leagues)"
+     "Sydney FC – Macarthur FC – live · stream · lineups | A-League | All Football (懂球帝)",
+     "Sky Blues fall short of ALM comeback in Bulls draw (Western Advocate)"
     ]
    },
    {
     "tema": "ataque a cuba",
-    "volumen": "2000+",
-    "volumen_min": 2000,
+    "volumen": "5000+",
+    "volumen_min": 5000,
     "desde": "2026-12-28T00:10:00-08:00",
-    "deporte_probable": true,
+    "deporte_probable": false,
     "titulares": [
-     "El ataque de Cuba, en vivo | Trump califica la operación de “éxito absoluto” (EL PAÍS)",
-     "Estados Unidos lanzó una operación en La Habana contra objetivos militares del régimen cubano (Infobae)"
+     "Trump dice que ve posibles líderes para el futuro de Cuba y descarta nuevos ataques (DW.com)",
+     "\"Llegaron los EE.UU.\": testigos del ataque en La Habana (BBC)"
+    ]
+   },
+   {
+    "tema": "noticias",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-28T00:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Día de los Inocentes 2026: 4 noticias que parecen broma y son reales (Excélsior)",
+     "EE. UU. mueve 22 aviones cerca de Cuba; México anuncia esto frente a posible intervención (UnoTV)"
     ]
    },
    {
@@ -479,8 +535,19 @@
     "desde": "2026-12-28T00:00:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Temblor hoy 26 de diciembre en México: se registra sismo de magnitud 4.0 en Oaxaca (Infobae)",
+     "Temblor hoy en México: noticias actividad sísmica 28 de diciembre de 2026 (Infobae)",
      "Registran sismos en Veracruz y Chiapas; no hay reportes de daños (Tabasco HOY)"
+    ]
+   },
+   {
+    "tema": "ferrero",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-28T00:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Mientras Ferrero Rocher suma 25 días sin publicar en redes tras polémica con Farmacias Guadalajara, Bodega Aurrera remata sus chocolates (Revista Merca2.0)",
+     "Bon o Bon sorprende con camas para gatos [VIDEO] (La Jornada Estado de México)"
     ]
    },
    {
@@ -491,73 +558,7 @@
     "deporte_probable": false,
     "titulares": [
      "Darán Aumento de Pensión Bienestar y Pago Doble en Enero 2027: Lista de Adultos que lo Recibirán (N+)",
-     "¡Pensionados, atentos! IMSS publica su calendario de pagos para 2027; ¿cuándo llegará el primer depósito? (UnoTV)"
-    ]
-   },
-   {
-    "tema": "luna de hoy",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-27T21:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Luna Llena del 24 de diciembre de 2026: Cómo esta superluna te afectará antes de la llegada de 2027 (Vogue México)",
-     "¿Cómo tomar la mejor foto de la Superluna con tu celular?; trucos clave para iPhone, Samsung y Xiaomi (El Universal)"
-    ]
-   },
-   {
-    "tema": "27 de diciembre",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-27T20:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Resultados Lotería Nacional 26 de diciembre: Melate Retro, Chispazo, Tris y Gana Gato (Sin Embargo)",
-     "Resultados Melate Retro 1698: números ganadores del sábado 26 de diciembre 2026 (MARCA)"
-    ]
-   },
-   {
-    "tema": "j.k. dobbins",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-27T20:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Jaguars’ Liam Coen On Why Cowboys Play Hard For Schottenheimer (Dallas Hoops Journal)",
-     "Bhayshul Tuten victim of timeshare again in win (NBC Sports)"
-    ]
-   },
-   {
-    "tema": "fray tormenta",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-27T20:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Roban automóvil a exluchador Fray Tormenta; lo vendía para pagarse tratamientos médicos (El Financiero)",
-     "Roban a Fray Tormenta el auto que vendía para tratar glaucoma (MILENIO)"
-    ]
-   },
-   {
-    "tema": "anne hathaway",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-27T20:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Anne Hathaway's 117-Minute R-Rated Thriller Is a Global Streaming Hit 3 Months Later (Comic Book Resources)",
-     "Inside 'Verity' Movie's Two Alternate Endings: Director Explains Why They Picked That Conclusion (Just Jared)"
-    ]
-   },
-   {
-    "tema": "macaulay culkin",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-27T20:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "After Home Alone, Macaulay Culkin Starred In A Short-Lived Cartoon Show With A Wild Premise (IMDb)",
-     "After Home Alone, Macaulay Culkin Starred In A Short-Lived Cartoon Show With A Wild Premise (TVLine)"
+     "Este es el límite del monto de tu pensión IMSS para no pagar impuestos al SAT en enero 2027 (Ambito)"
     ]
    }
   ]
