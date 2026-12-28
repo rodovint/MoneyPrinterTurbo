@@ -1002,3 +1002,11 @@ Del manual de ganchos: las ideas abstractas se hacen visibles. En vez de escribi
 - Se ven igual con o sin la capa Remotion (los subtítulos animados de Remotion van encima). Todavía no tienen versión en Remotion: si se pasan, conviene usar las mismas medidas.
 - Muestra (28/12): 3 escenas con datos de ejemplo, probadas con `render_escena` (12 s, sin voz). Tardan como una escena normal con foto (unos 12 s por escena en 2 núcleos).
 - (28/12 tarde, reels Sosa, Carcelén y Bernatene) El clon puede dejar un ruido o murmullo DESPUÉS de la última palabra que Whisper no transcribe ("Bombillo" 2,4 s; "Liga de Quito" 1,1 s). Antes de montar, comparar el final de la última palabra (word_timestamps) con la duración del wav: si sobran más de 0,6 s, recortar con atrim y un fundido de 0,1 s. Cinecode guarda copias viejas dentro de `cinecode/out/`: usar solo `voces-<id>/` de la raíz de cinecode-out.
+
+## Informes especiales: motor y lecciones del informe Brasil (28 dic 2026)
+- Motor: `scripts/guineo/informe-brasil/` (ensamblar → timeline → `render.py todo r n` → subs → `final.py`). Los clips de terceros NO van al repo.
+- Transcribir voces largas con la Action "Transcribir audio" (resultado en la rama `transcripciones`), no con Cinecode: así no se cancelan las voces de otros agentes.
+- Si Mui dice mal un año o un dato, cortar esa parte del audio y mostrar el dato correcto en pantalla; avisarle en la entrega.
+- Los destellos blancos entre tomas son suaves (9 % por cuadro): los fuertes dejan la pantalla en blanco y tapan el clip.
+- Subtítulos de informes 16:9: tamaño 72 en 1080p, para que se lean en el celular.
+- Clips largos (en vivo, transmisiones): pedir solo el tramo necesario, nunca el video entero.
