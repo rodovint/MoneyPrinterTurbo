@@ -1,4 +1,4 @@
-# Guiones 28/12/2026 tarde (Bernatene, Carcelén, Sosa) — PEDIDOS POR MUI, ESPERAN SU OK
+# Guiones 28/12/2026 tarde (Bernatene, Carcelén, Sosa) — APROBADOS POR MUI
 Voz: (mui) frases 1, revelación, cierre y pregunta; el resto Andrea. Clon ec-v6 si no graba.
 ## Bernatene
 Perdió una final, y aun así fue la figura de su equipo.
@@ -49,3 +49,6 @@ Sosa: Vistazo, El Futbolero, El Universo, Diario Correo (acuerdo de palabra, 1 a
 Bernatene atDG7UZ7mPM (ESPN): 192,4–196,2 · 404,6–409 · 411,4–414,5 s. Foto: pE0zSFflVkM (Sport 890), s 82.
 Carcelén CMq4nwwhNSI (Zapping): gol 436–440,8 · beso al banderín 457,5–460,7 s.
 Sosa X 2008937038691590388 (Studio Fútbol, 07/01/2026): "yo pertenezco a Barcelona" 47,4–53,2 s.
+
+## Estado
+Entregados: Sosa 39 s, Carcelén 37,5 s, Bernatene 39 s (voz clonada + Andrea). En Descargas\guineo-reels. Nada publicado. Novedad 14:09: Bolavip (Ronald Pin) dice que Valero renovó por 1 año; va en la franja y en los textos, la voz conserva el dato de KCH.
