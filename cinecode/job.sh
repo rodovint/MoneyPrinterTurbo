@@ -1,9 +1,10 @@
 #!/bin/bash
-# 28/12 tarde: voces del reel Bernatene.
+# 28/12 tarde: voces del reel Joan Alcaraz.
 set -e
-L="bernatene-rumor"
+L="alcaraz-bsc"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
+rm -rf cinecode/out/cinecode
 guardar() { rm -rf scripts/guineo/remotion/node_modules; for i in $L; do mkdir -p cinecode/out/voces-$i/clon; cp /tmp/v/$i/audio/clon/*.wav cinecode/out/voces-$i/clon/ 2>/dev/null || true; done; }
 trap guardar EXIT
 uv venv -q --python 3.11 /tmp/cb

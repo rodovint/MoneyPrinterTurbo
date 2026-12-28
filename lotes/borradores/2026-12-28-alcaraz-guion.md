@@ -1,4 +1,4 @@
-# Guion · Joan Alcaraz, director deportivo de Barcelona SC — PEDIDO POR MUI (15:40), ESPERA SU OK
+# Guion · Joan Alcaraz, director deportivo de Barcelona SC — PEDIDO POR MUI (15:40), APROBADO POR MUI con portada A y voz clonada
 ## Alcaraz
 Vivió en Samborondón, y ahora regresa para armar al Ídolo.
 Entre 2019 y 2020 fue asistente de Pool Gavilánez en Guayaquil City.
