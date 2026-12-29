@@ -1,5 +1,5 @@
-# Guion · Pepe Auad y el "segundo Emelec" (28/12/2026) — EN ESPERA DEL OK DE MUI
-Red principal: TikTok. Duración estimada: ~40 s (28 s de voz + 12 s de Auad hablando). Formato: reel con clips de declaraciones.
+# Guion · Pepe Auad y el "segundo Emelec" (28/12/2026) — APROBADO POR MUI (28/12, "Adelante")
+Red principal: TikTok. Duración final: 38,3 s. Formato: reel con clips de declaraciones.
 Portada: 1) SI NO LE VENDEN EMELEC… · 2) «VOY CON TODO», PEPE AUAD.
 
 1. (mui) Quiere comprar al Bombillo, y tiene un plan si le dicen que no.
@@ -19,3 +19,8 @@ Recursos: principal, clips de Auad con su voz · apoyo, cifra 51 % y titular · 
 Clips: El Futbolero / Voz Autorizada (en la laptop, listos; NO al repo). Transcritos en la sesión.
 Fuentes: El Futbolero 28/12 (15:30, 18:15, 18:45); Primicias (candidatura inscrita); votación 26/12, 848 de 971.
 Ojo: 28/12 es Día de los Inocentes; lo del club nuevo está dicho por Auad en video. Un solo medio.
+
+## Estado
+Entregado el 28/12: 38,3 s, portada 1, voz clonada ec-v6 (4 frases) + Andrea + voz de Auad. En Descargas\guineo-reels. Nada publicado.
+Recursos usados: 3 clips con su voz en ventana TV azul, cifra 51 %, escudo de Emelec, dibujos guardados de Emelec, 2 stickers, capa Remotion.
+Lecciones: en el clip C Auad se tapa la cara (24,0–25,4 y 26,9–28 s): ahí van dibujos con su voz. "¿...segundo Bombillo?" del clon trae murmullo desde 2,1 s: cortar.
