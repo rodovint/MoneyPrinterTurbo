@@ -1,4 +1,4 @@
-# Guion · Palermo, invitado de la Noche Amarilla (pedido de Mui, 29/12, 12:30) — FRENADO: falta la confirmación
+# Guion · Palermo, invitado de la Noche Amarilla (pedido de Mui, 29/12, 12:30) — ENTREGADO por pedido de Mui con el guion tal cual ("será"); en pantalla dice "Según J. F. Rueda · falta el anuncio del club"
 Hasta las 10:30 de hoy ningún medio lo daba por oficial (Bolavip: el club "aún no oficializa"). Origen: Juan Francisco Rueda, "muy avanzado". Verduga confirmó que habrá figura, sin decir quién. En la frase 4 va "será" solo con la confirmación; si no, "sería".
 (~41 s, club barcelona, TikTok)
 1 (mui) Falló 3 penales en una misma noche, y hoy todo Boca lo venera.
