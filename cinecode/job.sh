@@ -1,7 +1,7 @@
 #!/bin/bash
-# 29/12: voces del reels Benedetto-Liga y Pelé.
+# 29/12: voces del reel Palermo.
 set -e
-L="pele-ecuador benedetto-liga"
+L="palermo"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
 rm -rf cinecode/out/cinecode cinecode/out/scripts
