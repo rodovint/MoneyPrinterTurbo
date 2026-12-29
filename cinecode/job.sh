@@ -1,7 +1,7 @@
 #!/bin/bash
-# 29/12: voces del reel Palermo.
+# 29/12 tarde: voces del reel Allala-Liga.
 set -e
-L="palermo"
+L="allala-liga"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
 rm -rf cinecode/out/cinecode cinecode/out/scripts
