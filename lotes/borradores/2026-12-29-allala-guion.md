@@ -1,4 +1,4 @@
-# Guion · Allala se va de Liga (tema 1 de las 12:28, elegido por Mui) — ESPERA SU OK
+# Guion · Allala se va de Liga (tema 1 de las 12:28, elegido por Mui) — APROBADO por Mui con portada B; reel hecho (35,7 s, clon + Andrea)
 (~36–39 s, club liga, TikTok). Voces: (mui) = Mui o clon ec-v6; el resto, Andrea.
 1 (mui) Este capitán dejó la U, y se despidió con una frase incómoda.
 2 Le quedaban 6 meses de contrato, pero ayer firmó la salida.
@@ -19,3 +19,4 @@ Recursos: principal clip y foto real · apoyo cifra con fichas y cita · cine: s
 Fuentes: Primicias, Extra, Studio Fútbol, TC Televisión, KCH, El Crack y El Universo (29/12). 93 partidos, LigaPro 2024 y Supercopa 2025: Extra y TC. Contrato hasta junio de 2027, rescisión firmada el lunes 28/12.
 OJO deudas: la cita es "Me encontré en una cultura donde se respetaban los derechos del jugador, pero había deudas". No dice de quién ni con quién; no afirmar que Liga debe sueldos. Sin respuesta de Liga hallada: volver a buscar antes de generar.
 Clip: DobleCinco (@doble5ec), rueda de prensa del 06/11/2026, X 2118789563522899968 (sin audio; NO es la entrevista de hoy: rótulo IMAGEN DE ARCHIVO). Recorte limpio: 720x600 desde y=50. No va al repo.
+Recursos usados: portada, clip en ventana TV con fondo rojo del club, titular, cita, escudo, stickers alerta y pregunta; cine: suspenso + destello en la cita; dibujos maleta, granda-microfono y contratos. Clip extra: HDmC2TsXdNc (DSports, Supercopa 2025; festejo en 945-963 s).
