@@ -1,7 +1,7 @@
 #!/bin/bash
-# 29/12 noche: voz de Mui (clon) del especial "Lo viral de Machala 2026", con tiempos por palabra.
+# 29/12 noche (2, frase de inicio): voz de Mui (clon) del especial "Lo viral de Machala 2026", con tiempos por palabra.
 set -e
-i="machala-2026"
+i="machala-2026-b"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
 rm -rf cinecode/out/cinecode cinecode/out/scripts
