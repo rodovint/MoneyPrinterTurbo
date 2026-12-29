@@ -4,21 +4,26 @@ Uso: python3 scripts/guineo/machala/recopilar.py edicion.json salida.mp4
 
 edicion.json (rutas relativas al propio JSON; los clips NUNCA van al repo):
 {
-  "etiqueta": "MACHALA ESTA SEMANA",
-  "gancho": "No era una multa",           tarjeta grande de los primeros 3 s
+  "etiqueta": "Machala esta semana",      cinta verde fija de arriba
+  "gancho": "¿Era una multa?",            cinta grande, ya puesta en el primer cuadro
+  "musica": "fondo.wav",                  opcional: va muy baja y se agacha con la voz
   "audio": "narracion.m4a",               opcional: la voz de Mui
   "piezas": [
     {"archivo": "clips/1.mp4", "credito": "@cuenta · TikTok",
      "texto": "Lo que se narra; *esto* sale en celeste.",
-     "titulo": "El regalo del amigo secreto",  tarjeta de los primeros 2,6 s
+     "titulo": "El amigo secreto", "nombre": "Gollo", "dato": "47 mil vistas",
+                                          cintas celeste, blanca y roja (2,6 s)
+     "cintas_y": 1000,                    altura de las cintas: que no tapen caras ni la acción
+     "palabras": [["Lo", 0.1, 0.3], ...], opcional: tiempos exactos de la voz (uno por palabra)
      "seg": 6.2,                          opcional: duración exacta
      "tramos": [[0.0, 1.0, 0.5, 0.5], [3.0, 1.8, 0.6, 0.3]]},
-    {"cierre": true, "texto": "Frase de cierre."}
+    {"cierre": true, "titulo": "Más historias", "texto": "Frase de cierre (solo voz)."}
   ]
 }
 tramo = [segundo de inicio, zoom, centro x (0-1), centro y (0-1)].
-Estilo "Postal" con los colores de la bandera de Machala (celeste, blanco, rojo y
-verde), letras Charm + Poppins: todo está en ESTILO y tarjeta(). Necesita Chrome.
+Estilo "Cintas en movimiento" (lo eligió Mui el 29/12/2026) con los colores de la
+bandera de Machala: celeste = título, blanco = creador, rojo = vistas, verde = nombre
+del programa. Letra Montserrat Black (fonts/MachalaBlack.ttf). Necesita Chrome.
 Sin "audio" sale el corte guía (mudo) con duraciones a ~165 palabras/min.
 Con "audio" y sin "seg", reparte el audio según las palabras: comprobar siempre
 contra la transcripción y poner "seg" donde no calce.
@@ -32,23 +37,26 @@ AQUI = Path(__file__).resolve().parent
 FUENTES, LOGO = AQUI.parent / "fonts", AQUI.parent / "logo-guineo.png"
 
 CEL, ROJ, VER, MAR = "#0099FF", "#E8141C", "#0A9A2F", "#07294D"
-AEREO = (f"repeating-linear-gradient(-45deg,{CEL} 0 44px,#fff 44px 72px,{ROJ} 72px 116px,#fff 116px 144px,"
-         f"{VER} 144px 188px,#fff 188px 216px)")
-ESTILO = f"""@font-face{{font-family:T;src:url(file://{FUENTES}/Charm-Bold.ttf)}}
-@font-face{{font-family:P;src:url(file://{FUENTES}/Poppins-Bold.ttf)}}
-*{{margin:0;box-sizing:border-box;text-wrap:balance}}body{{width:{W}px;height:{H}px;position:relative;font-family:P;color:{MAR};overflow:hidden}}
-.et{{position:absolute;left:52px;top:92px;padding:12px;background:{AEREO}}}.et b{{display:block;background:#fff;font:400 66px/1.15 T;padding:0 34px 12px}}
-.cr{{position:absolute;left:60px;top:218px;color:#fff;font-size:36px;text-shadow:0 3px 8px #000,0 0 5px #000}}
-.ta{{position:absolute;left:70px;right:70px;top:276px;padding:24px;background:{AEREO};box-shadow:0 16px 50px #0007;transform:rotate(-1.5deg)}}
-.ta div{{background:#fff;padding:26px 44px 38px}}.ta p{{color:{CEL};font-size:42px}}.ta h1{{font:400 104px/1.05 T}}.ga div{{text-align:center;padding:34px 30px 52px}}.ga h1{{font-size:140px}}
-.ci{{position:absolute;inset:0;background:{AEREO};padding:46px}}.ci div{{background:#fff;height:100%;text-align:center;padding-top:330px}}.ci img{{width:660px;display:block;margin:0 auto}}"""
+ESTILO = f"""@font-face{{font-family:M;src:url(file://{FUENTES}/MachalaBlack.ttf)}}
+*{{margin:0;box-sizing:border-box}}body{{width:{W}px;height:{H}px;position:relative;font-family:M;color:#fff;overflow:hidden}}
+.k{{position:absolute;left:-70px;transform:skewX(-12deg);padding:18px 58px 22px 134px;white-space:nowrap;line-height:1.05}}.k b{{display:block;font-weight:400;transform:skewX(12deg)}}
+.cr{{position:absolute;left:64px;top:196px;font-size:32px;text-shadow:0 3px 8px #000,0 0 5px #000}}
+.ci{{position:absolute;inset:0;background:{CEL}}}.ci i{{position:absolute;transform:skewY(-6deg)}}.ci h1,.ci h2{{position:absolute;left:64px;right:64px;font-weight:400;line-height:1.06;text-wrap:balance}}
+.ci h1{{top:170px;font-size:112px}}.ci h2{{bottom:170px;font-size:78px;text-align:center}}.ci img{{position:absolute;width:580px;left:250px;top:735px}}"""
 
 
-def tarjeta(pagina, cuerpo, f):
-    """Dibuja un PNG transparente de 1080x1920 con el estilo Postal."""
+def cinta(texto, fondo, y, cuerpo, color="#fff"):
+    return f'<div class=k style="top:{y}px;background:{fondo};color:{color};font-size:{cuerpo}px"><b>{escape(texto)}</b></div>'
+
+
+def dibujo(pagina, cuerpo, f):
+    """PNG transparente de 1080x1920 con el estilo de arriba. Avisa si algo se sale de la pantalla."""
     h = f.with_suffix(".html")
     h.write_text(f"<!doctype html><meta charset=utf-8><style>{ESTILO}</style>{cuerpo}")
-    pagina.goto(f"file://{h}"); pagina.evaluate("document.fonts.ready")
+    pagina.goto(f"file://{h}"); pagina.evaluate("document.fonts.ready.then(()=>1)")
+    ancho = pagina.evaluate("Math.max(0,...[...document.querySelectorAll('.k b')].map(e=>e.getBoundingClientRect().right))")
+    if ancho > W - 40:
+        sys.exit(f"La cinta no cabe ({ancho:.0f} px): acorta el texto en {f.name}")
     pagina.screenshot(path=str(f), omit_background=True)
     return f
 
@@ -99,7 +107,7 @@ def main():
         if n and libre <= 0:
             sys.exit("Los 'seg' suman más que el audio")
         durs = [p.get("seg") or libre * w / n for w, p in zip(pal, piezas)]
-        durs[-1] += 1.2
+        durs[-1] += 0.8
     else:
         durs = [p.get("seg") or w / 2.75 + 0.4 for w, p in zip(pal, piezas)]
 
@@ -114,11 +122,15 @@ def main():
         chrome = shutil.which("google-chrome") or shutil.which("chromium")
         nav = pw.chromium.launch(executable_path=chrome, args=["--no-sandbox"])
         pag = nav.new_page(viewport={"width": W, "height": H})
-        etiqueta = escape(ed.get("etiqueta", "Machala esta semana"))
+        etiqueta, golpes = ed.get("etiqueta", "Machala esta semana"), []
         for i, (p, d) in enumerate(zip(piezas, durs)):
             f = tmp / f"{i}.mp4"
             if p.get("cierre"):
-                fondo = tarjeta(pag, f'<div class=ci><div><img src="file://{LOGO}"></div></div>', tmp / f"{i}.png")
+                fondo = dibujo(pag, f'<div class=ci><i style="left:-80px;right:-80px;top:700px;height:660px;background:#fff"></i>'
+                               f'<i style="left:-80px;width:620px;top:1380px;height:900px;background:{ROJ}"></i>'
+                               f'<i style="right:-80px;width:620px;top:1315px;height:900px;background:{VER}"></i>'
+                               f'<h1>{escape(p.get("titulo", "Más historias de gente como tú"))}</h1><img src="file://{LOGO}">'
+                               f'<h2>Sigue a Guineo<br>Comunicaciones</h2></div>', tmp / f"{i}.png")
                 ff("-loop", 1, "-framerate", FPS, "-i", fondo, "-frames:v", round(d * FPS), "-vf", "format=yuv420p", "-c:v", "libx264", "-crf", 18, f)
             else:
                 clip, n, cortes = base / p["archivo"], len(p["tramos"]), []
@@ -135,40 +147,61 @@ def main():
                        "setsar=1,format=yuv420p", "-frames:v", round(s * FPS), "-c:v", "libx264", "-crf", 18, c)
                     cortes.append(c)
                 (tmp / f"{i}.txt").write_text("".join(f"file '{c}'\n" for c in cortes))
-                fijo = tarjeta(pag, f'<div class=et><b>{etiqueta}</b></div><div class=cr>Video: {escape(p["credito"])}</div>', tmp / f"{i}f.png")
-                gancho = ed.get("gancho") if i == 0 else None
+                fijo = dibujo(pag, cinta(etiqueta, VER, 92, 50) + f'<div class=cr>Video: {escape(p["credito"])}</div>', tmp / f"{i}f.png")
+                gancho, y = ed.get("gancho") if i == 0 else None, p.get("cintas_y", 1000)
                 ent, fil = ["-f", "concat", "-safe", 0, "-i", tmp / f"{i}.txt", "-i", fijo], "[0][1]overlay"
-                if gancho or p.get("titulo"):
-                    cuerpo = (f'<div class="ta ga"><div><h1>{escape(gancho)}</h1></div></div>' if gancho else
-                              f'<div class=ta><div><p>{escape(p.get("dato", p["credito"]))}</p><h1>{escape(p["titulo"])}</h1></div></div>')
-                    ent += ["-i", tarjeta(pag, cuerpo, tmp / f"{i}t.png")]
-                    dura = 3 if gancho else 2.6
-                    # el gancho ya está puesto en el primer cuadro; las demás entran deslizando, alternando lado
-                    x = "0" if gancho else f"'{'-' if i % 2 else ''}W*pow(max(0,1-t/0.35),3)'"
-                    fil += f"[a];[a][2]overlay=x={x}:enable='lt(t,{min(dura, d)})'"
+                capas = ([cinta(gancho, CEL, y, 96)] if gancho else
+                         [cinta(p["titulo"], CEL, y, 84)] + [cinta(p[k], c, y + dy, 54, col) for k, c, dy, col in
+                          (("nombre", "#fff", 124, MAR), ("dato", ROJ, 220, "#fff")) if p.get(k)] if p.get("titulo") else [])
+                sale = min(2.8 if gancho else 2.6, d - 0.3)
+                for j, c in enumerate(capas):
+                    ent += ["-i", dibujo(pag, c, tmp / f"{i}k{j}.png")]
+                    # entran de a una desde la izquierda y se van igual; el gancho ya está en el primer cuadro
+                    a, b = (-1 if gancho else 0.05 + 0.16 * j), sale + 0.07 * j
+                    if not gancho:
+                        golpes.append(t + a)
+                    x = f"if(lt(t,{a}),-W,if(lt(t,{a}+0.3),-W*pow(1-(t-{a})/0.3,3),if(lt(t,{b}),0,-W*pow((t-{b})/0.2,2))))"
+                    fil += f"[a{j}];[a{j}][{j+2}]overlay=x='{x}':enable='lt(t,{b}+0.2)'"
                 ff(*ent, "-filter_complex", fil + ",format=yuv420p", "-frames:v", round(d * FPS), "-c:v", "libx264", "-crf", 18, f)
             partes.append(f)
             tz = trozos(p["texto"]); np = sum(len(x.split()) for x in tz)
-            util, a = d - (0.25 if i < len(piezas) - 1 else 1.2), t
-            for x in tz:
-                b = a + util * len(x.split()) / np
-                linea(a, b, "SubCierre" if p.get("cierre") else "Sub",
-                      re.sub(r"\*(.+?)\*", r"{\\c&HFFD38F&}\1{\\r}", x)); a = b
+            util, a, voz, k = d - 0.25, t, p.get("palabras"), 0
+            if voz and len(voz) != np:
+                sys.exit(f"Pieza {i}: 'palabras' trae {len(voz)} y el texto tiene {np}")
+            for x in () if p.get("cierre") else tz:   # el cierre ya lleva su texto dibujado
+                k += len(x.split())
+                b = t + (voz[k][1] if k < np else min(voz[-1][2] + 0.2, d)) if voz else a + util * len(x.split()) / np
+                linea(a, b, "Sub", re.sub(r"\*(.+?)\*", r"{\\c&HFFD38F&}\1{\\r}", x)); a = b
             t += d
         nav.close()
         mar, bla = "&H004D2907", "&H00FFFFFF"
-        est = "Style: {},Poppins,88,{},&H00FFFFFF,{},{},-1,0,0,0,100,100,0,0,1,{},0,2,70,70,{},1"
+        est = "Style: {},MachalaBlack,86,{},&H00FFFFFF,{},{},0,0,0,0,100,100,0,0,1,{},0,2,70,70,{},1"
         (tmp / "t.ass").write_text("\n".join([
             "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 0", "",
             "[V4+ Styles]",
             "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding",
-            est.format("Sub", bla, mar, mar, 9, 400), est.format("SubCierre", mar, bla, bla, 0, 480), "",
+            est.format("Sub", bla, mar, mar, 9, 400), "",
             "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text", *ev]))
         (tmp / "l.txt").write_text("".join(f"file '{f}'\n" for f in partes))
         ent = ["-f", "concat", "-safe", 0, "-i", tmp / "l.txt"]
-        ent += ["-i", audio] if audio else ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
-        af = ["-af", "loudnorm=I=-14:TP=-1.5:LRA=11,apad"] if audio else []
-        ff(*ent, "-map", "0:v", "-map", "1:a", "-vf", f"ass={tmp}/t.ass:fontsdir={FUENTES}", *af,
+        # sonido: voz + música muy baja que se agacha con la voz + un soplido por cada cinta
+        silencio = f"anullsrc=r=48000:cl=stereo,atrim=0:{t}"
+        ent += ["-i", audio] if audio else ["-f", "lavfi", "-i", silencio]
+        mezcla, n = "[1]aresample=48000,loudnorm=I=-15:TP=-2:LRA=9,aformat=channel_layouts=stereo,apad,asplit[v][s];", 2
+        if not audio:
+            mezcla = "[1]asplit[v][s];"
+        if ed.get("musica"):
+            ent += ["-stream_loop", -1, "-i", base / ed["musica"]]
+            mezcla += (f"[{n}]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-27:TP=-6,atrim=0:{t},afade=t=out:st={t-1.2}:d=1.2[m0];"
+                       "[m0][s]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=350[m];")
+        else:
+            mezcla += f"[s]anullsink;{silencio}[m];"
+        if golpes:
+            mezcla += (f"anoisesrc=r=48000:c=pink:d=0.3:a=0.5,bandpass=f=1500:w=1300,afade=t=in:d=0.12,afade=t=out:st=0.12:d=0.18,"
+                       f"volume=0.35,aformat=channel_layouts=stereo,asplit={len(golpes)}" + "".join(f"[g{j}]" for j in range(len(golpes))) + ";"
+                       + "".join(f"[g{j}]adelay={int(g*1000)}:all=1[h{j}];" for j, g in enumerate(golpes)))
+        mezcla += "[v][m]" + "".join(f"[h{j}]" for j in range(len(golpes))) + f"amix=inputs={2+len(golpes)}:normalize=0:duration=longest,alimiter=limit=0.84:level=0,atrim=0:{t}[a]"
+        ff(*ent, "-filter_complex", mezcla, "-map", "0:v", "-map", "[a]", "-vf", f"ass={tmp}/t.ass:fontsdir={FUENTES}",
            "-t", f"{t:.2f}", "-c:v", "libx264", "-crf", 20, "-preset", "medium", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-ar", 48000, "-b:a", "160k", "-movflags", "+faststart", salida)
     print(f"{salida}: {t:.1f} s, {sum(pal)} palabras")
