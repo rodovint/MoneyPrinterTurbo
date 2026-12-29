@@ -1,7 +1,7 @@
 #!/bin/bash
-# 28/12 tarde: voces del reel Joan Alcaraz.
+# 28/12 noche: voces del reel Auad y el segundo Emelec.
 set -e
-L="alcaraz-fix"
+L="auad-emelec"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
 rm -rf cinecode/out/cinecode
