@@ -1,0 +1,194 @@
+[
+ {
+  "titulo": "CE Europa vs Real Madrid: lo que el club chico le negó",
+  "etiqueta": "COPA DEL REY · OCTAVOS",
+  "paleta": {
+   "fondo": "#1B3FA0",
+   "texto": "#FFFFFF"
+  },
+  "franja": [
+   "CE EUROPA, TERCERA CATEGORÍA DE ESPAÑA",
+   "NOU SARDENYA, BARCELONA",
+   "MIÉ 6 DE ENERO, 15:00 DE ECUADOR"
+  ],
+  "escenas": [
+   {
+    "foto": "privado/europa/portada.png",
+    "foco": [
+     0.5,
+     0.47
+    ],
+    "movimiento": "zoom_in",
+    "grafico": {
+     "tipo": "portada",
+     "texto": "LE NEGÓ|ALGO AL|MADRID",
+     "sobre": "COPA DEL REY · OCTAVOS",
+     "fecha": "28.12.2026",
+     "pie": "Y NO FUE EN LA CANCHA"
+    },
+    "credito": "Imagen: RFEF",
+    "texto": "Este equipo es de tercera, y se le plantó a un gigante.",
+    "voz": "mui"
+   },
+   {
+    "video": "privado/europa/e1.mp4",
+    "resaltar": [
+     "rayo",
+     "vallecano",
+     "málaga"
+    ],
+    "hinchada": true,
+    "texto": "Ya eliminó a Rayo Vallecano y Málaga, los 2 de primera.",
+    "voz": "andrea",
+    "dicho": "Ya eliminó a Rayo Vallecano y Málaga, los dos de primera."
+   },
+   {
+    "video": "privado/europa/e2.mp4",
+    "credito": "Video: RFEF",
+    "resaltar": [
+     "copa",
+     "rey"
+    ],
+    "grafico": {
+     "tipo": "partido",
+     "equipos": [
+      {
+       "nombre": "CE EUROPA",
+       "color": "#1B3FA0",
+       "escudo": "img/escudos/ce-europa.png"
+      },
+      {
+       "nombre": "REAL MADRID",
+       "color": "#2E2A7A",
+       "escudo": "img/escudos/real-madrid.png"
+      }
+     ],
+     "hora": "MIÉ 6 ENE · 15:00",
+     "pie": "HORA DE ECUADOR"
+    },
+    "texto": "Juegan el 6 de enero, a las 15:00, por la Copa del Rey.",
+    "voz": "andrea",
+    "dicho": "Juegan el seis de enero, a las tres de la tarde, por la Copa del Rey."
+   },
+   {
+    "video": "privado/europa/e3.mp4",
+    "resaltar": [
+     "sintética",
+     "3.420"
+    ],
+    "texto": "En su cancha sintética solo entrarán 3.420 personas.",
+    "voz": "andrea",
+    "dicho": "En su cancha sintética solo entrarán tres mil cuatrocientas veinte personas."
+   },
+   {
+    "video": "privado/europa/e4.mp4",
+    "credito": "Video: RFEF",
+    "resaltar": [
+     "4.000",
+     "socios"
+    ],
+    "grafico": {
+     "tipo": "barras",
+     "texto": "NO CABEN TODOS",
+     "destacar": "Socios (más de)",
+     "filas": [
+      {
+       "nombre": "Socios (más de)",
+       "valor": "4.000",
+       "color": "#1B3FA0"
+      },
+      {
+       "nombre": "Lugares",
+       "valor": "3.420",
+       "color": "#8FB2FF"
+      }
+     ],
+     "fuente": "CE Europa, vía Europa Press"
+    },
+    "texto": "Pero suma más de 4.000 socios y abonados.",
+    "voz": "andrea",
+    "dicho": "Pero suma más de cuatro mil socios y abonados."
+   },
+   {
+    "foto": "img/2026-12-28/europa-puerta-cerrada.png",
+    "movimiento": "zoom_in",
+    "destello": true,
+    "transicion": "flash",
+    "resaltar": [
+     "entrada",
+     "real",
+     "madrid"
+    ],
+    "sticker": "equis",
+    "grafico": {
+     "tipo": "ninguno"
+    },
+    "texto": "Por eso no habrá ni 1 entrada para la hinchada del Real Madrid.",
+    "voz": "mui",
+    "dicho": "Por eso no habrá ni una entrada para la hinchada del Real Madrid."
+   },
+   {
+    "video": "privado/europa/e6.mp4",
+    "credito": "Video: RFEF",
+    "resaltar": [
+     "aforo",
+     "seguridad"
+    ],
+    "sticker": "alerta",
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/ce-europa.png",
+     "texto": "SIN ZONA VISITANTE",
+     "sobre": "EL MOTIVO DEL CLUB"
+    },
+    "texto": "El Europa de Barcelona alega aforo y seguridad.",
+    "voz": "andrea"
+   },
+   {
+    "video": "privado/europa/e7.mp4",
+    "credito": "Video: RFEF",
+    "suspenso": true,
+    "resaltar": [
+     "tampoco",
+     "boletos"
+    ],
+    "grafico": {
+     "tipo": "escudo",
+     "escudo": "img/escudos/real-madrid.png",
+     "texto": "HACE LO MISMO",
+     "sobre": "CASTILLA – EUROPA · 2 DE ENERO"
+    },
+    "texto": "Los blancos cambiaron de idea, y tampoco le venderán boletos ante su filial.",
+    "voz": "andrea"
+   },
+   {
+    "video": "privado/europa/e8.mp4",
+    "resaltar": [
+     "achican"
+    ],
+    "hinchada": true,
+    "texto": "Síguenos para más historias de chicos que no se achican.",
+    "voz": "mui"
+   },
+   {
+    "foto": "privado/europa/final.png",
+    "foco": [
+     0.5,
+     0.21
+    ],
+    "movimiento": "zoom_out",
+    "credito": "Imagen: RFEF",
+    "resaltar": [
+     "afuera"
+    ],
+    "grafico": {
+     "tipo": "titular",
+     "texto": "EN MI CANCHA…",
+     "sobre": "TERMINA LA FRASE EN COMENTARIOS"
+    },
+    "texto": "¿Tú también dejarías afuera a la visita?",
+    "voz": "mui"
+   }
+  ]
+ }
+]
