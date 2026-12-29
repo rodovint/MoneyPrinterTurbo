@@ -1018,3 +1018,5 @@ Del manual de ganchos: las ideas abstractas se hacen visibles. En vez de escribi
 - Mirar cada clip completo antes de usarlo: se descartó uno de la edición 1 porque parecía que cargaban a un niño pequeño de la ropa. Nada de menores en apuros ni en primer plano, ni gente burlada sin querer.
 - Se arma con `python3 scripts/guineo/machala/recopilar.py edicion.json salida.mp4` (sin "audio" sale el corte guía mudo; con "audio", el final). Registro de enlaces ya usados: `lotes/machala/registro.json`. Los clips NUNCA van al repo.
 - "Machala" también es un humorista nigeriano (Carter Efe): descartarlo. TikTok muestra videos viejos: la fecha sale del ID (`id >> 32` = segundos Unix).
+- Colores (Mui, 28/12): los de la bandera de Machala, celeste, blanco, rojo y verde, también en las tarjetas; nada de amarillo. En prueba el estilo "Postal" (Charm + Poppins, borde de carta aérea), que ya sale solo con recopilar.py; Mui aún no lo confirma. Ejemplo: `lotes/machala/especial-2026.json`.
+- Cada pieza puede llevar "titulo" y "dato" (tarjeta de 2,6 s) y *palabras* en celeste. La tarjeta nunca tapa la cara: revisar el encuadre.
