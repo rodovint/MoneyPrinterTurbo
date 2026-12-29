@@ -1,4 +1,4 @@
-# Guiones · 29/12/2026 (temas 1, 11 y 12, elegidos por Mui) — ESPERAN SU OK
+# Guiones · 29/12/2026 (temas 1, 11 y 12, elegidos por Mui) — APROBADOS POR MUI, ENTREGADOS (portada B en Burrai, voz clonada)
 Voces: (mui) = Mui o clon ec-v6; el resto, Andrea. Clips privados en lotes/privado/2912/ (no van al repo).
 
 ## 1 · Benedetto y Liga (39 s, club barcelona, TikTok)
