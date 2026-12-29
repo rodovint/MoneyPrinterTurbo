@@ -1011,3 +1011,10 @@ Del manual de ganchos: las ideas abstractas se hacen visibles. En vez de escribi
 - Subtítulos de informes 16:9: tamaño 72 en 1080p, para que se lean en el celular.
 - Clips largos (en vivo, transmisiones): pedir solo el tramo necesario, nunca el video entero.
 - (28/12, reel Joan Alcaraz) El clon no dice bien "Joan" (12 tomas: "Juan", "Par", "Giovan"): esa frase va con Andrea y "dicho" "Yoán", que sí sale claro. "Samborondón" y "Ídolo" salen bien. Escudo de Guayaquil City: usar `guayaquil-city.png`; con un fondo amarillo de Barcelona SC, cambiar los canales R y B para volverlo celeste.
+
+## Machala esta semana (Mui, 28/12/2026)
+- Recopilación semanal de clips de Machala que Mui narra de forma sencilla y tranquila. La hace el agente "Machala · clips del día y recopilación semanal": cada día junta y baja clips; cada lunes los pega.
+- Solo videos graciosos y positivos, de creadores pequeños y cosas cotidianas. De cada creador grande, máximo 1 video por edición. Nada de noticias, política, inundaciones, crímenes ni publicidad de locales.
+- Mirar cada clip completo antes de usarlo: se descartó uno de la edición 1 porque parecía que cargaban a un niño pequeño de la ropa. Nada de menores en apuros ni en primer plano, ni gente burlada sin querer.
+- Se arma con `python3 scripts/guineo/machala/recopilar.py edicion.json salida.mp4` (sin "audio" sale el corte guía mudo; con "audio", el final). Registro de enlaces ya usados: `lotes/machala/registro.json`. Los clips NUNCA van al repo.
+- "Machala" también es un humorista nigeriano (Carter Efe): descartarlo. TikTok muestra videos viejos: la fecha sale del ID (`id >> 32` = segundos Unix).
