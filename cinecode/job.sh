@@ -1,7 +1,7 @@
 #!/bin/bash
-# 29/12: voces del reel Burrai 2020.
+# 29/12: voces del reels Benedetto-Liga y Pelé.
 set -e
-L="burrai-2020"
+L="pele-ecuador benedetto-liga"
 mkdir -p cinecode/out
 git fetch -q --depth 1 origin cinecode-out && git archive FETCH_HEAD | tar x -C cinecode/out || true
 rm -rf cinecode/out/cinecode cinecode/out/scripts
