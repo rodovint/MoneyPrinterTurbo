@@ -131,7 +131,8 @@ def main():
                                f'<i style="right:-80px;width:620px;top:1315px;height:900px;background:{VER}"></i>'
                                f'<h1>{escape(p.get("titulo", "Más historias de gente como tú"))}</h1><img src="file://{LOGO}">'
                                f'<h2>Sigue a Guineo<br>Comunicaciones</h2></div>', tmp / f"{i}.png")
-                ff("-loop", 1, "-framerate", FPS, "-i", fondo, "-frames:v", round(d * FPS), "-vf", "format=yuv420p", "-c:v", "libx264", "-crf", 18, f)
+                ff("-loop", 1, "-framerate", FPS, "-i", fondo, "-frames:v", round(d * FPS), "-vf",
+                   f"scale=w='trunc({W}*(1+0.045*t/{d})/2)*2':h='trunc({H}*(1+0.045*t/{d})/2)*2':eval=frame,crop={W}:{H},setsar=1,format=yuv420p", "-c:v", "libx264", "-crf", 18, f)
             else:
                 clip, n, cortes = base / p["archivo"], len(p["tramos"]), []
                 total = duracion(clip)
