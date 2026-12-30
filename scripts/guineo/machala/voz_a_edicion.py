@@ -46,8 +46,12 @@ for p in ed["piezas"]:
         cortes.append([x["ruta"], fin, largo]); t += largo
     if [no(w[0]) for w in pal] != meta:
         sys.exit(f"La voz y el texto no dicen lo mismo: {p['texto']}")
-    k = len(p.get("tramos", [0]))
-    p["seg"] = round(t / k * FPS) * k / FPS
+    if p.get("original"):   # ella presenta y después suena el video solo
+        p["voz_seg"] = round(t * FPS) / FPS
+        p["seg"] = p["voz_seg"] + round(p["original"] * FPS) / FPS
+    else:
+        k = len(p.get("tramos", [0]))
+        p["seg"] = round(t / k * FPS) * k / FPS
     cortes[-1][2] += p["seg"] - t
     if not p.get("cierre"):
         p["palabras"] = pal

@@ -17,6 +17,14 @@ edicion.json (rutas relativas al propio JSON; los clips NUNCA van al repo):
      "palabras": [["Lo", 0.1, 0.3], ...], opcional: tiempos exactos de la voz (uno por palabra)
      "seg": 6.2,                          opcional: duración exacta
      "tramos": [[0.0, 1.0, 0.5, 0.5], [3.0, 1.8, 0.6, 0.3]]},
+    {"archivo": "clips/2.mp4", "credito": "@cuenta · TikTok", "titulo": "...",
+     "texto": "Presentación de unos 3 s.",     FORMATO DE MUI (30/12/2026): ella presenta ~3 s
+     "desde": 10.0, "original": 5.0,           y luego suena el video solo, 5 s o más si lo que dicen importa
+     "encuadre_voz": [1.3, 0.5, 0.4],          zoom y centro mientras ella habla
+     "encuadres": [[1, 0.5, 0.5], [1.15, 0.5, 0.5]],  se reparten el tiempo del original, sin cortarlo
+     "dice": [[10.0, 12.3, "Lo que dicen"]],   subtítulo verde del original, en segundos del clip
+     "voz_en": 8.0,                            opcional: otro momento del clip mientras ella habla
+     "sonido": "musica"},                      solo si el clip lleva una canción: usa nuestra marimba
     {"cierre": true, "titulo": "Más historias", "texto": "Frase de cierre (solo voz)."}
   ]
 }
@@ -111,8 +119,20 @@ def main():
     else:
         durs = [p.get("seg") or w / 2.75 + 0.4 for w, p in zip(pal, piezas)]
 
+    for p, w, d in zip(piezas, pal, list(durs)):   # formato voz + sonido original
+        if p.get("original"):
+            v = round(p.get("voz_seg", w / 2.75 + 0.4) * FPS) / FPS
+            o, enc = round(p["original"] * FPS) / FPS, p.get("encuadres", [[1, .5, .5]])
+            cor = [round(o * FPS * j / len(enc)) / FPS for j in range(len(enc) + 1)]
+            p["_v"], p["_o"] = v, o
+            p["_ini"] = p.get("voz_en", p["desde"] - v)
+            if p["_ini"] < 0:
+                sys.exit(f"{p['archivo']}: no hay {v:.1f} s antes de 'desde'; usa 'voz_en'")
+            p["tramos"] = [[p["_ini"], *p.get("encuadre_voz", enc[0]), v]] + [
+                [p["desde"] + a, *e, b - a] for e, a, b in zip(enc, cor, cor[1:])]
+    durs = [p["_v"] + p["_o"] if "_v" in p else d for p, d in zip(piezas, durs)]
     # duraciones en cuadros exactos: si no, imagen y subtítulos se van separando
-    durs = [round(d / m * FPS) * m / FPS for d, m in ((d, len(p.get("tramos", [0]))) for p, d in zip(piezas, durs))]
+    durs = [d if "_v" in p else round(d / m * FPS) * m / FPS for p, d, m in ((p, d, len(p.get("tramos", [0]))) for p, d in zip(piezas, durs))]
     ev, t = [], 0.0
     def linea(a, b, estilo, txt):
         ev.append(f"Dialogue: 0,{hms(a)},{hms(b)},{estilo},,0,0,0,,{txt}")
@@ -122,7 +142,7 @@ def main():
         chrome = shutil.which("google-chrome") or shutil.which("chromium")
         nav = pw.chromium.launch(executable_path=chrome, args=["--no-sandbox"])
         pag = nav.new_page(viewport={"width": W, "height": H})
-        etiqueta, golpes = ed.get("etiqueta", "Machala esta semana"), []
+        etiqueta, golpes, pistas, tramos_mus = ed.get("etiqueta", "Machala esta semana"), [], [], []
         for i, (p, d) in enumerate(zip(piezas, durs)):
             f = tmp / f"{i}.mp4"
             if p.get("cierre"):
@@ -136,8 +156,8 @@ def main():
             else:
                 clip, n, cortes = base / p["archivo"], len(p["tramos"]), []
                 total = duracion(clip)
-                for j, (ini, z, cx, cy) in enumerate(p["tramos"]):
-                    s, c = d / n, tmp / f"{i}-{j}.mp4"
+                for j, (ini, z, cx, cy, *s) in enumerate(p["tramos"]):
+                    s, c = s[0] if s else d / n, tmp / f"{i}-{j}.mp4"
                     if ini + s > total + 0.05:
                         sys.exit(f"{clip.name}: el tramo {j+1} pasa del final ({ini}+{s:.1f} > {total:.1f})")
                     esc = f"(1+0.05*min(t,{s})/{s})" if j % 2 == 0 else f"(1.05-0.05*min(t,{s})/{s})"
@@ -166,13 +186,26 @@ def main():
                 ff(*ent, "-filter_complex", fil + ",format=yuv420p", "-frames:v", round(d * FPS), "-c:v", "libx264", "-crf", 18, f)
             partes.append(f)
             tz = trozos(p["texto"]); np = sum(len(x.split()) for x in tz)
-            util, a, voz, k = d - 0.25, t, p.get("palabras"), 0
+            v = p.get("_v", d)
+            util, a, voz, k = v - 0.25, t, p.get("palabras"), 0
             if voz and len(voz) != np:
                 sys.exit(f"Pieza {i}: 'palabras' trae {len(voz)} y el texto tiene {np}")
             for x in () if p.get("cierre") else tz:   # el cierre ya lleva su texto dibujado
                 k += len(x.split())
-                b = t + (voz[k][1] if k < np else min(voz[-1][2] + 0.2, d)) if voz else a + util * len(x.split()) / np
+                b = t + (voz[k][1] if k < np else min(voz[-1][2] + 0.2, v)) if voz else a + util * len(x.split()) / np
                 linea(a, b, "Sub", re.sub(r"\*(.+?)\*", r"{\\c&HFFD38F&}\1{\\r}", x)); a = b
+            for ini, fin, x in p.get("dice", []):
+                ta = trozos(x); nd, a = sum(len(y.split()) for y in ta), t + v + ini - p["desde"]
+                for y in ta:
+                    b = a + (fin - ini) * len(y.split()) / nd
+                    linea(a, min(b, t + d), "Dice", y); a = b
+            if "_v" in p and p.get("sonido") != "musica":
+                pistas.append((base / p["archivo"], p["desde"], 0, d - v, t + v) if "voz_en" in p else   # otro momento: mudo mientras ella habla
+                              (base / p["archivo"], p["_ini"], v, d, t))
+            else:   # la marimba suena bajo la voz y sube cuando el clip queda solo
+                tramos_mus.append((t, t + v, 1.0))
+                if v < d:
+                    tramos_mus.append((t + v, t + d, 2.6))
             t += d
         nav.close()
         mar, bla = "&H004D2907", "&H00FFFFFF"
@@ -181,7 +214,7 @@ def main():
             "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 0", "",
             "[V4+ Styles]",
             "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding",
-            est.format("Sub", bla, mar, mar, 9, 400), "",
+            est.format("Sub", bla, mar, mar, 9, 400), est.format("Dice", bla, "&H00246807", "&H00246807", 11, 400), "",
             "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text", *ev]))
         (tmp / "l.txt").write_text("".join(f"file '{f}'\n" for f in partes))
         ent = ["-f", "concat", "-safe", 0, "-i", tmp / "l.txt"]
@@ -193,15 +226,27 @@ def main():
             mezcla = "[1]asplit[v][s];"
         if ed.get("musica"):
             ent += ["-stream_loop", -1, "-i", base / ed["musica"]]
-            mezcla += (f"[{n}]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-27:TP=-6,atrim=0:{t},afade=t=out:st={t-1.2}:d=1.2[m0];"
+            sube = "+".join(f"{g}*between(t,{a:.3f},{b:.3f})*min(1,min((t-{a:.3f})/0.15+0.05,({b:.3f}-t)/0.15+0.05))" for a, b, g in tramos_mus) or "0"
+            mezcla += (f"[{n}]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-27:TP=-6,atrim=0:{t},volume='{sube}':eval=frame,afade=t=out:st={t-1.2}:d=1.2[m0];"
                        "[m0][s]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=350[m];")
         else:
             mezcla += f"[s]anullsink;{silencio}[m];"
+        extra = ""
+        for j, (clip, ini, v, d, t0) in enumerate(pistas):   # sonido original: al fondo mientras ella habla, luego al frente
+            w = tmp / f"o{j}.wav"
+            med = subprocess.run(["ffmpeg", "-hide_banner", "-ss", str(ini + v), "-t", str(d - v), "-i", str(clip), "-vn", "-af", "volumedetect",
+                                  "-f", "null", "-"], capture_output=True, text=True).stderr
+            gana = min(22, -18 - float(re.search(r"mean_volume: (\S+)", med)[1]))   # ganancia fija: loudnorm falla en trozos cortos
+            ff("-ss", ini, "-t", d, "-i", clip, "-vn", "-af",
+               f"aresample=48000,volume={gana:.1f}dB,alimiter=limit=0.75:level=0,volume='if(lt(t,{v}),0.13,min(1,0.13+(t-{v})/0.12))':eval=frame,"
+               f"afade=t=in:d=0.08,apad,atrim=0:{d},afade=t=out:st={d-0.15}:d=0.15,aformat=channel_layouts=stereo", w)
+            ent += ["-i", w]
+            mezcla += f"[{n + bool(ed.get('musica')) + j}]adelay={round(t0*1000)}:all=1[o{j}];"; extra += f"[o{j}]"
         if golpes:
             mezcla += (f"anoisesrc=r=48000:c=pink:d=0.3:a=0.5,bandpass=f=1500:w=1300,afade=t=in:d=0.12,afade=t=out:st=0.12:d=0.18,"
                        f"volume=0.35,aformat=channel_layouts=stereo,asplit={len(golpes)}" + "".join(f"[g{j}]" for j in range(len(golpes))) + ";"
                        + "".join(f"[g{j}]adelay={int(g*1000)}:all=1[h{j}];" for j, g in enumerate(golpes)))
-        mezcla += "[v][m]" + "".join(f"[h{j}]" for j in range(len(golpes))) + f"amix=inputs={2+len(golpes)}:normalize=0:duration=longest,alimiter=limit=0.84:level=0,atrim=0:{t}[a]"
+        mezcla += "[v][m]" + extra + "".join(f"[h{j}]" for j in range(len(golpes))) + f"amix=inputs={2+len(pistas)+len(golpes)}:normalize=0:duration=longest,alimiter=limit=0.84:level=0,atrim=0:{t}[a]"
         ff(*ent, "-filter_complex", mezcla, "-map", "0:v", "-map", "[a]", "-vf", f"ass={tmp}/t.ass:fontsdir={FUENTES}",
            "-t", f"{t:.2f}", "-c:v", "libx264", "-crf", 20, "-preset", "medium", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-ar", 48000, "-b:a", "160k", "-movflags", "+faststart", salida)
