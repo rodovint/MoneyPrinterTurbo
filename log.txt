@@ -1,0 +1,48 @@
+Frases con voz de Mui por generar: 2
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:00,  8.25it/s]Fetching 6 files:  50%|█████     | 3/6 [00:00<00:00,  5.36it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:11<00:02,  2.98s/it]Fetching 6 files: 100%|██████████| 6/6 [00:17<00:00,  3.60s/it]Fetching 6 files: 100%|██████████| 6/6 [00:17<00:00,  2.84s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 62%|██████▏   | 21602304/34567143 [00:00<00:00, 215403888.58it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 274320761.50it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 26 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cola recortada: 5.44 s -> 3.83 s
+  toma 1: dur 3.83/4.38 s, pico 0.55, final x1.03, corte 0, plano 0.07, parecido 0.72 [Pero esta semana ha sentado junto en MAPE, sostó una frase que duele.] -> 7.91
+cola recortada: 5.32 s -> 5.32 s
+  toma 2: dur 5.32/4.38 s, pico 2.97, final x0.47, corte 1, plano 0.00, parecido 0.83 [Pero esta semana, sentado junto en vape, soltó una frase que duele.] -> 9.18
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.84 s -> 3.84 s
+  toma 3: dur 3.84/4.38 s, pico 0.46, final x0.55, corte 0, plano 0.00, parecido 0.83 [Pero esta semana, sentado junto en vape, soltó una frase que duele.] -> 5.58
+cola recortada: 5.08 s -> 3.95 s
+  toma 4: dur 3.95/4.38 s, pico 0.00, final x0.61, corte 0, plano 0.23, parecido 0.83 [Pero esta semana, sentado junto en vape, soltó una frase que duele.] -> 5.33
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.56 s -> 3.56 s
+  toma 5: dur 3.56/4.38 s, pico 0.26, final x0.69, corte 1, plano 0.04, parecido 0.83 [Pero esta semana, sentado junto en MAPE,  soltó una frase que duele.] -> 6.48
+cola recortada: 5.40 s -> 5.40 s
+  toma 6: dur 5.40/4.38 s, pico 2.19, final x0.35, corte 0, plano 0.00, parecido 0.75 [Pero esta semana, asentado junto en papel, soltó una frase que duele.] -> 8.42
+ok (195 s, toma 4): Pero esta semana, sentado junto a Embapé, soltó una frase que duele.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 5.32 s -> 4.93 s
+  toma 1: dur 4.93/4.32 s, pico 2.45, final x0.57, corte 0, plano 0.04, parecido 0.72 [Pero esta semana ha sentado junto en papel,  Sostó algo que nos duele.] -> 8.99
+cola recortada: 5.28 s -> 5.28 s
+  toma 2: dur 5.28/4.32 s, pico 2.79, final x0.63, corte 0, plano 0.00, parecido 0.75 [Pero esta semana, sentados junto en vape, soltó algo que nos duele.] -> 9.02
+cola recortada: 5.08 s -> 3.57 s
+  toma 3: dur 3.57/4.32 s, pico 0.72, final x0.83, corte 0, plano 0.10, parecido 0.75 [Pero esta semana, sentado junto en vape, sotto algo que nos duele.] -> 6.99
+cola recortada: 5.56 s -> 5.56 s
+  toma 4: dur 5.56/4.32 s, pico 1.00, final x0.68, corte 0, plano 0.00, parecido 0.83 [Pero esta semana, sentado junto en papel,  soltó algo que nos duele.] -> 6.28
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.28 s -> 4.11 s
+  toma 5: dur 4.11/4.32 s, pico 0.70, final x0.82, corte 0, plano 0.35, parecido 0.83 [Pero esta semana, sentado junto en Vapé,  soltó algo que nos duele.] -> 6.10
+cola recortada: 5.00 s -> 3.67 s
+  toma 6: dur 3.67/4.32 s, pico 1.32, final x1.03, corte 0, plano 0.00, parecido 0.83 [Pero esta semana, sentado junto en papel, soltó algo que nos duele.] -> 7.28
+ok (198 s, toma 5): Pero esta semana, sentado junto a Embapé, soltó algo que nos duele.
+{'wav': 'a170250330d86965.wav', 'texto': 'Pero esta semana, sentado junto a Embapé, soltó una frase que duele.', 'dur': 4.16, 'palabras': [('Pero', 0.0, 0.22), ('esta', 0.22, 0.4), ('semana,', 0.4, 0.72), ('sentado', 1.0, 1.4), ('junto', 1.4, 1.58), ('a', 1.58, 1.78), ('Mbappé,', 1.78, 2.3), ('soltó', 2.5, 2.8), ('una', 2.8, 2.94), ('frase', 2.94, 3.28), ('que', 3.28, 3.48), ('duele.', 3.48, 3.86)]}
+{'wav': 'fd789698e8b4c394.wav', 'texto': 'Pero esta semana, sentado junto a Embapé, soltó algo que nos duele.', 'dur': 4.33, 'palabras': [('Pero', 0.0, 0.22), ('esta', 0.22, 0.42), ('semana,', 0.42, 0.84), ('sentado', 1.3, 1.82), ('junto', 1.82, 2.0), ('en', 2.0, 2.2), ('vape,', 2.2, 2.56), ('soltó', 2.78, 3.2), ('algo', 3.2, 3.4), ('que', 3.4, 3.56), ('nos', 3.56, 3.7), ('duele.', 3.7, 4.1)]}
