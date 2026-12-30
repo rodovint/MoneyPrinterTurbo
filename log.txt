@@ -1,0 +1,65 @@
+Frases con voz de Mui por generar: 3
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:00,  8.96it/s]Fetching 6 files:  50%|█████     | 3/6 [00:00<00:00,  4.17it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:14<00:03,  3.63s/it]Fetching 6 files: 100%|██████████| 6/6 [00:24<00:00,  5.33s/it]Fetching 6 files: 100%|██████████| 6/6 [00:24<00:00,  4.05s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 22%|██▏       | 7675904/34567143 [00:00<00:00, 76748317.24it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 205370066.93it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 34 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cola recortada: 4.64 s -> 3.63 s
+  toma 1: dur 3.63/3.60 s, pico 1.51, final x1.00, corte 0, plano 0.00, parecido 0.91 [¿Tú a quién traerías? ¿A Titan, a Marcelo o al Guaje?] -> 5.61
+cola recortada: 4.48 s -> 4.48 s
+  toma 2: dur 4.48/3.60 s, pico 2.71, final x0.67, corte 0, plano 0.00, parecido 1.00 [¿Tú a quién traerías al titán, a Marcelo o al guaje?] -> 2.95
+cola recortada: 4.04 s -> 4.04 s
+  toma 3: dur 4.04/3.60 s, pico 2.66, final x0.71, corte 0, plano 0.00, parecido 0.86 [¿Tú a quién traerías al titán Amarceno o al guaje?] -> 7.50
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.20 s -> 3.95 s
+  toma 4: dur 3.95/3.60 s, pico 2.93, final x0.66, corte 0, plano 0.00, parecido 0.82 [¿Tú a quién traerías?  ¿Haz ditán, a Marcelo o al Guaje?] -> 8.21
+cola recortada: 4.36 s -> 3.57 s
+  toma 5: dur 3.57/3.60 s, pico 0.86, final x0.80, corte 0, plano 0.00, parecido 0.91 [¿Tú a quién traerías al titán, a Marcelo o al Vaje?] -> 4.96
+cola recortada: 4.40 s -> 4.40 s
+  toma 6: dur 4.40/3.60 s, pico 2.44, final x1.04, corte 0, plano 0.00, parecido 1.00 [¿Tú a quién traerías? Al titán, a Marcelo o al guaje.] -> 2.67
+ok (353 s, toma 6): ¿Tú a quién traerías? ¿Al Titán, a Marcélo, o al Guaje?
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 3.64 s -> 3.64 s
+  toma 1: dur 3.64/3.24 s, pico 0.00, final x0.86, corte 0, plano 0.00, parecido 0.90 [¿A quién traerías? ¿A Palermo, a Marcelo o a Bavia?] -> 4.32
+cola recortada: 4.04 s -> 4.04 s
+  toma 2: dur 4.04/3.24 s, pico 0.38, final x0.58, corte 0, plano 0.00, parecido 0.90 [¿A quién traerías? ¿A Palermo, a Marcelo o a Abía?] -> 4.83
+cola recortada: 3.88 s -> 3.88 s
+  toma 3: dur 3.88/3.24 s, pico 1.60, final x0.98, corte 1, plano 0.00, parecido 0.90 [¿A quién traerías? ¿A Palermo, a Marcelo o a Abía?] -> 7.00
+cola recortada: 3.72 s -> 3.03 s
+  toma 4: dur 3.03/3.24 s, pico 0.00, final x0.96, corte 0, plano 0.15, parecido 0.90 [¿A quién traerías a Palermo, a Marcelo o a Bia?] -> 4.42
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.00 s -> 3.25 s
+  toma 5: dur 3.25/3.24 s, pico 1.04, final x1.00, corte 0, plano 0.00, parecido 0.84 [¿A quién traerías? ¿A Palermo, a Marcelo o había?] -> 5.94
+cola recortada: 3.44 s -> 3.13 s
+  toma 6: dur 3.13/3.24 s, pico 0.00, final x1.27, corte 0, plano 0.10, parecido 0.90 [¿A quién traerías a Palermo, a Marcelo o a Bavia?] -> 4.34
+ok (315 s, toma 1): ¿A quién traerías: a Palermo, a Marcelo o a Villa?
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.76 s -> 4.76 s
+  toma 1: dur 4.76/3.06 s, pico 4.21, final x0.51, corte 0, plano 0.11, parecido 1.00 [Síguenos, si ya te estás imaginando esa noche.] -> 4.88
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.64 s -> 2.91 s
+  toma 2: dur 2.91/3.06 s, pico 1.48, final x0.89, corte 0, plano 0.40, parecido 1.00 [Síguenos, sí ya te estás imaginando esa noche.] -> 1.93
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 2.96 s -> 2.96 s
+  toma 3: dur 2.96/3.06 s, pico 1.85, final x0.71, corte 1, plano 0.33, parecido 1.00 [Síguenos, si ya te estás imaginando esa noche.] -> 3.21
+cola recortada: 4.92 s -> 4.92 s
+  toma 4: dur 4.92/3.06 s, pico 2.63, final x0.79, corte 1, plano 0.00, parecido 0.86 [Síguenos. ¿te estás imaginando esa noche?] -> 8.96
+cola recortada: 4.32 s -> 4.32 s
+  toma 5: dur 4.32/3.06 s, pico 3.08, final x0.55, corte 0, plano 0.15, parecido 0.93 [Síguenos, ya te estás imaginando esa noche.] -> 7.44
+cola recortada: 6.00 s -> 4.49 s
+  toma 6: dur 4.49/3.06 s, pico 3.34, final x0.79, corte 0, plano 0.19, parecido 0.88 [Síguenos. Sí, a te estás imaginando esa noche.] -> 8.50
+ok (346 s, toma 2): Síguenos, si ya te estás imaginando esa noche.
+{'wav': 'd7dc22427f74d7df.wav', 'texto': '¿Tú a quién traerías? ¿Al Titán, a Marcélo, o al Guaje?', 'dur': 4.63, 'palabras': [('¿Tú', 0.0, 0.22), ('a', 0.22, 0.34), ('quién', 0.34, 0.46), ('traerías?', 0.46, 1.02), ('Al', 1.2, 1.38), ('titán,', 1.38, 1.86), ('a', 2.06, 2.1), ('Marcelo', 2.1, 2.68), ('o', 2.68, 2.82), ('al', 2.82, 2.92), ('guaje.', 2.92, 3.26)]}
+{'wav': '73e5a4c519129302.wav', 'texto': '¿A quién traerías: a Palermo, a Marcelo o a Villa?', 'dur': 3.83, 'palabras': [('¿A', 0.0, 0.2), ('quién', 0.2, 0.38), ('traerías?', 0.38, 1.02), ('¿A', 1.18, 1.28), ('Palermo,', 1.28, 1.72), ('a', 2.04, 2.08), ('Marcelo', 2.08, 2.64), ('o', 2.64, 2.78), ('a', 2.78, 2.88), ('Abía?', 2.88, 3.06)]}
+{'wav': 'ebf587644a58d7e9.wav', 'texto': 'Síguenos, si ya te estás imaginando esa noche.', 'dur': 3.06, 'palabras': [('Síguenos,', 0.0, 0.6), ('¡sí', 1.06, 1.22), ('ya', 1.22, 1.36), ('te', 1.36, 1.46), ('estás', 1.46, 1.72), ('imaginando', 1.72, 2.28), ('esa', 2.28, 2.4), ('noche!', 2.4, 2.58)]}
