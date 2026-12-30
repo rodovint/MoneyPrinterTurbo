@@ -1,0 +1,104 @@
+Frases con voz de Mui por generar: 5
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  50%|█████     | 3/6 [00:00<00:00,  4.34it/s]Fetching 6 files:  67%|██████▋   | 4/6 [00:00<00:00,  4.39it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:09<00:02,  2.85s/it]Fetching 6 files: 100%|██████████| 6/6 [00:21<00:00,  5.81s/it]Fetching 6 files: 100%|██████████| 6/6 [00:21<00:00,  3.64s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 73%|███████▎  | 25370624/34567143 [00:00<00:00, 253678055.59it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 285521220.65it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 31 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cola recortada: 4.84 s -> 3.13 s
+  toma 1: dur 3.13/4.08 s, pico 0.54, final x0.99, corte 0, plano 0.00, parecido 0.91 [Un 30 de diciembre como hoy, muchos lo dieron por acabado.] -> 5.24
+cola recortada: 5.20 s -> 5.20 s
+  toma 2: dur 5.20/4.08 s, pico 1.43, final x0.93, corte 0, plano 0.00, parecido 0.91 [Un 30 de diciembre como hoy. Muchos lo dieron por acabado.] -> 5.80
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.72 s -> 4.72 s
+  toma 3: dur 4.72/4.08 s, pico 1.07, final x0.74, corte 0, plano 0.34, parecido 0.91 [Un 30 de diciembre como hoy.  Muchos lo dieron por acabado.] -> 5.65
+cola recortada: 5.88 s -> 5.88 s
+  toma 4: dur 5.88/4.08 s, pico 0.88, final x0.43, corte 1, plano 0.00, parecido 0.91 [un 30 de diciembre como hoy muchos lo dieron por acabado.] -> 6.41
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.56 s -> 3.56 s
+  toma 5: dur 3.56/4.08 s, pico 0.27, final x0.68, corte 0, plano 0.00, parecido 0.91 [un 30 de diciembre como hoy, muchos lo dieron por acabado.] -> 4.48
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 5.24 s -> 3.91 s
+  toma 6: dur 3.91/4.08 s, pico 0.00, final x0.67, corte 0, plano 0.00, parecido 0.91 [un 30 de diciembre como hoy.  Muchos lo dieron por acabado.] -> 4.13
+ok (365 s, toma 6): Un treinta de diciembre como hoy, muchos lo dieron por acabado.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.00 s -> 3.99 s
+  toma 1: dur 3.99/4.56 s, pico 1.20, final x0.74, corte 0, plano 0.27, parecido 0.78 [Desde ese día metió 145 goles y ganó tres títulos.] -> 7.20
+cola recortada: 5.20 s -> 4.73 s
+  toma 2: dur 4.73/4.56 s, pico 1.71, final x0.77, corte 0, plano 0.33, parecido 0.78 [Desde ese día, metió 145 goles y ganó tres títulos.] -> 7.69
+cola recortada: 6.00 s -> 4.41 s
+  toma 3: dur 4.41/4.56 s, pico 1.12, final x0.61, corte 0, plano 0.00, parecido 0.78 [Desde ese día metió 145 goles y ganó tres títulos.] -> 6.76
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 5.08 s -> 3.97 s
+  toma 4: dur 3.97/4.56 s, pico 1.43, final x0.91, corte 0, plano 0.17, parecido 0.67 [Desde ese día, me echó 145 goles y ganó tres títulos.] -> 8.73
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.72 s -> 4.13 s
+  toma 5: dur 4.13/4.56 s, pico 1.25, final x0.84, corte 0, plano 0.35, parecido 0.78 [Desde ese día metió 145 goles y ganó tres títulos.] -> 7.30
+cola recortada: 5.72 s -> 4.37 s
+  toma 6: dur 4.37/4.56 s, pico 1.71, final x0.93, corte 0, plano 0.00, parecido 0.78 [Desde ese día metió 145 goles y ganó tres títulos.] -> 7.36
+ok (364 s, toma 3): Desde ese día metió ciento cuarenta y cinco goles, y ganó tres títulos.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.96 s -> 4.96 s
+  toma 1: dur 4.96/4.08 s, pico 2.38, final x1.02, corte 1, plano 0.00, parecido 0.70 [Pero esta semana, sentálo junto a Mbappé,  so tu algo que duele.] -> 10.93
+cola recortada: 5.80 s -> 4.05 s
+  toma 2: dur 4.05/4.08 s, pico 0.69, final x0.95, corte 0, plano 0.00, parecido 0.82 [Pero esta semana, sentado junto a Mbappé, soltó algo que huele.] -> 5.88
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.68 s -> 3.68 s
+  toma 3: dur 3.68/4.08 s, pico 0.86, final x0.74, corte 0, plano 0.01, parecido 0.82 [Pero esta semana, sentado junto en vape, soltó algo que duele.] -> 6.15
+cola recortada: 5.88 s -> 5.88 s
+  toma 4: dur 5.88/4.08 s, pico 1.58, final x0.51, corte 0, plano 0.00, parecido 0.82 [Pero esta semana, sentado junto en vape,  soltó algo que duele.] -> 7.20
+cola recortada: 5.20 s -> 5.20 s
+  toma 5: dur 5.20/4.08 s, pico 1.86, final x1.00, corte 0, plano 0.00, parecido 0.82 [Pero esta semana, sentado junto en MAPE, soltó algo que duele.] -> 7.85
+cola recortada: 5.40 s -> 5.37 s
+  toma 6: dur 5.37/4.08 s, pico 2.77, final x0.77, corte 0, plano 0.00, parecido 0.73 [Pero esta semana, sentados junto en vape, soltó algo que duele.] -> 9.36
+ok (363 s, toma 2): Pero esta semana, sentado junto a Embapé, soltó algo que duele.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.56 s -> 3.43 s
+  toma 1: dur 3.43/4.26 s, pico 1.02, final x1.00, corte 0, plano 0.19, parecido 0.91 [Síguenos para disfrutar a los gandes mientras sigan en la cancha.] -> 6.03
+cola recortada: 4.72 s -> 4.72 s
+  toma 2: dur 4.72/4.26 s, pico 2.12, final x0.67, corte 0, plano 0.17, parecido 1.00 [Síguenos para disfrutar a los grandes mientras sigan en la cancha.] -> 2.40
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.72 s -> 4.72 s
+  toma 3: dur 4.72/4.26 s, pico 2.12, final x0.77, corte 0, plano 0.04, parecido 1.00 [Síguenos para disfrutar a los grandes mientras sigan en la cancha.] -> 2.26
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.28 s -> 3.29 s
+  toma 4: dur 3.29/4.26 s, pico 0.54, final x1.01, corte 0, plano 0.37, parecido 1.00 [Síguenos para disfrutar a los grandes mientras sigan en la cancha.] -> 1.78
+cola recortada: 3.32 s -> 3.11 s
+  toma 5: dur 3.11/4.26 s, pico 1.03, final x0.61, corte 0, plano 0.00, parecido 1.00 [Síguenos para disfrutar a los grandes mientras sigan en la cancha.] -> 1.30
+cola recortada: 4.68 s -> 4.51 s
+  toma 6: dur 4.51/4.26 s, pico 1.97, final x0.80, corte 0, plano 0.25, parecido 1.00 [Síguenos para disfrutar a los grandes mientras sigan en la cancha.] -> 2.28
+ok (316 s, toma 5): Síguenos para disfrutar a los grandes mientras sigan en la cancha.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 2.60 s -> 2.55 s
+  toma 1: dur 2.55/2.76 s, pico 1.51, final x1.06, corte 0, plano 0.00, parecido 1.00 [¿Estás listo para un fútbol sin ellos dos?] -> 1.59
+cola recortada: 2.76 s -> 2.69 s
+  toma 2: dur 2.69/2.76 s, pico 1.78, final x1.07, corte 0, plano 0.35, parecido 1.00 [¿Estás listo para un fútbol sin ellos dos?] -> 2.16
+cola recortada: 2.48 s -> 2.37 s
+  toma 3: dur 2.37/2.76 s, pico 1.82, final x1.10, corte 0, plano 0.62, parecido 1.00 [¿Estás listo para un fútbol sin ellos dos?] -> 2.58
+cola recortada: 2.84 s -> 2.84 s
+  toma 4: dur 2.84/2.76 s, pico 2.20, final x0.34, corte 0, plano 0.00, parecido 1.00 [¿Estás listo para un fútbol sin ellos dos?] -> 2.22
+cola recortada: 3.12 s -> 3.12 s
+  toma 5: dur 3.12/2.76 s, pico 3.30, final x1.04, corte 0, plano 0.00, parecido 1.00 [¿Estás listo para un fútbol sin ellos dos?] -> 3.43
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 2.24 s -> 2.24 s
+  toma 6: dur 2.24/2.76 s, pico 1.49, final x1.22, corte 0, plano 0.27, parecido 1.00 [¿Estás listo para un fútbol sin ellos dos?] -> 1.95
+ok (241 s, toma 1): ¿Estás listo para un fútbol sin ellos dos?
+{'wav': '2438b27c08fc5c5c.wav', 'texto': 'Un 30 de diciembre como hoy, muchos lo dieron por acabado.', 'dur': 4.12, 'palabras': [('Un', 0.0, 0.24), ('30', 0.24, 0.56), ('de', 0.56, 0.82), ('diciembre', 0.82, 1.26), ('como', 1.26, 1.52), ('hoy,', 1.52, 1.84), ('muchos', 2.18, 2.64), ('lo', 2.64, 2.86), ('dieron', 2.86, 3.1), ('por', 3.1, 3.3), ('acabado.', 3.3, 3.82)]}
+{'wav': '5f4658d12ed3b3a9.wav', 'texto': 'Desde ese día metió 145 goles, y ganó 3 títulos.', 'dur': 4.64, 'palabras': [('Desde', 0.0, 0.32), ('ese', 0.32, 0.66), ('día', 0.66, 0.92), ('metió', 0.92, 1.3), ('145', 1.3, 2.36), ('goles', 2.36, 3.1), ('y', 3.1, 3.26), ('ganó', 3.26, 3.54), ('tres', 3.54, 3.72), ('títulos.', 3.72, 4.22)]}
+{'wav': '08b06068efef25d2.wav', 'texto': 'Pero esta semana, sentado junto a Mbappé, soltó algo que duele.', 'dur': 4.26, 'palabras': [('Pero', 0.0, 0.22), ('esta', 0.22, 0.46), ('semana,', 0.46, 0.9), ('sentado', 1.32, 1.78), ('junto', 1.78, 1.98), ('a', 1.98, 2.18), ('Mbappé,', 2.18, 2.68), ('soltó', 2.84, 3.16), ('algo', 3.16, 3.38), ('que', 3.38, 3.6), ('huele.', 3.6, 3.98)]}
+{'wav': '8f2ceb075df7c2a2.wav', 'texto': 'Síguenos para disfrutar a los grandes mientras sigan en la cancha.', 'dur': 3.27, 'palabras': [('Síguenos', 0.0, 0.46), ('para', 0.46, 0.7), ('disfrutar', 0.7, 1.16), ('a', 1.16, 1.26), ('los', 1.26, 1.34), ('grandes', 1.34, 1.66), ('mientras', 1.66, 2.04), ('sigan', 2.04, 2.46), ('en', 2.46, 2.54), ('la', 2.54, 2.64), ('cancha.', 2.64, 3.0)]}
+{'wav': '3632956b7e2cb43b.wav', 'texto': '¿Estás listo para un fútbol sin ellos 2?', 'dur': 2.68, 'palabras': [('¿Estás', 0.0, 0.48), ('listo', 0.48, 0.9), ('para', 0.9, 1.04), ('un', 1.04, 1.16), ('fútbol', 1.16, 1.56), ('sin', 1.56, 1.7), ('ellos', 1.7, 1.94), ('dos?', 1.94, 2.2)]}
