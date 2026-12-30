@@ -1,0 +1,85 @@
+Frases con voz de Mui por generar: 4
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  50%|█████     | 3/6 [00:00<00:00,  9.98it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:05<00:01,  1.33s/it]Fetching 6 files: 100%|██████████| 6/6 [00:11<00:00,  2.50s/it]Fetching 6 files: 100%|██████████| 6/6 [00:11<00:00,  1.90s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 69%|██████▉   | 23945216/34567143 [00:00<00:00, 239427271.42it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 259438921.18it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 22 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cola recortada: 6.04 s -> 6.04 s
+  toma 1: dur 6.04/3.96 s, pico 3.25, final x0.78, corte 0, plano 0.00, parecido 1.00 [Imagina que te bajan el sueldo a la mitad y tú dices que sí.] -> 3.78
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.56 s -> 3.56 s
+  toma 2: dur 3.56/3.96 s, pico 0.99, final x0.83, corte 1, plano 0.12, parecido 1.00 [Imagina que te bajan el sueldo a la mitad y tú dices que sí.] -> 2.21
+cola recortada: 5.92 s -> 5.92 s
+  toma 3: dur 5.92/3.96 s, pico 1.93, final x0.78, corte 1, plano 0.07, parecido 1.00 [Imagina que te bajan el sueldo a la mitad y tú dices que sí.] -> 3.49
+cola recortada: 5.80 s -> 5.80 s
+  toma 4: dur 5.80/3.96 s, pico 2.84, final x0.91, corte 0, plano 0.04, parecido 1.00 [Imagina que te bajan el sueldo a la mitad y tú dices que sí.] -> 3.34
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 5.20 s -> 5.20 s
+  toma 5: dur 5.20/3.96 s, pico 3.12, final x1.51, corte 0, plano 0.00, parecido 1.00 [Imagina que te bajan el sueldo a la mitad y tú dices que sí.] -> 10.06
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.36 s -> 3.36 s
+  toma 6: dur 3.36/3.96 s, pico 1.06, final x1.20, corte 1, plano 0.08, parecido 0.93 [Imagina que te bajen el sueldo a la mitad y tú dices que sí.] -> 9.00
+ok (381 s, toma 2): Imagina que te bajan el sueldo a la mitad, y tú dices que sí.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.60 s -> 4.53 s
+  toma 1: dur 4.53/3.42 s, pico 2.06, final x1.10, corte 0, plano 0.19, parecido 0.90 [Tenía propuestas de aquí y de afuera y la rechazó.] -> 8.44
+cola recortada: 5.08 s -> 4.07 s
+  toma 2: dur 4.07/3.42 s, pico 2.19, final x0.84, corte 0, plano 0.01, parecido 0.90 [Tenía propuestas de aquí y de afuera y la rechazó.] -> 6.59
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.04 s -> 3.04 s
+  toma 3: dur 3.04/3.42 s, pico 1.11, final x1.13, corte 1, plano 0.17, parecido 1.00 [Tenía propuestas de aquí y de afuera y las rechazó.] -> 4.43
+cola recortada: 5.04 s -> 5.04 s
+  toma 4: dur 5.04/3.42 s, pico 2.17, final x0.46, corte 1, plano 0.00, parecido 0.90 [Tenía propuestas de aquí y de afuera y la rechazó.] -> 7.84
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.16 s -> 3.16 s
+  toma 5: dur 3.16/3.42 s, pico 1.56, final x0.96, corte 1, plano 0.00, parecido 0.90 [Tenía propuestas de aquí y de afuera y la rechazó.] -> 6.84
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.44 s -> 3.44 s
+  toma 6: dur 3.44/3.42 s, pico 1.62, final x1.24, corte 1, plano 0.00, parecido 0.90 [Tenía propuestas de aquí y de afuera y la rechazó.] -> 10.15
+ok (327 s, toma 3): Tenía propuestas de aquí y de afuera, y las rechazó.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.72 s -> 4.43 s
+  toma 1: dur 4.43/3.42 s, pico 3.23, final x1.51, corte 0, plano 0.24, parecido 0.90 [Síguenos y crees en los que juegan por la camiseta.] -> 14.52
+cola recortada: 4.76 s -> 4.76 s
+  toma 2: dur 4.76/3.42 s, pico 2.64, final x1.34, corte 1, plano 0.00, parecido 0.80 [Síguenos y crees en los que cuigan por la camiseta.] -> 14.03
+cola recortada: 5.00 s -> 4.45 s
+  toma 3: dur 4.45/3.42 s, pico 2.45, final x0.78, corte 0, plano 0.50, parecido 0.90 [Síguenos y crees en los que juegan por la camiseta.] -> 7.45
+cola recortada: 5.00 s -> 5.00 s
+  toma 4: dur 5.00/3.42 s, pico 3.68, final x1.02, corte 1, plano 0.00, parecido 0.90 [Síguenos y crees en los que juegan por la camiseta.] -> 10.03
+cola recortada: 4.92 s -> 4.92 s
+  toma 5: dur 4.92/3.42 s, pico 2.96, final x0.44, corte 1, plano 0.00, parecido 0.90 [Síguenos y crees en los que juegan por la camiseta.] -> 8.60
+cola recortada: 2.92 s -> 2.83 s
+  toma 6: dur 2.83/3.42 s, pico 0.65, final x0.62, corte 0, plano 0.00, parecido 0.90 [Síguenos y crees en los que juegan por la camiseta.] -> 5.02
+ok (353 s, toma 6): Síguenos si crees en los que juegan por la camiseta.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 1.88 s -> 1.88 s
+  toma 1: dur 1.88/2.34 s, pico 0.54, final x1.05, corte 0, plano 0.67, parecido 1.00 [Tú harías lo mismo por tu equipo.] -> 1.41
+cola recortada: 3.32 s -> 3.32 s
+  toma 2: dur 3.32/2.34 s, pico 1.65, final x1.10, corte 1, plano 0.07, parecido 1.00 [Tu harías lo mismo por tu equipo.] -> 3.14
+cola recortada: 3.04 s -> 1.73 s
+  toma 3: dur 1.73/2.34 s, pico 1.14, final x1.34, corte 1, plano 0.41, parecido 1.00 [¿Tú harías lo mismo por tu equipo?] -> 2.81
+cola recortada: 3.84 s -> 3.84 s
+  toma 4: dur 3.84/2.34 s, pico 6.45, final x1.06, corte 0, plano 0.26, parecido 1.00 [Tú harías lo mismo por tu equipo.] -> 7.35
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 2.92 s -> 2.61 s
+  toma 5: dur 2.61/2.34 s, pico 1.94, final x0.69, corte 0, plano 0.27, parecido 1.00 [Tú harías lo mismo por tu equipo.] -> 2.32
+cola recortada: 2.96 s -> 2.96 s
+  toma 6: dur 2.96/2.34 s, pico 2.82, final x1.04, corte 0, plano 0.74, parecido 1.00 [tú harías lo mismo por tu equipo.] -> 3.83
+ok (272 s, toma 1): ¿Tú harías lo mismo por tu equipo?
+{'wav': '354dcbfa8a91bd3c.wav', 'texto': 'Imagina que te bajan el sueldo a la mitad, y tú dices que sí.', 'dur': 3.75, 'palabras': [('imagina', 0.0, 0.52), ('que', 0.52, 0.62), ('te', 0.62, 0.76), ('bajan', 0.76, 1.1), ('el', 1.1, 1.2), ('sueldo', 1.2, 1.58), ('a', 1.58, 1.66), ('la', 1.66, 1.72), ('mitad', 1.72, 2.04), ('y', 2.04, 2.62), ('tú', 2.62, 2.76), ('dices', 2.76, 3.06), ('que', 3.06, 3.24), ('sí', 3.24, 3.44)]}
+{'wav': 'e701d99682f3ac52.wav', 'texto': 'Tenía propuestas de aquí y de afuera, y las rechazó.', 'dur': 3.2, 'palabras': [('Tenía', 0.0, 0.34), ('propuestas', 0.34, 0.8), ('de', 0.8, 0.96), ('aquí', 0.96, 1.2), ('y', 1.2, 1.42), ('de', 1.42, 1.52), ('afuera', 1.52, 1.88), ('y', 1.88, 2.36), ('las', 2.36, 2.48), ('rechazó.', 2.48, 2.96)]}
+{'wav': '0d364a31c4b6be71.wav', 'texto': 'Síguenos si crees en los que juegan por la camiseta.', 'dur': 2.98, 'palabras': [('Síguenos', 0.0, 0.56), ('y', 0.56, 0.76), ('crees', 0.76, 1.14), ('en', 1.14, 1.28), ('los', 1.28, 1.38), ('que', 1.38, 1.52), ('juegan', 1.52, 1.88), ('por', 1.88, 2.02), ('la', 2.02, 2.14), ('camiseta.', 2.14, 2.68)]}
+{'wav': '1f238c322c86ed74.wav', 'texto': '¿Tú harías lo mismo por tu equipo?', 'dur': 1.98, 'palabras': [('Tú', 0.0, 0.2), ('harías', 0.2, 0.52), ('lo', 0.52, 0.66), ('mismo', 0.66, 0.86), ('por', 0.86, 1.14), ('tu', 1.14, 1.26), ('equipo.', 1.26, 1.56)]}
