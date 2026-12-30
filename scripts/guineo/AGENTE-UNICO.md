@@ -13,6 +13,7 @@ En SU PROPIO chat, separado del chat de trabajo "Agentes para Guineo y Juega Sob
 - La tarea queda APAGADA a propósito (con horario propio no arranca si la laptop está apagada). NUNCA borrarla: borrarla borraría también el chat del agente. La de nube (trig_01KXGuZaMzQFNU9Dhsm8BEnd) también sigue apagada.
 - Si el chat del agente se pierde: con la laptop encendida, lanzar otra vez esa tarea con el mismo encargo.
 - Los reels que Mui apruebe se producen en el chat del agente.
+- Traspaso (30/12, 14:10): Mui pidió en el chat de trabajo que las rondas NO lleguen ahí. La de 16:28 ya se quitó de ese chat. Las de 20:28, 6:28 y 12:28 siguen ahí solo como respaldo hasta que el chat del agente programe las 4 suyas con send_later. Apenas estén, borrar las 3 del chat de trabajo: trig_01TqFfsirsMdF428hd51C7bW, trig_01Fec6ULrNzfNP3N84truGGy y trig_01VgFqw6ss2vGzCyHRPK3PxT.
 
 ## Al empezar cada ronda, en este orden
 1. **Reprogramar esta misma ronda para mañana** con send_later (misma hora de Ecuador, mismo mensaje, mismo nombre, initiation human_request). Es lo PRIMERO: si se olvida, la ronda desaparece. Si falla, reintentar y, si sigue fallando, avisar a Mui.
