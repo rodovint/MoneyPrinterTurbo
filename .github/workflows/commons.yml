@@ -1,0 +1,30 @@
+name: Fotos y videos de Commons
+# Lanzar con inputs[pedido]=lotes/commons/<id>.json. Resultado: rama commons-out.
+on:
+  workflow_dispatch:
+    inputs:
+      pedido:
+        description: "Archivo del pedido (lotes/commons/<id>.json)"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: commons
+  cancel-in-progress: false
+jobs:
+  commons:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar y bajar
+        env:
+          PEDIDO: ${{ github.event.inputs.pedido }}
+        run: pip install -q requests && python3 scripts/guineo/commons.py "$PEDIDO"
+      - name: Guardar en la rama commons-out
+        run: |
+          mv commons-out /tmp/res
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan commons-out && git rm -rfq . >/dev/null
+          cp -r /tmp/res/. . && git add -A && git commit -qm "commons" && git push -f origin commons-out
