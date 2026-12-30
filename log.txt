@@ -1,0 +1,75 @@
+Frases con voz de Mui por generar: 4
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:00,  9.30it/s]Fetching 6 files:  50%|█████     | 3/6 [00:00<00:00,  3.57it/s]Fetching 6 files:  67%|██████▋   | 4/6 [00:00<00:00,  4.47it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:07<00:02,  2.44s/it]Fetching 6 files: 100%|██████████| 6/6 [00:18<00:00,  5.18s/it]Fetching 6 files: 100%|██████████| 6/6 [00:18<00:00,  3.13s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 30%|███       | 10493952/34567143 [00:00<00:00, 97791380.93it/s] 91%|█████████ | 31465472/34567143 [00:00<00:00, 159978744.65it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 160764281.11it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 26 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cola recortada: 5.36 s -> 5.36 s
+  toma 1: dur 5.36/3.54 s, pico 1.37, final x0.73, corte 0, plano 0.15, parecido 1.00 [El uruguayo que pidió Alfredo Arias habría dado el sí.] -> 2.03
+cola recortada: 5.20 s -> 3.33 s
+  toma 2: dur 3.33/3.54 s, pico 0.22, final x0.97, corte 0, plano 0.32, parecido 0.90 [en Uruguayo que pidió Alfredo Arias habría dado el sí.] -> 5.97
+cola recortada: 4.88 s -> 4.88 s
+  toma 3: dur 4.88/3.54 s, pico 2.11, final x0.86, corte 0, plano 0.30, parecido 0.80 [El urubayo que pidió Alfredo Arias había dado el sí.] -> 8.19
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.72 s -> 4.72 s
+  toma 4: dur 4.72/3.54 s, pico 1.56, final x1.26, corte 0, plano 0.32, parecido 0.60 [El uruguayo que vivió Alfredo Aria sabría dando el sí.] -> 13.56
+cola recortada: 5.04 s -> 5.04 s
+  toma 5: dur 5.04/3.54 s, pico 2.08, final x1.00, corte 0, plano 0.49, parecido 0.80 [En uruguayo que pidió Alfredo Arias había dado el sí.] -> 9.88
+cola recortada: 4.96 s -> 4.47 s
+  toma 6: dur 4.47/3.54 s, pico 1.71, final x0.92, corte 0, plano 0.14, parecido 1.00 [el uruguayo que pidió Alfredo Arias habría dado el sí.] -> 2.11
+ok (308 s, toma 1): El uruguayo que pidió Alfredo Arias habría dado el sí.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 5.00 s -> 5.00 s
+  toma 1: dur 5.00/3.48 s, pico 2.93, final x0.76, corte 1, plano 0.12, parecido 0.89 [Hablamos de Lucas de los Santos de 25 años.] -> 8.82
+cola recortada: 5.04 s -> 3.29 s
+  toma 2: dur 3.29/3.48 s, pico 2.13, final x0.71, corte 0, plano 0.00, parecido 0.89 [Hablamos de Lucas de los Santos de 25 años.] -> 6.52
+cola recortada: 4.64 s -> 2.89 s
+  toma 3: dur 2.89/3.48 s, pico 1.01, final x0.91, corte 0, plano 0.01, parecido 0.89 [Hablamos de Lucas de los Santos, de 25 años.] -> 5.52
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 2.92 s -> 2.89 s
+  toma 4: dur 2.89/3.48 s, pico 1.61, final x0.72, corte 0, plano 0.06, parecido 0.89 [Hablamos de Lucas de los Santos, de 25 años.] -> 6.17
+cola recortada: 4.76 s -> 4.76 s
+  toma 5: dur 4.76/3.48 s, pico 3.47, final x0.73, corte 0, plano 0.06, parecido 0.89 [Hablamos de Lucas de los Santos de 25 años.] -> 8.23
+cola recortada: 4.60 s -> 4.60 s
+  toma 6: dur 4.60/3.48 s, pico 1.76, final x0.66, corte 1, plano 0.00, parecido 0.89 [Hablamos de Lucas de los Santos de 25 años.] -> 7.41
+ok (287 s, toma 3): Hablamos de Lucas de los Santos, de veinticinco años.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 2.56 s -> 2.41 s
+  toma 1: dur 2.41/2.76 s, pico 1.89, final x0.81, corte 0, plano 0.11, parecido 1.00 [Síguenos para seguir el mercado sin humo.] -> 2.13
+cola recortada: 4.32 s -> 4.17 s
+  toma 2: dur 4.17/2.76 s, pico 1.79, final x0.70, corte 0, plano 0.35, parecido 1.00 [Síguenos para seguir el mercado sin humo.] -> 2.64
+cola recortada: 4.48 s -> 4.48 s
+  toma 3: dur 4.48/2.76 s, pico 4.97, final x1.33, corte 0, plano 0.00, parecido 1.00 [Síguenos para seguir el mercado sin humo.] -> 10.00
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 2.16 s -> 2.16 s
+  toma 4: dur 2.16/2.76 s, pico 0.52, final x0.55, corte 0, plano 0.00, parecido 1.00 [Síguenos para seguir el mercado sin humo.] -> 0.73
+cola recortada: 4.20 s -> 2.17 s
+  toma 5: dur 2.17/2.76 s, pico 0.92, final x0.77, corte 0, plano 0.01, parecido 1.00 [Síguenos para seguir el mercado sin humo.] -> 1.14
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 2.12 s -> 2.11 s
+  toma 6: dur 2.11/2.76 s, pico 1.09, final x0.84, corte 0, plano 0.15, parecido 1.00 [Síguenos para seguir el mercado sin humo.] -> 1.47
+ok (232 s, toma 4): Síguenos para seguir el mercado sin humo.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 3.08 s -> 2.61 s
+  toma 1: dur 2.61/2.82 s, pico 1.19, final x1.24, corte 0, plano 0.00, parecido 1.00 [¿Te convence un volante que no hizo goles?] -> 1.26
+cola recortada: 3.12 s -> 3.12 s
+  toma 2: dur 3.12/2.82 s, pico 0.99, final x0.71, corte 0, plano 0.00, parecido 1.00 [te convence un volante que no hizo goles.] -> 1.10
+cola recortada: 3.44 s -> 3.44 s
+  toma 3: dur 3.44/2.82 s, pico 1.59, final x0.66, corte 1, plano 0.06, parecido 1.00 [¿Te convence un volante que no hizo goles?] -> 2.87
+ok (112 s, toma 2): ¿Te convence un volante que no hizo goles?
+{'wav': 'a9624a1b20bafdea.wav', 'texto': 'El uruguayo que pidió Alfredo Arias habría dado el sí.', 'dur': 5.64, 'palabras': [('El', 0.0, 0.22), ('uruguayo', 0.22, 0.68), ('que', 0.68, 0.86), ('pidió', 0.86, 1.24), ('Alfredo', 1.24, 1.72), ('Arias', 1.72, 2.08), ('habría', 2.08, 2.4), ('dado', 2.4, 2.6), ('el', 2.6, 2.78), ('sí.', 2.78, 2.96)]}
+{'wav': 'd4dd8e4a5fa35d2c.wav', 'texto': 'Hablamos de Lucas de los Santos, de 25 años.', 'dur': 3.04, 'palabras': [('Hablamos', 0.0, 0.42), ('de', 0.42, 0.6), ('Lucas', 0.6, 0.82), ('de', 0.82, 1.06), ('los', 1.06, 1.16), ('Santos,', 1.16, 1.44), ('de', 1.62, 1.68), ('25', 1.68, 2.1), ('años.', 2.1, 2.54)]}
+{'wav': '3f45fc11af790a30.wav', 'texto': 'Síguenos para seguir el mercado sin humo.', 'dur': 2.27, 'palabras': [('Síguenos', 0.0, 0.56), ('para', 0.56, 0.78), ('seguir', 0.78, 1.0), ('el', 1.0, 1.18), ('mercado', 1.18, 1.54), ('sin', 1.54, 1.8), ('humo.', 1.8, 2.06)]}
+{'wav': '1a1072d8f4d8de33.wav', 'texto': '¿Te convence un volante que no hizo goles?', 'dur': 3.28, 'palabras': [('te', 0.0, 0.18), ('convence', 0.18, 0.7), ('un', 0.7, 0.8), ('volante', 0.8, 1.18), ('que', 1.18, 1.32), ('no', 1.32, 1.48), ('hizo', 1.48, 1.64), ('goles.', 1.64, 1.98)]}
