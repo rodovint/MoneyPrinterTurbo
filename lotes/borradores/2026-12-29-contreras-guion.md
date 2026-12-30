@@ -1,4 +1,4 @@
-# Guion · José Contreras y la propuesta de Barcelona SC (pedido de Mui, 29/12) — ESPERA SU OK
+# Guion · José Contreras y la propuesta de Barcelona SC (pedido de Mui, 29/12) — APROBADO POR MUI (portada A, voz clonada), ENTREGADO
 (~38 s, club barcelona, TikTok. Formato 70.) Voz: clon ec-v6 de Mui (1, 4, 6, 9, 10) + Andrea. Clips en lotes/privado/contreras/ (no van al repo).
 1 (mui) Este arquero ya se había despedido en el aeropuerto, con maletas y todo.
 2 Abrazos, carrito lleno y camiseta puesta: parecía el final.
@@ -15,3 +15,4 @@ Edición: 0–4 portada · 4–7 clip despedida (adios2 13,6–16,6; difuminar a
 Fuentes: Extra y Vistazo 29/12 (oferta, dato de Sergio Basantes; 36 partidos, 13 vallas), PrimerTiempo 19/12 y El Hoy 29/12 (Medellín, nacionalidad colombiana), Primicias (penal 90+6 a Edinson Mero, Guayaquil City 0-0, 15/03/2026), ESPN 07/12 (cita), El Futbolero 13/12 (aeropuerto).
 OJO: Extra se contradice (36 y 48 partidos): 36 son de LigaPro. El reel del 27/12 dijo 33 y 12 (FotMob). Nada oficial del club. Si se anuncia algo antes del jueves, cambiar 6 y 7.
 Créditos: video de Sergio Basantes; Zapping Sports / LigaPro.
+Recursos usados: clip del aeropuerto con el resto de personas difuminado, cifra con ficha, ventana TV (2), escudo en la revelación, cita, stickers flecha y alerta, dibujo bsc-hincha y franco-mesa. Armado final: 39,8 s; rótulos cambiados a "OTRO CLUB LLAMA", "OFERTA EN LA MESA" y "FALTA LA FIRMA".
