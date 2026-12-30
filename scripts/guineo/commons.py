@@ -16,7 +16,7 @@ for q in json.load(open(sys.argv[1])):
         i=(p.get('imageinfo') or [None])[0]
         if not i: continue
         m={k:re.sub('<[^>]+>','',str(x.get('value',''))).strip() for k,x in i.get('extmetadata',{}).items()};lic=m.get('LicenseShortName','')
-        if not OK.match(lic) or NO.search(lic) or (not v and i['width']<500) or (v and i.get('size',0)>150e6): continue
+        if not OK.match(lic) or NO.search(lic) or (not v and i['width']<500) or (v and i.get('size',0)>60e6): continue
         u=i['url'] if v else i.get('thumburl') or i['url'];ext=u.split('?')[0].rsplit('.',1)[-1].lower();f=f"{q['id']}-{n:02d}.{ext}"
         try: r=S.get(u,timeout=120);r.raise_for_status()
         except Exception as e: print('no bajó',p['title'],e);continue
