@@ -1,8 +1,19 @@
 {
- "fecha": "2026-12-30T12:30-05:00",
+ "fecha": "2026-12-30T13:24-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
+   {
+    "tema": "vinicius",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-30T07:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Santos goalkeeper Diogenes Vinicius da Silva dies after fatal speedboat accident in Brazil (Sky News)",
+     "Licensable picture: The Body Of Diogenes, Goalkeeper For Santos, Is Found Dead In Buzios, Rio De Janeiro. (Reuters Connect)"
+    ]
+   },
    {
     "tema": "multa",
     "volumen": "200+",
@@ -21,14 +32,14 @@
     "desde": "2026-12-30T04:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Goleiro Diógenes, do Santos, morre em acidente com lancha em Búzios (G1)",
-     "Marinha proíbe saída de barcos para passeios em Arraial do Cabo após acidente com lancha em Búzios (Tempo Real)"
+     "Empresário diz que Diógenes não sabia nadar e se jogou para salvar bebê: \"Ato de desespero e amor\" (ge)",
+     "Polícia diz que lancha de acidente que matou Diógenes não tinha coletes para todos (InfoMoney)"
     ]
    },
    {
     "tema": "jhegson méndez",
-    "volumen": "100+",
-    "volumen_min": 100,
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2026-12-30T03:50:00-08:00",
     "deporte_probable": true,
     "titulares": [
@@ -74,21 +85,21 @@
     "volumen": "500+",
     "volumen_min": 500,
     "desde": "2026-12-29T19:50:00-08:00",
-    "deporte_probable": true,
+    "deporte_probable": false,
     "titulares": [
-     "NBA: Houston Rockets at Los Angeles Lakers (Reuters Connect)",
-     "Luka Doncic discusses how quad felt in big night after returning from injury (Lakers Nation)"
+     "Jake LaRavia scores with 15 in 18 minutes of play (NBC Sports)",
+     "Jake LaRavia News: Efficient scoring in limited minutes (RotoWire)"
     ]
    },
    {
     "tema": "toque de queda",
-    "volumen": "2000+",
-    "volumen_min": 2000,
+    "volumen": "5000+",
+    "volumen_min": 5000,
     "desde": "2026-12-29T19:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Nuevo toque de queda regirá en seis provincias de Ecuador del 4 al 10 de enero de 2027 (El Universo)",
-     "¡2027 arranca con toque de queda! Manabí y otras provincias tendrán restricción total de madrugada (El Diario Ecuador)"
+     "¡2027 arranca con toque de queda! Manabí y otras provincias tendrán restricción total de madrugada (El Diario Ecuador)",
+     "Ministro Reimberg anuncia toque de queda en seis provincias del Ecuador en enero de 2027 (El Mercurio)"
     ]
    },
    {
@@ -101,20 +112,75 @@
      "¿Será feriado el 31 de diciembre en Ecuador? Esto se sabe del descanso de Año Nuevo (Ecuavisa)",
      "¿Es feriado el 31 de diciembre en Ecuador? (El Universo)"
     ]
-   },
-   {
-    "tema": "prisión",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-29T17:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "El actor mexicano Pablo Lyle cumple su sentencia en Estados Unidos y queda bajo custodia del ICE (El Diario Ecuador)",
-     "El actor Pablo Lyle ahora se encuentra bajo custodia de ICE (Telemundo Miami (51))"
-    ]
    }
   ],
   "US": [
+   {
+    "tema": "next gen honda cr-v spy",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-30T10:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "View Interior Photos of the 2027 Honda CR-V Hybrid Sport Touring (Car and Driver)",
+     "2028 Honda CR-V Spy Shots Hint at a Radical New Look (Autoblog)"
+    ]
+   },
+   {
+    "tema": "nato",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-30T09:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "The U.S. targeted Cuban drones. How sophisticated were the weapons? (CBS News)",
+     "Cuba’s Military Was Once Feared. Now It Struggles Just to Get Fuel. (The New York Times)"
+    ]
+   },
+   {
+    "tema": "donald trump shield of the americas",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-30T09:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Trump defends airstrike on Havana, vows to secure a ‘free Cuba’ and says Rubio has delivered U.S. terms — follow live updates (Yahoo)",
+     "FULL: Trump defends Cuba strikes at Shield of the Americas meeting (The Hill)"
+    ]
+   },
+   {
+    "tema": "eagles jalen hurts offseason future",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-30T09:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Eagles Slotted at No. 5 in 2027 NFL Draft, and ESPN Says It's an Ideal Time to Target a QB (Yahoo Sports)",
+     "Eagles' looming Jalen Hurts offseason decision seems more obvious each day (Inside the Iggles)"
+    ]
+   },
+   {
+    "tema": "dune 3 official release news",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-30T09:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "‘Dune: Part Three’ set to hit Chinese theaters despite backlash over Dalai Lama comment (NBC News)",
+     "'Dune: Part Three' Opening in China Despite Costume Controversy (Gizmodo)"
+    ]
+   },
+   {
+    "tema": "larry johnson ohio state",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-30T09:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Ohio State DL coach Larry Johnson retires, putting bow on stellar career (247Sports)",
+     "Larry Johnson Retiring After 13 Years as Ohio State’s Defensive Line Coach (Eleven Warriors)"
+    ]
+   },
    {
     "tema": "lily rose depp",
     "volumen": "1000+",
@@ -122,14 +188,14 @@
     "desde": "2026-12-30T09:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "‘Werwulf’ audiences flee theaters over horror film’s grisly scenes: ‘I could not stomach it’ (Page Six)",
-     "‘Evil Film’: Werwulf Viewers Debate if Movie Should’ve Gotten NC-17 Rating for NSFW Content (Yahoo)"
+     "‘Evil Film’: Werwulf Viewers Debate if Movie Should’ve Gotten NC-17 Rating for NSFW Content (Yahoo)",
+     "Werwulf Is Bleak, Brutal, and Beautiful (Jacobin)"
     ]
    },
    {
     "tema": "toledo vs michigan",
-    "volumen": "2000+",
-    "volumen_min": 2000,
+    "volumen": "5000+",
+    "volumen_min": 5000,
     "desde": "2026-12-30T09:00:00-08:00",
     "deporte_probable": true,
     "titulares": [
@@ -138,319 +204,281 @@
     ]
    },
    {
+    "tema": "kate middleton ring stack change",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2026-12-30T08:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Kate Middleton Makes a Major Change to Her $527K Ring Stack During Latest Appearance (InStyle)",
+     "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas? (People.com)"
+    ]
+   },
+   {
     "tema": "briggs cherry",
     "volumen": "2000+",
     "volumen_min": 2000,
     "desde": "2026-12-30T08:50:00-08:00",
-    "deporte_probable": true,
+    "deporte_probable": false,
     "titulares": [
-     "NFL Week 16 Quick Outs: Seahawks QB Sam Darnold has rediscovered his form (The New York Times)",
+     "Seahawks Show 'Competitive Stamina' On Way To Their Fourth Straight Win (Seattle Seahawks)",
      "JSN's performance helps lift Seahawks to win, hurting Rams' playoff hopes (ESPN)"
-    ]
-   },
-   {
-    "tema": "kate middleton ring stack change",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-30T08:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas? (People.com)",
-     "Kate Middleton Makes a Major Change to Her $527K Ring Stack During Latest Appearance (InStyle)"
-    ]
-   },
-   {
-    "tema": "carlos alcaraz",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T08:50:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "“They’re Both Going To Get Booed” – Fans In Disbelief Watching Carlos Alcaraz & Alexander Zverev Practice Ahead of Six Kings Slam Clash (Yahoo Sports)",
-     "+#√[WATCHLIvE@TV]ᴴᴰ*!]Riyadh Tennis 2026 – Alcaraz vs Zverev (tallahatchienews.ms)"
-    ]
-   },
-   {
-    "tema": "sheryl lee ralph",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T08:50:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Sheryl Lee Ralph Is 70! See the Emmy Award-Winning Actress’ Life and Career in Photos (People.com)",
-     "Sheryl Lee Ralph: Bio And Career Highlights (Bored Panda)"
-    ]
-   },
-   {
-    "tema": "michael schumacher",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T08:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate (Motorsport.com)",
-     "Michael Schumacher’s One-of-One 1994 Bugatti EB110 Super Sport Is Headed to Auction in Paris (Hypebeast)"
-    ]
-   },
-   {
-    "tema": "meghan markle news",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T08:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Meghan Markle Reveals Prince Harry Took Her to See Her Musical Idol, and She Had ‘Zero Chill’ (People.com)",
-     "Meghan Markle reveals which singer made her completely lose her cool (Yahoo)"
-    ]
-   },
-   {
-    "tema": "wilmerhale",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T08:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex (The New York Times)",
-     "China used lawyer to target US diplomats: Report (The Hawk)"
-    ]
-   },
-   {
-    "tema": "six kings slam",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-30T08:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Djokovic Dominates World No. 1 Zverev And Will Play For $6 Million Prize In Six Kings Slam Final (Forbes)",
-     "Six Kings Slam 2026 Bracket, Schedule, Prize Money and More for Tennis Exhibition (Bleacher Report)"
     ]
    }
   ],
   "ES": [
    {
-    "tema": "julián herranz cardenal",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T09:20:00-08:00",
-    "deporte_probable": false,
+    "tema": "alcaraz",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2026-12-30T10:10:00-08:00",
+    "deporte_probable": true,
     "titulares": [
-     "Condolencias del Papa: el cardenal Herranz, testigo de amor a la Iglesia (Vatican News)",
-     "Muere en Roma el cardenal español Julián Herranz, que trabajó para siete papas (El Mundo)"
+     "Djokovic Dominates World No. 1 Zverev And Will Play For $6 Million Prize In Six Kings Slam Final (Forbes)",
+     "How and Where To Watch Carlos Alcaraz vs Alexander Zverev at the Six Kings Slam? Start Time, Live Streaming, and More (Yahoo Sports)"
     ]
    },
    {
-    "tema": "giovanni baroni",
+    "tema": "carmen lomana",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-30T10:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Carmen Lomana protagonista de la broma de COOL por el Día de los Santos Inocentes con un bolso de cinco eur... (OkDiario)"
+    ]
+   },
+   {
+    "tema": "lindsay lohan",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-30T10:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "‘Count My Lies’ Starring Lindsay Lohan, Shailene Woodley & Kit Harrington Gets Hulu Release Date (Deadline)",
+     "Shailene Woodley’s Housemaid Replacement Officially Confirms Release Date (ScreenRant)"
+    ]
+   },
+   {
+    "tema": "sara carbonero",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-30T10:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Sara Carbonero y su hermana Irene, la imagen más emotiva de su Navidad en Corral de Almaguer: \"No sé si ella lo sabe\" (HOLA)",
+     "Sara Carbonero afronta su primera Navidad sin su madre: \"Volver a casa, al recuerdo de quienes, aun sin estar, siguen siendo hogar\" (20 Minutos)"
+    ]
+   },
+   {
+    "tema": "francisco cacho",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-30T10:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Lara Álvarez y Francisco Cacho, presentador del Tiempo de laSexta, rompen por sorpresa (HOLA)",
+     "Sale a la luz la ruptura de Lara Álvarez y Francisco Cacho, solo 20 días después de hacerse pública su relación: \"No habría terminado bien esta historia\" (Mundo Deportivo)"
+    ]
+   },
+   {
+    "tema": "luca de meo",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-30T10:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Gucci battles PR disaster after boss says top customers ‘milked like cows’ (The Guardian)",
+     "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows (BBC)"
+    ]
+   },
+   {
+    "tema": "six kings slam",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-30T09:50:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Alcaraz, preocupado por su rodilla a menos de un mes del Open de Australia: \"Espero que mejore\" (Eurosport)",
+     "Musetti elimina a Alcaraz del Six Kings Slams, el torneo de tenis con el botín más jugoso: 5,6 millones para el ganador (EL PAÍS)"
+    ]
+   },
+   {
+    "tema": "badalona",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-30T09:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Adiós a la AMB: Barcelona anexionará como barrios municipios como L’Hospitalet, Badalona o Santa Coloma para 2030 (Barcelona Secreta)",
+     "Badalona ampliará en enero el horario nocturno de dos bibliotecas municipales por los exámenes: estas son las fechas y horarios (Metrópoli Abierta)"
+    ]
+   },
+   {
+    "tema": "taiwan",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-30T09:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Pentagon warns China is gearing up for Taiwan (Politico)",
+     "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan (AP News)"
+    ]
+   },
+   {
+    "tema": "euro stoxx 50",
     "volumen": "100+",
     "volumen_min": 100,
-    "desde": "2026-12-30T09:20:00-08:00",
+    "desde": "2026-12-30T09:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "ON AIR - Lo Monaco: \"Napoli, andrei sul centrocampista 2009 Baroni del Talleres\" (Napoli Magazine)",
-     "Cuesta 25 M€: incluyen al FC Barcelona en la puja por una perla (Fichajes.com)"
-    ]
-   },
-   {
-    "tema": "exilio",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T09:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Ayuso aplaude el ataque de Trump a Cuba y Emilio Delgado responde llamándola \"cínica\" (El HuffPost)",
-     "El PSOE y la extrema izquierda calientan la calle tras la victoria de Feijóo con una manifestación por el a... (OkDiario)"
-    ]
-   },
-   {
-    "tema": "gadi eisenkot",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T09:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Israel’s new prime minister is living in a hotel because Netanyahu won’t vacate the official residence (CNN)",
-     "Netanyahu won’t vacate state-owned apartment after losing Israeli election (The Washington Post)"
-    ]
-   },
-   {
-    "tema": "paula echevarría",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-30T09:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Paula Echevarría, 49 años: «Odio el cardio, prefiero trabajar con pesas o máquinas; podría hacer sentadillas sin parar porque son muy eficaces» (The Objective)",
-     "El año en que descubrimos a Daniella, hija de David Bustamante y Paula Echevarría: independiente, apasionada de la lectura y sin prisa por enamorarse (HOLA)"
-    ]
-   },
-   {
-    "tema": "querella",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T09:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Más de 60 afectados preparan una querella colectiva en Málaga por la presunta estafa de 81EX (101TV)",
-     "La estafa piramidal con criptomonedas se desploma en Málaga: bloquean los fondos de las víctimas bajo amenazas (Málaga Hoy)"
-    ]
-   },
-   {
-    "tema": "anadolu efes - barça",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-30T08:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Anadolu Efes Euroleague'de Barcelona ile karşılaşacak: Euroleague'de Anadolu Efes çıkış arıyor | Basketbol Haberleri (GZT)",
-     "Mahalleye inen kurt kamerada (Akca Gazete)"
-    ]
-   },
-   {
-    "tema": "kering",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-30T08:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows (BBC)",
-     "Gucci battles PR disaster after boss says top customers ‘milked like cows’ (The Guardian)"
-    ]
-   },
-   {
-    "tema": "breogán - leyma coruña",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-30T08:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Río Breogán - Leyma Coruña: horario, dónde ver, bajas, estadísticas y pronósticos (Betfair)",
-     "Breo y Leyma despiden un dulce 2026 (La Voz de Galicia)"
-    ]
-   },
-   {
-    "tema": "star wars",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T08:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "50 Years Later, Marvel And Star Wars' First Big Comic Crossover Is Finally Weeks Away (ScreenRant)",
-     "‘Star Wars’ March 2027 Comics Preview: Doctor Doom Takes on Vader, Ezra Attempts the Impossible, and More (Star Wars News Net)"
+     "Starker Wochentag in Europa: Euro STOXX 50 bewegt sich zum Handelsende im Plus (Finanzen.net)",
+     "Handel in Europa: Zum Ende des Mittwochshandels Pluszeichen im STOXX 50 (finanzen.at)"
     ]
    }
   ],
   "AR": [
    {
-    "tema": "arresto",
+    "tema": "salta",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-30T10:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Una histórica ola de calor en el norte dejó al menos 50 muertos en Jujuy, Salta, Chaco y Tucumán (Clarin.com)",
+     "Hasta 55 grados de sensación térmica y 40 muertos: el impacto de la ola de calor extremo en el norte argentino (TN)"
+    ]
+   },
+   {
+    "tema": "diógenes santos",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-30T10:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Goleiro Diógenes, do Santos, morre em acidente com lancha em Búzios (G1)",
+     "Neymar posta homenagem emocionante a Diógenes e familiares mortos; vídeo (Terra)"
+    ]
+   },
+   {
+    "tema": "carlos robles actor",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-30T09:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": []
+   },
+   {
+    "tema": "argentina",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-30T09:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Milei bajo la mira por Cuba: la oposición pidió la ampliación del pedido de juicio político (Página|12)",
+     "Argentina respalda a EE.UU. en la ONU y reclama una \"transición democrática\" en Cuba (Infobae)"
+    ]
+   },
+   {
+    "tema": "farmacia",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-30T09:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "A partir del 1° de enero cambia la forma de retirar medicamentos del Pami (El Eco)",
+     "PAMI: qué hacer en la farmacia si falla el sistema al retirar medicamentos (Diario Río Negro)"
+    ]
+   },
+   {
+    "tema": "joseph culp",
     "volumen": "100+",
     "volumen_min": 100,
+    "desde": "2026-12-30T09:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie (IMDb)",
+     "Doctor Doom Actor Officially Calls for Shelved Fantastic Four Movie to Be Released (Polygon.com)"
+    ]
+   },
+   {
+    "tema": "papu gómez",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-30T09:50:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "La respuesta del Papu Gómez cuando le preguntaron si Nico Paz podría ser el heredero de Lionel Messi en la selección argentina (Infobae)",
+     "Papu Gómez habló sobre el heredero de Messi en la Selección argentina y fue contundente: “Es una palabra fuerte” (TN)"
+    ]
+   },
+   {
+    "tema": "río",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2026-12-30T09:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "El Niño, imparable en la Mesopotamia (Página|12)",
+     "El agua que arrasa (Revista Anfibia)"
+    ]
+   },
+   {
+    "tema": "josé elías",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2026-12-30T09:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "José Elías, exitoso empresario y presidente de Audax Renovables: “Conozco autónomos que han pasado más necesidad que muchos trabajadores” (El Cronista)"
+    ]
+   },
+   {
+    "tema": "arresto",
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2026-12-30T09:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
      "“Indignante”: el comunicado de Madres del Dolor tras la condena a “La Toretto” (Página|12)",
      "Dudas por una foto y polémica: los fiscales piden revocar el arresto domiciliario de la Toretto (Clarin.com)"
     ]
-   },
-   {
-    "tema": "río de la plata",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-30T09:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Alerta por crecida del Río de la Plata: anticipan una altura de 2,90 metros en la Región (Diario El Día de La Plata)",
-     "SHN activa alerta por crecida del Río de la Plata antes de que termine el año (Urgente24)"
-    ]
-   },
-   {
-    "tema": "vinicius diogenes",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-30T09:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Santos GK Diógenes dies after boating accident that killed 3 others (ESPN)",
-     "4 killed in tragic boating accident identified as pro goalkeeper, his infant son, his mother and the child’s nanny (KTLA)"
-    ]
-   },
-   {
-    "tema": "marchesin",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T08:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Independiente negocia por un goleador de River Plate y un arquero de Boca Juniors (Infobae)",
-     "Independiente busca reforzarse con jugadores de Boca y River (TN)"
-    ]
-   },
-   {
-    "tema": "máxima de los países bajos",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-30T08:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "EN BUSCA DE MAYORDOMO DE LA REINA MÁXIMA (América TV)",
-     "Máxima y Guillermo de Holanda buscan mayordomo: ofrecen más de 8.200 euros al mes por trabajar en palacio (Infobae)"
-    ]
-   },
-   {
-    "tema": "vagón",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2026-12-30T08:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Desprendieron un vagón del Belgrano Cargas en Santa Rosa de Lima y el tren debió detenerse (Sin Mordaza)",
-     "Peligroso episodio con el Belgrano Cargas en Santa Fe: el tren se detuvo porque desengancharon vagones (Aire de Santa Fe)"
-    ]
-   },
-   {
-    "tema": "álvaro montoro",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2026-12-30T08:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Napoli interested in Álvaro Montoro, Botafogo demand at least €16m - report (懂球帝)",
-     "River eye Álvaro Montoro, valued at €16m by Botafogo (Tu Futbolero)"
-    ]
-   },
-   {
-    "tema": "clima salta",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T08:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Clima en ciudad de Salta hoy: cuál es el pronóstico del tiempo para el 30 de diciembre de 2026 (La Nación)",
-     "Alerta amarilla por tormentas y fuertes vientos en Salta: qué zonas estarán afectadas en la previa de Año Nuev (El Tribuno)"
-    ]
-   },
-   {
-    "tema": "alvaro montoro",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T08:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Qué dijo Ponzio sobre el mercado de pases de River: \"Hay nombres que suenan...\" (Olé)",
-     "Un tucumano, un campeón del mundo y un ex Boca: los tres refuerzos que quiere Ponzio (La Gaceta)"
-    ]
-   },
-   {
-    "tema": "gta 6",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-30T08:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "A ‘GTA 6’ Patch Made Something Players Already Hate Even Worse (Forbes)",
-     "GTA 6 quietly adjusts relationship system as players brand the update 'disappointing' and 'wild work' (GAMINGbible)"
-    ]
    }
   ],
   "MX": [
+   {
+    "tema": "mongolia",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-30T09:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Eleven-year-old becomes Mongolia's top Buddhist leader (BBC)",
+     "US-born 11-year-old boy enthroned as new Mongolian spiritual leader (CNN)"
+    ]
+   },
+   {
+    "tema": "resolucion miscelanea fiscal 2027",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-30T09:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Resico amplía beneficios para 2027 e impulsa la formalidad (Gob MX)",
+     "SAT facilita fiscalización a pequeños contribuyentes (El Universal)"
+    ]
+   },
+   {
+    "tema": "paola santoy",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2026-12-30T09:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Apuntan indicios a que cuerpo hallado sería de fotógrafa (El Norte)",
+     "Hallan cuerpo de una mujer en un edificio en Monterrey (El Universal)"
+    ]
+   },
    {
     "tema": "fulham vs arsenal",
     "volumen": "100+",
@@ -458,7 +486,7 @@
     "desde": "2026-12-30T09:20:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Arsenal guaranteed to be without four players for Fulham as squad decided (Football London)",
+     "Preview: Fulham v Arsenal (Arsenal.com)",
      "\"I am the right man to turn Fulham's fortunes around\" (BeSoccer Livescore)"
     ]
    },
@@ -467,9 +495,9 @@
     "volumen": "200+",
     "volumen_min": 200,
     "desde": "2026-12-30T09:10:00-08:00",
-    "deporte_probable": false,
+    "deporte_probable": true,
     "titulares": [
-     "Novak Djokovic issues blunt response to Alexander Zverev doubters - 'Please end this debate' (Tennis365)",
+     "(LIVESTREAMs~TV!) Novak Djokovic vs Lorenzo Musetti Live Free Tennis Game 30, December 2026 (Steady)",
      "Licensable picture: Six Kings Slam (Reuters Connect)"
     ]
    },
@@ -497,8 +525,8 @@
    },
    {
     "tema": "hype fighting",
-    "volumen": "100+",
-    "volumen_min": 100,
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2026-12-30T08:50:00-08:00",
     "deporte_probable": true,
     "titulares": [
@@ -507,20 +535,9 @@
     ]
    },
    {
-    "tema": "normas de tránsito",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2026-12-30T08:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Artículo 48 del Reglamento de Tránsito | Sancionarán a los conductores que circulen con parabrisas, ventanas o espejos cubiertos (El Cronista)",
-     "Por disposición del Reglamento de Tránsito, multarán a los conductores que no permitan la incorporación de otros autos a los carriles laterales en Edomex (El Cronista)"
-    ]
-   },
-   {
     "tema": "america vs santos",
-    "volumen": "1000+",
-    "volumen_min": 1000,
+    "volumen": "2000+",
+    "volumen_min": 2000,
     "desde": "2026-12-30T08:30:00-08:00",
     "deporte_probable": true,
     "titulares": [
@@ -529,36 +546,14 @@
     ]
    },
    {
-    "tema": "vinicius da silva",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2026-12-30T08:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Luto en el fútbol mundial: murió Diógenes, arquero del Santos, tras accidente de lancha (ESPN México)",
-     "Desaparece Diógenes Vinicius, compañero de Neymar: Tuvo accidente en lancha y su bebé murió (El Financiero)"
-    ]
-   },
-   {
-    "tema": "kevin feige",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2026-12-30T08:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Kevin Feige Explains The MCU’s New “Canon Map” Ahead Of Franchise Reset (ScreenRant)",
-     "Marvel Studios Has a Solution to All Those MCU Plot Holes But It’s Already Too Late (ComicBook.com)"
-    ]
-   },
-   {
-    "tema": "salario minimo 2027",
+    "tema": "normas de tránsito",
     "volumen": "1000+",
     "volumen_min": 1000,
-    "desde": "2026-12-30T08:00:00-08:00",
+    "desde": "2026-12-30T08:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Salario mínimo y ajuste de jornada laboral meterán presión en 2027, estima Canacintra en Puebla (Yahoo)",
-     "Sube el salario mínimo y cae la pobreza. ¿Qué quedó del dogma neoliberal? ¬ RADICALES (Sin Embargo)"
+     "Artículo 48 del Reglamento de Tránsito | Sancionarán a los conductores que circulen con parabrisas, ventanas o espejos cubiertos (El Cronista)",
+     "Por disposición del Reglamento de Tránsito, multarán a los conductores que no permitan la incorporación de otros autos a los carriles laterales en Edomex (El Cronista)"
     ]
    }
   ]
