@@ -1,0 +1,94 @@
+Frases con voz de Mui por generar: 5
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  50%|█████     | 3/6 [00:00<00:00, 11.61it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:12<00:02,  2.94s/it]Fetching 6 files: 100%|██████████| 6/6 [00:20<00:00,  4.29s/it]Fetching 6 files: 100%|██████████| 6/6 [00:20<00:00,  3.38s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 98%|█████████▊| 33832960/34567143 [00:00<00:00, 338262178.28it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 339167868.27it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 29 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cola recortada: 5.96 s -> 5.96 s
+  toma 1: dur 5.96/3.78 s, pico 4.03, final x0.49, corte 0, plano 0.00, parecido 1.00 [Este árbitro de Machala parece actor de teatro. Escúchalo.] -> 4.61
+cola recortada: 5.60 s -> 5.60 s
+  toma 2: dur 5.60/3.78 s, pico 2.57, final x0.45, corte 1, plano 0.00, parecido 1.00 [Este árbitro de Machala parece actor de teatro. Escúchalo.] -> 4.05
+cola recortada: 5.56 s -> 5.53 s
+  toma 3: dur 5.53/3.78 s, pico 3.96, final x1.31, corte 0, plano 0.00, parecido 1.00 [Este árbitro de Machala parece actor de teatro. Escúchalo.] -> 8.60
+cola recortada: 5.16 s -> 5.16 s
+  toma 4: dur 5.16/3.78 s, pico 1.42, final x0.83, corte 1, plano 0.24, parecido 0.95 [Este árbitro de Machala parece actor de teatro. Escúchalo.  Escúchalo.] -> 6.65
+cola recortada: 5.64 s -> 4.75 s
+  toma 5: dur 4.75/3.78 s, pico 2.42, final x0.59, corte 0, plano 0.00, parecido 1.00 [Este árbitro de Machala parece actor de teatro. Escúchalo.] -> 2.67
+cola recortada: 4.88 s -> 4.88 s
+  toma 6: dur 4.88/3.78 s, pico 2.77, final x0.98, corte 1, plano 0.35, parecido 1.00 [Este árbitro de Machala parece actor de teatro. Escúchalo.] -> 4.68
+ok (463 s, toma 5): Este árbitro de Machala parece actor de teatro. Escúchalo.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 2.64 s -> 2.45 s
+  toma 1: dur 2.45/2.94 s, pico 0.67, final x0.76, corte 0, plano 0.41, parecido 0.78 [Goyo ya tiene el álbum del mundial de Totti.] -> 6.91
+cola recortada: 2.84 s -> 2.69 s
+  toma 2: dur 2.69/2.94 s, pico 1.31, final x0.83, corte 0, plano 0.38, parecido 0.78 [Goyo la tiene el álbum del mundial del tutti.] -> 7.45
+cola recortada: 2.44 s -> 2.27 s
+  toma 3: dur 2.27/2.94 s, pico 0.77, final x1.10, corte 0, plano 0.88, parecido 0.44 [Goyou ha tenido el álbum del mundial de Tutti.] -> 14.20
+cola recortada: 2.72 s -> 2.55 s
+  toma 4: dur 2.55/2.94 s, pico 0.60, final x0.77, corte 0, plano 0.39, parecido 0.78 [Goyo ella tiene el álbum del mundial del tutti.] -> 6.79
+cola recortada: 2.88 s -> 2.87 s
+  toma 5: dur 2.87/2.94 s, pico 0.60, final x0.73, corte 0, plano 0.42, parecido 1.00 [Goyo ya tiene el álbum del mundial del Tuti.] -> 1.05
+cola recortada: 2.92 s -> 2.45 s
+  toma 6: dur 2.45/2.94 s, pico 0.97, final x0.85, corte 0, plano 0.47, parecido 0.78 [Goyoy ya tiene el álbum del mundial del tutti.] -> 8.28
+ok (305 s, toma 5): Goyo ya tiene el álbum del Mundial del Tuti.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.12 s -> 4.12 s
+  toma 1: dur 4.12/3.30 s, pico 3.22, final x0.98, corte 0, plano 0.24, parecido 0.89 [¿Quién sale con este goacero? Los amigos de Nati.] -> 8.31
+cola recortada: 4.08 s -> 2.97 s
+  toma 2: dur 2.97/3.30 s, pico 0.58, final x1.03, corte 0, plano 0.33, parecido 1.00 [¿Quién sale con este aguacero?  Los amigos de Nati.] -> 1.83
+cola recortada: 4.28 s -> 4.28 s
+  toma 3: dur 4.28/3.30 s, pico 1.73, final x1.11, corte 1, plano 0.00, parecido 1.00 [¿Quién sale con este aguacero? Los amigos de Nati.] -> 4.87
+cola recortada: 4.36 s -> 4.36 s
+  toma 4: dur 4.36/3.30 s, pico 2.26, final x0.43, corte 1, plano 0.00, parecido 1.00 [¿Quién sale con este aguacero?  Los amigos de Nati.] -> 3.59
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 2.76 s -> 2.76 s
+  toma 5: dur 2.76/3.30 s, pico 0.54, final x1.04, corte 0, plano 0.13, parecido 0.95 [¿Quién sale con este aguacero?  ¡Por los amigos de Nati!] -> 5.40
+cola recortada: 4.52 s -> 2.89 s
+  toma 6: dur 2.89/3.30 s, pico 0.23, final x1.00, corte 0, plano 0.27, parecido 0.89 [¿Quién sale con este aguacero? Los amigos de Natti.] -> 5.44
+ok (364 s, toma 2): ¿Quién sale con este aguacero? Los amigos de Nati.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 5.28 s -> 5.13 s
+  toma 1: dur 5.13/3.18 s, pico 3.68, final x0.85, corte 0, plano 0.00, parecido 1.00 [En la casa de Edita, la lluvia entró sin permiso.] -> 4.29
+cola recortada: 5.88 s -> 3.27 s
+  toma 2: dur 3.27/3.18 s, pico 1.13, final x1.05, corte 0, plano 0.00, parecido 1.00 [En la casa de Edita, la lluvia entró sin permiso.] -> 2.18
+cola recortada: 4.52 s -> 2.85 s
+  toma 3: dur 2.85/3.18 s, pico 1.01, final x0.86, corte 0, plano 0.13, parecido 1.00 [En la casa de Edita, la lluvia entró sin permiso.] -> 1.24
+cola recortada: 5.44 s -> 5.44 s
+  toma 4: dur 5.44/3.18 s, pico 2.02, final x0.64, corte 1, plano 0.00, parecido 1.00 [En la casa de Edita, la lluvia entró sin permiso.] -> 3.73
+cola recortada: 5.56 s -> 5.56 s
+  toma 5: dur 5.56/3.18 s, pico 3.57, final x0.57, corte 0, plano 0.00, parecido 1.00 [En la Casa de Edita, la lluvia entró sin permiso.] -> 4.32
+cola recortada: 5.60 s -> 5.60 s
+  toma 6: dur 5.60/3.18 s, pico 1.17, final x0.62, corte 1, plano 0.00, parecido 0.90 [En la casa de Rita, la lluvia entró sin permiso.] -> 7.14
+ok (465 s, toma 3): En la casa de Edita, la lluvia entró sin permiso.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 2.64 s -> 2.53 s
+  toma 1: dur 2.53/3.18 s, pico 0.00, final x0.75, corte 0, plano 0.32, parecido 0.84 [Y el ser grabó al pasajero más tranquilo del año.] -> 5.42
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.96 s -> 2.75 s
+  toma 2: dur 2.75/3.18 s, pico 0.00, final x0.86, corte 0, plano 0.61, parecido 0.89 [Y Lisette grabó al pasajero más tranquilo del año.] -> 5.08
+cola recortada: 4.84 s -> 2.81 s
+  toma 3: dur 2.81/3.18 s, pico 0.64, final x0.77, corte 0, plano 0.40, parecido 0.89 [Y Lisette grabó al pasajero más tranquilo del año.] -> 5.49
+cola recortada: 5.20 s -> 4.47 s
+  toma 4: dur 4.47/3.18 s, pico 3.32, final x0.55, corte 0, plano 0.00, parecido 0.89 [Y Lisette grabó al pasajero más tranquilo del año.] -> 8.06
+cola recortada: 5.04 s -> 5.04 s
+  toma 5: dur 5.04/3.18 s, pico 0.00, final x0.36, corte 1, plano 0.00, parecido 0.89 [Y Lisette grabó al pasajero más tranquilo del año.] -> 5.92
+cola recortada: 4.88 s -> 2.91 s
+  toma 6: dur 2.91/3.18 s, pico 0.37, final x0.74, corte 0, plano 0.31, parecido 0.89 [Y Licep grabó al pasajero más tranquilo del año.] -> 5.10
+ok (402 s, toma 2): Y Lisét grabó al pasajero más tranquilo del año.
+{'wav': '3ab068dc5119fba3.wav', 'texto': 'Este árbitro de Machala parece actor de teatro. Escúchalo.', 'dur': 5.0, 'palabras': [('Este', 0.0, 0.3), ('árbitro', 0.3, 0.72), ('de', 0.72, 0.82), ('Machala', 0.82, 1.2), ('parece', 1.2, 1.52), ('actor', 1.52, 1.88), ('de', 1.88, 2.08), ('teatro.', 2.08, 2.52), ('Escúchalo.', 2.7, 3.22)]}
+{'wav': 'ac918ec525465b5e.wav', 'texto': 'Gollo ya tiene el álbum del Mundial del Tuti.', 'dur': 3.02, 'palabras': [('Goyo', 0.0, 0.36), ('ya', 0.36, 0.58), ('tiene', 0.58, 0.82), ('el', 0.82, 1.02), ('álbum', 1.02, 1.24), ('del', 1.24, 1.44), ('Mundial', 1.44, 1.8), ('del', 1.8, 1.96), ('Tuti.', 1.96, 2.36)]}
+{'wav': 'fa6a296e25cd12bf.wav', 'texto': '¿Quién sale con este aguacero? Los amigos de Nathy.', 'dur': 3.13, 'palabras': [('¿Quién', 0.0, 0.34), ('sale', 0.34, 0.54), ('con', 0.54, 0.82), ('este', 0.82, 1.08), ('aguacero?', 1.08, 1.6), ('Los', 1.88, 1.98), ('amigos', 1.98, 2.3), ('de', 2.3, 2.5), ('Nati.', 2.5, 2.86)]}
+{'wav': '9be614f5422a1ef4.wav', 'texto': 'En la casa de Editha, la lluvia entró sin permiso.', 'dur': 3.0, 'palabras': [('En', 0.0, 0.22), ('la', 0.22, 0.32), ('casa', 0.32, 0.56), ('de', 0.56, 0.78), ('Edita,', 0.78, 1.14), ('la', 1.38, 1.46), ('lluvia', 1.46, 1.82), ('entró', 1.82, 2.12), ('sin', 2.12, 2.24), ('permiso.', 2.24, 2.74)]}
+{'wav': 'c0302aa40340a47a.wav', 'texto': 'Y Liseth grabó al pasajero más tranquilo del año.', 'dur': 2.9, 'palabras': [('Y', 0.0, 0.18), ('Lisette', 0.18, 0.54), ('grabó', 0.54, 0.88), ('al', 0.88, 0.96), ('pasajero', 0.96, 1.5), ('más', 1.5, 1.66), ('tranquilo', 1.66, 2.18), ('del', 2.18, 2.32), ('año.', 2.32, 2.56)]}
