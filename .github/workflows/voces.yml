@@ -1,0 +1,33 @@
+name: Voces de reels (en paralelo)
+# 30/12: voz clonada + Andrea de varios reels A LA VEZ. Cada id = lotes/voces/<id>.json; sale en la rama voces-out-<id>.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'Lista JSON de ids, ej. ["a","b"]'
+        required: true
+permissions:
+  contents: write
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(inputs.ids) }}
+    env:
+      ID: ${{ matrix.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && uv sync --frozen
+      - run: bash scripts/guineo/voces_reel.sh "$ID" 2>&1 | tee /tmp/log.txt
+      - if: always()
+        run: |
+          mkdir -p /tmp/res && cp /tmp/log.txt /tmp/res/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan "voces-out-$ID" && git rm -rfq . >/dev/null
+          cp -r /tmp/res/. . && git add -f $(ls -A /tmp/res) && git commit -qm "voces $ID [skip ci]"
+          git push -f origin "voces-out-$ID"
