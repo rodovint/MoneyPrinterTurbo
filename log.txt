@@ -1,0 +1,85 @@
+Frases con voz de Mui por generar: 5
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:00,  9.40it/s]Fetching 6 files:  50%|█████     | 3/6 [00:00<00:00,  4.24it/s]Fetching 6 files:  67%|██████▋   | 4/6 [00:00<00:00,  4.97it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:15<00:04,  4.88s/it]Fetching 6 files: 100%|██████████| 6/6 [00:22<00:00,  5.63s/it]Fetching 6 files: 100%|██████████| 6/6 [00:22<00:00,  3.73s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 21%|██        | 7323648/34567143 [00:00<00:00, 71158279.51it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 195487557.16it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 31 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cola recortada: 5.76 s -> 5.76 s
+  toma 1: dur 5.76/4.08 s, pico 3.25, final x0.95, corte 0, plano 0.00, parecido 1.00 [Uno de estos tres se pondría la camiseta de Barcelona en enero.] -> 3.66
+cola recortada: 5.00 s -> 3.39 s
+  toma 2: dur 3.39/4.08 s, pico 0.00, final x0.94, corte 0, plano 0.25, parecido 1.00 [Uno de estos tres se pondría la camiseta de Barcelona en enero.] -> 0.42
+cola recortada: 5.20 s -> 5.20 s
+  toma 3: dur 5.20/4.08 s, pico 2.16, final x1.21, corte 0, plano 0.04, parecido 1.00 [Uno de estos tres se pondría la camiseta de Barcelona en enero.] -> 5.46
+ok (157 s, toma 2): Uno de estos tres se pondría la camiseta de Barcelona en enero.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.12 s -> 3.21 s
+  toma 1: dur 3.21/3.84 s, pico 0.84, final x0.93, corte 0, plano 0.26, parecido 1.00 [Pero el favorito metió un gol de cabeza desde media cancha.] -> 1.27
+cola recortada: 4.36 s -> 3.01 s
+  toma 2: dur 3.01/3.84 s, pico 0.00, final x0.89, corte 0, plano 0.46, parecido 1.00 [pero el favorito metió un gol de cabeza desde media cancha.] -> 0.68
+cola recortada: 3.72 s -> 3.72 s
+  toma 3: dur 3.72/3.84 s, pico 1.10, final x0.93, corte 0, plano 0.00, parecido 1.00 [Pero el favorito metió un gol de cabeza desde media cancha.] -> 1.13
+cola recortada: 5.00 s -> 5.00 s
+  toma 4: dur 5.00/3.84 s, pico 2.64, final x0.41, corte 0, plano 0.00, parecido 1.00 [Pero el favorito metió un gol de cabeza desde media cancha.] -> 2.94
+cola recortada: 4.64 s -> 4.64 s
+  toma 5: dur 4.64/3.84 s, pico 0.00, final x0.84, corte 1, plano 0.12, parecido 0.91 [Pero el favorito metió un gol de cabeza desde Melia Cancha.] -> 5.42
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.44 s -> 2.89 s
+  toma 6: dur 2.89/3.84 s, pico 0.00, final x0.89, corte 0, plano 0.49, parecido 1.00 [Pero el favorito metió un gol de cabeza desde media cancha.] -> 0.74
+ok (253 s, toma 2): Pero el favorito metió un gol de cabeza desde media cancha.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 5.60 s -> 3.85 s
+  toma 1: dur 3.85/3.96 s, pico 0.89, final x1.03, corte 0, plano 0.00, parecido 0.82 [La barra está alta. Por aquí pasaron Ronaldinho, Cacá y Agüero.] -> 6.90
+cola recortada: 4.88 s -> 3.35 s
+  toma 2: dur 3.35/3.96 s, pico 0.11, final x1.10, corte 0, plano 0.00, parecido 0.82 [La barra está alta, por aquí pasaron Ronaldinho, Cacá y Agüero.] -> 7.13
+cola recortada: 5.40 s -> 5.40 s
+  toma 3: dur 5.40/3.96 s, pico 1.82, final x0.37, corte 1, plano 0.00, parecido 0.82 [La bar está alta. Por aquí pasaron Ronaldinho, Cacá y Agüero.] -> 8.37
+cola recortada: 5.00 s -> 3.53 s
+  toma 4: dur 3.53/3.96 s, pico 0.17, final x0.67, corte 0, plano 0.12, parecido 0.91 [La vara está alta, por aquí pasaron Ronaldinho, Cacá y Agüero.] -> 4.49
+cola recortada: 5.44 s -> 4.07 s
+  toma 5: dur 4.07/3.96 s, pico 0.48, final x0.56, corte 0, plano 0.00, parecido 0.82 [La bar está alta. Por aquí pasaron Ronaldinho, Cacá y Agüero.] -> 5.69
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.52 s -> 4.01 s
+  toma 6: dur 4.01/3.96 s, pico 0.04, final x0.71, corte 0, plano 0.11, parecido 0.82 [La barra está alta, por aquí pasaron Ronaldinho, Cacá y Agüero.] -> 5.35
+ok (299 s, toma 4): La vara está alta: por aquí pasaron Ronaldiño, Kaká y Agüero.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 2.44 s -> 2.41 s
+  toma 1: dur 2.41/3.00 s, pico 0.24, final x0.91, corte 0, plano 0.25, parecido 0.57 [Sigue nociado, estás imaginando esa noche.] -> 9.83
+cola recortada: 4.44 s -> 4.44 s
+  toma 2: dur 4.44/3.00 s, pico 3.18, final x0.79, corte 0, plano 0.00, parecido 0.62 [Sigue no siga, te estás imaginando esa noche.] -> 12.16
+cola recortada: 4.12 s -> 4.07 s
+  toma 3: dur 4.07/3.00 s, pico 3.57, final x0.88, corte 0, plano 0.35, parecido 1.00 [Síguenos, sí, ya te estás imaginando esa noche.] -> 4.28
+cola recortada: 5.12 s -> 5.12 s
+  toma 4: dur 5.12/3.00 s, pico 4.06, final x0.67, corte 0, plano 0.00, parecido 0.59 [Sigue no siga te estás imaginando esa noche todo.] -> 13.71
+cola recortada: 4.24 s -> 4.24 s
+  toma 5: dur 4.24/3.00 s, pico 2.07, final x0.35, corte 1, plano 0.00, parecido 0.88 [Síguenos y ya te estás imaginando esa noche.] -> 7.98
+cola recortada: 4.56 s -> 2.51 s
+  toma 6: dur 2.51/3.00 s, pico 0.72, final x1.05, corte 0, plano 0.53, parecido 1.00 [Síguenos si ya te estás imaginando esa noche.] -> 2.45
+ok (269 s, toma 6): Síguenos si ya te estás imaginando esa noche.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.52 s -> 3.13 s
+  toma 1: dur 3.13/3.30 s, pico 1.37, final x1.07, corte 0, plano 0.00, parecido 1.00 [¿A quién traerías al titán, a Marcelo o al guaje?] -> 1.42
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.80 s -> 3.41 s
+  toma 2: dur 3.41/3.30 s, pico 1.51, final x0.66, corte 0, plano 0.19, parecido 1.00 [¿A quién traerías? Al titán, a Marcelo o al guaje.] -> 1.74
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.40 s -> 3.37 s
+  toma 3: dur 3.37/3.30 s, pico 1.16, final x0.95, corte 0, plano 0.00, parecido 1.00 [¿A quién traerías al titán, a Marcelo o al guaje?] -> 1.18
+ok (130 s, toma 3): ¿A quién traerías: al Titán, a Marcelo o al Guaje?
+{'wav': '5f3891f64b73d6b7.wav', 'texto': '1 de estos 3 se pondría la camiseta de Barcelona en enero.', 'dur': 3.57, 'palabras': [('Uno', 0.0, 0.28), ('de', 0.28, 0.44), ('estos', 0.44, 0.66), ('tres', 0.66, 0.94), ('se', 0.94, 1.12), ('pondría', 1.12, 1.54), ('la', 1.54, 1.66), ('camiseta', 1.66, 2.18), ('de', 2.18, 2.32), ('Barcelona', 2.32, 2.68), ('en', 2.68, 2.94), ('enero.', 2.94, 3.26)]}
+{'wav': 'ae93a7f3485ab6d3.wav', 'texto': 'Pero el favorito metió un gol de cabeza desde media cancha.', 'dur': 3.17, 'palabras': [('Pero', 0.0, 0.24), ('el', 0.24, 0.36), ('favorito', 0.36, 0.78), ('metió', 0.78, 1.1), ('un', 1.1, 1.2), ('gol', 1.2, 1.36), ('de', 1.36, 1.48), ('cabeza', 1.48, 1.9), ('desde', 1.9, 2.16), ('media', 2.16, 2.44), ('cancha.', 2.44, 2.9)]}
+{'wav': 'a1042c4facbdbb9b.wav', 'texto': 'La vara está alta: por aquí pasaron Ronaldinho, Kaká y Agüero.', 'dur': 3.72, 'palabras': [('La', 0.0, 0.18), ('vara', 0.18, 0.38), ('está', 0.38, 0.62), ('alta,', 0.62, 0.94), ('por', 1.08, 1.18), ('aquí', 1.18, 1.38), ('pasaron', 1.38, 1.76), ('Ronaldinho,', 1.76, 2.36), ('Cacá', 2.6, 2.94), ('y', 2.94, 3.04), ('Agüero.', 3.04, 3.4)]}
+{'wav': '911893833f6c1baa.wav', 'texto': 'Síguenos si ya te estás imaginando esa noche.', 'dur': 2.64, 'palabras': [('Síguenos', 0.0, 0.6), ('y', 0.6, 0.82), ('ya', 0.82, 0.94), ('te', 0.94, 1.02), ('estás', 1.02, 1.2), ('imaginando', 1.2, 1.8), ('esa', 1.8, 1.92), ('noche.', 1.92, 2.12)]}
+{'wav': '53602ef64750150c.wav', 'texto': '¿A quién traerías: al Titán, a Marcelo o al Guaje?', 'dur': 3.55, 'palabras': [('¿A', 0.0, 0.2), ('quién', 0.2, 0.36), ('traerías', 0.36, 0.94), ('al', 0.94, 1.22), ('titán?', 1.22, 1.74), ('Amárselo', 2.22, 2.62), ('o', 2.62, 2.74), ('al', 2.74, 2.86), ('guaje.', 2.86, 3.22)]}
