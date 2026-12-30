@@ -7,8 +7,12 @@
 
 Nunca volver a repartir esto en dos tareas ni amarrarlo a la laptop. Nunca pedirle a Mui que la encienda para poder trabajar.
 
-## Dónde vive
-En el chat "Agentes para Guineo y Juega Sobrino". Ese chat funciona con la laptop apagada y la ve cuando está encendida (comprobado el 28, 29 y 30/12). Las tareas programadas sueltas no sirven: la de nube no ve la laptop y la de laptop no arranca con ella apagada. Por eso las 2 quedaron apagadas (trig_01KXGuZaMzQFNU9Dhsm8BEnd y trig_01DTg9CDNTd9dGpobCkxX1Mg). No reactivarlas.
+## Dónde vive (corregido por Mui el 30/12, 13:56: "el agente es aparte")
+En SU PROPIO chat, separado del chat de trabajo "Agentes para Guineo y Juega Sobrino". En el chat de trabajo no se hacen rondas.
+- Cómo funciona: la tarea "Guineo · Temas, tendencias y reels (con laptop)" (trig_01DTg9CDNTd9dGpobCkxX1Mg) se lanzó UNA vez, con la laptop encendida. Eso abrió el chat del agente. Desde ahí el propio chat se programa cada ronda con send_later, que llega con la laptop encendida o apagada.
+- La tarea queda APAGADA a propósito (con horario propio no arranca si la laptop está apagada). NUNCA borrarla: borrarla borraría también el chat del agente. La de nube (trig_01KXGuZaMzQFNU9Dhsm8BEnd) también sigue apagada.
+- Si el chat del agente se pierde: con la laptop encendida, lanzar otra vez esa tarea con el mismo encargo.
+- Los reels que Mui apruebe se producen en el chat del agente.
 
 ## Al empezar cada ronda, en este orden
 1. **Reprogramar esta misma ronda para mañana** con send_later (misma hora de Ecuador, mismo mensaje, mismo nombre, initiation human_request). Es lo PRIMERO: si se olvida, la ronda desaparece. Si falla, reintentar y, si sigue fallando, avisar a Mui.
