@@ -36,7 +36,7 @@ En el chat "Agentes para Guineo y Juega Sobrino". Ese chat funciona con la lapto
    a. Los que mande Mui en el chat.
    b. Laptop encendida: buzón `claude-descargas\cola\` (modos y detalles en RECURSOS.md). Mostrarle cada clip en el chat.
    c. `git ls-files | grep -E "\.(mp4|webm|mov)$"`: `lotes/videos/`, `lotes/img/*/video/`, `lotes/publicados/`. Mirar el clip antes de usarlo: que sea del jugador, club y partido del que se habla. Un clip de otro partido se rotula como archivo, con fecha.
-   d. Wikimedia Commons: videos y fotos con licencia libre, con crédito.
+   d. Wikimedia Commons con la Action "Fotos y videos de Commons" (ver RECURSOS.md): videos y fotos con licencia libre, con crédito.
    e. Dibujos de Cloudflare, gráficos y recreación animada, presentada como recreación.
 3. Reel de gol, atajada o jugada sin su clip: recreación animada + clip o foto de archivo, y decirle a Mui en una línea que falta el original. Si la laptop se enciende antes de entregar, bajar el original y ponerlo.
 4. Clips de terceros recién bajados: nunca al repo público ni a sus Actions (`lotes/privado/<id>/` y `lotes/privado-<id>.json`, en .git/info/exclude).
