@@ -17,6 +17,17 @@ def bg(k):
             for i in range(-3,6): x=i*300;dd.polygon([(x,H),(x+110,H),(x+900,0),(x+790,0)],fill=(255,255,255,13))
             im.alpha_composite(d);lg=LOGO.resize((900,900));lg.putalpha(lg.getchannel('A').point(lambda q:int(q*.16)));im.alpha_composite(lg,(90,510));_b[k]=np.array(im.convert('RGB'))
     return _b[k]
+# 30/12: nada de fondo liso; detrás de escudos, marcadores y números va el clip del club, desenfocado y teñido
+FX=dict(ecu=('ldubot',134.4,.8),bsc=('bsccor',456.6,.4),ldu=('ldubot',134.6,.8),idv=('idv22',387,.5),bot=('bot24',203.2,.6),bra=('fla25',216.6,.7),lan=('lanus25',28.75,.5),fla=('fla25',216.6,.7),boc=('boca26',60,.5))
+FM={('bsc','cor'):('bsccor',443.2,.8),('ldu','bot'):('ldubot',114.9,.45),('ldu','sao'):('ldu3pal',517.6,.5),('bsc','bot'):('bsccor',456.6,.4),('bot','psg'):('psg',8.0,.65),('san','bot'):('santos',642.4,.6),('ecu','bra'):('ldu23',731.6,.4),('idv','sao'):('idv22',124.4,.75)}
+class Fv:      # fondo vivo: se pide con [i]
+    def __init__(s,base,fx,n):
+        s.b=base;s.f=None
+        if fx:
+            k,ts,cx=fx;s.f=[cv2.GaussianBlur(x,(0,0),2.6) for x in frames(k,ts,min(n,75)/FPS,(270,480),.5,cclip(k,cx,9/16))]
+    def __getitem__(s,i):
+        if s.f is None: return s.b
+        return cv2.addWeighted(cv2.resize(s.f[min(i,len(s.f)-1)],(W,H),interpolation=cv2.INTER_CUBIC),.62,s.b,.38,-22)
 def fit(t,size,col=YEL,maxw=1000,**k): return txt(wrap(t,size,maxw),size,col,maxw+20,st=9,**k)
 def chrome(c=0):
     im=Image.new('RGBA',(W,H),(0,0,0,0));d=ImageDraw.Draw(im);f=INT(34);t='INFORME ESPECIAL';w=int(d.textlength(t,font=f))+60
@@ -27,9 +38,9 @@ def cclip(c,cx,asp):
     r=CLI[c][1] or (0,0,1280,720);x,y,w,h=r;nw=min(w,int(h*asp)//2*2);return (int(x+(w-nw)*cx),y,nw,h)
 WY=790;WH_=900
 def s_w(fr,o,d,p):      # clip en ventana + titular debajo
-    c=p['c'];cr=cclip(c,p.get('cx',.5),W/WH_);fs=frames(c,p['ts'],d,(W,WH_),p.get('spd',1),cr);col=COL[p['col']];b=bg(p.get('bg',p['col']));hd=txt([p['h']],p.get('size',128),p.get('hc',YEL),1010,st=9);cs=[cre(k,190) for k in p.get('cr','').split()];cd=cred(CLI[c][0])
+    c=p['c'];cr=cclip(c,p.get('cx',.5),W/WH_);fs=frames(c,p['ts'],d,(W,WH_),p.get('spd',1),cr);col=COL[p['col']];b=bg(p.get('bg',p['col']));hd=txt([p['h']],p.get('size',128),p.get('hc',YEL),1010,st=9);cs=[cre(k,190) for k in p.get('cr','').split()];cd=cred(CLI[c][0]);BV=Fv(b,(c,p['ts'],p.get('cx',.5)),int(round(d*FPS)))
     for i,im in enumerate(fs):
-        t=i/FPS;f=zoom(b,1+.05*t/d);z=1+.10*t/d
+        t=i/FPS;f=zoom(BV[i],1+.05*t/d);z=1+.10*t/d
         if t>d*.55 and p.get('punch',1): z*=1.15
         y0=WY-WH_//2;f[y0-14:y0+WH_+14]=col;f[y0:y0+WH_]=zoom(im,z)
         for j,a in enumerate(cs): put(f,a,130+j*205,y0+130,max(0,pop(t,.1+.1*j)))
@@ -47,32 +58,32 @@ def s_d(fr,o,d,p):      # gancho partido: 2 clips lado a lado (arriba/abajo) con
         put(f,ca,W-24-ca.shape[1]/2,290);put(f,cb,W-24-cb.shape[1]/2,y2+40);yield f
 def s_m(fr,o,d,p):      # marcador: siempre los 2 escudos
     a,b=bg(p['a']),bg(p['b']);f0=np.where((np.arange(H)[:,None]*.25+np.arange(W)[None,:]<540+240)[...,None],a,b).astype(np.uint8);A,Bc=cre(p['a'],380),cre(p['b'],380);n=txt([p['m']],250,YEL,560,st=0);hd=fit(p['h'],110,WH);sb=fit(p['s'],50,WH,font=INT) if p.get('s') else None
-    pl=Image.new('RGBA',(520,320),(0,0,0,0));ImageDraw.Draw(pl).rounded_rectangle([4,4,515,315],36,fill=BLK,outline=YEL,width=8);pl=rgba(pl)
+    pl=Image.new('RGBA',(520,320),(0,0,0,0));ImageDraw.Draw(pl).rounded_rectangle([4,4,515,315],36,fill=BLK,outline=YEL,width=8);pl=rgba(pl);BV=Fv(f0,p.get('fx') or FM.get((p['a'],p['b'])),o)
     for i in range(o):
-        t=i/FPS;f=zoom(f0,1+.06*t/d);u=eo(t,0,.28);put(f,A,265-(1-u)*600,560);put(f,Bc,815+(1-u)*600,560);s=max(0,pop(t,.22))*(1+.05*t/d);put(f,pl,540,960,s);put(f,n,540,960,s);put(f,hd,540,1240,1,eo(t,.3,.15))
+        t=i/FPS;f=zoom(BV[i],1+.06*t/d);u=eo(t,0,.28);put(f,A,265-(1-u)*600,560);put(f,Bc,815+(1-u)*600,560);s=max(0,pop(t,.22))*(1+.05*t/d);put(f,pl,540,960,s);put(f,n,540,960,s);put(f,hd,540,1240,1,eo(t,.3,.15))
         if sb is not None: put(f,sb,540,1390,1,eo(t,.42,.15))
         yield np.roll(f,7*(-1)**i,0) if .38<t<.52 else f
 def s_c(fr,o,d,p):      # 1-3 escudos + titular
-    b=bg(p['bg']);ks=p['cr'].split();S={1:560,2:430,3:320}[len(ks)];cs=[cre(k,S) for k in ks];hd=fit(p['h'],130,p.get('hc',WH));sb=fit(p['s'],50,WH,font=INT) if p.get('s') else None;gap={1:0,2:500,3:345}[len(ks)]
+    b=bg(p['bg']);ks=p['cr'].split();S={1:560,2:430,3:320}[len(ks)];cs=[cre(k,S) for k in ks];hd=fit(p['h'],130,p.get('hc',WH));sb=fit(p['s'],50,WH,font=INT) if p.get('s') else None;gap={1:0,2:500,3:345}[len(ks)];BV=Fv(b,p.get('fx') or FX.get(p['bg']),o)
     for i in range(o):
-        t=i/FPS;f=zoom(b,1+.08*t/d)
+        t=i/FPS;f=zoom(BV[i],1+.08*t/d)
         for j,c in enumerate(cs): put(f,c,540+(j-(len(cs)-1)/2)*gap,720,max(0,pop(t,.09*j))*(1+.06*t/d))
         x,y,s,al=entra(p['e'],max(0,t-.08),540,1100+hd.shape[0]/2);put(f,hd,x,y,s,al)
         if sb is not None: put(f,sb,540,1090+hd.shape[0]+sb.shape[0]/2,1,eo(t,.35,.2))
         yield f
 def s_n(fr,o,d,p):      # número que cuenta
-    b=bg(p['bg']);cs=[cre(k,330) for k in p.get('cr','').split()];hd=fit(p['h'],110,WH);v=p['v']
+    b=bg(p['bg']);cs=[cre(k,330) for k in p.get('cr','').split()];hd=fit(p['h'],110,WH);v=p['v'];BV=Fv(b,p.get('fx') or FX.get(p['bg']),o)
     for i in range(o):
-        t=i/FPS;f=zoom(b,1+.06*t/d);u=eo(t,0,min(.7,d*.45));q=int(round(v*u));a=txt([p.get('f','{}').format(q)],420,YEL,1000,st=12)
+        t=i/FPS;f=zoom(BV[i],1+.06*t/d);u=eo(t,0,min(.7,d*.45));q=int(round(v*u));a=txt([p.get('f','{}').format(q)],420,YEL,1000,st=12)
         for c in cs: put(f,c,540,480,max(0,pop(t,.05)))
         put(f,a,540,900,1+.12*max(0,1-abs(t-min(.7,d*.45))/.12));put(f,hd,540,1240,1,eo(t,.15,.2));yield f
 def s_r(fr,o,d,p):      # 8 temporadas en 2 filas de 4
     b=bg(p['bg']);dat=RA if p.get('dat')=='A' else RS;hd=fit(p['h'],p.get('size',140),p.get('hc',YEL));C=[];hi=p.get('hi',[])
     for j,(a,k) in enumerate(dat):
         im=Image.new('RGBA',(240,330),(0,0,0,0));dr=ImageDraw.Draw(im);on=j in hi;dr.rounded_rectangle([4,4,235,325],26,fill=(YEL if on else (12,46,26))+(255,),outline=BLK if on else GV,width=6);c=Image.fromarray(cre(k,165));im.alpha_composite(c,(120-c.width//2,120-c.height//2));dr.text((120,280),a,font=ANT(64),fill=BLK if on else WH,anchor='mm');C.append(rgba(im))
-    de=p.get('de',0);g=min(.13,d*.55/max(1,8-de))
+    de=p.get('de',0);g=min(.13,d*.55/max(1,8-de));BV=Fv(b,p.get('fx') or FX.get(p['bg']),o)
     for i in range(o):
-        t=i/FPS;f=zoom(b,1+.05*t/d)
+        t=i/FPS;f=zoom(BV[i],1+.05*t/d)
         for j,c in enumerate(C):
             u=1 if j<de else eo(t,(j-de)*g,.2);x=165+(j%4)*250;y=560+(j//4)*350
             if u>0: put(f,c,x,y-(1-u)*700,(1+.05*np.sin(t*7)) if j in hi and t>.2 else 1)
@@ -130,10 +141,10 @@ CORTOS=dict(
   (1188,w('santos',639.6,'A SEGUNDA DIVISIÓN','bot',cr='bot',cx=.5,hc=WHT)),
   (1195,n(732,'DÍAS','bot','bot')),
   (1201,w('bot24',183.6,'DE LA CIMA...','bot',cx=.5),w('santos',642.4,'...AL DESCENSO','bot',cx=.6,hc=WHT)),
-  (1209,w('textor',300,'LAS DEUDAS','red',cx=.5) if 0 else c('bot','LAS DEUDAS','red')),
+  (1209,w('textor',300,'LAS DEUDAS','red',cx=.5) if 0 else c('bot','LAS DEUDAS','red',fx=('textor',300,.5))),
   (1215,w('textor',501,'PLANTEL DESARMADO','bot',cr='bot',cx=.75,hc=WHT)),
   (1219,w('textor',67.4,'PERDIÓ EL CONTROL','bot',cr='bot',cx=.6)),
-  (1236,c('bot','LA LECCIÓN','red',hc=YEL)),
+  (1236,c('bot','LA LECCIÓN','red',hc=YEL,fx=('santos',642.4,.6))),
   (1240,w('bot24',196.8,'EL DINERO TE SUBE','bot',cx=.6)),
   (1244,w('santos',579.0,'NO TE SOSTIENE','bot',cx=.3,hc=WHT)),
   ('cola',q('¿ES LA PEOR CAÍDA DE UN CAMPEÓN?','Peor fue la de…'),l('para más historias que parecen inventadas'))]),
@@ -141,7 +152,7 @@ CORTOS=dict(
   (659,dd(('fla25',216.6,.7),('ldu23',731.6,.4),'LA COPA QUE BRASIL NO DOMINA','ecu')),
   (664,r('8 LIBERTADORES SEGUIDAS','bra',dat='A',hi=[],size=120)),
   (671,w('lanus25',28.75,'¿Y LA SUDAMERICANA?','lan',cx=.5,spd=.4)),
-  (674,r('SOLO 1','liga',de=8,hi=[2],size=190),c('cap','ATHLETICO PARANAENSE','cap')),
+  (674,r('SOLO 1','liga',fx=('lanus25',28.75,.5),de=8,hi=[2],size=190),c('cap','ATHLETICO PARANAENSE','cap',e='golpe')),
   (681,r('¡ECUADOR, 3!','ecu',de=8,hi=[0,3,4],size=180)),
   (684,w('idv19',467.8,'IDV, 2019','idv',cr='idv',cx=.6),w('idv22',386,'IDV, 2022','idv',cr='idv',cx=.5)),
   (691,w('ldu23',701.4,'LIGA, 2023','ldu',cr='ldu',cx=.5),w('ldu23',731.6,'CAMPEONES','ldu',cr='ldu',cx=.3)),
@@ -149,7 +160,7 @@ CORTOS=dict(
   (704,w('idv22',124.4,'NO LOS ESQUIVÓ','idv',cx=.75)),
   (708,m('idv','2-0','sao','FINAL DE 2022','Copa Sudamericana'),w('idv22',105.0,'¡GOL DEL VALLE!','idv',cr='idv',cx=.2,punch=0)),
   (723,w('ldu23',643.6,'LOS PENALES','ldu',cx=.95,punch=0),c('ldu','LIGA, CAMPEÓN','ldu',s='ante Fortaleza, final de 2023')),
-  (1461,w('golesldu',228.6,'¿Y LA LIBERTADORES?','ldu',cx=.5),c('ldu bsc idv','¿QUIÉN LA LEVANTA?','ecu',hc=YEL)),
+  (1461,w('golesldu',228.6,'¿Y LA LIBERTADORES?','ldu',cx=.5),c('ldu bsc idv','¿QUIÉN LA LEVANTA?','ecu',hc=YEL,e='golpe')),
   (1471,w('lib08',457.8,'LA ÚNICA: LIGA 2008','ldu',cx=.5,cr='ldu',size=115)),
   (1474,q('¿CUÁL Y POR QUÉ?','El próximo campeón será…')),
   ('cola',l('para más informes como este'))]))
@@ -170,7 +181,7 @@ def arma(id):
         assert y>x,(x,y,s)
         for j,z in enumerate(s): SHT.append((x+(y-x)*j//len(s),x+(y-x)*(j+1)//len(s),z))
     return C,v,pal,fin,tot,SHT
-E_=['golpe','der','caida','pop','izq','sube']
+E_=['golpe','der','caida','pop','izq','der']
 def fila(C,pal):
     if 'fila' not in C: return None
     ts=[next(z[2] for z in pal if z[0]==k) for k in C['gana']];on=[cre(k,92) for k in C['fila']];t0=next(z[2] for z in pal if z[0]==909);t1=next(z[2] for z in pal if z[0]==1075)
@@ -211,7 +222,7 @@ def render(id,ver=False):
     for g in G:
         if X and len(g)==1 and g[0][2]-X[-1][-1][3]<.25 and X[-1][-1][1][-1] not in '.?!:' and len(' '.join(x[1] for x in X[-1]+g))<=30: X[-1]+=g
         else: X.append(g)
-    ass=subs.H.replace('PlayResX: 1920','PlayResX: 1080').replace('PlayResY: 1080','PlayResY: 1920').replace('Anton,72,','Anton,84,').replace(',80,80,24,1',',60,60,330,1').replace('1,6,0,2,','1,7,0,2,')
+    ass=subs.H.replace('PlayResX: 1920','PlayResX: 1080').replace('PlayResY: 1080','PlayResY: 1920').replace('Anton,72,','Anton,128,').replace(',80,80,24,1',',50,50,300,1').replace('1,6,0,2,','1,9,0,2,')
     tab=[]
     for i,g in enumerate(X):
         a_=max(0,g[0][2]);b_=min(g[-1][3]+.25,X[i+1][0][2]) if i+1<len(X) else fin;t=' '.join(x[1] for x in g);tab.append((a_,t));ass+=f"Dialogue: 0,{subs.ts(a_)},{subs.ts(b_)},D,,0,0,0,,{{\\fad(50,0)}}{t}\n"

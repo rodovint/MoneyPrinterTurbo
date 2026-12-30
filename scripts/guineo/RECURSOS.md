@@ -1053,3 +1053,8 @@ Del manual de ganchos: las ideas abstractas se hacen visibles. En vez de escribi
 - **El clon:** "ya" + vocal se evita; "Emelec", "Orense" y "Fuerza Amarilla" van con Andrea; "algo que duele" suena "algo que huele": decir "una frase que duele". Una lista con dos puntos al final ("¿A quién traerías: al…?") sale mal: partirla en 2 preguntas.
 - **Clips:** un jugador se identifica por número y nombre en la camiseta, nunca por parecido (León es el 27 de Emelec; el del gesto en 170 s del Emelec–Orense no es él). De los Santos es el 24 de Defensor.
 - **Repo público:** las portadas hechas con cuadros de clips de terceros van a `lotes/privado/`, nunca a `lotes/img/`.
+
+## Cortos de informes (30/12/2026, informe Brasil)
+- Nada de fondo liso: detrás de escudos, marcadores, números y ventanas va el clip del club desenfocado y teñido (clase `Fv` en `scripts/guineo/informe-brasil/cortos.py`). Subtítulos a tamaño 128. Los titulares nunca entran desde abajo: cruzan los subtítulos.
+- (Mui) Los textos de los cortos llevan SIEMPRE el enlace del informe en las 3 redes. En Shorts y TikTok el enlace no se puede tocar: usar además "Video relacionado" en Studio y nombrar el informe.
+- Antes de armar cortos o promocionar un informe, comprobar que el video PUBLICADO sea la versión corregida (bajarlo con el buzón en modo `baja` y compararlo cuadro por cuadro). El 29/12 se publicó la versión con errores 25 min antes de que llegara la corregida: por eso una versión no se envía hasta terminar la auditoría.
