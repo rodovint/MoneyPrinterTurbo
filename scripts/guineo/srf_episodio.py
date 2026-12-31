@@ -338,7 +338,7 @@ def main(cfg_path, out):
                                "-map", "[v]", "-map", "[an]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                                "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out])
     else:
-        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", cuerpo, "-af", "loudnorm=I=-14:TP=-1.5", "-c:v", "copy",
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", cuerpo, "-af", "loudnorm=I=-14:TP=-1.5,pan=stereo|c0=c0|c1=c0", "-c:v", "copy",  # 31/12: dos canales (iPhone)
                                "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out])
     print(f"listo: {out} · {total + 13.6:.1f} s aprox.")
 
