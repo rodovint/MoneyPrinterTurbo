@@ -1058,3 +1058,12 @@ Del manual de ganchos: las ideas abstractas se hacen visibles. En vez de escribi
 - Nada de fondo liso: detrás de escudos, marcadores, números y ventanas va el clip del club desenfocado y teñido (clase `Fv` en `scripts/guineo/informe-brasil/cortos.py`). Subtítulos a tamaño 128. Los titulares nunca entran desde abajo: cruzan los subtítulos.
 - (Mui) Los textos de los cortos llevan SIEMPRE el enlace del informe en las 3 redes. En Shorts y TikTok el enlace no se puede tocar: usar además "Video relacionado" en Studio y nombrar el informe.
 - Antes de armar cortos o promocionar un informe, comprobar que el video PUBLICADO sea la versión corregida (bajarlo con el buzón en modo `baja` y compararlo cuadro por cuadro). El 29/12 se publicó la versión con errores 25 min antes de que llegara la corregida: por eso una versión no se envía hasta terminar la auditoría.
+
+## Lecciones de los 4 reels del 31/12/2026 (agente único)
+- Portada con cara: los ojos a y≈900 (no 1000); más abajo, el subtítulo (y 1170) tapa la boca o el mentón.
+- Fondo de la ventana TV en reels de Barcelona SC: teñir con ámbar (190,140,0), no con negro (quedaba todo negro).
+- Clips de partido con marcador en la esquina: si el resultado todavía no se revela, zoom ≥ 1,28 y centro bajo para dejarlo fuera de cuadro.
+- Cierre con 2 o 3 protagonistas: franjas horizontales apiladas (y 262–1120) con el nombre en cada una; las verticales dejan huecos borrosos.
+- Entrevista de BSC TV a Larriera (YouTube 3W79kR-xN3Y): él es el de la DERECHA, suéter mostaza.
+- Hincapié campeón con el Arsenal (YouTube 3s4V2HcPPx0): recibe la medalla en 111–117 s y sale con la bandera de Ecuador en 1.031–1.036 s.
+- El clon dice "Racing" casi como "Gasin": mejor que esa frase la diga Andrea.
