@@ -61,6 +61,24 @@ def transcribir(v, modelo):
     return pal
 
 
+def ajustar_inicios(v, pal):
+    """Whisper alarga hacia atrás la primera palabra después de una pausa (se come la respiración: "Se" de 0,0 a 0,8 s).
+    Se corre el inicio de esas palabras al primer momento en que de verdad suena la voz."""
+    n = int(0.01 * S)
+    rms = np.array([np.sqrt(np.mean(v[i:i + n] ** 2)) for i in range(0, len(v) - n, n)])
+    umbral = 0.18 * np.percentile(rms, 95)
+    out = []
+    for k, (w, a, b, txt) in enumerate(pal):
+        pausa = k == 0 or a - pal[k - 1][2] > 0.05 or b - a > 0.6
+        if pausa:
+            i0, i1 = int(a / 0.01), max(int(a / 0.01) + 1, int((b - 0.05) / 0.01))
+            sobre = np.flatnonzero(rms[i0:i1] > umbral)
+            if len(sobre):
+                a = max(a, (i0 + sobre[0]) * 0.01 - 0.01)
+        out.append((w, a, b, txt))
+    return out
+
+
 def buscar(frase, pal, desde):
     """Mejor tramo de palabras oídas (desde el índice 'desde') para una frase. Devuelve (parecido, i, j)."""
     obj = [norm(w) for w in frase.split() if norm(w)]
@@ -123,7 +141,7 @@ def main():
     gj = os.path.join(a.carpeta, "guion.json")
     G = json.load(open(gj, encoding="utf-8"))
     v = leer(a.grabacion, VOZ_REDES)
-    pal = transcribir(v, a.modelo)
+    pal = ajustar_inicios(v, transcribir(v, a.modelo))
     print(f"Oído ({len(pal)} palabras): {' '.join(p[3] for p in pal)}", flush=True)
     cand = [int(x) for x in a.frases.split(",") if x.strip()] if a.frases else list(range(len(G)))
     hechas, desde = [], 0
