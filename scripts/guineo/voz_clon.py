@@ -161,14 +161,19 @@ def palabras_cambiadas(texto, oido):
         return []
     orig = re.findall(r"[A-Za-zÁÉÍÓÚáéíóúÑñÜü0-9]+", texto)
     B = _norm(oido)
+    dificiles = {(_norm(x.get("palabra", "")) or [""])[0] for x in palabras_dificiles()}
     malas = []
-    for w in orig:
+    for k, w in enumerate(orig):
         n = _norm(w)
         if not n or len(n[0]) < 4:
             continue
         w0 = n[0]
-        if not any(difflib.SequenceMatcher(None, w0, x).ratio() >= 0.9 or
-                   ((w0.startswith(x) or x.startswith(w0)) and abs(len(w0) - len(x)) <= 2) for x in B):
+        # nombres propios y palabras que ya fallaron: deben oírse casi exactas ("el Melec" no es "Emelec")
+        estricta = (w[:1].isupper() and k > 0) or w0 in dificiles
+        lim = 0.95 if estricta else 0.9
+        # Luca/Lucas: solo se perdona una "s" (o "es") de más o de menos al final, no letras cortadas ("Emelé")
+        plural = lambda x: x in (w0 + "s", w0 + "es") or w0 in (x + "s", x + "es")
+        if not any(difflib.SequenceMatcher(None, w0, x).ratio() >= lim or plural(x) for x in B):
             malas.append(w)
     return malas
 
