@@ -1072,3 +1072,8 @@ Del manual de ganchos: las ideas abstractas se hacen visibles. En vez de escribi
 - Entrevista de BSC TV a Larriera (YouTube 3W79kR-xN3Y): él es el de la DERECHA, suéter mostaza.
 - Hincapié campeón con el Arsenal (YouTube 3s4V2HcPPx0): recibe la medalla en 111–117 s y sale con la bandera de Ecuador en 1.031–1.036 s.
 - El clon dice "Racing" casi como "Gasin": mejor que esa frase la diga Andrea.
+
+### Correcciones de Mui (31/12/2026, tarde)
+- Un jugador que solo "suena" va en su propio reel. En el reel del club entra apenas como posibilidad lejana, con la pregunta final ("¿Te gustaría Arboleda en el Bombillo?").
+- Si Mui graba el audio, los subtítulos siguen lo que ella dijo, no el guion. Su audio reemplaza la voz clonada solo en los reels que ella indique.
+- La voz clonada dice mal "Racing" ("Gasin"): si el guion lleva ese nombre, avisarle para que lo grabe ella.
