@@ -44,6 +44,12 @@ def textos_grafico(g):
     return out
 
 
+try:  # 31/12: lista de palabras que el clon dijo mal (la amplía voz_clon.py con su revision.json)
+    DIFICILES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "palabras_clon.json"), encoding="utf-8"))
+except Exception:
+    DIFICILES = []
+
+
 def revisar_reel(r, n, base):
     err, av = [], []
     esc = r.get("escenas", [])
@@ -82,6 +88,11 @@ def revisar_reel(r, n, base):
         voz = str(e.get("voz", "")).lower()
         if re.search(r"\btri\b", p) and voz in ("andrea", "luis") and "tri" not in dicho.replace("trí", "tri"):
             av.append(f"{donde}: 'Tri' con Andrea sin \"dicho\" ('la Trí'); mejor que la diga Mui (30/11)")
+        if voz == "mui":  # 31/12 (Mui eligió "Las 6"): palabras que el clon ya dijo mal
+            dch = plano(e.get("dicho", e.get("texto", "")))
+            for x in DIFICILES:
+                if plano(x["palabra"]) and re.search(r"\b" + re.escape(plano(x["palabra"])) + r"\b", dch):
+                    av.append(f"{donde}: la voz clonada ya dijo mal '{x['palabra']}' ({x.get('dijo', '')}); mejor {x.get('usar', 'que lo diga Andrea')}")
         if r.get("audio") and voz == "mui":
             av.append(f"{donde}: el reel tiene audio grabado y esta escena lleva \"voz\": \"mui\" (activa la voz clonada, 12/12)")
         letras = [w for w in palabras(t) if any(w == x or (x == "veinti" and w.startswith(x)) for x in NUM_LETRAS)]

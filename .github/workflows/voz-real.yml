@@ -1,0 +1,48 @@
+name: Voz real en Guineo Animación
+# 31/12 (Mui eligió "Las 6"): limpia, corta, transcribe y pasa los tiempos de una grabación de Mui al guion.json de un corto.
+# A mano: Actions > "Voz real en Guineo Animación" > audio (en lotes/audio) y carpeta (la de voces.py, ej. lotes/voces/tregua-1914).
+# Deja el resultado en la rama voz-real-out (carpeta/guion.json + N.wav) para copiarlo al corto.
+on:
+  workflow_dispatch:
+    inputs:
+      audio: {description: "Grabación en lotes/audio", required: true}
+      carpeta: {description: "Carpeta del corto con guion.json", required: true}
+      frases: {description: "Opcional: frases que grabó, en orden (ej. 0,3,5)", default: ""}
+  push:
+    branches: ["claude/voz-real-**"]
+    paths: ["lotes/voz-real-prueba.json"]
+permissions: {contents: write}
+concurrency: {group: "voz-real-${{ github.ref }}"}
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - uses: astral-sh/setup-uv@v5
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && uv venv -q --python 3.11 /tmp/w && uv pip install -q --python /tmp/w/bin/python faster-whisper scipy numpy
+      - name: Datos
+        id: d
+        env: {A: "${{ inputs.audio }}", C: "${{ inputs.carpeta }}", F: "${{ inputs.frases }}"}
+        run: |
+          if [ -z "$A" ]; then A=$(jq -r .audio lotes/voz-real-prueba.json); C=$(jq -r .carpeta lotes/voz-real-prueba.json); F=$(jq -r '.frases // ""' lotes/voz-real-prueba.json); fi
+          echo "audio=$A" >> $GITHUB_OUTPUT; echo "carpeta=$C" >> $GITHUB_OUTPUT; echo "frases=$F" >> $GITHUB_OUTPUT
+      - name: Voz real
+        run: |
+          C="${{ steps.d.outputs.carpeta }}"; cp "$C/guion.json" /tmp/guion-original.json
+          /tmp/w/bin/python scripts/guineo/animacion/mundo3d/voz_real.py "lotes/audio/${{ steps.d.outputs.audio }}" "$C" ${{ steps.d.outputs.frases && format('--frases {0}', steps.d.outputs.frases) || '' }}
+          python3 - "$C" <<'PY'
+          import json, sys
+          a = json.load(open("/tmp/guion-original.json")); b = json.load(open(sys.argv[1] + "/guion.json"))
+          for i, (x, y) in enumerate(zip(a, b)):
+              if x.get("palabras") and y.get("palabras"):
+                  d = [abs(p[0] - q[0]) for p, q in zip(x["palabras"], y["palabras"])]
+                  print(f"frase {i}: diferencia con los tiempos hechos a mano: media {sum(d)/len(d):.2f} s, máx {max(d):.2f} s (el inicio del recorte puede correr todo igual)")
+          PY
+      - name: Guardar en la rama voz-real-out
+        run: |
+          C="${{ steps.d.outputs.carpeta }}"; mkdir -p /tmp/o && cp -r "$C" /tmp/o/
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          if git fetch -q --depth 1 origin voz-real-out; then git checkout -qf -B voz-real-out FETCH_HEAD; else git checkout -qf --orphan voz-real-out; git rm -rfq . ; fi
+          n=$(basename "$C"); rm -rf "$n"; cp -r "/tmp/o/$n" "$n"; git add -A; git commit -qm "voz real $n" || exit 0; git push -q origin voz-real-out

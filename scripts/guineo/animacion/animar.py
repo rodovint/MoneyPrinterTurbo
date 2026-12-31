@@ -632,7 +632,7 @@ def main(cfg_path, out):
         cortes_p = [c for c in cortes[1:]] + ([fin_escenas] if cierre else [])
         fx = [dict(f, t=m(f["t"])) for f in cfg.get("fx", [])]
         vid = pulir(vid, tmp, n_total, cortes_p, fx, cfg.get("grado"), dir_f, dir_u)
-    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", wav, "-af", "loudnorm=I=-14:TP=-1.5", "-c:v", "copy",
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", wav, "-af", "loudnorm=I=-14:TP=-1.5,pan=stereo|c0=c0|c1=c0", "-c:v", "copy",  # 31/12: dos canales (iPhone)
                            "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out])
     print(f"listo {out} {total:.1f}s")
 

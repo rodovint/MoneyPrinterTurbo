@@ -1599,6 +1599,11 @@ def es_auto(esc):
     return str(esc.get("voz", "")).lower() in VOCES or str(esc.get("voz", "")).lower() == "mui"
 
 
+# 31/12 (Mui eligió "Las 6"): el 26/12 un reel no sonaba en su iPhone porque el audio salía en un solo canal.
+# Ahora el mp4 sale en dos canales iguales (pan copia el canal, no baja el volumen como -ac 2).
+ESTEREO = "pan=stereo|c0=c0|c1=c0"
+
+
 def voz_clonada(texto, base, lote):
     """Frase de Mui ya generada por voz_clon.py (Chatterbox). Devuelve None si no esta."""
     import hashlib
@@ -1934,13 +1939,13 @@ def generar_reel(reel, idx, salida, clips, work, lote):
         subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lista, "-i", mix,
                                "-framerate", str(FPS), "-pattern_type", "glob", "-i", capa_png,
                                "-filter_complex", "[0:v][2:v]overlay=0:0:eof_action=pass:format=auto,format=yuv420p[v]",
-                               "-map", "[v]", "-map", "1:a", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
-                               "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
+                               "-map", "[v]", "-map", "1:a", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11," + ESTEREO,
+                               "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
                                "-shortest", "-movflags", "+faststart", out])
         print(f"::notice::Montaje de la capa Remotion: {round(time.time() - t0, 1)} s", flush=True)
     else:
         subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lista, "-i", mix,
-                               "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
+                               "-af", "loudnorm=I=-14:TP=-1.5:LRA=11," + ESTEREO, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
                                "-shortest", "-movflags", "+faststart", out])
     try:
         hoja_contacto(out, os.path.join(salida, f"contacto-{idx:02d}.jpg"))
