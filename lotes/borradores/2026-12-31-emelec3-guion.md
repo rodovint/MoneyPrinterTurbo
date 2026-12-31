@@ -1,4 +1,4 @@
-# 2 guiones separados (correccion de Mui, 31/12 14:20) — ESPERAN SU OK; ella graba los 2 audios
+# 2 guiones separados (correccion de Mui, 31/12 14:20) — APROBADOS; Mui mando los 2 audios y los reels se entregaron el 31/12
 Portada de Emelec APROBADA (base-emelec3.jpg). Portada de Arboleda: muestra enviada (base-arboleda.jpg).
 
 ## A · Emelec (club: emelec)
