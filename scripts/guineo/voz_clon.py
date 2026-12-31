@@ -6,7 +6,7 @@ asi que una frase ya generada no se vuelve a generar. generar.py las lee de ahi.
 Referencia: scripts/guineo/voz/mui-ref.wav (28/11 (2): 15,8 s de su audio bsc-quito, el mas vivo: tono mas alto, mas variacion
 y 7 silabas/s, sin pausas largas). Anteriores: voz/mui-ref-rattin.wav (sonaba adormilada) y voz/mui-ref-ronaldinho.wav.
 """
-import hashlib, json, os, sys, time
+import hashlib, json, os, re, sys, time
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 REF = os.path.join(AQUI, "voz", "mui-ref.wav")
@@ -152,6 +152,38 @@ def revisar_toma(wav, sr, texto):
         return 0.0, 1.0, ""
 
 
+def palabras_cambiadas(texto, oido):
+    """31/12 (Mui eligió "Las 6"): qué palabras del guion no se oyen en la toma ("Emelec" -> "Emelette", "refuerzo" ->
+    "esfuerzo"). Una palabra cuenta como bien dicha si en lo oído hay otra casi igual (Luca/Lucas pasa: es Whisper; refuerzo/esfuerzo no).
+    Solo cuenta palabras de 4 letras o más, para no frenar por un "de" o un "el"."""
+    import difflib
+    if not oido:
+        return []
+    orig = re.findall(r"[A-Za-zÁÉÍÓÚáéíóúÑñÜü0-9]+", texto)
+    B = _norm(oido)
+    malas = []
+    for w in orig:
+        n = _norm(w)
+        if not n or len(n[0]) < 4:
+            continue
+        w0 = n[0]
+        if not any(difflib.SequenceMatcher(None, w0, x).ratio() >= 0.9 or
+                   ((w0.startswith(x) or x.startswith(w0)) and abs(len(w0) - len(x)) <= 2) for x in B):
+            malas.append(w)
+    return malas
+
+
+def palabras_dificiles():
+    """Lista de palabras que el clon ya dijo mal (scripts/guineo/palabras_clon.json)."""
+    try:
+        return json.load(open(os.path.join(AQUI, "palabras_clon.json"), encoding="utf-8"))
+    except Exception:
+        return []
+
+
+ULTIMA = {}
+
+
 def fijar_voz(m, lora_sd=None, ref=REF):
     """Deja lista la voz de Mui una sola vez. Con el LoRA entrenado (17/12) se suma al T3 y la huella de voz
     pasa a ser la media de todas sus grabaciones (igual que en el entrenamiento)."""
@@ -192,10 +224,12 @@ def una_frase(m, t, dest, tomas_max=6, ref=REF):
         c_, sim, oido = revisar_toma(w, m.sr, t)
         p += c_
         print(f"  toma {k + 1}: {info}, parecido {sim:.2f} [{oido}] -> {p:.2f}", flush=True)
-        tomas.append((p, k, w))
+        tomas.append((p, k, w, oido))
         if k >= 2 and min(x[0] for x in tomas) < (1.2 if pregunta else 0.6):
             break
-    p, k, wav = min(tomas, key=lambda x: x[0])
+    p, k, wav, oido = min(tomas, key=lambda x: x[0])
+    # 31/12: si ni la mejor toma dice bien todas las palabras, queda anotado para que main() no la use
+    ULTIMA.clear(); ULTIMA.update(texto=t, oido=oido, malas=palabras_cambiadas(t, oido), toma=k)
     os.makedirs(os.path.dirname(dest) or ".", exist_ok=True)
     try:  # 07/12 (Mui): voz clonada 5 % mas grave en todos los reels (-0,89 semitonos, misma duracion)
         # 22/12: el pitch_shift de torchaudio (vocoder de fase) dejaba la voz metalica/robotica. Ahora se baja el tono
@@ -237,11 +271,24 @@ def main(lote):
     t0 = time.time()
     m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
     print(f"Modelo cargado en {time.time() - t0:.0f} s", flush=True)
+    dudosas = []
     for t in pendientes:
         t1 = time.time()
         dest = ruta(lote, t)
         k = una_frase(m, t, dest)
-        print(f"ok ({time.time() - t1:.0f} s, toma {k + 1}): {t}", flush=True)
+        if ULTIMA.get("malas"):
+            # 31/12 (Mui eligió "Las 6"): antes quedaba la "menos mala" aunque dijera "Emelette" y Mui lo descubría al oír
+            # el reel. Ahora esa toma se aparta (queda .dudosa.wav para escucharla) y la frase sale con Andrea.
+            os.replace(dest, dest[:-4] + ".dudosa.wav")
+            dudosas.append({"texto": t, "oido": ULTIMA["oido"], "palabras": ULTIMA["malas"]})
+            print(f"::warning::Voz clonada dudosa, va con Andrea: «{t}» se oyó «{ULTIMA['oido']}» "
+                  f"(mal: {', '.join(ULTIMA['malas'])})", flush=True)
+        else:
+            print(f"ok ({time.time() - t1:.0f} s, toma {k + 1}): {t}", flush=True)
+    if dudosas:
+        rep = os.path.join(os.path.dirname(ruta(lote, "x")), "revision.json")
+        json.dump(dudosas, open(rep, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(f"Frases dudosas: {len(dudosas)} (detalle en {rep}). Sumar sus palabras a scripts/guineo/palabras_clon.json.", flush=True)
 
 if __name__ == "__main__":
     main(sys.argv[1])
