@@ -1,6 +1,6 @@
 # Lectura semanal de métricas (Mui eligió "Las 6", 31/12/2026)
 
-Para la tarea programada de cada lunes (la arma el chat principal con el sí de Mui). Cumple la regla de GANCHOS VIRALES:
+Para la revisión programada de cada lunes (la del canal "viralidad", lunes 12:47 desde el 4/1/2027; Mui dijo "Pasa las 5" el 31/12). Cumple la regla de GANCHOS VIRALES:
 "Lectura de métricas con los 3 mejores y 3 peores por red cada semana".
 
 ## Qué leer en Metricool (marca guineocomunicaciones, id 7695435, zona America/Guayaquil)
