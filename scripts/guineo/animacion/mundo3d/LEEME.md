@@ -60,3 +60,11 @@ Mena, Barcelona SC 1-1 Emelec, final de ida, 17/12/2014. Es la plantilla para go
 - `cancha.js` trae césped, vallas, arco con red y balón listos. Cada jugador lleva su recorrido en `pista([[segundo,x,z],...])` y el balón va con quien lo tiene.
 - Dos estadios en una historia: 2 `ambiente()` y se prende uno u otro con `.grupo.visible` (Monumental mudo y Capwell festejando).
 - No se vio en el video quién perdió el balón ante Lastra: ese jugador va sin número. Lo que no se sabe no se inventa.
+
+## Fuegos artificiales y humo en el festejo (`efectos.js`, Mui: "Sí, pásalos", 31/12/2026)
+Efectos 3D de 00GameDevs VFX (MIT, carpeta `vfx/`, sin descargas ni texturas). Salen con los colores del club que festeja, detrás del arco.
+- Uso: `import{festejo}from'../efectos.js'`; después de `ambiente()`: `const fx=festejo(E,{desde:6.3,hasta:9.9,c1:club.c1,c2:club.c2})`; al inicio de `dibujar(t)`: `fx(t)`. Ya va en `historias/gol-chilena.js`.
+- Ajustes: `x, z, y` (lugar; por defecto detrás del arco en z=-11), `escala` (.38), `cohetes` (18), `brillo` (.55), `humo:false`, `humoX` (4.6), `humoColor`.
+- Las capas de halo y nubes del efecto vienen apagadas porque, con el acabado de cine, lavaban la tribuna de blanco.
+- Goles REALES: solo si ese partido tuvo fuegos o bengalas, con fuente. Lo que no pasó no se pone.
+- Comparar: abrir con `?efectos=0`. Costo: ~13 % más de tiempo de grabado.
