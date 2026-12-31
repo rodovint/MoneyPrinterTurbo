@@ -1,5 +1,5 @@
 // Gol recreado: jugadores 3D + tribuna, vallas, trayectoria, efectos de cómic y pizarra en 2D. Para jugadas SIN clip; siempre lleva "RECREACIÓN".
-import{x,W,H,Y,V,K,C,p,cl,lerp,io,out,back,txt,fit,rotulo,flash,img,rng}from'../lienzo.js';import{T,escena,camara,M}from'../escena.js';import{POSES,REPOSO,mezcla,parpadeo}from'../persona.js';import{cargarHeroe,heroe,contorno}from'../heroe.js';import{ambiente}from'../ambiente.js';
+import{x,W,H,Y,V,K,C,p,cl,lerp,io,out,back,txt,fit,rotulo,flash,img,rng}from'../lienzo.js';import{T,escena,camara,M}from'../escena.js';import{POSES,REPOSO,mezcla,parpadeo}from'../persona.js';import{cargarHeroe,heroe,contorno}from'../heroe.js';import{ambiente}from'../ambiente.js';import{festejo}from'../efectos.js';
 // PARTIDO: lo único que hay que cambiar para ambientar otro encuentro. visitantes = parte de la tribuna (0 si se jugó sin hinchas visitantes). gol: 'local' o 'visita'.
 const u_=(new URLSearchParams(location.search).get('partido')||'').split('|');
 const PARTIDO={local:u_[0]||'emelec',visita:u_[1]||'liga de quito',hora:u_[2]||'noche',gol:u_[3]||'local',visitantes:.12};
@@ -12,6 +12,8 @@ export default async function(){await cargarHeroe();const E=escena({calidad:.85,
  Object.assign(E.sol.shadow.camera,{left:-10,right:10,top:10,bottom:-10});E.sol.shadow.camera.updateProjectionMatrix();E.rell.intensity=.45;
  // ambiente del partido: gente, banderas, trapos, humo y luz con los colores de los 2 clubes
  const A=await ambiente(E,{...PARTIDO,parteVisita:PARTIDO.visitantes});const lo=A.L,vi=A.V,at=PARTIDO.gol=='visita'?vi:lo,de=at==lo?vi:lo;
+ // fuegos artificiales y humo con los colores del que festeja (Mui, 31/12/2026)
+ const fx=festejo(E,{desde:6.3,hasta:9.9,c1:at.c1,c2:at.c2});
  // vallas de Guineo
  const vc=document.createElement('canvas');vc.width=2048;vc.height=128;{const q=vc.getContext('2d');q.fillStyle=Y;q.fillRect(0,0,1024,128);q.fillStyle=V;q.fillRect(1024,0,1024,128);q.fillStyle=K;q.font='96px BS';q.textAlign='center';q.textBaseline='middle';q.fillText('GUINEO COMUNICACIONES',512,70);q.fillText('GUINEO COMUNICACIONES',1536,70)}const vt=new T.CanvasTexture(vc);vt.colorSpace=T.SRGBColorSpace;vt.wrapS=T.RepeatWrapping;for(const[X,Z,w,r]of[[0,-9.6,22,0],[0,12,22,Math.PI],[-9,1,22,Math.PI/2],[9,1,22,-Math.PI/2]]){const t=vt.clone();t.repeat.set(w/11,1);const m=new T.Mesh(new T.PlaneGeometry(w,.72),new T.MeshBasicMaterial({map:t,side:2,toneMapped:false}));m.position.set(X,.36,Z);m.rotation.y=r;s.add(m)}
  // césped pintado
@@ -34,7 +36,7 @@ export default async function(){await cargarHeroe();const E=escena({calidad:.85,
   {t:8.1,de:[.55,1.35,-.2,.2,1.38,-2.2,38],a:[.1,1.45,-.75,.2,1.42,-2.2,38]},{t:9.9,de:[0,1,3,0,1,0,40],a:[0,1,3,0,1,0,40]}];
  const DUR=14;const pro=v=>{const q=v.clone().project(cam);return[(q.x+1)/2*W,(1-q.y)/2*H]};
  function chilena(q){const sa=io(p(q,2.5,2.72)),ju=p(q,2.72,PIE),ca=p(q,PIE+.08,4.1);const th=lerp(1.72*io(ju),1.55,ca),y=lerp(.75-.16*sa*(1-io(p(q,2.72,2.8)))+.62*out(ju),.28,ca*ca);const iz=io(p(q,2.78,3.1)),de=io(p(q,3.04,PIE));return{th,y,e:P({pI:lerp(-.6*sa,lerp(-1.65,.35,de),iz),rI:lerp(.9*sa,.55,iz),pD:lerp(-.5*sa+.35*iz,-1.92,de),rD:lerp(.8*sa,.95*(1-de)+.06,iz),bIz:.4+1.0*ju,bDz:.4+1.0*ju,bIx:.35*ju,bDx:.35*ju,cI:.5,cD:.5,cx:-.34*ju,ceja:-1,boca:.35*ju,risa:.1,inc:-.1*ju,my:-.4})}}
- function dibujar(t){const q=reloj(t);const cel=t>=6.35&&t<9.9;contorno(t>=8.1||t<0?.003:.0046);const b=balon(q);
+ function dibujar(t){fx(t);const q=reloj(t);const cel=t>=6.35&&t<9.9;contorno(t>=8.1||t<0?.003:.0046);const b=balon(q);
   // nueve
   if(!cel){if(q<2.5){const k=p(q,0,2.45);gi.position.set(lerp(-.9,.2,k),.75,lerp(2.6,-1.0,k));gi.rotation.set(0,lerp(Math.PI,Math.PI*2,io(p(q,1.9,2.45))),0);const e=mezcla(POSES.correr(q*13),P({cx:-.3,ceja:-.8}),p(q,2.2,2.5));e.ceja=-.8;nueve.poner(e)}else{const c=chilena(q);gi.position.set(.2,c.y,-1.0);gi.rotation.set(-c.th,0,0);nueve.poner(c.e)}}
   else{gi.rotation.set(0,0,0);const g=t<8.1;gi.position.set(g?0:.2,.75,g?0:-2.2);const e=g?POSES.festejar(t):mezcla({...POSES.festejar(t),y:.05*Math.abs(Math.sin(t*6)),ap:0},POSES.plantado(t),io(p(t,8.9,9.2)));if(!g){e.boca=lerp(.8,0,p(t,8.8,9));e.risa=1;e.gui=p(t,9.3,9.38)*(1-p(t,9.7,9.78));e.cy=.15*Math.sin(t*2)}nueve.poner(e)}nueve.position.y=-.75;
