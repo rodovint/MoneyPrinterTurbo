@@ -1,0 +1,96 @@
+Frases con voz de Mui por generar: 5
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  33%|███▎      | 2/6 [00:00<00:00, 12.53it/s]Fetching 6 files:  67%|██████▋   | 4/6 [00:00<00:00,  4.35it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:15<00:04,  4.48s/it]Fetching 6 files: 100%|██████████| 6/6 [00:23<00:00,  5.43s/it]Fetching 6 files: 100%|██████████| 6/6 [00:23<00:00,  3.85s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 20%|██        | 6995968/34567143 [00:00<00:00, 67662702.58it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 222070408.38it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 31 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cola recortada: 5.32 s -> 5.32 s
+  toma 1: dur 5.32/5.34 s, pico 1.69, final x0.86, corte 0, plano 0.37, parecido 1.00 [Tres ecuatorianos pelean por una sola corona y aquí nadie se va a poner de acuerdo.] -> 2.06
+cola recortada: 5.20 s -> 4.41 s
+  toma 2: dur 4.41/5.34 s, pico 0.22, final x0.73, corte 0, plano 0.46, parecido 0.94 [13 ecuatorianos pelean por una sola corona y aquí nadie se va a poner de acuerdo.] -> 5.61
+cola recortada: 4.52 s -> 3.75 s
+  toma 3: dur 3.75/5.34 s, pico 0.00, final x1.01, corte 0, plano 0.40, parecido 0.94 [13 ecuatorianos pelean por una sola corona y aquí nadie se va a poner de acuerdo.] -> 6.03
+cola recortada: 5.00 s -> 5.00 s
+  toma 4: dur 5.00/5.34 s, pico 1.07, final x1.15, corte 0, plano 0.49, parecido 0.94 [13 ecuatorianos pelean por una sola corona y aquí nadie se va a poner de acuerdo.] -> 8.62
+cola recortada: 5.36 s -> 4.51 s
+  toma 5: dur 4.51/5.34 s, pico 0.57, final x0.70, corte 0, plano 0.19, parecido 0.94 [13 ecuatorianos pelean por una sola corona y aquí nadie se va a poner de acuerdo.] -> 5.66
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.60 s -> 4.49 s
+  toma 6: dur 4.49/5.34 s, pico 0.61, final x0.88, corte 0, plano 0.41, parecido 0.94 [13 ecuatorianos pelean por una sola corona y aquí nadie se va a poner de acuerdo.] -> 5.93
+ok (310 s, toma 1): Tres ecuatorianos pelean por una sola corona, y aquí nadie se va a poner de acuerdo.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 6.88 s -> 6.88 s
+  toma 1: dur 6.88/5.46 s, pico 1.99, final x0.40, corte 1, plano 0.00, parecido 0.81 [Le hizo 3 goles a Racing en un partido y celebró 3 títulos en 25 días.] -> 8.50
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 5.12 s -> 5.09 s
+  toma 2: dur 5.09/5.46 s, pico 1.47, final x0.83, corte 0, plano 0.04, parecido 0.81 [Le hizo 3 goles a Racing en un partido y celebró 3 títulos en 25 días.] -> 6.82
+cola recortada: 6.12 s -> 5.41 s
+  toma 3: dur 5.41/5.46 s, pico 0.91, final x1.39, corte 0, plano 0.35, parecido 0.94 [Le hizo tres goles a Racing en un partido y celebró tres títulos en 25 días.] -> 10.21
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 6.28 s -> 5.47 s
+  toma 4: dur 5.47/5.46 s, pico 2.10, final x1.35, corte 0, plano 0.24, parecido 0.81 [Le hizo 3 goles a Racing en un partido y celebró 3 títulos en 25 días.] -> 12.22
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 5.36 s -> 5.36 s
+  toma 5: dur 5.36/5.46 s, pico 1.63, final x0.66, corte 0, plano 0.01, parecido 0.88 [Le hizo tres goles a Gacin en un partido y celebró tres títulos en 25 días.] -> 6.16
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 5.80 s -> 5.07 s
+  toma 6: dur 5.07/5.46 s, pico 0.92, final x0.77, corte 0, plano 0.40, parecido 0.81 [Le hizo 3 goles a Racing en un partido y celebró 3 títulos en 25 días.] -> 6.63
+ok (341 s, toma 5): Le hizo tres goles a Rácing en un partido, y celebró tres títulos en veinticinco días.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.56 s -> 4.55 s
+  toma 1: dur 4.55/4.38 s, pico 1.66, final x0.72, corte 0, plano 0.01, parecido 1.00 [y Pacho levantó cinco trofeos con el parís, incluida la Champions.] -> 1.71
+cola recortada: 4.84 s -> 4.39 s
+  toma 2: dur 4.39/4.38 s, pico 2.74, final x0.68, corte 0, plano 0.00, parecido 1.00 [y Pacho levantó cinco trofeos con el París, incluida la Champions.] -> 2.74
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 0.84 s -> 0.84 s
+  toma 3: dur 0.84/4.38 s, pico 4.70, final x1.04, corte 1, plano 0.00, parecido 0.31 [y pacho.] -> 18.83
+cola recortada: 4.96 s -> 4.96 s
+  toma 4: dur 4.96/4.38 s, pico 1.97, final x0.87, corte 1, plano 0.00, parecido 1.00 [y Pacho levantó cinco trofeos con el parís, incluida la Champions.] -> 3.10
+cola recortada: 5.04 s -> 4.83 s
+  toma 5: dur 4.83/4.38 s, pico 0.83, final x1.24, corte 0, plano 0.13, parecido 0.86 [Ipacho levantó cinco trofeos con el parís, incluida la Champions.] -> 10.13
+cola recortada: 5.16 s -> 4.61 s
+  toma 6: dur 4.61/4.38 s, pico 2.34, final x0.67, corte 0, plano 0.03, parecido 1.00 [y Pacho levantó cinco trofeos con el París, incluida la Champions.] -> 2.42
+ok (277 s, toma 1): ¿Y Pacho? Levantó cinco trofeos con el Paris, incluida la Champions.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.88 s -> 4.85 s
+  toma 1: dur 4.85/5.52 s, pico 0.26, final x1.06, corte 0, plano 0.00, parecido 0.94 [El delantero tiene las noches, el volante tiene el mando y el ensaguero tiene las copas.] -> 7.30
+cola recortada: 5.12 s -> 4.47 s
+  toma 2: dur 4.47/5.52 s, pico 0.13, final x1.08, corte 0, plano 0.19, parecido 0.74 [El volante tiene el mando y el salguero tiene las copas.] -> 8.05
+cola recortada: 5.76 s -> 5.76 s
+  toma 3: dur 5.76/5.52 s, pico 1.26, final x0.36, corte 1, plano 0.00, parecido 1.00 [El delantero tiene las noches, el volante tiene el mando y el saguero tiene las copas.] -> 4.30
+cola recortada: 4.92 s -> 4.67 s
+  toma 4: dur 4.67/5.52 s, pico 0.07, final x1.42, corte 0, plano 0.00, parecido 1.00 [El delantero tiene las noches, el volante tiene el mando y el saguero tiene las copas.] -> 7.74
+cola recortada: 4.76 s -> 4.37 s
+  toma 5: dur 4.37/5.52 s, pico 0.55, final x0.77, corte 0, plano 0.04, parecido 0.94 [El delantero tiene las noches, el volante tiene el mando y el saquero tiene las copas.] -> 6.55
+cola recortada: 5.00 s -> 4.93 s
+  toma 6: dur 4.93/5.52 s, pico 0.48, final x1.07, corte 0, plano 0.56, parecido 1.00 [El delantero tiene las noches, el volante tiene el mando y el saguero tiene las copas.] -> 4.43
+ok (308 s, toma 3): El delantero tiene las noches, el volante tiene el mando, y el zaguero tiene las copas.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 2.92 s -> 2.92 s
+  toma 1: dur 2.92/1.74 s, pico 5.20, final x0.49, corte 1, plano 0.00, parecido 1.00 [¿Quién es tu número uno?] -> 6.88
+cola recortada: 1.68 s -> 1.68 s
+  toma 2: dur 1.68/1.74 s, pico 0.81, final x1.19, corte 0, plano 0.40, parecido 1.00 [¿Quién es tu número uno?] -> 1.24
+cola recortada: 2.52 s -> 1.33 s
+  toma 3: dur 1.33/1.74 s, pico 2.77, final x0.64, corte 0, plano 0.00, parecido 1.00 [¿Quién es tu número uno?] -> 3.01
+cola recortada: 2.44 s -> 1.37 s
+  toma 4: dur 1.37/1.74 s, pico 0.33, final x0.46, corte 0, plano 0.00, parecido 1.00 [¿Quién es tu número uno?] -> 0.54
+ok (131 s, toma 4): ¿Quién es tu número uno?
+{'wav': '2d19e35ee116b335.wav', 'texto': '3 ecuatorianos pelean por 1 sola corona, y aquí nadie se va a poner de acuerdo.', 'dur': 5.6, 'palabras': [('Tres', 0.0, 0.32), ('ecuatorianos', 0.32, 1.08), ('pelean', 1.08, 1.38), ('por', 1.38, 1.58), ('una', 1.58, 1.72), ('sola', 1.72, 1.92), ('corona', 1.92, 2.3), ('y', 2.3, 2.84), ('aquí', 2.84, 3.04), ('nadie', 3.04, 3.36), ('se', 3.36, 3.58), ('va', 3.58, 3.7), ('a', 3.7, 3.76), ('poner', 3.76, 3.98), ('de', 3.98, 4.14), ('acuerdo.', 4.14, 4.42)]}
+{'wav': '5ef095e28b8cfb14.wav', 'texto': 'Le hizo 3 goles a Racing en 1 partido, y celebró 3 títulos en 25 días.', 'dur': 5.64, 'palabras': [('Le', 0.0, 0.26), ('hizo', 0.26, 0.58), ('tres', 0.58, 0.9), ('goles', 0.9, 1.3), ('a', 1.3, 1.48), ('Gassin', 1.48, 1.8), ('en', 1.8, 1.9), ('un', 1.9, 2.0), ('partido', 2.0, 2.44), ('y', 2.44, 2.94), ('celebró', 2.94, 3.46), ('tres', 3.46, 3.64), ('títulos', 3.64, 4.1), ('en', 4.1, 4.3), ('25', 4.3, 4.72), ('días.', 4.72, 5.16)]}
+{'wav': '5bdc14747d79dbca.wav', 'texto': '¿Y Pacho? Levantó 5 trofeos con el PSG, incluida la Champions.', 'dur': 4.79, 'palabras': [('y', 0.0, 0.22), ('Pacho', 0.22, 0.66), ('levantó', 0.66, 1.42), ('cinco', 1.42, 1.64), ('trofeos', 1.64, 2.18), ('con', 2.18, 2.36), ('el', 2.36, 2.46), ('París,', 2.46, 3.0), ('incluida', 3.1, 3.76), ('la', 3.76, 3.88), ('Champions.', 3.88, 4.24)]}
+{'wav': 'db7b0953c6c5bf29.wav', 'texto': 'El delantero tiene las noches, el volante tiene el mando, y el zaguero tiene las copas.', 'dur': 6.06, 'palabras': [('El', 0.0, 0.22), ('delantero', 0.22, 0.74), ('tiene', 0.74, 0.9), ('las', 0.9, 1.1), ('noches,', 1.1, 1.58), ('el', 1.96, 1.98), ('volante', 1.98, 2.32), ('tiene', 2.32, 2.54), ('el', 2.54, 2.7), ('mando', 2.7, 3.24), ('y', 3.24, 3.48), ('el', 3.48, 3.54), ('saguero', 3.54, 3.88), ('tiene', 3.88, 4.08), ('las', 4.08, 4.3), ('copas.', 4.3, 4.7)]}
+{'wav': '77abf08acb1a2617.wav', 'texto': '¿Quién es tu número 1?', 'dur': 1.44, 'palabras': [('¿Quién', 0.0, 0.3), ('es', 0.3, 0.44), ('tu', 0.44, 0.54), ('número', 0.54, 0.78), ('1?', 0.78, 1.06)]}
