@@ -1,33 +1,149 @@
-name: Voces de reels (en paralelo)
-# 30/12: voz clonada + Andrea de varios reels A LA VEZ. Cada id = lotes/voces/<id>.json; sale en la rama voces-out-<id>.
+name: Voces en paralelo
+
+# 28/12 (Mui eligió "Las 6"): las voces de los reels salen en paralelo, una máquina por reel.
+# Uso: dejar el JSON del reel (mismo formato que lotes/voces/<id>.json) en lotes/voces/cola/<id>.json y empujar.
+# - Cada corrida hace TODOS los reels de la cola que no estén listos, así que un pedido nuevo nunca borra al anterior
+#   (si GitHub reemplaza una corrida que esperaba, la siguiente igual encuentra esos reels pendientes).
+# - Una frase ya clonada (misma clave de voz_clon.py) se reusa desde la carpeta cache/ de la rama de salida.
+# - Resultado en la rama voces-out (voces-out-prueba si se empuja desde otra rama):
+#   voces-<id>/clon/*.wav, voces-<id>/andrea*.wav, voces-<id>/andrea.json y voces-<id>/LISTO.
+
 on:
   workflow_dispatch:
-    inputs:
-      ids:
-        description: 'Lista JSON de ids, ej. ["a","b"]'
-        required: true
+  push:
+    branches: [main, "claude/voces-**"]
+    paths: ["lotes/voces/cola/*.json"]
+
 permissions:
   contents: write
+
+concurrency:
+  group: voces-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  SALIDA: ${{ github.ref == 'refs/heads/main' && 'voces-out' || 'voces-out-prueba' }}
+
 jobs:
-  voz:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    outputs:
+      reels: ${{ steps.p.outputs.reels }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        name: Reels de la cola que faltan
+        run: |
+          git fetch -q --depth 1 origin "$SALIDA" && git archive FETCH_HEAD | tar x -C /tmp --one-top-level=out 2>/dev/null || mkdir -p /tmp/out
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import glob, hashlib, json, os
+          pend = []
+          for f in sorted(glob.glob("lotes/voces/cola/*.json")):
+              i = os.path.basename(f)[:-5]
+              h = hashlib.sha1(open(f, "rb").read()).hexdigest()
+              m = f"/tmp/out/voces-{i}/LISTO"
+              if not (os.path.exists(m) and open(m).read().strip() == h):
+                  pend.append(i)
+          print("reels=" + json.dumps(pend))
+          PY
+          cat "$GITHUB_OUTPUT"
+
+  voz:
+    needs: plan
+    if: needs.plan.outputs.reels != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
     strategy:
       fail-fast: false
+      max-parallel: 10
       matrix:
-        id: ${{ fromJSON(inputs.ids) }}
-    env:
-      ID: ${{ matrix.id }}
+        reel: ${{ fromJSON(needs.plan.outputs.reels) }}
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && uv sync --frozen
-      - run: bash scripts/guineo/voces_reel.sh "$ID" 2>&1 | tee /tmp/log.txt
-      - if: always()
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Cache del modelo de voz clonada
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-chatterbox-mtl-v1
+      - name: Frases ya clonadas antes (se reusan)
         run: |
-          mkdir -p /tmp/res && cp /tmp/log.txt /tmp/res/
+          mkdir -p lotes/voces/cola/audio/clon
+          if git fetch -q --depth 1 origin "$SALIDA"; then
+            git archive FETCH_HEAD cache 2>/dev/null | tar x -C /tmp && cp /tmp/cache/*.wav lotes/voces/cola/audio/clon/ 2>/dev/null || true
+          fi
+          ls lotes/voces/cola/audio/clon | wc -l
+      - name: Voz de Andrea
+        run: |
+          uv sync --frozen
+          i="${{ matrix.reel }}"; mkdir -p "out/voces-$i"
+          uv run python - "$i" <<'PY'
+          import json, sys
+          sys.path.insert(0, "scripts/guineo")
+          import generar
+          i = sys.argv[1]; d = {}
+          for k, e in enumerate(json.load(open(f"lotes/voces/cola/{i}.json"))[0]["escenas"]):
+              if e.get("voz") == "andrea":
+                  w, dur, m = generar.voz(e.get("dicho", e["texto"]), f"out/voces-{i}/andrea{k}", generar.VOCES["andrea"])
+                  d[e.get("dicho", e["texto"])] = {"wav": f"andrea{k}.wav", "dur": dur, "marcas": m}
+          json.dump(d, open(f"out/voces-{i}/andrea.json", "w"), ensure_ascii=False)
+          PY
+          rm -f out/voces-$i/*.mp3
+      - name: Voz clonada de Mui
+        run: |
+          set -o pipefail
+          uv venv -q --python 3.11 /tmp/cb
+          uv pip install -q --python /tmp/cb/bin/python chatterbox-tts "setuptools<81" faster-whisper
+          i="${{ matrix.reel }}"
+          /tmp/cb/bin/python scripts/guineo/voz_clon.py "lotes/voces/cola/$i.json" 2>&1 | grep -v Sampling
+          python3 - "$i" <<'PY'
+          import json, os, shutil, sys
+          sys.path.insert(0, "scripts/guineo")
+          from voz_clon import ruta
+          i = sys.argv[1]; lote = f"lotes/voces/cola/{i}.json"; os.makedirs(f"out/voces-{i}/clon", exist_ok=True)
+          for r in json.load(open(lote)):
+              for e in r["escenas"]:
+                  if str(e.get("voz", "")).lower() == "mui":
+                      p = ruta(lote, e.get("dicho", e["texto"]))
+                      if os.path.exists(p): shutil.copy(p, f"out/voces-{i}/clon/")
+                      # 31/12: toma apartada porque dijo mal una palabra (la frase va con Andrea)
+                      if os.path.exists(p[:-4] + ".dudosa.wav"): shutil.copy(p[:-4] + ".dudosa.wav", f"out/voces-{i}/")
+          rv = os.path.join(os.path.dirname(ruta(lote, "x")), "revision.json")
+          if os.path.exists(rv): shutil.copy(rv, f"out/voces-{i}/revision.json")
+          PY
+          sha1sum "lotes/voces/cola/$i.json" | cut -c1-40 > "out/voces-$i/LISTO"
+          ls -R out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voces-${{ matrix.reel }}
+          path: out/
+          if-no-files-found: ignore
+
+  guardar:
+    needs: [plan, voz]
+    if: always() && needs.plan.outputs.reels != '[]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/dl
+      - name: Guardar en la rama de salida
+        run: |
+          git init -q s && cd s
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git checkout -q --orphan "voces-out-$ID" && git rm -rfq . >/dev/null
-          cp -r /tmp/res/. . && git add -f $(ls -A /tmp/res) && git commit -qm "voces $ID [skip ci]"
-          git push -f origin "voces-out-$ID"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          for n in 1 2 3 4; do
+            if git fetch -q --depth 1 origin "$SALIDA"; then git checkout -q -B "$SALIDA" FETCH_HEAD; else git checkout -q --orphan "$SALIDA"; fi
+            mkdir -p cache
+            for d in /tmp/dl/voces-*/voces-*; do [ -d "$d" ] || continue; b=$(basename "$d"); rm -rf "$b"; cp -r "$d" "$b"; cp "$b"/clon/*.wav cache/ 2>/dev/null || true; done
+            git add -A
+            git diff --cached --quiet && exit 0
+            git commit -qm "voces $(date -u +%FT%TZ)"
+            git push -q origin "$SALIDA" && exit 0
+            sleep $((n * 5))
+          done
+          exit 1
