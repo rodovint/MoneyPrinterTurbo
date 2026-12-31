@@ -16,6 +16,8 @@ En SU PROPIO chat, separado del chat de trabajo "Agentes para Guineo y Juega Sob
 - **HECHO el 31/12, 10:05 (Mui: "ayer te dije que el agente no debe ir en este chat, corrige ya eso, todos los días el mismo error"):** se borraron TODAS las rondas del chat de trabajo. El chat del agente programa las 4 suyas apenas nace, sin preguntarle nada a Mui: ella ya lo autorizó dos veces.
 - **En el chat de trabajo nunca más:** ni rondas, ni "de respaldo", ni pedirle a Mui que escriba en el otro chat para arreglarlo. Si una ronda llega ahí por error, no se hace: se borra y se arregla en el chat del agente.
 
+- **Chat vigente desde el 31/12, 10:10:** https://claude.ai/code/session_01NC5pxfqscUezAkdtLT4Xpz, con sus 4 rondas (6:28, 12:28, 16:28 y 20:28) comprobadas.
+
 ## Al empezar cada ronda, en este orden
 1. **Reprogramar esta misma ronda para mañana** con send_later (misma hora de Ecuador, mismo mensaje, mismo nombre, initiation human_schedule). Es lo PRIMERO: si se olvida, la ronda desaparece. Si falla, reintentar y, si sigue fallando, avisar a Mui.
 2. `git pull --rebase` y leer aquí y en RECURSOS.md "UN SOLO agente" (con el filtro por emoción), "GANCHOS VIRALES" y lo último que se haya anotado.
