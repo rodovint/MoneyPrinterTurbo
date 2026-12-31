@@ -1,0 +1,80 @@
+Frases con voz de Mui por generar: 4
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  33%|███▎      | 2/6 [00:00<00:00, 13.04it/s]Fetching 6 files:  67%|██████▋   | 4/6 [00:01<00:01,  1.81it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:18<00:05,  5.29s/it]Fetching 6 files: 100%|██████████| 6/6 [00:24<00:00,  5.56s/it]Fetching 6 files: 100%|██████████| 6/6 [00:24<00:00,  4.12s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 18%|█▊        | 6111232/34567143 [00:00<00:00, 61112086.88it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 207777563.67it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 33 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cola recortada: 5.60 s -> 5.60 s
+  toma 1: dur 5.60/5.40 s, pico 3.23, final x0.68, corte 0, plano 0.00, parecido 0.87 [El 2026 nos hizo gritar cinco veces y la última todavía eriza la piel.] -> 7.86
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.88 s -> 4.85 s
+  toma 2: dur 4.85/5.40 s, pico 1.22, final x0.72, corte 0, plano 0.00, parecido 0.80 [es 2026 nos hizo gritar cinco veces y la última todavía eriza la piel.] -> 7.72
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.80 s -> 4.79 s
+  toma 3: dur 4.79/5.40 s, pico 1.25, final x0.71, corte 0, plano 0.25, parecido 0.80 [En 2026 nos hizo gritar cinco veces y la última todavía eriza la piel.] -> 8.01
+cola recortada: 6.08 s -> 5.01 s
+  toma 4: dur 5.01/5.40 s, pico 1.34, final x0.79, corte 0, plano 0.05, parecido 0.73 [En 2026 nos hizo quitar cinco veces y la última todavía eriza la piel.] -> 8.66
+cola recortada: 5.92 s -> 5.85 s
+  toma 5: dur 5.85/5.40 s, pico 1.67, final x0.72, corte 0, plano 0.00, parecido 0.80 [El 2026 nos hizo gritar 5 veces y la última todavía eriza la piel.] -> 7.15
+cola recortada: 5.52 s -> 5.31 s
+  toma 6: dur 5.31/5.40 s, pico 1.94, final x0.70, corte 0, plano 0.15, parecido 0.87 [El 2026 nos hizo gritar cinco veces y la última todavía eriza la piel.] -> 6.70
+ok (226 s, toma 6): El dos mil veintiséis nos hizo gritar cinco veces, y la última todavía eriza la piel.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.72 s -> 3.75 s
+  toma 1: dur 3.75/4.80 s, pico 0.48, final x1.11, corte 0, plano 0.57, parecido 0.80 [y el primero, un 25 de junio contra una Tata Campeona del Mundo.] -> 8.47
+cola recortada: 5.52 s -> 4.43 s
+  toma 2: dur 4.43/4.80 s, pico 1.35, final x0.63, corte 0, plano 0.00, parecido 0.83 [y el primero, un 25 de junio,  coté una tetracampeona del mundo.] -> 6.43
+cola recortada: 5.32 s -> 4.23 s
+  toma 3: dur 4.23/4.80 s, pico 0.88, final x0.84, corte 0, plano 0.10, parecido 0.83 [y el primero, un 25 de junio contra una tetracampiona del mundo.] -> 6.10
+cola recortada: 5.00 s -> 4.63 s
+  toma 4: dur 4.63/4.80 s, pico 1.90, final x1.37, corte 0, plano 0.00, parecido 0.83 [y el primero, un 25 de junio contra una tetracampiona del mundo.] -> 11.84
+cola recortada: 5.20 s -> 4.25 s
+  toma 5: dur 4.25/4.80 s, pico 1.14, final x0.73, corte 0, plano 0.21, parecido 0.80 [y el primero, un 25 de junio contra una Testa Campeona del Mundo.] -> 6.86
+cola recortada: 5.88 s -> 5.88 s
+  toma 6: dur 5.88/4.80 s, pico 1.94, final x1.16, corte 0, plano 0.35, parecido 0.92 [y el primero un 25 de junio contra una tetracampeona del mundo.] -> 8.94
+ok (217 s, toma 3): ¿Y el primero? Un veinticinco de junio, contra una tetracampeona del mundo.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.88 s -> 4.88 s
+  toma 1: dur 4.88/3.96 s, pico 2.13, final x0.76, corte 1, plano 0.00, parecido 1.00 [Pero apareció Angulo, después Plata y Ecuador pasó de ronda.] -> 3.37
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.76 s -> 3.76 s
+  toma 2: dur 3.76/3.96 s, pico 0.00, final x1.15, corte 0, plano 0.04, parecido 1.00 [Pero apareció Angulo, después Plata y Ecuador pasó de ronda.] -> 2.38
+cola recortada: 4.92 s -> 3.85 s
+  toma 3: dur 3.85/3.96 s, pico 0.60, final x0.99, corte 0, plano 0.15, parecido 1.00 [Pero apareció Angulo, después Plata y Ecuador pasó de ronda.] -> 1.16
+cola recortada: 5.36 s -> 4.49 s
+  toma 4: dur 4.49/3.96 s, pico 1.67, final x0.89, corte 0, plano 0.42, parecido 1.00 [Pero apareció Ángulo después Plata y Ecuador pasó de ronda.] -> 2.22
+cola recortada: 3.76 s -> 3.61 s
+  toma 5: dur 3.61/3.96 s, pico 1.44, final x0.91, corte 0, plano 0.40, parecido 1.00 [pero apareció Ángulo, después Plata y Ecuador pasó de ronda.] -> 1.93
+cola recortada: 5.60 s -> 5.60 s
+  toma 6: dur 5.60/3.96 s, pico 0.65, final x0.89, corte 1, plano 0.13, parecido 1.00 [Pero apareció Angulo, después Plata y Ecuador pasó de ronda.] -> 2.20
+ok (199 s, toma 3): Pero apareció Angulo, después Plata, y Ecuador pasó de ronda.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.12 s -> 4.12 s
+  toma 1: dur 4.12/2.52 s, pico 1.25, final x1.45, corte 0, plano 0.00, parecido 1.00 [¿Ese fue tu grito más fuerte del año?] -> 1.88
+cola recortada: 3.56 s -> 3.35 s
+  toma 2: dur 3.35/2.52 s, pico 3.46, final x1.38, corte 0, plano 0.18, parecido 1.00 [Ese fue tu grito más fuerte del año.] -> 3.97
+cola recortada: 4.12 s -> 2.83 s
+  toma 3: dur 2.83/2.52 s, pico 1.93, final x1.25, corte 0, plano 0.39, parecido 1.00 [¿Ese fue tu grito más fuerte del año?] -> 2.44
+cola recortada: 4.56 s -> 4.37 s
+  toma 4: dur 4.37/2.52 s, pico 4.97, final x1.08, corte 0, plano 0.50, parecido 1.00 [¿Ese fue tu grito más fuerte del año?] -> 6.21
+cola recortada: 4.20 s -> 4.20 s
+  toma 5: dur 4.20/2.52 s, pico 3.34, final x1.25, corte 1, plano 0.00, parecido 1.00 [¿Ese fue tu grito más fuerte del año?] -> 5.01
+cola recortada: 4.08 s -> 2.49 s
+  toma 6: dur 2.49/2.52 s, pico 1.90, final x1.23, corte 0, plano 0.37, parecido 1.00 [¿Ese fue tu grito más fuerte del año?] -> 2.29
+ok (184 s, toma 1): ¿Ese fue tu grito más fuerte del año?
+{'wav': '6a8dc2326bb4efef.wav', 'texto': 'El 2026 nos hizo gritar 5 veces, y la última todavía eriza la piel.', 'dur': 5.59, 'palabras': [('El', 0.0, 0.24), ('2026', 0.24, 1.26), ('nos', 1.26, 1.54), ('hizo', 1.54, 1.74), ('gritar', 1.74, 2.2), ('cinco', 2.2, 2.48), ('veces', 2.48, 2.88), ('y', 2.88, 3.46), ('la', 3.46, 3.58), ('última', 3.58, 3.92), ('todavía', 3.92, 4.4), ('eriza', 4.4, 4.94), ('la', 4.94, 5.1), ('piel.', 5.1, 5.3)]}
+{'wav': '427c7a2a07b5c449.wav', 'texto': '¿Y el 1.º? Un 25 de junio, contra una tetracampeona del mundo.', 'dur': 4.45, 'palabras': [('y', 0.0, 0.18), ('el', 0.18, 0.26), ('primero,', 0.26, 0.64), ('un', 0.94, 1.1), ('25', 1.1, 1.56), ('de', 1.56, 1.92), ('junio', 1.92, 2.38), ('contra', 2.38, 2.66), ('una', 2.66, 2.9), ('tetracampeona', 2.9, 3.64), ('del', 3.64, 3.8), ('mundo.', 3.8, 4.1)]}
+{'wav': '61f41ff6be17badb.wav', 'texto': 'Pero apareció Angulo, después Plata, y Ecuador pasó de ronda.', 'dur': 4.05, 'palabras': [('Pero', 0.0, 0.2), ('apareció', 0.2, 0.64), ('Angulo,', 0.64, 1.04), ('después', 1.3, 1.46), ('Plata', 1.46, 2.16), ('y', 2.16, 2.6), ('Ecuador', 2.6, 2.86), ('pasó', 2.86, 3.26), ('de', 3.26, 3.4), ('ronda.', 3.4, 3.74)]}
+{'wav': '3f3f8db223362756.wav', 'texto': '¿Ese fue tu grito más fuerte del año?', 'dur': 4.34, 'palabras': [('¿Ese', 0.0, 0.3), ('fue', 0.3, 0.48), ('tu', 0.48, 0.62), ('grito', 0.62, 0.94), ('más', 0.94, 1.08), ('fuerte', 1.08, 1.38), ('del', 1.38, 1.6), ('año?', 1.6, 1.82)]}
