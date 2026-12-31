@@ -1,0 +1,99 @@
+Frases con voz de Mui por generar: 5
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:00,  7.47it/s]Fetching 6 files:  50%|█████     | 3/6 [00:00<00:00,  3.66it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:04<00:01,  1.08s/it]Fetching 6 files: 100%|██████████| 6/6 [00:11<00:00,  2.69s/it]Fetching 6 files: 100%|██████████| 6/6 [00:11<00:00,  1.92s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 61%|██████    | 20979712/34567143 [00:00<00:00, 208379901.54it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 241849027.59it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 23 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 5.44 s -> 5.15 s
+  toma 1: dur 5.15/5.58 s, pico 0.87, final x0.95, corte 0, plano 0.28, parecido 0.94 [Pancho Ceballos acaba de decir, ¿Quién es el mejor arquero de nuestra historia?  Y no es él.] -> 4.93
+cola recortada: 5.36 s -> 4.39 s
+  toma 2: dur 4.39/5.58 s, pico 0.23, final x0.80, corte 0, plano 0.32, parecido 0.94 [Pancho Ceballos acaba de decir quién es el mejor arquero de nuestra historia y no es él.] -> 4.46
+cola recortada: 5.44 s -> 4.21 s
+  toma 3: dur 4.21/5.58 s, pico 0.92, final x1.05, corte 0, plano 0.43, parecido 0.94 [Pancho Ceballos acaba de decir quién es el mejor arquero de nuestra historia y no es él.] -> 6.32
+cola recortada: 6.00 s -> 4.69 s
+  toma 4: dur 4.69/5.58 s, pico 0.48, final x1.09, corte 0, plano 0.28, parecido 0.94 [Pancho Ceballos acaba de decir quién es el mejor arquero de nuestra historia y no es él.] -> 6.23
+cola recortada: 5.76 s -> 5.76 s
+  toma 5: dur 5.76/5.58 s, pico 1.47, final x1.12, corte 0, plano 0.26, parecido 0.94 [Pancho Ceballos acaba de decir quién es el mejor arquero de nuestra historia y no es él.] -> 7.36
+cola recortada: 6.16 s -> 4.81 s
+  toma 6: dur 4.81/5.58 s, pico 1.52, final x0.95, corte 0, plano 0.06, parecido 0.94 [Pancho Ceballos acaba de decir quién es el mejor arquero de nuestra historia y no es él.] -> 5.42
+ok (413 s, toma 2): Pancho Cevallos acaba de decir quién es el mejor arquero de nuestra historia, y no es él.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.24 s -> 2.15 s
+  toma 1: dur 2.15/2.40 s, pico 0.15, final x1.09, corte 0, plano 0.45, parecido 0.47 [y eso que se vayó es que ayúdame a Maracaná.] -> 11.61
+cola recortada: 4.64 s -> 4.64 s
+  toma 2: dur 4.64/2.40 s, pico 2.50, final x0.92, corte 0, plano 0.67, parecido 0.75 [y eso que se va ellos cayó al maracana] -> 10.10
+cola recortada: 5.28 s -> 5.28 s
+  toma 3: dur 5.28/2.40 s, pico 0.34, final x1.92, corte 1, plano 0.00, parecido 0.80 [y eso que se vayos cayó al maracaná.] -> 19.46
+cola recortada: 2.04 s -> 1.95 s
+  toma 4: dur 1.95/2.40 s, pico 0.00, final x0.78, corte 0, plano 0.23, parecido 0.86 [y eso que Ceballos cayó al Maracaná.] -> 5.14
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.64 s -> 4.64 s
+  toma 5: dur 4.64/2.40 s, pico 1.16, final x0.47, corte 1, plano 0.00, parecido 0.43 [y eso que se vayó Skywamara canal.] -> 12.95
+cola recortada: 4.04 s -> 2.59 s
+  toma 6: dur 2.59/2.40 s, pico 0.34, final x1.02, corte 0, plano 0.62, parecido 0.71 [y eso que se va y os cayó al maracaná.] -> 8.25
+ok (327 s, toma 4): Y eso que Cevallos calló al Maracaná.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 2.64 s -> 2.37 s
+  toma 1: dur 2.37/3.12 s, pico 1.60, final x1.06, corte 0, plano 0.00, parecido 0.89 [Pero mira lo que hizo Dida 15 años después.] -> 7.32
+cola recortada: 3.56 s -> 3.56 s
+  toma 2: dur 3.56/3.12 s, pico 0.87, final x1.01, corte 1, plano 0.13, parecido 0.89 [Pero mira lo que hizo Dida 15 años después.] -> 7.06
+cola recortada: 2.96 s -> 2.53 s
+  toma 3: dur 2.53/3.12 s, pico 0.92, final x0.94, corte 0, plano 0.21, parecido 0.89 [Pero mira lo que hizo Dida 15 años después.] -> 5.66
+cola recortada: 3.28 s -> 2.67 s
+  toma 4: dur 2.67/3.12 s, pico 1.16, final x1.01, corte 0, plano 0.22, parecido 0.89 [Pero mira lo que hizo Dida 15 años después.] -> 6.50
+cola recortada: 2.76 s -> 2.53 s
+  toma 5: dur 2.53/3.12 s, pico 1.62, final x1.03, corte 0, plano 0.27, parecido 0.89 [Pero mira lo que hizo Dida 15 años después.] -> 7.24
+cola recortada: 3.00 s -> 2.59 s
+  toma 6: dur 2.59/3.12 s, pico 0.58, final x0.98, corte 0, plano 0.42, parecido 0.89 [Pero mira lo que hizo Didha 15 años después.] -> 5.76
+ok (271 s, toma 3): Pero mira lo que hizo Dida quince años después.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 5.00 s -> 5.00 s
+  toma 1: dur 5.00/3.54 s, pico 0.77, final x0.74, corte 0, plano 0.00, parecido 0.90 [Síguenos y te gustan los debates que dividen la mesa.] -> 5.39
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.48 s -> 2.81 s
+  toma 2: dur 2.81/3.54 s, pico 1.23, final x0.74, corte 0, plano 0.00, parecido 0.90 [Síguenos y te gustan los debates que dividen la mesa.] -> 5.64
+cola recortada: 4.68 s -> 4.68 s
+  toma 3: dur 4.68/3.54 s, pico 1.91, final x0.79, corte 0, plano 0.12, parecido 0.90 [Síguenos y te gustan los debates que dividen la mesa.] -> 6.55
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 2.84 s -> 2.73 s
+  toma 4: dur 2.73/3.54 s, pico 1.01, final x0.83, corte 0, plano 0.23, parecido 0.80 [Síguenos y te gustan los debates que limiden la mesa.] -> 6.87
+cola recortada: 4.28 s -> 4.11 s
+  toma 5: dur 4.11/3.54 s, pico 2.68, final x0.68, corte 0, plano 0.22, parecido 0.90 [Síguenos y te gustan los debates que dividen la mesa.] -> 7.26
+cola recortada: 5.36 s -> 5.36 s
+  toma 6: dur 5.36/3.54 s, pico 3.23, final x1.14, corte 0, plano 0.00, parecido 0.90 [Síguenos y te gustan los debates que dividen la mesa.] -> 10.05
+ok (335 s, toma 1): Síguenos si te gustan los debates que dividen la mesa.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 3.16 s -> 3.16 s
+  toma 1: dur 3.16/3.06 s, pico 1.31, final x1.30, corte 0, plano 0.09, parecido 0.82 [¿Tú también pones salida por encima de Pancho?] -> 6.55
+cola recortada: 3.36 s -> 3.36 s
+  toma 2: dur 3.36/3.06 s, pico 2.16, final x1.02, corte 0, plano 0.00, parecido 0.82 [Tú también pones salida por encima de Pancho.] -> 7.38
+cola recortada: 3.48 s -> 3.48 s
+  toma 3: dur 3.48/3.06 s, pico 2.68, final x0.97, corte 0, plano 0.07, parecido 0.82 [Tú también pones adida por encima de Pancho.] -> 8.00
+cola recortada: 3.32 s -> 2.43 s
+  toma 4: dur 2.43/3.06 s, pico 1.28, final x0.83, corte 0, plano 0.13, parecido 0.78 [Tú también pones la vida por encima de Pancho.] -> 7.29
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 2.92 s -> 2.51 s
+  toma 5: dur 2.51/3.06 s, pico 0.45, final x1.11, corte 0, plano 0.14, parecido 0.82 [Tú también pones adidas por encima de Pancho.] -> 5.90
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 2.48 s -> 2.41 s
+  toma 6: dur 2.41/3.06 s, pico 1.27, final x1.01, corte 1, plano 0.29, parecido 0.82 [Tú también pones harina por encima de Pancho.] -> 7.89
+ok (278 s, toma 5): ¿Tú también pones a Dida por encima de Pancho?
+{'wav': '856b5982b453ad06.wav', 'texto': 'Pancho Cevallos acaba de decir quién es el mejor arquero de nuestra historia, y no es él.', 'dur': 4.62, 'palabras': [('Pancho', 0.0, 0.4), ('Ceballos', 0.4, 0.8), ('acaba', 0.8, 1.04), ('de', 1.04, 1.24), ('decir', 1.24, 1.46), ('quién', 1.46, 1.76), ('es', 1.76, 1.96), ('el', 1.96, 2.06), ('mejor', 2.06, 2.28), ('arquero', 2.28, 2.68), ('de', 2.68, 2.8), ('nuestra', 2.8, 2.94), ('historia', 2.94, 3.38), ('y', 3.38, 3.78), ('no', 3.78, 3.92), ('es', 3.92, 4.08), ('él.', 4.08, 4.28)]}
+{'wav': '0a16d44b6f7f681c.wav', 'texto': 'Y eso que Cevallos calló al Maracaná.', 'dur': 2.05, 'palabras': [('y', 0.0, 0.18), ('eso', 0.18, 0.34), ('que', 0.34, 0.48), ('Ceballos', 0.48, 0.94), ('cayó', 0.94, 1.24), ('al', 1.24, 1.32), ('Maracaná.', 1.32, 1.82)]}
+{'wav': 'c13eaef3e93b8cf0.wav', 'texto': 'Pero mira lo que hizo Dida 15 años después.', 'dur': 2.66, 'palabras': [('Pero', 0.0, 0.18), ('mira', 0.18, 0.36), ('lo', 0.36, 0.54), ('que', 0.54, 0.64), ('hizo', 0.64, 0.8), ('Dida', 0.8, 1.06), ('quince', 1.06, 1.36), ('años', 1.36, 1.52), ('después.', 1.52, 1.84)]}
+{'wav': '177a843d7b8b4000.wav', 'texto': 'Síguenos si te gustan los debates que dividen la mesa.', 'dur': 5.26, 'palabras': [('Síguenos', 0.0, 0.6), ('y', 0.6, 0.82), ('te', 0.82, 0.94), ('gustan', 0.94, 1.28), ('los', 1.28, 1.42), ('debates', 1.42, 1.78), ('que', 1.78, 1.98), ('dividen', 1.98, 2.34), ('la', 2.34, 2.46), ('mesa.', 2.46, 2.7)]}
+{'wav': 'eeea34f356e5d7d2.wav', 'texto': '¿Tú también pones a Dida por encima de Pancho?', 'dur': 2.64, 'palabras': [('Tú', 0.0, 0.18), ('también', 0.18, 0.48), ('pones', 0.48, 0.86), ('adidas', 0.86, 1.22), ('por', 1.22, 1.4), ('encima', 1.4, 1.68), ('de', 1.68, 1.84), ('pancho.', 1.84, 2.26)]}
