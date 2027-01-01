@@ -1,0 +1,58 @@
+Frases con voz de Mui por generar: 2
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  50%|█████     | 3/6 [00:00<00:00, 12.80it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:07<00:01,  1.79s/it]Fetching 6 files: 100%|██████████| 6/6 [00:11<00:00,  2.43s/it]Fetching 6 files: 100%|██████████| 6/6 [00:11<00:00,  1.94s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 53%|█████▎    | 18309120/34567143 [00:00<00:00, 183087009.47it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 198775562.29it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 22 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cola recortada: 6.20 s -> 6.20 s
+  toma 1: dur 6.20/5.52 s, pico 0.60, final x0.78, corte 0, plano 0.52, parecido 0.91 [Newwells todavía no anunciaba su refuerzo y una abuela ya lo había contado en la tele.] -> 6.33
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 5.12 s -> 5.12 s
+  toma 2: dur 5.12/5.52 s, pico 1.36, final x0.87, corte 0, plano 0.39, parecido 0.88 [New Wales todavía no anunciaba su refuerzo y una abuela ya lo había contado en la tele.] -> 7.23
+cola recortada: 5.40 s -> 5.40 s
+  toma 3: dur 5.40/5.52 s, pico 0.44, final x0.76, corte 0, plano 0.25, parecido 0.91 [Newells todavía no anunciaba su refuerzo y una abuela ya lo había contado en la tele.] -> 5.80
+cola recortada: 6.32 s -> 6.32 s
+  toma 4: dur 6.32/5.52 s, pico 1.26, final x0.76, corte 0, plano 0.41, parecido 0.91 [Newwells todavía no anunciaba su refuerzo y una abuela ya lo había contado en la tele.] -> 6.90
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.64 s -> 4.64 s
+  toma 5: dur 4.64/5.52 s, pico 0.18, final x0.96, corte 0, plano 0.83, parecido 0.97 [Níuelz todavía no anunciaba su refuerzo y una abuela ya lo había contado en la tele.] -> 4.59
+cola recortada: 6.16 s -> 5.15 s
+  toma 6: dur 5.15/5.52 s, pico 0.42, final x0.82, corte 0, plano 0.45, parecido 0.88 [New Elks todavía no anunciaba su refuerzo y una abuela ya lo había contado en la tele.] -> 6.34
+ok (420 s, toma 5): Niúels todavía no anunciaba a su refuerzo, y una abuela ya lo había contado en la tele.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.52 s -> 4.19 s
+  toma 1: dur 4.19/3.96 s, pico 1.12, final x1.03, corte 0, plano 0.22, parecido 0.67 [hasta dio los nombres de Independiente de Riva de la Vía a New-East.] -> 9.20
+cola recortada: 4.76 s -> 4.63 s
+  toma 2: dur 4.63/3.96 s, pico 1.22, final x0.87, corte 0, plano 0.22, parecido 0.60 [hasta Dios los nombres, de Independiente Rivadavia a New Elves.] -> 9.41
+cola recortada: 4.80 s -> 4.80 s
+  toma 3: dur 4.80/3.96 s, pico 1.54, final x0.58, corte 0, plano 0.00, parecido 0.50 [hasta yo los nombres.  ¡Lindependiente Riva de Abía, a Newells!] -> 10.75
+cola recortada: 5.08 s -> 5.08 s
+  toma 4: dur 5.08/3.96 s, pico 2.33, final x0.94, corte 0, plano 0.00, parecido 0.84 [hasta dio los nombres de Independiente Riva Davía Anoues.] -> 7.50
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.92 s -> 3.92 s
+  toma 5: dur 3.92/3.96 s, pico 1.40, final x1.18, corte 0, plano 0.24, parecido 0.48 [hasta de los nombres de Independiente de la Vía de Anuels.] -> 13.54
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.08 s -> 4.05 s
+  toma 6: dur 4.05/3.96 s, pico 2.04, final x0.90, corte 0, plano 0.05, parecido 0.63 [hasta Dios los nombres de Independiente Livadavia, a Newells.] -> 9.54
+::warning::Voz clonada dudosa, va con Andrea: «Hasta dio los nombres. De Independiente Riva Davia, a Niúels.» se oyó «hasta dio los nombres de Independiente Riva Davía Anoues.» (mal: Niúels)
+Frases dudosas: 1 (detalle en /tmp/v/r0101-abuelab/audio/clon/revision.json). Sumar sus palabras a scripts/guineo/palabras_clon.json.
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+  File "/tmp/cb/lib/python3.11/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cb/lib/python3.11/site-packages/faster_whisper/audio.py", line 46, in decode_audio
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "core.nim", line 490, in open
+TypeError: open() got an unexpected keyword argument 'metadata_errors'
