@@ -1,17 +1,39 @@
 {
- "fecha": "2027-01-01T12:29-05:00",
+ "fecha": "2027-01-01T13:49-05:00",
  "fuente": "Google Trends RSS (trendspyg)",
  "paises": {
   "EC": [
    {
+    "tema": "arthur sales",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2027-01-01T10:10:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Orlando Pirates coach Abdeslam Ouaddou pays tribute to Arthur Sales (懂球帝)",
+     "Sundowns’ Brazilian forward Sales dies after training-ground injury (Reuters)"
+    ]
+   },
+   {
+    "tema": "raúl castro",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2027-01-01T08:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country (BBC)",
+     "Castro urges Cuban unity in first message after US strike (AFP.com)"
+    ]
+   },
+   {
     "tema": "al-nassr - al hilal",
-    "volumen": "5000+",
-    "volumen_min": 5000,
+    "volumen": "10000+",
+    "volumen_min": 10000,
     "desde": "2027-01-01T08:00:00-08:00",
     "deporte_probable": true,
     "titulares": [
      "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal (Reuters Connect)",
-     "Today's match schedule and broadcast channels: Al Nassr and Al Hilal in the Riyadh derby, and Al Ahly face Suez Petrojet (صوت الإمارات)"
+     "Golden substitute: Sultan Mandash makes Riyadh derby history with number 10 (Goal.com)"
     ]
    },
    {
@@ -21,8 +43,8 @@
     "desde": "2027-01-01T07:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "FPL notes: Bruno on cusp of ban + Cunha injury (Fantasy Football Scout)",
-     "Mauricio Pochettino: Man United must 'stay calm' after win over Nottingham Forest (ESPN)"
+     "Leonard Williams: Seahawks felt “disrespected” by Rams’ fourth-down QB sneak (NBC Sports)",
+     "Smith-Njigba keeps pace for single-season receiving record with 121 yards (ESPN)"
     ]
    },
    {
@@ -30,10 +52,10 @@
     "volumen": "200+",
     "volumen_min": 200,
     "desde": "2027-01-01T07:30:00-08:00",
-    "deporte_probable": true,
+    "deporte_probable": false,
     "titulares": [
-     "Bristol City vs West Ham LIVE! Championship match updates, score, teams, stream and free highlights (Sky Sports)",
-     "Match Report | Kanté strikes late to give Hammers winning start to 2027 (West Ham United)"
+     "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham (The Guardian)",
+     "West Ham: Scott Parker applauds his side for finding a way to win (BBC)"
     ]
    },
    {
@@ -41,10 +63,10 @@
     "volumen": "200+",
     "volumen_min": 200,
     "desde": "2027-01-01T06:30:00-08:00",
-    "deporte_probable": false,
+    "deporte_probable": true,
     "titulares": [
-     "World Darts Championship: Ross Smith hammers Gary Anderson as Ryan Joyce defeats Alan Soutar to reach semi-finals (Sky Sports)",
-     "Luke Littler vows to 'get head down' against Rob Cross, a year after losing cool (ESPN India)"
+     "Ross Smith vs Ryan Joyce Preview & Prediction | 2026-27 PDC World Darts Championship | Semi-Final (The Stats Zone)",
+     "How to watch World Darts Championship Quarter-Finals 2027: live stream for FREE (What Hi-Fi?)"
     ]
    },
    {
@@ -55,7 +77,7 @@
     "deporte_probable": false,
     "titulares": [
      "El presidente cubano, Miguel Díaz-Canel, dice que \"Cuba nunca atacará a Estados Unidos\" (DW.com)",
-     "Sheinbaum dice que Díaz-Canel espera que no haya más intervenciones militares (CNN en Español)"
+     "México llama ante el Consejo de Seguridad de la ONU a poner fin al embargo contra Cuba y ofrece facilitar el diálogo internacional (Gob MX)"
     ]
    },
    {
@@ -71,9 +93,9 @@
     "volumen": "500+",
     "volumen_min": 500,
     "desde": "2027-01-01T06:10:00-08:00",
-    "deporte_probable": true,
+    "deporte_probable": false,
     "titulares": [
-     "NEOM vs Al Ahli: Saudi Pro League stats & head-to-head (BBC)",
+     "Video: Neom snatch a dramatic late draw against Al-Ahli and tighten the noose on Bosic (Goal.com)",
      "Al-Ahli SFC hit by double blow: Mendy injured, Toney suspended for NEOM SC clash (懂球帝)"
     ]
    },
@@ -87,143 +109,164 @@
      "Millwall 2-0 Wolverhampton Wanderers: Mathis Servais double steers Lions to victory (Sky Sports)",
      "Peixoto | 'We have the capacity to turn things around' | Men's First-Team | Latest News (Wolverhampton Wanderers FC)"
     ]
-   },
-   {
-    "tema": "impuesto predial quito",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2027-01-01T05:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Cómo pedir la exoneración del impuesto predial en Quito paso a paso (El Comercio)",
-     "Impuesto predial en Quito: desde su celular puede consultar el valor a pagar (Diario Extra)"
-    ]
-   },
-   {
-    "tema": "weather",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2027-01-01T04:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "A very nice day starts off 2027, before a slight chance of overnight showers (The Washington Post)",
-     "Seattle Weather: Drier and cool to start 2027 with mostly cloudy skies Friday (FOX 13 Seattle)"
-    ]
    }
   ],
   "US": [
    {
-    "tema": "notre dame football roster",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2027-01-01T09:10:00-08:00",
+    "tema": "tony diaz",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2027-01-01T10:20:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "No. 7 Irish Rally Back To Down Cal, 83-75 (Notre Dame Athletics)",
-     "Notre Dame 83-75 California (Dec 31, 2026) Game Recap (ESPN)"
+     "Tony Diaz’s full circle football career lands him back at AT&T Stadium for the Cotton Bowl (The Gazette)",
+     "Toughest test yet awaits Iowa's Tony Diaz, Reece Vander Zee | Leistikow (Hawk Central)"
     ]
    },
    {
-    "tema": "youtubetv",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2027-01-01T09:10:00-08:00",
+    "tema": "tony diaz iowa",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2027-01-01T10:20:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Iowa Defensive Tackle Emmanuel Olagbaju Plans to Enter Transfer Portal (247Sports)",
+     "Iowa Football Transfer Portal Target Already Has Strong Hawkeye Ties (Yahoo Sports)"
+    ]
+   },
+   {
+    "tema": "adria arjona",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2027-01-01T10:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "YouTube TV Goes Up Jan. 6. What It Costs to Watch Sports in 2027 (NewsBreak: Local News & Alerts)",
-     "YouTube TV Price Increase: When You Pay $89.99 (Digital Boom)"
+     "James Gunn’s Man Of Tomorrow First Look At Adria Arjona’s Mystery Character Unveiled (ScreenRant)",
+     "Man Of Tomorrow Will Feature [Spoiler] And [Spoiler]; Has Adria Arjona Revealed Who She's Playing? (ComicBookMovie.com)"
     ]
    },
    {
-    "tema": "truck explosion",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2027-01-01T09:10:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "East Village box truck explosion injures 3 on East 10th Street (ABC7 New York)",
-     "Truck explodes in NYC, blowing out windows and sending debris flying in terrifying scene (New York Post)"
-    ]
-   },
-   {
-    "tema": "iowa football coach",
+    "tema": "panthers vs predators",
     "volumen": "2000+",
     "volumen_min": 2000,
-    "desde": "2027-01-01T09:10:00-08:00",
+    "desde": "2027-01-01T10:10:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Kirk Ferentz, the last man standing (ESPN)",
-     "Reusse: Iowa’s Kirk Ferentz got off the mat after loss to P.J. Fleck’s Gophers (Star Tribune)"
+     "Panthers at Predators projected lineups (NHL.com)",
+     "Panthers vs Predators Prediction, Pick, NHL Odds for Friday, January 1 (Yahoo Sports)"
     ]
    },
    {
-    "tema": "sugar bowl",
+    "tema": "historical drama",
     "volumen": "500+",
     "volumen_min": 500,
-    "desde": "2027-01-01T09:10:00-08:00",
+    "desde": "2027-01-01T10:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "What's behind the Allstate Sugar Bowl move from New Year's to mid-January? (NOLA.com)",
-     "Sugar Bowl Moves to Jan. 15, 2027 in New Orleans (Hoodline)"
+     "Netflix's 6-Episode Historical Drama Miniseries Is So Good, It Demands A Rewatch (Yahoo)",
+     "10 Years Later, Prime Video's 3-Part Historical Romance Series Is Still a Masterpiece (Collider)"
     ]
    },
    {
-    "tema": "jesse palmer",
-    "volumen": "10000+",
-    "volumen_min": 10000,
-    "desde": "2027-01-01T09:00:00-08:00",
+    "tema": "elon musk spacex shares gift",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2027-01-01T10:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "What happens to 'The Bachelor' filming if Sam Hartman and Commanders reach Payoffs? (Geo News)",
-     "Jesse Palmer teases ‘unbelievable’ new Bachelor season after 2026 franchise hiatus (NewsBreak: Local News & Alerts)"
+     "Musk’s Trump Accounts gift reaches 13 million children. An automatic deposit would reach all 70 million (Fortune)",
+     "Elon Musk Calls It a Gift ‘From Me Personally’: Here’s What June 14 Means for SpaceX Investors (Barchart.com)"
     ]
    },
    {
-    "tema": "notre dame football coach",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2027-01-01T09:00:00-08:00",
-    "deporte_probable": true,
+    "tema": "the take netflix",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2027-01-01T09:50:00-08:00",
+    "deporte_probable": false,
     "titulares": [
-     "Western Michigan football coach Brian Kelly set to add former Notre Dame coach to staff (USA Today)",
-     "Ferris State defensive coordinator Tony Annese headlines Brian Kelly's growing Western Michigan staff (FootballScoop.com)"
+     "Robert Pattinson’s Very R-Rated Heist Thriller Sets Netflix Release Date (Collider)",
+     "Netflix Brings In James Bond for New 2027 Heist Thriller Releasing in 3 Weeks (Yahoo)"
     ]
    },
    {
-    "tema": "san diego weather",
+    "tema": "the take movie",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2027-01-01T09:50:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Hollywood Minute: January movies bring action, drama and more (CNN)",
+     "January Movies Preview: ‘Slayground,’ ‘The Take,’ ‘A Long Winter,’ ‘The Beekeeper 2’ & More (The Playlist)"
+    ]
+   },
+   {
+    "tema": "nfl mock draft 2027",
     "volumen": "1000+",
     "volumen_min": 1000,
-    "desde": "2027-01-01T09:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Rain intensity timeline: When will the heaviest downpours arrive in San Diego County? (NBC 7 San Diego)",
-     "Massive storm will begin pounding San Diego County shortly before noon Friday (San Diego Union-Tribune)"
-    ]
-   },
-   {
-    "tema": "burnley vs sheffield united",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2027-01-01T09:00:00-08:00",
+    "desde": "2027-01-01T09:50:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Man Utd 2-0 Nottm Forest (Dec 27, 2026) Game Analysis (ESPN)",
-     "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin (The Guardian)"
+     "2027 NFL Mock Draft: Drew Mestemaker Or Austin Simmons No. 1? 4 QBs Go In Top 10 (FOX Sports)",
+     "2027 NFL Mock Draft: Six QBs Go in Round 1 (PFF)"
     ]
    },
    {
-    "tema": "tbs",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2027-01-01T09:00:00-08:00",
+    "tema": "hank brown",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2027-01-01T09:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "【暴風雪警報】北海道・中標津町に発表 02:11時点 (TBS NEWS DIG)",
-     "【暴風雪警報】北海道・浜頓別町、枝幸町に発表 19:12時点 (au Webポータル)"
+     "The long road for Hank Brown and Iowa CFP stardom (ESPN)",
+     "Everything Hank Brown Said Ahead of Cotton Bowl Matchup with Notre Dame (247Sports)"
     ]
    }
   ],
   "ES": [
+   {
+    "tema": "robinio vaz",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2027-01-01T10:00:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Derrière la « disparition » de Robinio Vaz, un échec à Hull et un départ très probable (L'Équipe)",
+     "«Je ne l’ai pas vu depuis le 19 décembre», l’ancien Marseillais Robinio Vaz est porté disparu (Foot Mercato)"
+    ]
+   },
+   {
+    "tema": "todoterreno",
+    "volumen": "1000+",
+    "volumen_min": 1000,
+    "desde": "2027-01-01T09:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Geely coloca el peso de 17 coches sobre su todoterreno híbrido de 1.128 CV y aún puede abrir sus 4 puertas: llegará a España en 2027 (Híbridos y Eléctricos)"
+    ]
+   },
+   {
+    "tema": "las pensiones",
+    "volumen": "500+",
+    "volumen_min": 500,
+    "desde": "2027-01-01T09:40:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Un abogado alerta sobre la subida del 3,5% en las pensiones de 2027 desde el 1 de enero: «No se les aplica» (ABC)",
+     "La cuenta atrás para jubilarse se alarga en 2027: la edad ordinaria alcanza los 67 años (El Economista)"
+    ]
+   },
+   {
+    "tema": "arturo pérez-reverte",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2027-01-01T09:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Arturo Pérez-Reverte reflexiona sobre la generación de cristal: \"Estamos criando generaciones de jóvenes que no están preparados para cuando venga el iceberg del Titanic\" (Vanitatis)",
+     "Arturo Pérez-Reverte, escritor de 75 años: «Todos los chicos de 14 años están enfadados, porque los hemos e... (OkDiario)"
+    ]
+   },
    {
     "tema": "narnia",
     "volumen": "200+",
@@ -231,53 +274,30 @@
     "desde": "2027-01-01T09:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Star Wars: Starfighter to Frozen 3: 16 of the most exciting films coming up in 2027 (BBC)",
-     "The Most Anticipated Movies of 2027 (The Hollywood Reporter)"
-    ]
-   },
-   {
-    "tema": "noticias real madrid",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2027-01-01T09:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "SCOUTING GETAFE: Five things you must know before they face Real Madrid (Yahoo Sports)",
-     "Prediction Real Madrid vs Getafe: analysis, odds and betting tips (BetMines)"
+     "Report: Narnia Advance Tickets Set for January 6 and 12 (NarniaWeb)",
+     "Everything You Need to Know About 'The Magician's Nephew', From a Narnia Superfan (Brit + Co)"
     ]
    },
    {
     "tema": "presidente",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2027-01-01T09:00:00-08:00",
     "deporte_probable": false,
     "titulares": []
    },
    {
     "tema": "drew barrymore",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2027-01-01T09:00:00-08:00",
     "deporte_probable": false,
-    "titulares": [
-     "Drew Barrymore says this face mask gave her ‘a little extra confidence’: ‘So good and glowy’ (Page Six)"
-    ]
-   },
-   {
-    "tema": "cristina pedroche las campanadas 2026",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2027-01-01T09:00:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "When do the audiences for the 2026 Campanadas come out? The reason why there is still no winner (Demócrata)"
-    ]
+    "titulares": []
    },
    {
     "tema": "iker casillas",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2027-01-01T08:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
@@ -292,78 +312,92 @@
     "desde": "2027-01-01T08:50:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Alarmstufe Rot: Wetterdienst warnt amtlich vor Schnee-Unwetter (T-Online)",
-     "Hochwasser-Gefahr in Hessen: Pegel an Kinzig, Lahn und Fulda steigen – HLNUG warnt vor Sturm (Frankfurter Rundschau)"
+     "POL-HSK: Gefährliche Driftmanöver im Schnee - Polizei kontrolliert am Wochenende in Winterberg (Presseportal)",
+     "Neujahr im Schnee: Freude in Winterberg, stockender Verkehr auf der Autobahn (WAZ)"
     ]
    },
    {
     "tema": "valsemana",
-    "volumen": "500+",
-    "volumen_min": 500,
+    "volumen": "1000+",
+    "volumen_min": 1000,
     "desde": "2027-01-01T08:30:00-08:00",
     "deporte_probable": false,
     "titulares": [
      "The Department guarantees care for the black grouse in Valsemana and denies layoffs at the Foundation (Demócrata)"
     ]
-   },
-   {
-    "tema": "arthur sales",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2027-01-01T08:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision (The Guardian)",
-     "Ouaddou: “I was deeply saddened by Arthur’s passing and there are no words capable of easing this pain” (Elbotola)"
-    ]
-   },
-   {
-    "tema": "harry potter capitulo 3",
-    "volumen": "1000+",
-    "volumen_min": 1000,
-    "desde": "2027-01-01T08:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "J.K. Rowling afirma que su familia le dio a la nueva serie de Harry Potter de HBO una calificación de 10: \"Esta vez lo hicimos bien\" (Espinof)",
-     "J. K. Rowling defiende a Paapa Essiedu como Severus Snape en la nueva serie de 'Harry Potter': \"No necesitamos un imitador\" (20 Minutos)"
-    ]
    }
   ],
   "AR": [
    {
-    "tema": "manchester united football club",
+    "tema": "misiones",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2027-01-01T09:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Fin de Año en Misiones: ¿mesa afuera o habrá que festejar bajo techo? (Primera Edición)",
+     "Posadas rozó los 41°C de térmica y espera tormentas antes del alivio del jueves (El Territorio)"
+    ]
+   },
+   {
+    "tema": "leeds",
     "volumen": "100+",
     "volumen_min": 100,
+    "desde": "2027-01-01T09:20:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Opposition report: In-form Leeds United present a stern start to 2027 (ToffeeWeb)",
+     "Watch: Moises Caicedo's Player of the Matchweek performance v Ipswich (Premier League)"
+    ]
+   },
+   {
+    "tema": "manchester united football club",
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2027-01-01T09:00:00-08:00",
     "deporte_probable": true,
     "titulares": [
-     "Now not the time for Shaw and Maguire contract talks - Pochettino (BBC)",
-     "Pochettino on the futures of Man Utd defensive duo (Hayters)"
+     "Official Statement: JJ Gabriel (Real Madrid CF | Web Oficial)",
+     "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause (The Guardian)"
     ]
    },
    {
     "tema": "arthur sales",
-    "volumen": "500+",
-    "volumen_min": 500,
+    "volumen": "2000+",
+    "volumen_min": 2000,
     "desde": "2027-01-01T08:40:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Tau: We’re All Praying! (Soccer Laduma)",
-     "Thlopie Motsepe Gives Sales Update (iDiski Times)"
+     "Orlando Pirates coach Abdeslam Ouaddou pays tribute to Arthur Sales (懂球帝)",
+     "Sundowns’ Brazilian forward Sales dies after training-ground injury (Reuters)"
+    ]
+   },
+   {
+    "tema": "al nassr",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2027-01-01T08:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal (Reuters Connect)",
+     "Licensable picture: People watch the first sunrise of the year in Tokyo (Reuters Connect)"
     ]
    },
    {
     "tema": "jubilaciones",
-    "volumen": "100+",
-    "volumen_min": 100,
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2027-01-01T08:30:00-08:00",
     "deporte_probable": false,
-    "titulares": []
+    "titulares": [
+     "Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono (La Nación)",
+     "Las jubilaciones aumentan 1,5% en enero de 2027: cómo evolucionaron los haberes en el último año (Chequeado)"
+    ]
    },
    {
     "tema": "comisario",
-    "volumen": "100+",
-    "volumen_min": 100,
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2027-01-01T08:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
@@ -378,70 +412,109 @@
     "desde": "2027-01-01T08:10:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver (The Guardian)",
+     "Kiefer Sutherland will not face felony charges in alleged assault of Uber driver in Hollywood: Prosecutors (ABC7 Los Angeles)",
      "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver (BBC)"
     ]
    },
    {
     "tema": "al-nassr - al hilal",
-    "volumen": "5000+",
-    "volumen_min": 5000,
+    "volumen": "10000+",
+    "volumen_min": 10000,
     "desde": "2027-01-01T07:50:00-08:00",
     "deporte_probable": true,
     "titulares": [
      "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal (Reuters Connect)",
-     "Today's match schedule and broadcast channels: Al Nassr and Al Hilal in the Riyadh derby, and Al Ahly face Suez Petrojet (صوت الإمارات)"
+     "Golden substitute: Sultan Mandash makes Riyadh derby history with number 10 (Goal.com)"
     ]
    },
    {
     "tema": "benjamín vicuña",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2027-01-01T07:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
      "Zaira Nara habló del embarazo de la China Suárez y Mauro Icardi: “A veces creo en las coincidencias” (La Nación)",
      "Benjamín Vicuña rompió el silencio y habló del embarazo de la China Suárez con Mauro Icardi (La Nación)"
     ]
-   },
-   {
-    "tema": "aerolínea",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2027-01-01T07:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": []
-   },
-   {
-    "tema": "salario",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2027-01-01T07:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": []
-   },
-   {
-    "tema": "bristol city - west ham",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2027-01-01T07:10:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live (The Guardian)",
-     "Match Report | Kanté strikes late to give Hammers winning start to 2027 (West Ham United)"
-    ]
    }
   ],
   "MX": [
    {
+    "tema": "hull city vs. leeds",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2027-01-01T10:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "FPL notes: Hull injury latest, Elvedi’s appeal + Calvert-Lewin’s away form (Fantasy Football Scout)",
+     "Leeds hit five, Chelsea score four and Man United show bite. Who won the Premier League gameweek? (The New York Times)"
+    ]
+   },
+   {
+    "tema": "crysencio summerville",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2027-01-01T10:30:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Ronaldo en Al-Nassr verliezen topper tegen Al-Hilal, mede dankzij assist Summerville (NOS)",
+     "Al-Hilal dankt aangever Summerville na winst in topper tegen Ronaldo's Al-Nassr (Voetbal International)"
+    ]
+   },
+   {
+    "tema": "burnley - sheffield united",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2027-01-01T09:50:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Live Commentary - Burnley vs Sheff Utd | 01.01.2027 (Sky Sports)",
+     "A change in attack and defence in United’s predicted XI vs Burnley (The Star)"
+    ]
+   },
+   {
+    "tema": "yassine bounou",
+    "volumen": "200+",
+    "volumen_min": 200,
+    "desde": "2027-01-01T09:40:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Video: Ronaldo misses two chances in one minute and causes Bounou booking (Goal.com)",
+     "Cristiano Ronaldo enters 2027 chasing an unprecedented career milestone vs Al Hilal (Bolavip US)"
+    ]
+   },
+   {
+    "tema": "posiciones de bristol city contra west ham",
+    "volumen": "2000+",
+    "volumen_min": 2000,
+    "desde": "2027-01-01T09:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham (The Guardian)",
+     "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late (ESPN)"
+    ]
+   },
+   {
+    "tema": "ncaaf",
+    "volumen": "100+",
+    "volumen_min": 100,
+    "desde": "2027-01-01T09:30:00-08:00",
+    "deporte_probable": false,
+    "titulares": [
+     "Eight ejected in ugly Mizzou-Baylor brawl after late onside kick in Texas Bowl (ESPN)",
+     "Baylor-Missouri on-field fight leads to 8 ejections near end of Texas Bowl (The New York Times)"
+    ]
+   },
+   {
     "tema": "rose bowl 2027",
-    "volumen": "1000+",
-    "volumen_min": 1000,
+    "volumen": "200+",
+    "volumen_min": 200,
     "desde": "2027-01-01T09:20:00-08:00",
     "deporte_probable": false,
     "titulares": [
-     "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say (The New York Times)",
-     "Powerful storm forces unprecedented postponement of California’s Rose Parade (AP News)"
+     "Weather Updates (Tournament of Roses)",
+     "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say (The New York Times)"
     ]
    },
    {
@@ -456,85 +529,25 @@
     ]
    },
    {
+    "tema": "al nassr",
+    "volumen": "5000+",
+    "volumen_min": 5000,
+    "desde": "2027-01-01T09:00:00-08:00",
+    "deporte_probable": true,
+    "titulares": [
+     "Another painful blow: Al-Hilal deprive Al-Nassr of João Félix (Goal.com)",
+     "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head (BBC)"
+    ]
+   },
+   {
     "tema": "gabriel martinelli",
-    "volumen": "200+",
-    "volumen_min": 200,
+    "volumen": "500+",
+    "volumen_min": 500,
     "desde": "2027-01-01T09:00:00-08:00",
     "deporte_probable": true,
     "titulares": [
      "Al Hilal's Front Line Brings Postecoglou Unwelcome English Memories (jadwallive.com)",
      "Cristiano Ronaldo enters 2027 chasing an unprecedented career milestone vs Al Hilal (Bolavip US)"
-    ]
-   },
-   {
-    "tema": "iowa vs notre dame",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2027-01-01T08:50:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "Cotton Bowl tickets remain the CFP’s most expensive as Notre Dame, Iowa quarterfinal kickoff nears (Fox News)",
-     "Notre Dame Announces News on Quarterback CJ Carr (Men's Journal)"
-    ]
-   },
-   {
-    "tema": "arthur sales",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2027-01-01T08:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Tau: We’re All Praying! (Soccer Laduma)",
-     "Thlopie Motsepe Gives Sales Update (iDiski Times)"
-    ]
-   },
-   {
-    "tema": "contingencia hoy",
-    "volumen": "500+",
-    "volumen_min": 500,
-    "desde": "2027-01-01T08:40:00-08:00",
-    "deporte_probable": false,
-    "titulares": []
-   },
-   {
-    "tema": "werwulf",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2027-01-01T08:30:00-08:00",
-    "deporte_probable": false,
-    "titulares": [
-     "Robert Eggers' 'Werwulf' Officially Denied Major Theatrical Release Due to \"Extreme\" Elements (Yahoo)",
-     "‘Satanic and depraved’ horror film hit with cinema ban (The Independent)"
-    ]
-   },
-   {
-    "tema": "posiciones de neom sc contra al-ahli saudi",
-    "volumen": "2000+",
-    "volumen_min": 2000,
-    "desde": "2027-01-01T08:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "NEOM vs Al Ahli: Saudi Pro League stats & head-to-head (BBC)",
-     "Al-Ahli SFC hit by double blow: Mendy injured, Toney suspended for NEOM SC clash (懂球帝)"
-    ]
-   },
-   {
-    "tema": "avengers doomsday película",
-    "volumen": "200+",
-    "volumen_min": 200,
-    "desde": "2027-01-01T08:20:00-08:00",
-    "deporte_probable": false,
-    "titulares": []
-   },
-   {
-    "tema": "liga arabia",
-    "volumen": "100+",
-    "volumen_min": 100,
-    "desde": "2027-01-01T08:20:00-08:00",
-    "deporte_probable": true,
-    "titulares": [
-     "¿Adiós Toluca? Fede Pereira apunta a jugar en Arabia Saudita (TUDN)",
-     "Toluca sufriría baja de defensa campeón, que llegaría a acompañar a Julián Quiñones (MARCA)"
     ]
    }
   ]
