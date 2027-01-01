@@ -1,7 +1,7 @@
 # Guion · Carabalí, oficial (pedido de Mui, 01/01 15:54) — APROBADO por Mui 01/01 (voz clonada). Su cambio: no confirmar a qué equipo va; 'siguiendo nuestra información, IDV sería el club que tendría sus servicios'
 Club: barcelona · Capítulo 2 del reel del 23/12 (Release reels-20261223-1757-379): se muestra dentro de la ventana TV como prueba.
 
-(M) Te lo contamos el 23 de diciembre, y hoy es oficial: Carabalí no es más de Barcelona.
+(M) Te lo contamos el 23 de diciembre, y hoy es oficial: Carabalí ya no es jugador de Barcelona.
 El lateral tenía contrato hasta junio, y se marcha 6 meses antes.
 (M) ¿Intentaron retenerlo? El club dice que sí.
 La directiva entrante le ofreció extender el vínculo, pero él eligió salir.

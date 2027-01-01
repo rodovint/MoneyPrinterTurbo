@@ -1085,3 +1085,5 @@ Del manual de ganchos: las ideas abstractas se hacen visibles. En vez de escribi
 - Laptop apagada y sin clip del protagonista: dibujos de Cloudflare (`lotes/dibujos/`) movidos dentro de la ventana TV. Tapar las letras inventadas que dibuja el modelo. Una persona común (la abuela) se dibuja inventada, nunca se copia su cara, y los textos dicen que es recreación.
 - Commons devuelve 0 resultados con varias búsquedas seguidas en un pedido: mandar 1 o 2 por pedido.
 - Gráfico a pantalla completa con texto arriba: `"movimiento": "quieto"`, porque el paneo lo sube hasta el logo.
+- (Mui, 01/01, Carabalí) Un pase sin anuncio del club nuevo no se confirma: "siguiendo nuestra información, X sería el club que tendría sus servicios". Cuando una noticia nuestra se hace oficial, el reel nuevo muestra el anterior con su fecha (gráfico `prueba`) y los textos mandan a ver ese video.
+- El clon une "Carabalí no" y suena a lo contrario ("es más de Barcelona"). Una negación pegada a un nombre que acaba en vocal va con Andrea. Se puede pegar en la misma frase: clon + 0,16 s + Andrea.
