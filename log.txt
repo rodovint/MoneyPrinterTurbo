@@ -1,0 +1,97 @@
+Frases con voz de Mui por generar: 5
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  50%|█████     | 3/6 [00:00<00:00,  5.56it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:17<00:04,  4.19s/it]Fetching 6 files: 100%|██████████| 6/6 [00:24<00:00,  5.04s/it]Fetching 6 files: 100%|██████████| 6/6 [00:24<00:00,  4.14s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 69%|██████▊   | 23748608/34567143 [00:00<00:00, 237452338.62it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 269026998.53it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 35 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cola recortada: 4.80 s -> 4.80 s
+  toma 1: dur 4.80/4.08 s, pico 1.22, final x1.51, corte 0, plano 0.12, parecido 1.00 [premiaron a paredes y en Brasil un arquero no se quedó callado.] -> 8.08
+cola recortada: 5.00 s -> 5.00 s
+  toma 2: dur 5.00/4.08 s, pico 1.49, final x0.51, corte 0, plano 0.00, parecido 1.00 [Premiaron a paredes y en Brasil un arquero no se quedó callado.] -> 1.72
+cola recortada: 5.04 s -> 4.21 s
+  toma 3: dur 4.21/4.08 s, pico 1.43, final x0.67, corte 0, plano 0.06, parecido 1.00 [Premiaron a paredes y en Brasil un arquero no se quedó callado.] -> 1.51
+cola recortada: 4.84 s -> 4.84 s
+  toma 4: dur 4.84/4.08 s, pico 0.59, final x0.74, corte 1, plano 0.26, parecido 1.00 [Premiaron a paredes y en Brasil un arquero no se quedó callado.] -> 2.03
+cola recortada: 4.84 s -> 4.84 s
+  toma 5: dur 4.84/4.08 s, pico 1.09, final x0.62, corte 0, plano 0.00, parecido 1.00 [Premiaron a paredes y en Brasil un arquero no se quedó callado.] -> 1.28
+cola recortada: 5.16 s -> 3.79 s
+  toma 6: dur 3.79/4.08 s, pico 0.00, final x0.73, corte 0, plano 0.00, parecido 1.00 [premiaron a paredes y en Brasil un arquero no se quedó callado.] -> 0.07
+ok (241 s, toma 6): Premiaron a Paredes, y en Brasil un arquero no se quedó callado.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 5.96 s -> 5.96 s
+  toma 1: dur 5.96/6.54 s, pico 1.82, final x1.14, corte 0, plano 0.00, parecido 1.00 [y escribió en Instagram, un arquero nunca puede ser rey de América.  Eso va contra las leyes del fútbol.] -> 4.01
+cola recortada: 6.56 s -> 6.25 s
+  toma 2: dur 6.25/6.54 s, pico 0.47, final x0.91, corte 0, plano 0.43, parecido 0.95 [y escribió en Instagram un arquero nunca puede ser ley de América.  Eso va contra las leyes del fútbol.] -> 4.58
+cola recortada: 6.12 s -> 6.12 s
+  toma 3: dur 6.12/6.54 s, pico 1.04, final x1.06, corte 0, plano 0.24, parecido 0.86 [y escribió en Instagram, un alquero nunca puede ser red america, eso va contra las leyes  del fútbol.] -> 7.20
+cola recortada: 6.36 s -> 5.69 s
+  toma 4: dur 5.69/6.54 s, pico 1.03, final x1.22, corte 0, plano 0.39, parecido 1.00 [y escribió en Instagram, un arquero nunca puede ser rey de América.  Eso va contra las leyes del fútbol.] -> 4.70
+cola recortada: 6.20 s -> 5.49 s
+  toma 5: dur 5.49/6.54 s, pico 0.95, final x0.95, corte 0, plano 0.56, parecido 1.00 [y escribió en Instagram, un arquero nunca puede ser rey de América.  Eso va contra las leyes del fútbol.] -> 1.67
+cola recortada: 6.36 s -> 5.59 s
+  toma 6: dur 5.59/6.54 s, pico 0.94, final x0.68, corte 0, plano 0.24, parecido 0.95 [y escribió en Instagram, un alquero nunca puede ser rey de América.  Eso va contra las leyes del fútbol.] -> 4.95
+ok (272 s, toma 5): Y escribió en Instagram: ¿Un arquero nunca puede ser Rey de América? Eso va contra las leyes del fútbol.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 5.00 s -> 5.00 s
+  toma 1: dur 5.00/3.90 s, pico 3.13, final x1.14, corte 0, plano 0.00, parecido 1.00 [Lo mejor es que se verán las caras en febrero en la recopa.] -> 5.62
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.52 s -> 3.49 s
+  toma 2: dur 3.49/3.90 s, pico 0.72, final x1.24, corte 0, plano 0.25, parecido 1.00 [Lo mejor es que se verán las caras en febrero en la Recopa.] -> 4.42
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.48 s -> 3.45 s
+  toma 3: dur 3.45/3.90 s, pico 0.75, final x1.25, corte 0, plano 0.53, parecido 1.00 [Lo mejor es que se verán las caras en febrero, en la recopa.] -> 4.88
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.28 s -> 3.28 s
+  toma 4: dur 3.28/3.90 s, pico 0.68, final x1.32, corte 0, plano 0.27, parecido 1.00 [Lo mejor es que se verán las caras en febrero, en la recopa.] -> 5.38
+cola recortada: 5.28 s -> 5.28 s
+  toma 5: dur 5.28/3.90 s, pico 2.20, final x0.72, corte 0, plano 0.00, parecido 0.92 [Lo mejor es que se verán las caras en febrero en la ricopa.] -> 6.48
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.20 s -> 3.20 s
+  toma 6: dur 3.20/3.90 s, pico 0.31, final x1.17, corte 0, plano 0.07, parecido 1.00 [Lo mejor es que se verán las caras en febrero en la recopa.] -> 3.10
+ok (200 s, toma 6): Lo mejor es que se verán las caras en febrero, en la Recopa.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 3.40 s -> 2.65 s
+  toma 1: dur 2.65/2.46 s, pico 1.61, final x1.10, corte 0, plano 0.58, parecido 1.00 [Síguenos para no perderte ese cruce.] -> 3.97
+cola recortada: 3.60 s -> 3.60 s
+  toma 2: dur 3.60/2.46 s, pico 3.55, final x0.80, corte 1, plano 0.50, parecido 1.00 [Síguenos para no perderte ese cruce.] -> 5.51
+cola recortada: 3.32 s -> 2.47 s
+  toma 3: dur 2.47/2.46 s, pico 1.73, final x0.78, corte 0, plano 0.40, parecido 1.00 [Síguenos para no perderte ese cruce.] -> 2.13
+cola recortada: 3.36 s -> 3.36 s
+  toma 4: dur 3.36/2.46 s, pico 1.59, final x0.39, corte 1, plano 0.00, parecido 1.00 [Síguenos para no perderte ese cruce.] -> 2.96
+cola recortada: 3.04 s -> 3.04 s
+  toma 5: dur 3.04/2.46 s, pico 3.05, final x0.66, corte 0, plano 0.20, parecido 1.00 [Síguenos para no perderte ese cruce.] -> 3.49
+cola recortada: 3.68 s -> 3.68 s
+  toma 6: dur 3.68/2.46 s, pico 1.52, final x0.68, corte 1, plano 0.17, parecido 1.00 [Síguenos para no perderte ese cruce.] -> 3.18
+ok (182 s, toma 3): Síguenos para no perderte ese cruce.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.32 s -> 2.93 s
+  toma 1: dur 2.93/3.00 s, pico 1.76, final x0.62, corte 0, plano 0.00, parecido 0.88 [¿Quién ruía al final?  ¿Paredes o Carlos Miguel?] -> 6.28
+cola recortada: 4.36 s -> 2.73 s
+  toma 2: dur 2.73/3.00 s, pico 1.58, final x0.57, corte 0, plano 0.00, parecido 1.00 [¿Quién ríe al final?  ¿Paredes o Carlos Miguel?] -> 1.67
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.12 s -> 2.67 s
+  toma 3: dur 2.67/3.00 s, pico 0.89, final x0.57, corte 0, plano 0.00, parecido 1.00 [¿Quién ríe al final? Paredes o Carlos Miguel.] -> 1.00
+ok (99 s, toma 3): ¿Quién ríe al final, Paredes o Carlos Miguel?
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+  File "/tmp/cb/lib/python3.11/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cb/lib/python3.11/site-packages/faster_whisper/audio.py", line 46, in decode_audio
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "core.nim", line 490, in open
+TypeError: open() got an unexpected keyword argument 'metadata_errors'
