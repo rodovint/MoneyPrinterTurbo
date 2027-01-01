@@ -1077,3 +1077,11 @@ Del manual de ganchos: las ideas abstractas se hacen visibles. En vez de escribi
 - Un jugador que solo "suena" va en su propio reel. En el reel del club entra apenas como posibilidad lejana, con la pregunta final ("¿Te gustaría Arboleda en el Bombillo?").
 - Si Mui graba el audio, los subtítulos siguen lo que ella dijo, no el guion. Su audio reemplaza la voz clonada solo en los reels que ella indique.
 - La voz clonada dice mal "Racing" ("Gasin"): si el guion lleva ese nombre, avisarle para que lo grabe ella.
+
+## Lecciones de los 4 reels del 01/01/2027 (agente único)
+- **Fin de cada frase:** whisper marca el final antes de tiempo (cortó "250" en "200"). El corte se hace por energía: en Andrea, hasta donde hay sonido + 0,08 s; en el clon, máximo 0,38 s después de la última palabra.
+- "Newell's": con "Niúels" el clon lo dice bien en una frase larga; al final de una frase, va con Andrea. "Independiente Rivadavia" también con Andrea.
+- `voces.yml`: `clon.json` falla desde el 01/01 (faster-whisper y PyAV no se entienden). Los wav sí salen: los tiempos se sacan en el chat con whisper local. Los `.dudosa.wav` por "once" → "11" son falsa alarma.
+- Laptop apagada y sin clip del protagonista: dibujos de Cloudflare (`lotes/dibujos/`) movidos dentro de la ventana TV. Tapar las letras inventadas que dibuja el modelo. Una persona común (la abuela) se dibuja inventada, nunca se copia su cara, y los textos dicen que es recreación.
+- Commons devuelve 0 resultados con varias búsquedas seguidas en un pedido: mandar 1 o 2 por pedido.
+- Gráfico a pantalla completa con texto arriba: `"movimiento": "quieto"`, porque el paneo lo sube hasta el logo.
