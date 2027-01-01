@@ -1,4 +1,4 @@
-# Guion · Kendry y Boca (pedido de Mui con captura de X, 01/01 10:49) — ESPERA SU OK
+# Guion · Kendry y Boca (pedido de Mui con captura de X, 01/01 10:49) — APROBADO por Mui 01/01 11:11 (voz clonada)
 Club: boca · RUMOR rotulado en pantalla · Portada: lotes/privado/base-kendry.jpg (foto del post que mando Mui)
 
 (M) River lo apartó, y ahora suena en la vereda de enfrente: Kendry Páez.
