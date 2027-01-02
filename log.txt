@@ -1,0 +1,88 @@
+Frases con voz de Mui por generar: 4
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:00,  7.44it/s]Fetching 6 files:  50%|█████     | 3/6 [00:00<00:00,  3.79it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:13<00:03,  3.39s/it]Fetching 6 files: 100%|██████████| 6/6 [00:21<00:00,  4.73s/it]Fetching 6 files: 100%|██████████| 6/6 [00:21<00:00,  3.63s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 95%|█████████▍| 32817152/34567143 [00:00<00:00, 328142103.57it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 322985823.15it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 33 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.92 s -> 3.47 s
+  toma 1: dur 3.47/4.56 s, pico 0.22, final x0.68, corte 0, plano 0.26, parecido 0.91 [27 días, eso tiene el nuevo técnico para despertar al gigante.] -> 5.80
+cola recortada: 5.16 s -> 5.09 s
+  toma 2: dur 5.09/4.56 s, pico 2.17, final x0.92, corte 1, plano 0.47, parecido 0.91 [27 días. Eso tiene el nuevo técnico para despertar al gigante.] -> 8.84
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.96 s -> 3.89 s
+  toma 3: dur 3.89/4.56 s, pico 1.85, final x0.72, corte 0, plano 0.22, parecido 0.91 [27 días. Eso tiene el nuevo técnico para despertar al gigante.] -> 7.31
+cola recortada: 5.76 s -> 4.31 s
+  toma 4: dur 4.31/4.56 s, pico 0.72, final x0.95, corte 0, plano 0.56, parecido 0.91 [27 días, eso tiene el nuevo técnico para despertar al gigante.] -> 6.43
+cola recortada: 5.36 s -> 3.93 s
+  toma 5: dur 3.93/4.56 s, pico 1.39, final x0.69, corte 0, plano 0.05, parecido 0.91 [27 días, eso tiene el nuevo técnico para despertar al gigante.] -> 6.67
+cola recortada: 5.00 s -> 3.77 s
+  toma 6: dur 3.77/4.56 s, pico 1.48, final x0.77, corte 0, plano 0.26, parecido 0.91 [27 días, eso tiene el nuevo técnico para despertar al gigante.] -> 7.00
+::warning::Voz clonada dudosa, va con Andrea: «Veintisiete días: eso tiene el nuevo técnico para despertar al gigante.» se oyó «27 días, eso tiene el nuevo técnico para despertar al gigante.» (mal: Veintisiete)
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 3.44 s -> 3.44 s
+  toma 1: dur 3.44/3.00 s, pico 0.23, final x1.38, corte 1, plano 0.00, parecido 0.86 [y los refuerzos todavía ninguna es oficial.] -> 11.17
+cola recortada: 5.40 s -> 3.33 s
+  toma 2: dur 3.33/3.00 s, pico 1.67, final x0.94, corte 1, plano 0.00, parecido 1.00 [y los refuerzos, todavía ninguno es oficial.] -> 2.78
+cola recortada: 4.04 s -> 2.69 s
+  toma 3: dur 2.69/3.00 s, pico 0.42, final x1.14, corte 0, plano 0.00, parecido 1.00 [y los refuerzos todavía ninguno es oficial.] -> 2.63
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.28 s -> 2.61 s
+  toma 4: dur 2.61/3.00 s, pico 1.46, final x0.99, corte 0, plano 0.22, parecido 1.00 [y los refuerzos todavía ninguno es oficial.] -> 2.19
+cola recortada: 3.64 s -> 3.64 s
+  toma 5: dur 3.64/3.00 s, pico 1.91, final x1.10, corte 1, plano 0.00, parecido 0.86 [Y los refuerzos todavía ningún es oficial.] -> 9.57
+cola recortada: 3.40 s -> 3.17 s
+  toma 6: dur 3.17/3.00 s, pico 1.92, final x0.93, corte 0, plano 0.00, parecido 1.00 [y los refuerzos. Todavía ninguno es oficial.] -> 1.98
+ok (314 s, toma 6): ¿Y los refuerzos? Todavía ninguno es oficial.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 2.60 s -> 2.60 s
+  toma 1: dur 2.60/2.70 s, pico 0.77, final x1.01, corte 0, plano 0.20, parecido 1.00 [Síguenos, si quieres ver al ídolo de pie.] -> 1.60
+cola recortada: 3.44 s -> 2.11 s
+  toma 2: dur 2.11/2.70 s, pico 0.15, final x0.67, corte 0, plano 0.49, parecido 1.00 [Síguenos si quieres ver al ídolo de pie.] -> 0.86
+cola recortada: 2.96 s -> 2.31 s
+  toma 3: dur 2.31/2.70 s, pico 0.00, final x0.82, corte 0, plano 0.56, parecido 1.00 [Síguenos si quieres ver al ídolo de pie.] -> 0.70
+cola recortada: 2.72 s -> 2.51 s
+  toma 4: dur 2.51/2.70 s, pico 1.16, final x1.01, corte 0, plano 0.44, parecido 1.00 [Síguenos si quieres ver al ídolo de pie.] -> 2.27
+cola recortada: 3.00 s -> 3.00 s
+  toma 5: dur 3.00/2.70 s, pico 1.67, final x0.58, corte 0, plano 0.00, parecido 1.00 [Síguenos si quieres ver al ídolo de pie.] -> 1.79
+cola recortada: 3.28 s -> 2.47 s
+  toma 6: dur 2.47/2.70 s, pico 0.77, final x1.11, corte 0, plano 0.18, parecido 1.00 [Síguenos si quieres ver al ídolo de pie.] -> 2.78
+ok (267 s, toma 3): Síguenos si quieres ver al Ídolo de pie.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 3.72 s -> 3.72 s
+  toma 1: dur 3.72/2.40 s, pico 4.50, final x0.38, corte 0, plano 0.00, parecido 1.00 [Tú crees que le alcanza el tiempo.] -> 5.05
+cola recortada: 3.00 s -> 1.87 s
+  toma 2: dur 1.87/2.40 s, pico 0.70, final x1.06, corte 1, plano 0.44, parecido 1.00 [¿Tú crees que le alcanza el tiempo?] -> 2.36
+cola recortada: 2.92 s -> 2.92 s
+  toma 3: dur 2.92/2.40 s, pico 3.19, final x1.28, corte 0, plano 0.08, parecido 1.00 [¿Tú crees que le alcanza el tiempo?] -> 3.49
+cola recortada: 3.80 s -> 3.80 s
+  toma 4: dur 3.80/2.40 s, pico 6.58, final x1.40, corte 1, plano 0.00, parecido 1.00 [¿Tú crees que le alcanza el tiempo?] -> 8.17
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 2.92 s -> 2.09 s
+  toma 5: dur 2.09/2.40 s, pico 1.68, final x0.65, corte 0, plano 0.00, parecido 1.00 [tú crees que le alcanza el tiempo.] -> 1.80
+cola recortada: 3.56 s -> 3.56 s
+  toma 6: dur 3.56/2.40 s, pico 2.78, final x1.07, corte 1, plano 0.13, parecido 1.00 [¿Tú crees que le alcanza el tiempo?] -> 4.39
+ok (276 s, toma 5): ¿Tú crees que le alcanza el tiempo?
+Frases dudosas: 1 (detalle en /tmp/v/r0201-bsc/audio/clon/revision.json). Sumar sus palabras a scripts/guineo/palabras_clon.json.
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+  File "/tmp/cb/lib/python3.11/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cb/lib/python3.11/site-packages/faster_whisper/audio.py", line 46, in decode_audio
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "core.nim", line 490, in open
+TypeError: open() got an unexpected keyword argument 'metadata_errors'
