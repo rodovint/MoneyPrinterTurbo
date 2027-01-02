@@ -1,4 +1,4 @@
-# Guiones 02/01/2027 · temas 3 y 5 de la ronda 6:28 (Mui: "haz la 3 de Barcelona y la 5 de Pervis") — ESPERAN OK
+# Guiones 02/01/2027 · temas 3 y 5 de la ronda 6:28 (Mui: "haz la 3 de Barcelona y la 5 de Pervis") — APROBADOS por Mui 02/01
 (M) = voz clonada; el resto, Andrea.
 
 ## r0201-bsc · Larriera llega: 27 días
