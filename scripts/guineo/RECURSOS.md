@@ -1100,3 +1100,5 @@ Del manual de ganchos: las ideas abstractas se hacen visibles. En vez de escribi
 - Gráfico a pantalla completa: generar.py cambia "quieto" por un paneo si van 2 seguidos o más de 3 (el título se mete bajo el logo); en los reels privados `enero1.py` lo fuerza a "quieto".
 - Una foto dentro de un video ajeno entra con fundido: revisar el cuadro exacto antes de ponerle un nombre (salió Salomón Rodríguez como Larriera en la primera prueba).
 - Portada de un jugador de espaldas: el nombre de la camiseta va a y≈1070 para que el subtítulo (y≈1280) no lo tape.
+- Andrea dice "El Chelsi ya habría…" distinto en cada toma (una salió "sosi"): transcribir cada frase suelta con el nombre en inglés antes de armar; si sale mal, unir la toma buena de otro reel (`r0101-kendry/andrea6.wav`).
+- El post de X sin video no se puede bajar: buscar la noticia por su tema y pedir captura a Mui solo si no aparece.
