@@ -1,7 +1,7 @@
 # Guion · Emelec, capítulo 2: se cayó Bernatene (Mui: "haz lo de Emelec", 01/01 22:09) — ESPERA SU OK
 Club: emelec · Actualiza el reel del 31/12 (se muestra como prueba). Portada: lotes/privado/base-emelec4.jpg.
 
-(M) Ayer estaba casi listo, y hoy se cayó: el Bombillo se queda sin su arquero elegido.
+(M) Parecía casi listo, y se habría caído: el Bombillo se queda sin su arquero elegido.
 Mathías Bernatene ya no llegaría, según Carve Deportiva, de Uruguay.
 Era la primera opción de Alfredo Arias, pero la negociación no prosperó.
 (M) ¿Y por qué preocupa tanto?
