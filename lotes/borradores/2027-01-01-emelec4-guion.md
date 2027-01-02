@@ -1,4 +1,4 @@
-# Guion · Emelec, capítulo 2: se cayó Bernatene (Mui: "haz lo de Emelec", 01/01 22:09) — ESPERA SU OK
+# Guion · Emelec, capítulo 2: se cayó Bernatene (Mui: "haz lo de Emelec", 01/01 22:09) — APROBADO por Mui 02/01 07:34
 Club: emelec · Actualiza el reel del 31/12 (se muestra como prueba). Portada: lotes/privado/base-emelec4.jpg.
 
 (M) Parecía casi listo, y se habría caído: el Bombillo se queda sin su arquero elegido.
