@@ -1,0 +1,92 @@
+Frases con voz de Mui por generar: 4
+/tmp/cb/lib/python3.11/site-packages/perth/perth_net/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:00,  7.41it/s]Fetching 6 files:  50%|█████     | 3/6 [00:00<00:00,  4.06it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:14<00:03,  3.56s/it]Fetching 6 files: 100%|██████████| 6/6 [00:22<00:00,  4.74s/it]Fetching 6 files: 100%|██████████| 6/6 [00:22<00:00,  3.68s/it]
+/tmp/cb/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/runner/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 61%|██████    | 20979712/34567143 [00:00<00:00, 183681700.07it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 236950616.30it/s]
+loaded PerthNet (Implicit) at step 250,000
+Modelo cargado en 32 s
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:transformers.generation.configuration_utils:The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cola recortada: 5.28 s -> 4.35 s
+  toma 1: dur 4.35/4.74 s, pico 0.73, final x0.67, corte 0, plano 0.50, parecido 0.77 [El equipo de Machalla Arma el 2027 y suma dos caras nuevas.] -> 7.07
+cola recortada: 5.48 s -> 4.43 s
+  toma 2: dur 4.43/4.74 s, pico 1.11, final x0.52, corte 0, plano 0.02, parecido 0.64 [El equipo de Machal Arma en 2027 suma dos caras nuevas.] -> 8.52
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 5.08 s -> 5.08 s
+  toma 3: dur 5.08/4.74 s, pico 2.50, final x1.41, corte 0, plano 0.00, parecido 0.62 [El equipo de Machal Arma en 2027 y suma dos calas nuevas.] -> 15.64
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.84 s -> 3.83 s
+  toma 4: dur 3.83/4.74 s, pico 1.03, final x0.84, corte 0, plano 0.38, parecido 0.77 [El equipo de Machal Arma el 2027 y suma dos caras nuevas.] -> 7.37
+cola recortada: 4.40 s -> 4.27 s
+  toma 5: dur 4.27/4.74 s, pico 1.45, final x0.72, corte 0, plano 0.07, parecido 0.64 [El equipo de Machal Aarma, el 2027, suma dos caras nuevas.] -> 8.94
+cola recortada: 5.52 s -> 5.52 s
+  toma 6: dur 5.52/4.74 s, pico 2.37, final x1.33, corte 0, plano 0.33, parecido 0.77 [el equipo de Machal Arma el 2027 y suma dos caras nuevas.] -> 13.12
+::warning::Voz clonada dudosa, va con Andrea: «El equipo de Machala arma el dos mil veintisiete, y suma dos caras nuevas.» se oyó «El equipo de Machalla Arma el 2027 y suma dos caras nuevas.» (mal: Machala, veintisiete)
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.84 s -> 4.84 s
+  toma 1: dur 4.84/3.54 s, pico 1.91, final x0.56, corte 1, plano 0.00, parecido 0.76 [Pero a ver, al Cácero lo sufrió, le marcó en noviembre.] -> 9.14
+cola recortada: 4.80 s -> 4.80 s
+  toma 2: dur 4.80/3.54 s, pico 2.49, final x0.55, corte 0, plano 0.00, parecido 0.73 [Pero a ver, al Casar ya lo sufrió, le marcó el noviembre.] -> 9.12
+cola recortada: 5.88 s -> 5.07 s
+  toma 3: dur 5.07/3.54 s, pico 2.52, final x0.43, corte 0, plano 0.00, parecido 0.80 [pero Aben Alcazar ya lo sufrió, le marcó en noviembre.] -> 8.35
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.20 s -> 3.19 s
+  toma 4: dur 3.19/3.54 s, pico 0.00, final x0.92, corte 0, plano 0.55, parecido 1.00 [Pero a Benalcazar ya lo sufrió, le marcó en noviembre.] -> 0.65
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.00 s -> 4.00 s
+  toma 5: dur 4.00/3.54 s, pico 1.31, final x0.59, corte 1, plano 0.00, parecido 0.76 [Pero a Benal Cázar ya lo sufrió, le marcó el noviembre.] -> 8.30
+cola recortada: 5.08 s -> 3.27 s
+  toma 6: dur 3.27/3.54 s, pico 0.27, final x0.91, corte 0, plano 0.39, parecido 0.64 [Pero ven al cazar y ya lo sufrió. Le marcó el noviembre.] -> 8.10
+ok (348 s, toma 4): Pero a Benalcázar ya lo sufrió: le marcó en noviembre.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+cola recortada: 4.56 s -> 3.25 s
+  toma 1: dur 3.25/2.58 s, pico 2.86, final x0.50, corte 0, plano 0.00, parecido 0.80 [Síguenos si vives el fútbol del oro.] -> 8.52
+cola recortada: 4.00 s -> 2.77 s
+  toma 2: dur 2.77/2.58 s, pico 1.55, final x1.30, corte 0, plano 0.00, parecido 0.67 [Síguenos y vives el fútbol del oro.] -> 12.67
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 2.00 s -> 2.00 s
+  toma 3: dur 2.00/2.58 s, pico 0.50, final x0.75, corte 0, plano 0.33, parecido 0.67 [Síguenos y vives el fútbol del oro.] -> 8.05
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 2.16 s -> 2.16 s
+  toma 4: dur 2.16/2.58 s, pico 1.05, final x0.75, corte 1, plano 0.29, parecido 0.53 [Síguenos y vives en Fútbol del Oro.] -> 11.10
+cola recortada: 4.28 s -> 4.28 s
+  toma 5: dur 4.28/2.58 s, pico 2.60, final x0.33, corte 1, plano 0.00, parecido 0.67 [Síguenos y vives el fútbol del oro.] -> 11.26
+cola recortada: 4.32 s -> 4.32 s
+  toma 6: dur 4.32/2.58 s, pico 3.55, final x1.14, corte 0, plano 0.46, parecido 0.53 [Síguenos y vives en Fútbol del Oro.] -> 15.41
+ok (292 s, toma 3): Síguenos si vives el fútbol de El Oro.
+/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 4.00 s -> 2.95 s
+  toma 1: dur 2.95/2.94 s, pico 1.10, final x0.77, corte 0, plano 0.07, parecido 0.62 [¿Quién te ilusiona más? Dábila Obenalcázar.] -> 8.78
+cola recortada: 3.16 s -> 3.03 s
+  toma 2: dur 3.03/2.94 s, pico 0.89, final x0.98, corte 0, plano 0.43, parecido 0.62 [¿Quién te ilusiona más? Dábila Obenalcázar.] -> 8.96
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cola recortada: 3.08 s -> 3.08 s
+  toma 3: dur 3.08/2.94 s, pico 1.24, final x0.87, corte 0, plano 0.26, parecido 1.00 [¿Quién te ilusiona más? Davila o Benalcásar.] -> 1.55
+cola recortada: 3.88 s -> 3.41 s
+  toma 4: dur 3.41/2.94 s, pico 2.13, final x1.37, corte 0, plano 0.44, parecido 0.62 [Quién te ilusiona más?  Dábila Obenalcázar.] -> 10.35
+cola recortada: 4.00 s -> 4.00 s
+  toma 5: dur 4.00/2.94 s, pico 2.40, final x0.35, corte 0, plano 0.00, parecido 1.00 [¿Quién te ilusiona más, Davila o Benalcázar?] -> 2.76
+cola recortada: 3.88 s -> 2.73 s
+  toma 6: dur 2.73/2.94 s, pico 1.37, final x1.40, corte 0, plano 0.00, parecido 0.67 [Quién te ilusiona más, Dábila o en Alcázar?] -> 8.44
+ok (300 s, toma 3): ¿Quién te ilusiona más, Dávila o Benalcázar?
+Frases dudosas: 1 (detalle en /tmp/v/r0201-orense/audio/clon/revision.json). Sumar sus palabras a scripts/guineo/palabras_clon.json.
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+  File "/tmp/cb/lib/python3.11/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cb/lib/python3.11/site-packages/faster_whisper/audio.py", line 46, in decode_audio
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "core.nim", line 490, in open
+TypeError: open() got an unexpected keyword argument 'metadata_errors'
