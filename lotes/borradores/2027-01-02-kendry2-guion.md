@@ -1,4 +1,4 @@
-# Guion · Kendry pidió salir (capítulo 2) — ESPERA OK de Mui
+# Guion · Kendry pidió salir (capítulo 2) — APROBADO por Mui 02/01
 (M) Kendry se cansó de esperar: habría pedido salir del Chelsea.
 Lo reportó hoy el periodista Xavier Segovia, y el club todavía no responde.
 (M) ¿Y por qué tanto apuro, con contrato hasta 2033?
