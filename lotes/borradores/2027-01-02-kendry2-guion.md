@@ -9,5 +9,5 @@ Mientras tanto, su valor cayó de 19 a 6 millones de euros.
 El Chelsea ya habría llenado los cupos para cederlo fuera de Inglaterra.
 (M) Síguenos, porque esta novela recién empieza.
 (M) ¿Qué le conviene más: la segunda inglesa o Sudamérica?
-Portada: "QUIERE|SALIR YA" · sobre "KENDRY · REPORTE" · pie "El Chelsea no responde".
+Portada: "HABRÍA|PEDIDO SALIR" · sobre "KENDRY · REPORTE" · pie "El Chelsea no responde".
 Fuentes: StudioFútbol 02/01, Bolavip 02/01 y 28/12, FotMob (11 PJ, 1 gol; contrato 2033; 6,2 M€, máximo 19), Roundtable 09/09 (Alonso).
