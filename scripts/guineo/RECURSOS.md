@@ -1090,3 +1090,5 @@ Del manual de ganchos: las ideas abstractas se hacen visibles. En vez de escribi
 - Gráfico a pantalla completa con texto arriba: `"movimiento": "quieto"`, porque el paneo lo sube hasta el logo.
 - (Mui, 01/01, Carabalí) Un pase sin anuncio del club nuevo no se confirma: "siguiendo nuestra información, X sería el club que tendría sus servicios". Cuando una noticia nuestra se hace oficial, el reel nuevo muestra el anterior con su fecha (gráfico `prueba`) y los textos mandan a ver ese video.
 - El clon une "Carabalí no" y suena a lo contrario ("es más de Barcelona"). Una negación pegada a un nombre que acaba en vocal va con Andrea. Se puede pegar en la misma frase: clon + 0,16 s + Andrea.
+
+- **Placa de luto (Mui, 02/01/2027: "haz algo con el tema del luto"):** `lotes/img/arte/placa_luto.py` dibuja vela + nombre + familia en feed (1080x1350) e historia (1080x1920); se cambian los textos en las líneas `T(...)`. Regla: sobria, sin foto de la víctima ni detalles del hecho, sin pregunta ni hashtags, nombre como lo dan el club y la familia. Necesita las fuentes de `anthropics/skills` (canvas-design).
