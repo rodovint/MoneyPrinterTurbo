@@ -24,7 +24,7 @@ En Inglaterra ya lo conocen: disputó 104 encuentros con el Brighton.
 (M) Y ojo: en Italia ya le buscan reemplazo.
 Suenan Aït-Nouri, del City, y Locko, del Brest.
 (M) Síguenos para no perderte a los nuestros en Europa.
-(M) ¿Prefieres que pelee el puesto o que cambie de aire?
+(M) ¿Prefieres que luche por el puesto o que cambie de aire?
 Portada: Estupiñán de espaldas tras el gol al Inter · "PUERTA|ABIERTA" · sobre "PERVIS · SEGÚN GAZZETTA" · pie "¿Pervis deja el Milan?".
 Fuentes: TuttoMercatoWeb, Pianeta Milan y AC Milan Inside 02/01 (citan a La Gazzetta), SpazioMilan 24/12 (613 minutos, 9 de titular), Calciomercato 08/12 (contrato hasta 30/06/2030), FotMob (104 partidos con Brighton; Milan 1-0 Inter, gol de Estupiñán, temporada 25/26).
 Clips privados: derby.mp4 (gol 96-99, festejo 100-108), bri.mp4 (golazo 404-415), mil.mp4.

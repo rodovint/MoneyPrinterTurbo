@@ -1093,3 +1093,9 @@ Del manual de ganchos: las ideas abstractas se hacen visibles. En vez de escribi
 - El clon une "Carabalí no" y suena a lo contrario ("es más de Barcelona"). Una negación pegada a un nombre que acaba en vocal va con Andrea. Se puede pegar en la misma frase: clon + 0,16 s + Andrea.
 
 - **Placa de luto (Mui, 02/01/2027: "haz algo con el tema del luto"):** `lotes/img/arte/placa_luto.py` dibuja vela + nombre + familia en feed (1080x1350) e historia (1080x1920); se cambian los textos en las líneas `T(...)`. Regla: sobria, sin foto de la víctima ni detalles del hecho, sin pregunta ni hashtags, nombre como lo dan el club y la familia. Necesita las fuentes de `anthropics/skills` (canvas-design).
+
+## Lecciones de los reels del 02/01/2027 (agente único)
+- El clon no dice "pelee" ("pelea", "pelear", "pelé"): usar "luche por". Una frase suelta se repite con su propio JSON en `lotes/voces/` sin rehacer el resto.
+- Gráfico a pantalla completa: generar.py cambia "quieto" por un paneo si van 2 seguidos o más de 3 (el título se mete bajo el logo); en los reels privados `enero1.py` lo fuerza a "quieto".
+- Una foto dentro de un video ajeno entra con fundido: revisar el cuadro exacto antes de ponerle un nombre (salió Salomón Rodríguez como Larriera en la primera prueba).
+- Portada de un jugador de espaldas: el nombre de la camiseta va a y≈1070 para que el subtítulo (y≈1280) no lo tape.
